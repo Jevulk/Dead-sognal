@@ -1,0 +1,46 @@
+name: AI gameplay candidate quality gate
+on:
+  push:
+    branches: [develop]
+    paths: ['development/gameplay_probe.py', '.github/workflows/ai-gameplay-probe.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ai-gameplay-probe
+  cancel-in-progress: false
+jobs:
+  candidate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          ollama serve > /tmp/ollama.log 2>&1 &
+          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:11434/api/tags && break; sleep 2; done
+          ollama pull qwen2.5-coder:1.5b
+      - run: python development/gameplay_probe.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: |
+          npm install --no-save --no-package-lock @playwright/test@1.56.1
+          npx playwright install --with-deps webkit chromium
+      - name: Add independent gameplay acceptance test
+        run: |
+          cat >> testing/mobile.spec.cjs <<'EOF'
+          test('AI cache reward is granted exactly once',async({page})=>{const r=await page.evaluate(()=>{px=0;pz=-10;py=floor=2.2;cacheFound=false;reserve=10;use();const first=reserve;use();return {first,second:reserve,found:cacheFound}});expect(r).toEqual({first:16,second:16,found:true})});
+          EOF
+          npx playwright test --config=testing/playwright.config.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ai-gameplay-candidate
+          path: |
+            index.html
+            gameplay-candidate.json
+            playwright-report/
+            test-results/
