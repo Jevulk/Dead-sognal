@@ -8,5 +8,15 @@
     "id": "cache-feedback",
     "state": "passed",
     "requirement": "Clearly communicate recovered ammunition in cache message"
+  },
+  {
+    "id": "cache-checkpoint",
+    "state": "pending",
+    "requirement": "Preserve collected cache reward in checkpoint"
+  },
+  {
+    "id": "cache-discovery",
+    "state": "pending",
+    "requirement": "Verify cache cannot be collected from ground"
   }
 ]
