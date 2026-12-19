@@ -2,9 +2,9 @@ name: Workflow preflight
 on:
   push:
     branches: [develop]
-    paths: ['.github/workflows/**', 'development/program_orchestrator.py', 'development/test_program_orchestrator.py', 'development/program_backlog.json', 'development/requirements_admission.py', 'development/test_requirements_admission.py', 'development/cross_track_controller.py', 'development/test_cross_track_controller.py']
+    paths: ['.github/workflows/**', 'development/program_orchestrator.py', 'development/test_program_orchestrator.py', 'development/program_backlog.json', 'development/requirements_admission.py', 'development/test_requirements_admission.py', 'development/cross_track_controller.py', 'development/test_cross_track_controller.py', 'development/execution_adapter.py', 'development/test_execution_adapter.py']
   pull_request:
-    paths: ['.github/workflows/**', 'development/program_orchestrator.py', 'development/test_program_orchestrator.py', 'development/program_backlog.json', 'development/requirements_admission.py', 'development/test_requirements_admission.py', 'development/cross_track_controller.py', 'development/test_cross_track_controller.py']
+    paths: ['.github/workflows/**', 'development/program_orchestrator.py', 'development/test_program_orchestrator.py', 'development/program_backlog.json', 'development/requirements_admission.py', 'development/test_requirements_admission.py', 'development/cross_track_controller.py', 'development/test_cross_track_controller.py', 'development/execution_adapter.py', 'development/test_execution_adapter.py']
 permissions:
   contents: read
 jobs:
@@ -32,3 +32,5 @@ jobs:
           python development/requirements_admission.py > /tmp/requirements-admission.json
           python -m unittest discover -s development -p test_cross_track_controller.py
           python development/cross_track_controller.py > /tmp/cross-track-plan.json
+
+          python -m unittest discover -s development -p test_execution_adapter.py
