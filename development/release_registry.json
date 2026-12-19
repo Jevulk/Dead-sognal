@@ -23,7 +23,15 @@
       "name": "Core gameplay",
       "status": "in_progress",
       "scope": [
-        "BASE-TRV-01"
+        "BASE-TRV-01",
+        "BASE-TRV-02",
+        "BASE-MAP-01",
+        "BASE-MAP-02",
+        "BASE-SAVE-01",
+        "BASE-SAVE-02",
+        "BASE-REST-01",
+        "BASE-REST-02",
+        "BASE-REST-03"
       ],
       "scope_complete": false,
       "candidate": null,
@@ -33,7 +41,8 @@
         "automated_regression": false,
         "physical_iphone": false,
         "production_authorization": false
-      }
+      },
+      "scope_status": "provisional baseline subset; combat, input and exploration coverage still to reconcile"
     },
     {
       "id": "M2",
