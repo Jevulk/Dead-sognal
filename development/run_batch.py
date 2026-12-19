@@ -9,6 +9,9 @@ if status.get("milestone",{}).get("ready"): raise SystemExit("Milestone acceptan
 original=tests.read_text()
 if not any(t["state"]=="pending" for t in tasks): raise SystemExit("No pending assignments")
 checks={
+"salvage-once":"""test('machine salvage reward cannot repeat',async({page})=>{const r=await page.evaluate(()=>{px=bot.x;pz=bot.z;py=floor=0;bot.active=false;bot.salvaged=false;reserve=10;salvage=0;use();use();return [reserve,salvage]});expect(r).toEqual([16,1])});""",
+"shelter-repair-cost":"""test('shelter repair consumes one component only',async({page})=>{const r=await page.evaluate(()=>{px=shelter.x;pz=shelter.z;py=floor=0;shelterReady=false;salvage=2;hp=30;use();use();return [salvage,hp,shelterReady]});expect(r).toEqual([1,100,true])});""",
+"salvage-checkpoint":"""test('machine salvage persists after recovery',async({page})=>{const r=await page.evaluate(()=>{px=bot.x;pz=bot.z;py=floor=0;bot.active=false;bot.salvaged=false;reserve=10;salvage=0;use();reserve=0;salvage=0;bot.salvaged=false;recover();return [reserve,salvage,bot.salvaged]});expect(r).toEqual([16,1,true])});""",
 "shelter-restored":"""test('restored shelter map status',async({page})=>{const r=await page.evaluate(()=>{shelterFound=true;shelterReady=true;openPanel('map');return document.getElementById('paneltext').textContent});expect(r).toContain('Shelter: restored')});""",
 "shelter-marker":"""test('shelter marker respects discovery',async({page})=>{const r=await page.evaluate(()=>{const c=document.getElementById('mapcanvas').getContext('2d');shelterFound=false;openPanel('map');const a=Array.from(c.getImageData(293,135,1,1).data);shelterFound=true;openPanel('map');const b=Array.from(c.getImageData(293,135,1,1).data);return [a,b]});expect(r[0]).not.toEqual(r[1])});""",
 "shelter-map":"""test('map reveals shelter only after discovery',async({page})=>{const r=await page.evaluate(()=>{shelterFound=false;openPanel('map');const before=document.getElementById('paneltext').textContent;shelterFound=true;shelterReady=false;openPanel('map');const after=document.getElementById('paneltext').textContent;return [before,after]});expect(r[0]).not.toContain('Shelter:');expect(r[1]).toContain('Shelter: needs repair')});""",
@@ -42,6 +45,11 @@ for task in tasks:
             old="m.fillStyle='#235d92';m.beginPath();"
             assert before.count(old)==1
             game.write_text(before.replace(old,"if(shelterFound){m.fillStyle=shelterReady?'#356b48':'#a66b27';m.fillRect(300+shelter.x/5*12-3,210+shelter.z/5*8-3,7,7)}"+old))
+        elif task["id"] in ("salvage-once","shelter-repair-cost"): pass
+        elif task["id"]=="salvage-checkpoint":
+            old="bot.salvaged=true;reserve+=6;salvage++;"
+            assert before.count(old)==1
+            game.write_text(before.replace(old,old+"saveCheckpoint();"))
         else: raise ValueError("Unknown assignment")
         active=[t["id"] for t in tasks if t["state"]=="passed"]+[task["id"]]
         tests.write_text(original+"\n"+"\n".join(checks[k] for k in active if checks[k] not in original)+"\n")
