@@ -1,0 +1,379 @@
+{
+  "purpose": "Detailed design review; closure does not mean implemented",
+  "items": [
+    {
+      "id": 1,
+      "category": "Humanity and characters",
+      "title": "Living NPC populations and daily routines",
+      "status": "approved_committed",
+      "requirement": "DS-NPC-01",
+      "commit": "635dbc3197883c704c6f56734c327bff43f2c631"
+    },
+    {
+      "id": 2,
+      "category": "Humanity and characters",
+      "title": "Recurring human stories throughout the decade",
+      "status": "under_review"
+    },
+    {
+      "id": 3,
+      "category": "Humanity and characters",
+      "title": "Human culture, faith, traditions and celebrations",
+      "status": "open"
+    },
+    {
+      "id": 4,
+      "category": "Humanity and characters",
+      "title": "Human encounters outside settlements",
+      "status": "open"
+    },
+    {
+      "id": 5,
+      "category": "Humanity and characters",
+      "title": "Character aging, appearance and clothing",
+      "status": "open"
+    },
+    {
+      "id": 6,
+      "category": "Humanity and characters",
+      "title": "Facial expressions and character animations",
+      "status": "open"
+    },
+    {
+      "id": 7,
+      "category": "Humanity and characters",
+      "title": "Companion behavior and relationships",
+      "status": "open"
+    },
+    {
+      "id": 8,
+      "category": "Humanity and characters",
+      "title": "Settlement population and community evolution",
+      "status": "open"
+    },
+    {
+      "id": 9,
+      "category": "World and environment",
+      "title": "Master geographic map and interconnected locations",
+      "status": "open"
+    },
+    {
+      "id": 10,
+      "category": "World and environment",
+      "title": "Topography, elevation and natural boundaries",
+      "status": "open"
+    },
+    {
+      "id": 11,
+      "category": "World and environment",
+      "title": "Roads, bridges, railways and transportation networks",
+      "status": "open"
+    },
+    {
+      "id": 12,
+      "category": "World and environment",
+      "title": "Tunnels, caves and underground infrastructure",
+      "status": "open"
+    },
+    {
+      "id": 13,
+      "category": "World and environment",
+      "title": "Building architecture and explorable interiors",
+      "status": "open"
+    },
+    {
+      "id": 14,
+      "category": "World and environment",
+      "title": "Location-by-location environmental design",
+      "status": "open"
+    },
+    {
+      "id": 15,
+      "category": "World and environment",
+      "title": "Wildlife and ecosystem behavior",
+      "status": "open"
+    },
+    {
+      "id": 16,
+      "category": "World and environment",
+      "title": "Weather, seasons and day/night cycles",
+      "status": "open"
+    },
+    {
+      "id": 17,
+      "category": "World and environment",
+      "title": "Environmental physics and natural realism",
+      "status": "open"
+    },
+    {
+      "id": 18,
+      "category": "World and environment",
+      "title": "Persistent environmental destruction",
+      "status": "open"
+    },
+    {
+      "id": 19,
+      "category": "Campaign and storytelling",
+      "title": "Detailed chapter and mission breakdown",
+      "status": "open"
+    },
+    {
+      "id": 20,
+      "category": "Campaign and storytelling",
+      "title": "Major and recurring character encounter mapping",
+      "status": "open"
+    },
+    {
+      "id": 21,
+      "category": "Campaign and storytelling",
+      "title": "Complete character dialogue and conversations",
+      "status": "open"
+    },
+    {
+      "id": 22,
+      "category": "Campaign and storytelling",
+      "title": "Optional human stories and side missions",
+      "status": "open"
+    },
+    {
+      "id": 23,
+      "category": "Campaign and storytelling",
+      "title": "Environmental storytelling and discoverable history",
+      "status": "open"
+    },
+    {
+      "id": 24,
+      "category": "Campaign and storytelling",
+      "title": "Cinematics and gameplay transitions",
+      "status": "open"
+    },
+    {
+      "id": 25,
+      "category": "Campaign and storytelling",
+      "title": "Emotional pacing and quiet moments",
+      "status": "open"
+    },
+    {
+      "id": 26,
+      "category": "Campaign and storytelling",
+      "title": "Player choices and narrative consequences",
+      "status": "open"
+    },
+    {
+      "id": 27,
+      "category": "Combat and gameplay",
+      "title": "Ascended automated army roster and visual identity",
+      "status": "open"
+    },
+    {
+      "id": 28,
+      "category": "Combat and gameplay",
+      "title": "Enemy intelligence, patrols and faction behavior",
+      "status": "open"
+    },
+    {
+      "id": 29,
+      "category": "Combat and gameplay",
+      "title": "HAVEN transition from enemy to ally",
+      "status": "open"
+    },
+    {
+      "id": 30,
+      "category": "Combat and gameplay",
+      "title": "Repairable HAVEN companion",
+      "status": "open"
+    },
+    {
+      "id": 31,
+      "category": "Combat and gameplay",
+      "title": "Stealth, evasion and alternate routes",
+      "status": "open"
+    },
+    {
+      "id": 32,
+      "category": "Combat and gameplay",
+      "title": "Dominion component and damage specification",
+      "status": "open"
+    },
+    {
+      "id": 33,
+      "category": "Combat and gameplay",
+      "title": "Dominion battlefield geographic layout",
+      "status": "open"
+    },
+    {
+      "id": 34,
+      "category": "Combat and gameplay",
+      "title": "Weapons, equipment and upgrades",
+      "status": "open"
+    },
+    {
+      "id": 35,
+      "category": "Combat and gameplay",
+      "title": "Equipment-to-traversal dependency mapping",
+      "status": "open"
+    },
+    {
+      "id": 36,
+      "category": "Combat and gameplay",
+      "title": "Vehicle and transportation mechanics",
+      "status": "open"
+    },
+    {
+      "id": 37,
+      "category": "Combat and gameplay",
+      "title": "Health, injury and survival mechanics",
+      "status": "open"
+    },
+    {
+      "id": 38,
+      "category": "Combat and gameplay",
+      "title": "Crafting and engineering systems",
+      "status": "open"
+    },
+    {
+      "id": 39,
+      "category": "Combat and gameplay",
+      "title": "Difficulty and combat balancing",
+      "status": "open"
+    },
+    {
+      "id": 40,
+      "category": "Exploration and restoration",
+      "title": "Physical map design and discovery mechanics",
+      "status": "open"
+    },
+    {
+      "id": 41,
+      "category": "Exploration and restoration",
+      "title": "Settlement restoration components and dependencies",
+      "status": "open"
+    },
+    {
+      "id": 42,
+      "category": "Exploration and restoration",
+      "title": "Visible consequences of settlement restoration",
+      "status": "open"
+    },
+    {
+      "id": 43,
+      "category": "Exploration and restoration",
+      "title": "Settlement protection and survivor tracking",
+      "status": "open"
+    },
+    {
+      "id": 44,
+      "category": "Exploration and restoration",
+      "title": "Exploration rewards and hidden locations",
+      "status": "open"
+    },
+    {
+      "id": 45,
+      "category": "Exploration and restoration",
+      "title": "Fast travel and persistent shortcuts",
+      "status": "open"
+    },
+    {
+      "id": 46,
+      "category": "Exploration and restoration",
+      "title": "Inventory and resource management",
+      "status": "open"
+    },
+    {
+      "id": 47,
+      "category": "Audio and visual experience",
+      "title": "Recover previously discussed soundtrack selections",
+      "status": "open"
+    },
+    {
+      "id": 48,
+      "category": "Audio and visual experience",
+      "title": "Original soundtrack themes and musical cue mapping",
+      "status": "open"
+    },
+    {
+      "id": 49,
+      "category": "Audio and visual experience",
+      "title": "Adaptive music and transitions",
+      "status": "open"
+    },
+    {
+      "id": 50,
+      "category": "Audio and visual experience",
+      "title": "Environmental and spatial audio specification",
+      "status": "open"
+    },
+    {
+      "id": 51,
+      "category": "Audio and visual experience",
+      "title": "Character voices and voice acting",
+      "status": "open"
+    },
+    {
+      "id": 52,
+      "category": "Audio and visual experience",
+      "title": "Survivor-performed music",
+      "status": "open"
+    },
+    {
+      "id": 53,
+      "category": "Audio and visual experience",
+      "title": "Approved artwork and visual asset standards",
+      "status": "open"
+    },
+    {
+      "id": 54,
+      "category": "Audio and visual experience",
+      "title": "Lighting, atmosphere and environmental color palette",
+      "status": "open"
+    },
+    {
+      "id": 55,
+      "category": "Technical and production design",
+      "title": "Save, checkpoint and world-state persistence",
+      "status": "open"
+    },
+    {
+      "id": 56,
+      "category": "Technical and production design",
+      "title": "Accessibility and control customization",
+      "status": "open"
+    },
+    {
+      "id": 57,
+      "category": "Technical and production design",
+      "title": "Performance and platform requirements",
+      "status": "open"
+    },
+    {
+      "id": 58,
+      "category": "Technical and production design",
+      "title": "World streaming and loading transitions",
+      "status": "open"
+    },
+    {
+      "id": 59,
+      "category": "Technical and production design",
+      "title": "Campaign completion and post-game exploration",
+      "status": "open"
+    },
+    {
+      "id": 60,
+      "category": "Technical and production design",
+      "title": "Replayability and alternate experiences",
+      "status": "open"
+    },
+    {
+      "id": 61,
+      "category": "Technical and production design",
+      "title": "Design-to-development traceability",
+      "status": "open"
+    },
+    {
+      "id": 62,
+      "category": "Technical and production design",
+      "title": "Milestone-specific acceptance criteria",
+      "status": "open"
+    }
+  ]
+}
