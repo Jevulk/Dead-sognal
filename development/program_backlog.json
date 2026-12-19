@@ -272,7 +272,48 @@
       "Creative changes require user approval",
       "Maintain source-to-requirement-to-assignment-to-test-to-release traceability",
       "Use existing scheduled watchdogs until event-driven handoffs are verified"
-    ]
+    ],
+    "parallel_policy": "All three primary tracks remain mandatory; rank directs discretionary effort, not serial execution. Continue release registry and dashboard work when eligible and design preparation while preserving formal design gates. Reevaluate priorities at each synchronization event."
   },
-  "execution_policy": "Prioritize AUTO-07, AUTO-01, AUTO-02, AUTO-03 and SDLC-02; concurrently continue SDLC-01, DEV-01, REQ-01 through REQ-04 and REL-02. Preserve DES-09 readiness gate; design preparation may continue without approving unresolved geography."
+  "execution_policy": "Prioritize AUTO-07, AUTO-01, AUTO-02, AUTO-03 and SDLC-02; concurrently continue SDLC-01, DEV-01, REQ-01 through REQ-04 and REL-02. Preserve DES-09 readiness gate; design preparation may continue without approving unresolved geography.",
+  "primary_track_order": [
+    {
+      "rank": 1,
+      "track": "D",
+      "focus": "Automation reliability",
+      "priority": "P0",
+      "mode": "primary infrastructure focus",
+      "next": [
+        "SDLC-02",
+        "AUTO-07",
+        "AUTO-01",
+        "AUTO-02",
+        "AUTO-03"
+      ]
+    },
+    {
+      "rank": 2,
+      "track": "B",
+      "focus": "Requirements and traceability",
+      "priority": "P0",
+      "mode": "continuous parallel",
+      "next": [
+        "REQ-01",
+        "REQ-02",
+        "REQ-03",
+        "REQ-04"
+      ]
+    },
+    {
+      "rank": 3,
+      "track": "A",
+      "focus": "Gameplay development",
+      "priority": "P0",
+      "mode": "continuous eligible execution; never wait solely for infrastructure",
+      "next": [
+        "SDLC-01",
+        "DEV-01"
+      ]
+    }
+  ]
 }
