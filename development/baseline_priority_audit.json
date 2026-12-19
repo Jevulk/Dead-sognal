@@ -126,14 +126,13 @@
       ],
       "pilot": {
         "milestone": "M1 core gameplay",
-        "status": "partial_test_mapping",
+        "status": "tests_mapped_pending_verification",
         "existing_test": {
           "path": "testing/mobile.spec.cjs",
           "name": "ladder pause reverse and resume",
           "coverage": "ascent, pause, partial reversal, resumed ascent to upper landing; not full descent"
         },
         "missing": [
-          "Full descent from upper landing to lower landing",
           "Exact candidate browser evidence",
           "Physical iPhone milestone acceptance"
         ],
@@ -151,7 +150,10 @@
             "given": "Player aligned at upper ladder landing",
             "when": "Descend continuously",
             "then": "Lower landing reached at valid height; no stuck climb",
-            "state": "test_missing"
+            "state": "mapped_unverified",
+            "test_path": "testing/mobile.spec.cjs",
+            "test_name": "BASE-TRV-01-DOWN full contextual ladder descent",
+            "commit": "222800f553c5da01f361fb3532d7b9fe2d463a42"
           }
         ]
       }
