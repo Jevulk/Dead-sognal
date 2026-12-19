@@ -249,6 +249,30 @@
       "priority": "P1",
       "status": "open",
       "sequence": 13
+    },
+    {
+      "id": "QUAL-01",
+      "title": "Establish frame-time, input latency, loading and memory baselines and regression gates",
+      "track": "D",
+      "priority": "P0",
+      "status": "open",
+      "requires": []
+    },
+    {
+      "id": "QUAL-02",
+      "title": "Audit and correct visual realism, camera, movement, animation and collision defects",
+      "track": "A",
+      "priority": "P0",
+      "status": "open",
+      "requires": []
+    },
+    {
+      "id": "QUAL-03",
+      "title": "Report quality evidence and unresolved regressions in Command Center",
+      "track": "E",
+      "priority": "P0",
+      "status": "open",
+      "requires": []
     }
   ],
   "automation": {
@@ -359,5 +383,16 @@
       "no additional spending",
       "no unauthorized production promotion"
     ]
+  },
+  "quality_policy": {
+    "source": "development/QUALITY_STANDARD.md",
+    "mandatory_all_tracks": true,
+    "priority": "P0",
+    "provisional_targets": {
+      "preferred_fps": 60,
+      "preferred_input_latency_ms_under": 100,
+      "known_release_blocking_defects": 0
+    },
+    "validation": "Device-specific baselines, exact candidate regression evidence and physical milestone acceptance; targets not yet measured or enforced."
   }
 }
