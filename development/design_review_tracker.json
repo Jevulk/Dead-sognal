@@ -87,13 +87,15 @@
       "id": 8,
       "category": "Humanity and characters",
       "title": "Settlement population and community evolution",
-      "status": "under_review"
+      "status": "approved_committed",
+      "requirement": "DS-SETTLEMENT-08",
+      "commit": "437ad829c864bb41269ea796ecb4c136cde749fa"
     },
     {
       "id": 9,
       "category": "World and environment",
       "title": "Master geographic map and interconnected locations",
-      "status": "open"
+      "status": "under_review"
     },
     {
       "id": 10,
