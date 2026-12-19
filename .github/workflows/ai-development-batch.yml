@@ -8,7 +8,7 @@ on:
       remaining:
         description: Additional bounded workflows allowed
         type: number
-        default: 1
+        default: 2
 permissions:
   contents: read
 concurrency:
@@ -73,12 +73,15 @@ jobs:
     permissions:
       contents: write
       actions: write
+    outputs:
+      candidate: ${{ steps.integrate.outputs.candidate }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
         with:
           name: validated-batch
       - name: Integrate exact tested batch if develop has not moved
+        id: integrate
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
@@ -106,8 +109,56 @@ jobs:
           git push origin HEAD:refs/heads/ai-candidate/${GITHUB_RUN_ID}
           git push origin HEAD:refs/heads/develop
           echo 'Batch integrated.'
-          remaining="${{ github.event_name == 'workflow_dispatch' && inputs.remaining == 0 && '0' || '1' }}"
-          if [ "$remaining" -gt 1 ]; then remaining=1; fi
-          if [ "$remaining" -gt 0 ] && [ "$(python development/continuation.py "$remaining")" = continue ]; then
-            GH_TOKEN="$GITHUB_TOKEN" gh workflow run ai-development-batch.yml --ref develop -f remaining=0
+          echo "candidate=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+  verify-and-handoff:
+    needs: publish
+    if: needs.publish.outputs.candidate != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.publish.outputs.candidate }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Independently verify integrated candidate
+        run: |
+          npm install --no-save --no-package-lock @playwright/test@1.56.1
+          npx playwright install --with-deps webkit chromium
+          npx playwright test --config=testing/playwright.config.cjs
+      - name: Reconcile verified candidate and continue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CANDIDATE: ${{ needs.publish.outputs.candidate }}
+          REMAINING: ${{ inputs.remaining }}
+        run: |
+          git fetch origin develop
+          if [ "$(git rev-parse origin/develop)" != "$CANDIDATE" ]; then
+            echo "Superseded candidate; no tracker write or continuation"
+            exit 0
+          fi
+          test "$(git rev-parse HEAD)" = "$CANDIDATE"
+          python - <<'PY'
+          import json, pathlib, os, datetime
+          p=pathlib.Path("development/status.json")
+          s=json.loads(p.read_text())
+          assert not s.get("milestone",{}).get("ready"), "Milestone acceptance pending"
+          now=datetime.datetime.now(datetime.timezone.utc).isoformat()
+          s["candidate"]={"sha":os.environ["CANDIDATE"],"verification":"passed","runId":os.environ["GITHUB_RUN_ID"],"gate":"Independent integrated-candidate mobile regression"}
+          s["execution"]={"state":"idle","startedAt":now,"heartbeatAt":now,"detail":"Integrated candidate verified; continuation evaluated"}
+          s["activity"]="Integrated candidate mobile regression passed"
+          p.write_text(json.dumps(s,indent=2)+"\n")
+          PY
+          git config user.name dead-signal-runner
+          git config user.email dead-signal-runner@users.noreply.github.com
+          git add development/status.json
+          git commit -m "Record exact integrated candidate verification"
+          git push origin HEAD:refs/heads/develop
+          remaining=$(python -c 'import os; print(max(0,min(2,int(os.environ.get("REMAINING") or "2"))-1))')
+          if [ "$(python development/continuation.py "$remaining")" = continue ]; then
+            gh workflow run ai-development-batch.yml --ref develop -f remaining="$remaining"
           fi
