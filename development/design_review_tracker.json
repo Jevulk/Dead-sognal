@@ -75,7 +75,11 @@
       "id": 7,
       "category": "Humanity and characters",
       "title": "Companion behavior and relationships",
-      "status": "under_review"
+      "status": "under_review",
+      "additional_requirements": [
+        "DS-COMPANION-07-ADAPTIVE"
+      ],
+      "adaptive_requirement_commit": "95d2e2959554e9985e21a5d2c3d3847482287b06"
     },
     {
       "id": 8,
