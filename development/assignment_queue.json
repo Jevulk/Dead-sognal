@@ -11,12 +11,12 @@
   },
   {
     "id": "cache-checkpoint",
-    "state": "pending",
+    "state": "passed",
     "requirement": "Preserve collected cache reward in checkpoint"
   },
   {
     "id": "cache-discovery",
-    "state": "pending",
+    "state": "passed",
     "requirement": "Verify cache cannot be collected from ground"
   }
 ]
