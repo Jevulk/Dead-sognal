@@ -126,7 +126,7 @@
       ],
       "pilot": {
         "milestone": "M1 core gameplay",
-        "status": "tests_mapped_pending_verification",
+        "status": "automated_regression_passed_on_test_commit",
         "existing_test": {
           "path": "testing/mobile.spec.cjs",
           "name": "ladder pause reverse and resume",
@@ -143,19 +143,25 @@
             "when": "Ascend, pause, reverse briefly and resume",
             "then": "Upper landing reached at valid height; no stuck climb",
             "test_path": "testing/mobile.spec.cjs",
-            "state": "mapped_unverified"
+            "state": "mapped_suite_passed"
           },
           {
             "id": "TEST-BASE-TRV-01-DOWN",
             "given": "Player aligned at upper ladder landing",
             "when": "Descend continuously",
             "then": "Lower landing reached at valid height; no stuck climb",
-            "state": "mapped_unverified",
+            "state": "mapped_suite_passed",
             "test_path": "testing/mobile.spec.cjs",
             "test_name": "BASE-TRV-01-DOWN full contextual ladder descent",
             "commit": "222800f553c5da01f361fb3532d7b9fe2d463a42"
           }
-        ]
+        ],
+        "evidence": {
+          "commit": "222800f553c5da01f361fb3532d7b9fe2d463a42",
+          "run_id": "50537713164",
+          "conclusion": "success",
+          "scope": "Mobile browser quality gate; not current head or physical acceptance"
+        }
       }
     },
     {
