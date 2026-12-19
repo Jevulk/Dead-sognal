@@ -2,7 +2,7 @@ name: Bounded AI development batch
 on:
   push:
     branches: [develop]
-    paths: ['.github/workflows/ai-development-batch.yml', 'development/assignment_queue.json']
+    paths: ['.github/workflows/ai-development-batch.yml', 'development/assignment_queue.json', 'development/approved_roadmap.json']
   workflow_dispatch:
 permissions:
   contents: read
@@ -28,6 +28,7 @@ jobs:
       - run: |
           npm install --no-save --no-package-lock @playwright/test@1.56.1
           npx playwright install --with-deps webkit chromium
+          python development/orchestrator.py
           python development/run_batch.py
       - uses: actions/upload-artifact@v4
         with:
