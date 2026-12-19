@@ -30,7 +30,8 @@ jobs:
         run: |
           go install github.com/rhysd/actionlint/cmd/actionlint@v1.7.7
           "$(go env GOPATH)/bin/actionlint" -color
-          python -m unittest discover -s development -p test_program_orchestrator.py
+          python -m unittest discover -s development -p 'test_*.py'
+          python development/cross_track_controller.py > /tmp/cross-track-plan.json
       - run: |
           curl -fsSL https://ollama.com/install.sh | sh
           ollama serve >/tmp/ollama.log 2>&1 &
