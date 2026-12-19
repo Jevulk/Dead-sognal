@@ -70,7 +70,10 @@
     "requires": [
       "salvage-checkpoint"
     ],
-    "requirement": "Shelter cannot repair without component"
+    "requirement": "Shelter cannot repair without component",
+    "trace": [
+      "BASE-REST-01"
+    ]
   },
   {
     "id": "shelter-recovery",
@@ -78,7 +81,11 @@
     "requires": [
       "shelter-no-component"
     ],
-    "requirement": "Shelter restoration survives checkpoint recovery"
+    "requirement": "Shelter restoration survives checkpoint recovery",
+    "trace": [
+      "BASE-SAVE-01",
+      "BASE-SAVE-02"
+    ]
   },
   {
     "id": "shelter-reuse",
