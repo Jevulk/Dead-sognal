@@ -13,6 +13,12 @@ def plan(queue,roadmap,status,limit=2):
     eligible=[t for t in roadmap if t["id"] not in done and set(t.get("requires",[]))<=done]
     return sorted(eligible,key=lambda t:(t["priority"],t["id"]))[:limit],"ready" if eligible else "roadmap_exhausted"
 def main():
+    from validate_requirements import report
+    coverage=report()
+    print(json.dumps({"requirements_coverage":coverage}))
+    if coverage["errors"]:
+        raise SystemExit("Requirements trace integrity failure")
+    # Existing approved roadmap remains eligible; draft registry entries are never enqueued.
     q=ROOT/"development/assignment_queue.json"
     queue=json.loads(q.read_text())
     roadmap=json.loads((ROOT/"development/approved_roadmap.json").read_text())
