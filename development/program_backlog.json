@@ -315,5 +315,28 @@
         "DEV-01"
       ]
     }
-  ]
+  ],
+  "reporting_policy": {
+    "trigger": "Every completed task or bounded cycle, including failed or blocked cycles",
+    "required": [
+      "Accomplishments",
+      "Exact validation evidence and unverified changes",
+      "All five track statuses",
+      "Backlog and dependency health",
+      "Priority changes",
+      "Release impact",
+      "Parallel eligible work",
+      "Next highest-value recommendation"
+    ],
+    "decision_order": [
+      "Critical failures",
+      "Automation reliability",
+      "Downstream unblock",
+      "Requirements and traceability",
+      "Gameplay milestone readiness",
+      "Quality and visibility",
+      "Free-resource efficiency"
+    ],
+    "constraints": "Never claim unverified completion; no additional spending; preserve approval gates."
+  }
 }
