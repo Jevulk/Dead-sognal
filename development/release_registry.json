@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "policy": "Readiness-based releases; no production promotion from registry alone",
+  "production": "v0.3.0",
+  "milestones": [
+    {
+      "id": "M0",
+      "name": "Technical foundation",
+      "status": "baseline_released",
+      "scope": [],
+      "scope_complete": false,
+      "candidate": null,
+      "forecast": null,
+      "gates": {
+        "requirements": false,
+        "automated_regression": false,
+        "physical_iphone": false,
+        "production_authorization": false
+      }
+    },
+    {
+      "id": "M1",
+      "name": "Core gameplay",
+      "status": "in_progress",
+      "scope": [
+        "BASE-TRV-01"
+      ],
+      "scope_complete": false,
+      "candidate": null,
+      "forecast": null,
+      "gates": {
+        "requirements": false,
+        "automated_regression": false,
+        "physical_iphone": false,
+        "production_authorization": false
+      }
+    },
+    {
+      "id": "M2",
+      "name": "Brookhaven vertical slice",
+      "status": "proposed",
+      "scope": [],
+      "scope_complete": false,
+      "candidate": null,
+      "forecast": null,
+      "gates": {
+        "requirements": false,
+        "automated_regression": false,
+        "physical_iphone": false,
+        "production_authorization": false
+      }
+    },
+    {
+      "id": "M3",
+      "name": "Expanded living world",
+      "status": "proposed",
+      "scope": [],
+      "scope_complete": false,
+      "candidate": null,
+      "forecast": null,
+      "gates": {
+        "requirements": false,
+        "automated_regression": false,
+        "physical_iphone": false,
+        "production_authorization": false
+      }
+    },
+    {
+      "id": "M4",
+      "name": "Humanity and factions",
+      "status": "proposed",
+      "scope": [],
+      "scope_complete": false,
+      "candidate": null,
+      "forecast": null,
+      "gates": {
+        "requirements": false,
+        "automated_regression": false,
+        "physical_iphone": false,
+        "production_authorization": false
+      }
+    },
+    {
+      "id": "M5",
+      "name": "Advanced encounters",
+      "status": "proposed",
+      "scope": [],
+      "scope_complete": false,
+      "candidate": null,
+      "forecast": null,
+      "gates": {
+        "requirements": false,
+        "automated_regression": false,
+        "physical_iphone": false,
+        "production_authorization": false
+      }
+    },
+    {
+      "id": "M6",
+      "name": "Complete campaign",
+      "status": "proposed",
+      "scope": [],
+      "scope_complete": false,
+      "candidate": null,
+      "forecast": null,
+      "gates": {
+        "requirements": false,
+        "automated_regression": false,
+        "physical_iphone": false,
+        "production_authorization": false
+      }
+    },
+    {
+      "id": "M7",
+      "name": "Final polish",
+      "status": "proposed",
+      "scope": [],
+      "scope_complete": false,
+      "candidate": null,
+      "forecast": null,
+      "gates": {
+        "requirements": false,
+        "automated_regression": false,
+        "physical_iphone": false,
+        "production_authorization": false
+      }
+    }
+  ],
+  "constraints": [
+    "No additional spending",
+    "Exact candidate evidence required",
+    "Preserve creative approval",
+    "Do not promote without physical acceptance and authorization"
+  ],
+  "open_decisions": [
+    "Preview versus production deployment sequence for physical acceptance",
+    "Full milestone scope and dates"
+  ]
+}
