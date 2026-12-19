@@ -21,7 +21,39 @@
         "shelter-map",
         "shelter-marker"
       ],
-      "reconciliation": "partial_overlap_not_equivalence"
+      "reconciliation": "partial_overlap_not_equivalence",
+      "atomic_drafts": [
+        {
+          "id": "BASE-MAP-01-MARKER",
+          "actor": "player",
+          "behavior": "Undiscovered location has no rendered map marker",
+          "source_page": 9,
+          "status": "draft",
+          "test_id": "TEST-BASE-MAP-01-MARKER",
+          "acceptance": "Observe undiscovered location has no rendered map marker; verify on supported candidate with relevant precondition and negative control.",
+          "blocker": "Confirm source semantics, fixture, exact expected values and executable test before admission"
+        },
+        {
+          "id": "BASE-MAP-01-HINT",
+          "actor": "player",
+          "behavior": "Undiscovered location has no textual hint or label",
+          "source_page": 9,
+          "status": "draft",
+          "test_id": "TEST-BASE-MAP-01-HINT",
+          "acceptance": "Observe undiscovered location has no textual hint or label; verify on supported candidate with relevant precondition and negative control.",
+          "blocker": "Confirm source semantics, fixture, exact expected values and executable test before admission"
+        },
+        {
+          "id": "BASE-MAP-01-TOTAL",
+          "actor": "player",
+          "behavior": "Undiscovered locations do not contribute to displayed totals",
+          "source_page": 9,
+          "status": "draft",
+          "test_id": "TEST-BASE-MAP-01-TOTAL",
+          "acceptance": "Observe undiscovered locations do not contribute to displayed totals; verify on supported candidate with relevant precondition and negative control.",
+          "blocker": "Confirm source semantics, fixture, exact expected values and executable test before admission"
+        }
+      ]
     },
     {
       "id": "BASE-MAP-02",
@@ -57,7 +89,29 @@
         "DS-ANIMATION-06-003"
       ],
       "existing_assignment_candidates": [],
-      "reconciliation": "partial_overlap_not_equivalence"
+      "reconciliation": "partial_overlap_not_equivalence",
+      "atomic_drafts": [
+        {
+          "id": "BASE-TRV-01-UP",
+          "actor": "player",
+          "behavior": "Contextual ladder permits ascent to valid upper landing",
+          "source_page": 10,
+          "status": "draft",
+          "test_id": "TEST-BASE-TRV-01-UP",
+          "acceptance": "Observe contextual ladder permits ascent to valid upper landing; verify on supported candidate with relevant precondition and negative control.",
+          "blocker": "Confirm source semantics, fixture, exact expected values and executable test before admission"
+        },
+        {
+          "id": "BASE-TRV-01-DOWN",
+          "actor": "player",
+          "behavior": "Contextual ladder permits descent to valid lower landing",
+          "source_page": 10,
+          "status": "draft",
+          "test_id": "TEST-BASE-TRV-01-DOWN",
+          "acceptance": "Observe contextual ladder permits descent to valid lower landing; verify on supported candidate with relevant precondition and negative control.",
+          "blocker": "Confirm source semantics, fixture, exact expected values and executable test before admission"
+        }
+      ]
     },
     {
       "id": "BASE-TRV-02",
@@ -110,7 +164,29 @@
         "cache-checkpoint",
         "shelter-recovery"
       ],
-      "reconciliation": "partial_overlap_not_equivalence"
+      "reconciliation": "partial_overlap_not_equivalence",
+      "atomic_drafts": [
+        {
+          "id": "BASE-SAVE-02-RECOVERY",
+          "actor": "player",
+          "behavior": "Discovered location remains discovered after checkpoint recovery",
+          "source_page": 3,
+          "status": "draft",
+          "test_id": "TEST-BASE-SAVE-02-RECOVERY",
+          "acceptance": "Observe discovered location remains discovered after checkpoint recovery; verify on supported candidate with relevant precondition and negative control.",
+          "blocker": "Confirm source semantics, fixture, exact expected values and executable test before admission"
+        },
+        {
+          "id": "BASE-SAVE-02-CHAPTER",
+          "actor": "player",
+          "behavior": "Discovered location remains discovered after narrative transition",
+          "source_page": 3,
+          "status": "draft",
+          "test_id": "TEST-BASE-SAVE-02-CHAPTER",
+          "acceptance": "Observe discovered location remains discovered after narrative transition; verify on supported candidate with relevant precondition and negative control.",
+          "blocker": "Confirm source semantics, fixture, exact expected values and executable test before admission"
+        }
+      ]
     },
     {
       "id": "BASE-SAVE-03",
@@ -160,7 +236,29 @@
       "existing_assignment_candidates": [
         "shelter-map"
       ],
-      "reconciliation": "partial_overlap_not_equivalence"
+      "reconciliation": "partial_overlap_not_equivalence",
+      "atomic_drafts": [
+        {
+          "id": "BASE-REST-02-ENTRY",
+          "actor": "player",
+          "behavior": "Undiscovered settlement is absent from tracker",
+          "source_page": 12,
+          "status": "draft",
+          "test_id": "TEST-BASE-REST-02-ENTRY",
+          "acceptance": "Observe undiscovered settlement is absent from tracker; verify on supported candidate with relevant precondition and negative control.",
+          "blocker": "Confirm source semantics, fixture, exact expected values and executable test before admission"
+        },
+        {
+          "id": "BASE-REST-02-COUNT",
+          "actor": "player",
+          "behavior": "Tracker totals exclude undiscovered settlements",
+          "source_page": 12,
+          "status": "draft",
+          "test_id": "TEST-BASE-REST-02-COUNT",
+          "acceptance": "Observe tracker totals exclude undiscovered settlements; verify on supported candidate with relevant precondition and negative control.",
+          "blocker": "Confirm source semantics, fixture, exact expected values and executable test before admission"
+        }
+      ]
     },
     {
       "id": "BASE-REST-03",
