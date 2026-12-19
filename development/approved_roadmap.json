@@ -1,0 +1,19 @@
+[
+  {
+    "id": "cache-checkpoint",
+    "priority": 1,
+    "requires": [
+      "cache-reward",
+      "cache-feedback"
+    ],
+    "requirement": "Preserve cache reward on checkpoint recovery"
+  },
+  {
+    "id": "cache-discovery",
+    "priority": 2,
+    "requires": [
+      "cache-checkpoint"
+    ],
+    "requirement": "Verify cache requires elevation"
+  }
+]
