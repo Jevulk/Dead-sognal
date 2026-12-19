@@ -1,6 +1,6 @@
 {
   "phase": "World interaction",
-  "activity": "Doorway collision fix committed; retesting pending",
+  "activity": "Ladder regression observation corrected; CI verification pending",
   "tasks": [
     {
       "name": "Gameplay stability",
@@ -10,7 +10,7 @@
     {
       "name": "World interaction",
       "status": "Testing",
-      "detail": "Initial mobile run 50446130318: 15 passed, 3 failed; overhead lintel incorrectly blocked player. Vertical collision clearance corrected; full regression pending."
+      "detail": "Run 50446467168: depot gate passed all three browsers; 16/18 overall, two WebKit ladder completion timeouts. Frame-level completion observation added without relaxing height or climb requirements; root cause hypothesis pending verification."
     },
     {
       "name": "Exploration",
@@ -45,13 +45,13 @@
   "production": "v0.3.0",
   "designValidation": "Scoped 2042 civilian infrastructure puzzle; existing controls and canon preserved. Visual realism remains prototype quality.",
   "execution": {
-    "state": "testing",
-    "startedAt": "2026-12-19T05:01:16.861Z",
-    "heartbeatAt": "2026-12-19T05:01:16.865Z",
-    "detail": "Doorway collision fix committed; retesting pending"
+    "state": "idle",
+    "startedAt": "2026-12-19T05:13:09.047Z",
+    "heartbeatAt": "2026-12-19T05:13:09.047Z",
+    "detail": "Code cycle ended; awaiting independent CI"
   },
   "candidate": {
-    "sha": "5f618bbedeaafaf1a9c9ee3cd4a67fdec8b89e89",
+    "sha": "681ccb9051b8efb6237ec12155832a1fc942f2e7",
     "verification": "pending"
   }
 }
