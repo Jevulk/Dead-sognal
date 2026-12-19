@@ -1,0 +1,31 @@
+name: Zero-cost AI runner capability probe
+on:
+  push:
+    branches: [develop]
+    paths: ['.github/workflows/ai-runner-probe.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: dead-signal-ai-probe
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install local inference engine
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          ollama serve > /tmp/ollama.log 2>&1 &
+          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:11434/api/tags && break; sleep 2; done
+          ollama pull qwen2.5-coder:1.5b
+      - name: Three bounded coding and testing cycles
+        run: python development/runner.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: runner-probe-results
+          path: runner-results.json
+          if-no-files-found: warn
