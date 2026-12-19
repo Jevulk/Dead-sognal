@@ -1,0 +1,172 @@
+{
+  "source": "DEAD_SIGNAL_Master_Game_Design.pdf",
+  "scope": "Initial priority audit; not exhaustive; page references are printed PDF pages",
+  "status": "partial",
+  "requirements": [
+    {
+      "id": "BASE-MAP-01",
+      "source_page": 9,
+      "behavior": "Player map must show no undiscovered markers, hints or totals",
+      "acceptance": "Compare map before and after discovery; undiscovered location absent from text and rendered map",
+      "priority": "P0",
+      "status": "draft",
+      "assignment_id": "ENG-BASE-MAP-01",
+      "test_id": "TEST-BASE-MAP-01",
+      "blocker": "Reconcile with supplement registry and verify executable test specification before admission"
+    },
+    {
+      "id": "BASE-MAP-02",
+      "source_page": 9,
+      "behavior": "Discovered routes and landmarks appear on physical map",
+      "acceptance": "Discover landmark; verify map marker and persistence after recovery",
+      "priority": "P0",
+      "status": "draft",
+      "assignment_id": "ENG-BASE-MAP-02",
+      "test_id": "TEST-BASE-MAP-02",
+      "blocker": "Reconcile with supplement registry and verify executable test specification before admission"
+    },
+    {
+      "id": "BASE-TRV-01",
+      "source_page": 10,
+      "behavior": "Contextual ladders permit ascent and descent on believable surfaces",
+      "acceptance": "Traverse ladder in both directions on Chromium and WebKit without timeout or invalid position",
+      "priority": "P0",
+      "status": "draft",
+      "assignment_id": "ENG-BASE-TRV-01",
+      "test_id": "TEST-BASE-TRV-01",
+      "blocker": "Reconcile with supplement registry and verify executable test specification before admission"
+    },
+    {
+      "id": "BASE-TRV-02",
+      "source_page": 10,
+      "behavior": "Natural obstacles and equipment gates replace invisible walls",
+      "acceptance": "Inspect each blocked route for visible physical cause and verify eligible alternate route",
+      "priority": "P0",
+      "status": "draft",
+      "assignment_id": "ENG-BASE-TRV-02",
+      "test_id": "TEST-BASE-TRV-02",
+      "blocker": "Reconcile with supplement registry and verify executable test specification before admission"
+    },
+    {
+      "id": "BASE-SAVE-01",
+      "source_page": 3,
+      "behavior": "Repaired routes persist through recovery and narrative transitions",
+      "acceptance": "Repair route, recover and advance world state; route remains repaired",
+      "priority": "P0",
+      "status": "draft",
+      "assignment_id": "ENG-BASE-SAVE-01",
+      "test_id": "TEST-BASE-SAVE-01",
+      "blocker": "Reconcile with supplement registry and verify executable test specification before admission"
+    },
+    {
+      "id": "BASE-SAVE-02",
+      "source_page": 3,
+      "behavior": "Discovered locations persist through recovery and narrative transitions",
+      "acceptance": "Discover location, recover and advance world state; discovery retained",
+      "priority": "P0",
+      "status": "draft",
+      "assignment_id": "ENG-BASE-SAVE-02",
+      "test_id": "TEST-BASE-SAVE-02",
+      "blocker": "Reconcile with supplement registry and verify executable test specification before admission"
+    },
+    {
+      "id": "BASE-SAVE-03",
+      "source_page": 3,
+      "behavior": "Important quest outcomes persist through narrative transitions",
+      "acceptance": "Complete quest and advance chapter; outcome retained",
+      "priority": "P0",
+      "status": "draft",
+      "assignment_id": "ENG-BASE-SAVE-03",
+      "test_id": "TEST-BASE-SAVE-03",
+      "blocker": "Reconcile with supplement registry and verify executable test specification before admission"
+    },
+    {
+      "id": "BASE-REST-01",
+      "source_page": 12,
+      "behavior": "Previously collected repair parts count toward repair requirements",
+      "acceptance": "Collect required part before accepting repair quest; verify no duplicate collection required",
+      "priority": "P0",
+      "status": "draft",
+      "assignment_id": "ENG-BASE-REST-01",
+      "test_id": "TEST-BASE-REST-01",
+      "blocker": "Reconcile with supplement registry and verify executable test specification before admission"
+    },
+    {
+      "id": "BASE-REST-02",
+      "source_page": 12,
+      "behavior": "Player settlement tracker excludes undiscovered settlements and counts",
+      "acceptance": "Compare tracker before and after settlement discovery; totals include known settlements only",
+      "priority": "P0",
+      "status": "draft",
+      "assignment_id": "ENG-BASE-REST-02",
+      "test_id": "TEST-BASE-REST-02",
+      "blocker": "Reconcile with supplement registry and verify executable test specification before admission"
+    },
+    {
+      "id": "BASE-REST-03",
+      "source_page": 12,
+      "behavior": "Restoration produces visible physical repairs",
+      "acceptance": "Capture before and after state of restored infrastructure; verify visible change persists",
+      "priority": "P0",
+      "status": "draft",
+      "assignment_id": "ENG-BASE-REST-03",
+      "test_id": "TEST-BASE-REST-03",
+      "blocker": "Reconcile with supplement registry and verify executable test specification before admission"
+    },
+    {
+      "id": "BASE-UI-01",
+      "source_page": 16,
+      "behavior": "Quest-critical and traversal items cannot be accidentally discarded",
+      "acceptance": "Attempt discard through inventory controls; critical item remains",
+      "priority": "P1",
+      "status": "draft",
+      "assignment_id": "ENG-BASE-UI-01",
+      "test_id": "TEST-BASE-UI-01",
+      "blocker": "Reconcile with supplement registry and verify executable test specification before admission"
+    },
+    {
+      "id": "BASE-UI-02",
+      "source_page": 16,
+      "behavior": "HUD fades during exploration when information is not needed",
+      "acceptance": "Enter safe exploration; verify HUD fades and returns on relevant interaction",
+      "priority": "P1",
+      "status": "draft",
+      "assignment_id": "ENG-BASE-UI-02",
+      "test_id": "TEST-BASE-UI-02",
+      "blocker": "Reconcile with supplement registry and verify executable test specification before admission"
+    },
+    {
+      "id": "BASE-NAR-01",
+      "source_page": 7,
+      "behavior": "First Dominion sighting occurs in 2045 without immediate combat or boss label",
+      "acceptance": "Review chapter 3 encounter and verify no combat or boss label",
+      "priority": "P1",
+      "status": "draft",
+      "assignment_id": "ENG-BASE-NAR-01",
+      "test_id": "TEST-BASE-NAR-01",
+      "blocker": "Reconcile with supplement registry and verify executable test specification before admission"
+    },
+    {
+      "id": "BASE-NAR-02",
+      "source_page": 4,
+      "behavior": "Full ORIGIN reveal occurs in chapter five",
+      "acceptance": "Audit chapter scripts and discoverable content for premature full reveal",
+      "priority": "P1",
+      "status": "draft",
+      "assignment_id": "ENG-BASE-NAR-02",
+      "test_id": "TEST-BASE-NAR-02",
+      "blocker": "Reconcile with supplement registry and verify executable test specification before admission"
+    },
+    {
+      "id": "BASE-WORLD-01",
+      "source_page": 3,
+      "behavior": "Long-term vegetation growth advances primarily at narrative time jumps",
+      "acceptance": "Compare 2042 and later chapter environments; ordinary gameplay does not accelerate decade-scale growth",
+      "priority": "P1",
+      "status": "draft",
+      "assignment_id": "ENG-BASE-WORLD-01",
+      "test_id": "TEST-BASE-WORLD-01",
+      "blocker": "Reconcile with supplement registry and verify executable test specification before admission"
+    }
+  ]
+}
