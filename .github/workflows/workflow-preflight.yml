@@ -2,9 +2,9 @@ name: Workflow preflight
 on:
   push:
     branches: [develop]
-    paths: ['.github/workflows/**']
+    paths: ['.github/workflows/**', 'development/program_orchestrator.py', 'development/test_program_orchestrator.py', 'development/program_backlog.json']
   pull_request:
-    paths: ['.github/workflows/**']
+    paths: ['.github/workflows/**', 'development/program_orchestrator.py', 'development/test_program_orchestrator.py', 'development/program_backlog.json']
 permissions:
   contents: read
 jobs:
@@ -23,3 +23,8 @@ jobs:
         run: |
           go install github.com/rhysd/actionlint/cmd/actionlint@v1.7.7
           "$(go env GOPATH)/bin/actionlint" -color
+      - name: Test program orchestration
+        if: always()
+        run: |
+          python -m unittest discover -s development -p test_program_orchestrator.py
+          python development/program_orchestrator.py
