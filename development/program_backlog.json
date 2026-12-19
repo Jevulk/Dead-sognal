@@ -1,0 +1,65 @@
+{
+  "policy": "No additional spending; design approval is not implementation evidence. Existing approved gameplay may continue in parallel. No unapproved creative changes.",
+  "tasks": [
+    {
+      "id": "REQ-01",
+      "title": "Reconcile original v3.0 PDF and approved discussions against supplement",
+      "status": "open"
+    },
+    {
+      "id": "REQ-02",
+      "title": "Semantically decompose 433 draft clauses; identify omissions and duplicates",
+      "status": "open"
+    },
+    {
+      "id": "REQ-03",
+      "title": "Map atomic requirements to milestones, assignments, dependencies and acceptance tests",
+      "status": "open"
+    },
+    {
+      "id": "REQ-04",
+      "title": "Execution-test validator and runner integration; verify coverage",
+      "status": "open"
+    },
+    {
+      "id": "DES-09",
+      "title": "Resume geographic review only after REQ-01 through REQ-04 pass",
+      "status": "blocked"
+    },
+    {
+      "id": "DES-REST",
+      "title": "Continue remaining reviews with atomic requirements and coverage audit each iteration",
+      "status": "planned"
+    },
+    {
+      "id": "INT-01",
+      "title": "Resolve cross-system dependencies and conflicting requirements",
+      "status": "planned"
+    },
+    {
+      "id": "INF-01",
+      "title": "Incrementally complete traceability, coverage and release gates as requirements mature",
+      "status": "planned"
+    },
+    {
+      "id": "SDLC-01",
+      "title": "Continue existing bounded free automated development on approved scope; exact candidate tests and failure recovery",
+      "status": "ongoing"
+    },
+    {
+      "id": "SDLC-02",
+      "title": "Verify automatic handoff, idle recovery and no overlapping writers",
+      "status": "open"
+    },
+    {
+      "id": "REL-01",
+      "title": "Maintain milestone-only physical iPhone acceptance and production release gates",
+      "status": "ongoing"
+    }
+  ],
+  "automation": {
+    "development": "Automation_ca7322df33e081919a16006c88a3cd16",
+    "milestone": "Automation_35f8909de5608191982669d954d8670d",
+    "note": "Existing schedules; not modified by this commit"
+  }
+}
