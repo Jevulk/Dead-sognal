@@ -5,96 +5,274 @@
       "id": "REQ-01",
       "title": "Reconcile original v3.0 PDF and approved discussions against supplement",
       "status": "open",
-      "priority": "P0"
+      "priority": "P0",
+      "track": "B"
     },
     {
       "id": "REQ-02",
       "title": "Semantically decompose 433 draft clauses; identify omissions and duplicates",
       "status": "open",
-      "priority": "P0"
+      "priority": "P0",
+      "track": "B"
     },
     {
       "id": "REQ-03",
       "title": "Map atomic requirements to milestones, assignments, dependencies and acceptance tests",
       "status": "open",
-      "priority": "P0"
+      "priority": "P0",
+      "track": "B"
     },
     {
       "id": "REQ-04",
       "title": "Execution-test validator and runner integration; verify coverage",
       "status": "open",
-      "priority": "P0"
+      "priority": "P0",
+      "track": "B"
     },
     {
       "id": "DES-09",
       "title": "Resume geographic review only after REQ-01 through REQ-04 pass",
       "status": "blocked",
-      "priority": "P1"
+      "priority": "P1",
+      "track": "C"
     },
     {
       "id": "DES-REST",
       "title": "Continue remaining reviews with atomic requirements and coverage audit each iteration",
       "status": "planned",
-      "priority": "P1"
+      "priority": "P1",
+      "track": "C"
     },
     {
       "id": "INT-01",
       "title": "Resolve cross-system dependencies and conflicting requirements",
       "status": "planned",
-      "priority": "P1"
+      "priority": "P1",
+      "track": "D"
     },
     {
       "id": "INF-01",
       "title": "Incrementally complete traceability, coverage and release gates as requirements mature",
       "status": "planned",
-      "priority": "P1"
+      "priority": "P1",
+      "track": "D"
     },
     {
       "id": "SDLC-01",
       "title": "Continue existing bounded free automated development on approved scope; exact candidate tests and failure recovery",
       "status": "ongoing",
-      "priority": "P0"
+      "priority": "P0",
+      "track": "D"
     },
     {
       "id": "SDLC-02",
       "title": "Verify automatic handoff, idle recovery and no overlapping writers",
       "status": "open",
-      "priority": "P0"
+      "priority": "P0",
+      "track": "D"
     },
     {
       "id": "REL-01",
       "title": "Maintain milestone-only physical iPhone acceptance and production release gates",
       "status": "ongoing",
-      "priority": "P0"
+      "priority": "P0",
+      "track": "D"
     },
     {
       "id": "DEV-01",
       "title": "Prepare supported executable assignments for traversal and persistence; verify tests before queue admission",
       "status": "open",
-      "priority": "P0"
+      "priority": "P0",
+      "track": "A"
     },
     {
       "id": "DASH-01",
       "title": "Verify command center refresh workflow and browser rendering",
       "status": "open",
-      "priority": "P0"
+      "priority": "P0",
+      "track": "E"
     },
     {
       "id": "DASH-02",
       "title": "Provide private browser-accessible dashboard; no paid hosting or public disclosure",
       "status": "open",
-      "priority": "P1"
+      "priority": "P1",
+      "track": "E"
     },
     {
       "id": "DASH-03",
       "title": "Add dependency bottlenecks and milestone forecasting using measured throughput",
       "status": "planned",
-      "priority": "P2"
+      "priority": "P2",
+      "track": "E"
+    },
+    {
+      "id": "AUTO-01",
+      "title": "Central program orchestrator and shared execution state",
+      "requires": [],
+      "track": "D",
+      "priority": "P0",
+      "status": "open",
+      "sequence": 1
+    },
+    {
+      "id": "AUTO-02",
+      "title": "Isolate concurrent workstreams and serialize integration writes",
+      "requires": [
+        "AUTO-01"
+      ],
+      "track": "D",
+      "priority": "P0",
+      "status": "open",
+      "sequence": 2
+    },
+    {
+      "id": "AUTO-03",
+      "title": "Event-driven dispatch, idempotent handoffs and hourly watchdog recovery",
+      "requires": [
+        "AUTO-02"
+      ],
+      "track": "D",
+      "priority": "P0",
+      "status": "open",
+      "sequence": 3
+    },
+    {
+      "id": "AUTO-04",
+      "title": "Dependency-aware priority engine and rolling ready backlog",
+      "requires": [
+        "AUTO-01"
+      ],
+      "track": "D",
+      "priority": "P0",
+      "status": "open",
+      "sequence": 4
+    },
+    {
+      "id": "AUTO-05",
+      "title": "Generate bounded executable assignments from validated atomic requirements",
+      "requires": [
+        "AUTO-04",
+        "REQ-03",
+        "REQ-04"
+      ],
+      "track": "D",
+      "priority": "P0",
+      "status": "open",
+      "sequence": 5
+    },
+    {
+      "id": "AUTO-06",
+      "title": "Bounded defect diagnosis, repair, retest and isolation",
+      "requires": [
+        "AUTO-03"
+      ],
+      "track": "D",
+      "priority": "P0",
+      "status": "open",
+      "sequence": 6
+    },
+    {
+      "id": "AUTO-07",
+      "title": "Enforce free resource limits, retry budgets and no paid services",
+      "requires": [],
+      "track": "D",
+      "priority": "P0",
+      "status": "open",
+      "sequence": 7
+    },
+    {
+      "id": "REL-02",
+      "title": "Central milestone scope registry and readiness-based release calendar",
+      "requires": [],
+      "track": "D",
+      "priority": "P0",
+      "status": "open",
+      "sequence": 8
+    },
+    {
+      "id": "REL-03",
+      "title": "Map cross-track requirements and assignments to milestone scope",
+      "requires": [
+        "REL-02",
+        "REQ-03"
+      ],
+      "track": "D",
+      "priority": "P0",
+      "status": "open",
+      "sequence": 9
+    },
+    {
+      "id": "REL-04",
+      "title": "Automated exact-candidate readiness gates and isolated release candidates",
+      "requires": [
+        "REL-03",
+        "AUTO-02"
+      ],
+      "track": "D",
+      "priority": "P0",
+      "status": "open",
+      "sequence": 10
+    },
+    {
+      "id": "REL-05",
+      "title": "Automate accepted candidate deployment and deployed-version verification",
+      "requires": [
+        "REL-04",
+        "REL-01"
+      ],
+      "track": "D",
+      "priority": "P0",
+      "status": "open",
+      "sequence": 11
+    },
+    {
+      "id": "DASH-04",
+      "title": "Release management page and event-driven reporting",
+      "requires": [
+        "REL-02",
+        "DASH-01"
+      ],
+      "track": "E",
+      "priority": "P0",
+      "status": "open",
+      "sequence": 12
+    },
+    {
+      "id": "DASH-05",
+      "title": "Measured milestone forecasts, release notes and scope history",
+      "requires": [
+        "REL-03",
+        "DASH-04"
+      ],
+      "track": "E",
+      "priority": "P1",
+      "status": "open",
+      "sequence": 13
     }
   ],
   "automation": {
     "development": "Automation_ca7322df33e081919a16006c88a3cd16",
     "milestone": "Automation_35f8909de5608191982669d954d8670d",
     "note": "Existing schedules; not modified by this commit"
-  }
+  },
+  "operating_model": {
+    "approved": true,
+    "name": "Event-driven synchronized milestone release train",
+    "cadence": {
+      "development": "continuous bounded event-driven cycles",
+      "synchronization": "on meaningful state changes; hourly watchdog",
+      "planning": "continuous readiness and priority evaluation; weekly scope review",
+      "release": "readiness based, not calendar forced"
+    },
+    "rules": [
+      "Keep unrelated eligible work running during candidate testing and acceptance",
+      "Isolate release candidate; exact candidate verification and physical iPhone milestone acceptance required",
+      "No additional spending; bounded retries and free-resource controls",
+      "Creative changes require user approval",
+      "Maintain source-to-requirement-to-assignment-to-test-to-release traceability",
+      "Use existing scheduled watchdogs until event-driven handoffs are verified"
+    ]
+  },
+  "execution_policy": "Prioritize AUTO-07, AUTO-01, AUTO-02, AUTO-03 and SDLC-02; concurrently continue SDLC-01, DEV-01, REQ-01 through REQ-04 and REL-02. Preserve DES-09 readiness gate; design preparation may continue without approving unresolved geography."
 }
