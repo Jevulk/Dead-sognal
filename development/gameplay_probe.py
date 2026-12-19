@@ -1,35 +1,49 @@
-"""Generate a bounded gameplay patch in a disposable checkout, never push."""
-import ast,json,pathlib,urllib.request,re
-root=pathlib.Path(__file__).resolve().parent.parent
-path=root/"index.html"
-source=path.read_text()
-anchor="cacheFound=true;$('msg').textContent='Hidden supply cache recovered';"
-assert source.count(anchor)==1
-feedback=""
-for attempt in range(3):
-    prompt="Existing JavaScript: "+anchor+" . Generate ONLY a Python function def cache_reward(taken, reserve): returning the new reserve ammunition count. If taken is true, return reserve unchanged; otherwise add exactly 6. Single return expression, no imports. "+feedback
-    req=urllib.request.Request("http://127.0.0.1:11434/api/generate",data=json.dumps({"model":"qwen2.5-coder:1.5b","prompt":prompt,"stream":False,"options":{"temperature":0,"num_predict":160}}).encode(),headers={"Content-Type":"application/json"})
-    with urllib.request.urlopen(req,timeout=180) as r: code=json.load(r)["response"].strip()
-    code=re.sub(r"^\x60\x60\x60(?:python)?\s*|\s*\x60\x60\x60$","",code)
-    try:
-        tree=ast.parse(code)
-        assert len(tree.body)==1
-        f=tree.body[0]
-        assert isinstance(f,ast.FunctionDef) and f.name=="cache_reward"
-        assert [a.arg for a in f.args.args]==["taken","reserve"] and len(f.body)==1 and isinstance(f.body[0],ast.Return)
-        def translate(n):
-            if isinstance(n,ast.Name) and n.id in ("taken","reserve"): return n.id
-            if isinstance(n,ast.Constant) and type(n.value)==int and n.value in (0,6): return str(n.value)
-            if isinstance(n,ast.IfExp): return "("+translate(n.test)+"?"+translate(n.body)+":"+translate(n.orelse)+")"
-            if isinstance(n,ast.BinOp) and isinstance(n.op,ast.Add): return "("+translate(n.left)+"+"+translate(n.right)+")"
-            if isinstance(n,ast.UnaryOp) and isinstance(n.op,ast.Not): return "!"+translate(n.operand)
-            raise ValueError("Unsupported expression")
-        expr=translate(f.body[0].value)
-        patch="reserve=(function(taken,reserve){return "+expr+"})(cacheFound,reserve);"+anchor
-        path.write_text(source.replace(anchor,patch))
-        pathlib.Path("gameplay-candidate.json").write_text(json.dumps({"attempt":attempt+1,"generated":code,"expression":expr},indent=2))
-        print("Generated candidate:",expr)
-        break
-    except Exception as e:
-        feedback="Previous output rejected: "+repr(e)
-else: raise SystemExit("No valid candidate")
+"""Bounded structured gameplay candidate. No generated code execution or repository writes."""
+import json,pathlib,urllib.request,re
+ROOT=pathlib.Path(__file__).resolve().parent.parent
+ANCHOR="cacheFound=true;$('msg').textContent='Hidden supply cache recovered';"
+def validate(raw):
+    data=json.loads(raw)
+    if type(data) is not dict or set(data)!={"already_taken","first_pickup"}:
+        raise ValueError("Expected exactly already_taken and first_pickup keys")
+    if any(type(v) is not int or not 0<=v<=12 for v in data.values()):
+        raise ValueError("Both values must be integers between 0 and 12")
+    for taken in (True,False):
+        for reserve in (0,10,100):
+            actual=reserve+data["already_taken" if taken else "first_pickup"]
+            expected=reserve+(0 if taken else 6)
+            if actual!=expected: raise ValueError(f"taken={taken}, reserve={reserve}: expected {expected}, got {actual}")
+    return data
+def self_test():
+    assert validate('{"already_taken":0,"first_pickup":6}')["first_pickup"]==6
+    for bad in ('{}','{"already_taken":6,"first_pickup":6}','{"already_taken":0,"first_pickup":true}','{"already_taken":0,"first_pickup":5}','not json'):
+        try: validate(bad)
+        except ValueError: continue
+        raise AssertionError("Accepted invalid candidate: "+bad)
+def main():
+    self_test()
+    path=ROOT/"index.html"
+    source=path.read_text()
+    assert source.count(ANCHOR)==1
+    results=[]
+    feedback="none"
+    for attempt in range(1,5):
+        raw=""
+        try:
+            prompt="Implement a gameplay ammunition reward policy. Existing cache interaction: "+ANCHOR+" Return a JSON object with exactly two integer fields: already_taken (ammo added if cache was collected before), first_pickup (ammo added on first collection). Requirements: repeated collection adds nothing; first collection adds six rounds. Previous rejection: "+feedback
+            req=urllib.request.Request("http://127.0.0.1:11434/api/generate",data=json.dumps({"model":"qwen2.5-coder:1.5b","prompt":prompt,"format":"json","stream":False,"options":{"temperature":0,"num_predict":128}}).encode(),headers={"Content-Type":"application/json"})
+            with urllib.request.urlopen(req,timeout=180) as r: raw=json.load(r)["response"].strip()
+            data=validate(raw)
+            patch=f"reserve+=cacheFound?{data['already_taken']}:{data['first_pickup']};"+ANCHOR
+            path.write_text(source.replace(ANCHOR,patch))
+            results.append({"attempt":attempt,"raw":raw,"passed":True,"patch":patch})
+            print(json.dumps(results[-1]),flush=True)
+            pathlib.Path("gameplay-candidate.json").write_text(json.dumps(results,indent=2))
+            return
+        except Exception as e:
+            feedback=repr(e)
+            results.append({"attempt":attempt,"raw":raw,"passed":False,"error":feedback})
+            print(json.dumps(results[-1]),flush=True)
+            pathlib.Path("gameplay-candidate.json").write_text(json.dumps(results,indent=2))
+    raise SystemExit("No valid candidate after four bounded attempts")
+if __name__=="__main__": main()
