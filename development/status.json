@@ -1,0 +1,46 @@
+{
+  "phase": "World interaction",
+  "activity": "Idle — awaiting implementation",
+  "tasks": [
+    {
+      "name": "Gameplay stability",
+      "status": "Validated",
+      "detail": "Input lifecycle and checkpoint recovery; regression run 50437393302 passed."
+    },
+    {
+      "name": "World interaction",
+      "status": "Queued",
+      "detail": "Accessible buildings, environmental puzzles, unlockable routes."
+    },
+    {
+      "name": "Exploration",
+      "status": "Queued",
+      "detail": "Hidden supplies and discovery rewards."
+    },
+    {
+      "name": "Combat",
+      "status": "Queued",
+      "detail": "Enemy intelligence and feedback."
+    },
+    {
+      "name": "Visual improvements",
+      "status": "Queued",
+      "detail": "Environment, lighting and animation."
+    },
+    {
+      "name": "Milestone release",
+      "status": "Pending",
+      "detail": "Requires candidate tests, deployment and physical acceptance."
+    }
+  ],
+  "milestone": {
+    "name": "Next gameplay milestone",
+    "ready": false,
+    "version": null,
+    "acceptance": "Not requested"
+  },
+  "blockers": [
+    "Branch protection is not enforced; release gate is procedural."
+  ],
+  "production": "v0.3.0"
+}
