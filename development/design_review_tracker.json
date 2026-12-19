@@ -43,13 +43,18 @@
       "id": 4,
       "category": "Humanity and characters",
       "title": "Human encounters outside settlements",
-      "status": "under_review"
+      "status": "approved_committed",
+      "requirement": "DS-HUMAN-04",
+      "additional_requirements": [
+        "DS-HUMAN-04-DISORIENTATION"
+      ],
+      "commit": "a9290ea68532530ce6e27fa058a91437294e2e09"
     },
     {
       "id": 5,
       "category": "Humanity and characters",
       "title": "Character aging, appearance and clothing",
-      "status": "open"
+      "status": "under_review"
     },
     {
       "id": 6,
