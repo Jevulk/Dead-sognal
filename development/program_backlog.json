@@ -4,57 +4,92 @@
     {
       "id": "REQ-01",
       "title": "Reconcile original v3.0 PDF and approved discussions against supplement",
-      "status": "open"
+      "status": "open",
+      "priority": "P0"
     },
     {
       "id": "REQ-02",
       "title": "Semantically decompose 433 draft clauses; identify omissions and duplicates",
-      "status": "open"
+      "status": "open",
+      "priority": "P0"
     },
     {
       "id": "REQ-03",
       "title": "Map atomic requirements to milestones, assignments, dependencies and acceptance tests",
-      "status": "open"
+      "status": "open",
+      "priority": "P0"
     },
     {
       "id": "REQ-04",
       "title": "Execution-test validator and runner integration; verify coverage",
-      "status": "open"
+      "status": "open",
+      "priority": "P0"
     },
     {
       "id": "DES-09",
       "title": "Resume geographic review only after REQ-01 through REQ-04 pass",
-      "status": "blocked"
+      "status": "blocked",
+      "priority": "P1"
     },
     {
       "id": "DES-REST",
       "title": "Continue remaining reviews with atomic requirements and coverage audit each iteration",
-      "status": "planned"
+      "status": "planned",
+      "priority": "P1"
     },
     {
       "id": "INT-01",
       "title": "Resolve cross-system dependencies and conflicting requirements",
-      "status": "planned"
+      "status": "planned",
+      "priority": "P1"
     },
     {
       "id": "INF-01",
       "title": "Incrementally complete traceability, coverage and release gates as requirements mature",
-      "status": "planned"
+      "status": "planned",
+      "priority": "P1"
     },
     {
       "id": "SDLC-01",
       "title": "Continue existing bounded free automated development on approved scope; exact candidate tests and failure recovery",
-      "status": "ongoing"
+      "status": "ongoing",
+      "priority": "P0"
     },
     {
       "id": "SDLC-02",
       "title": "Verify automatic handoff, idle recovery and no overlapping writers",
-      "status": "open"
+      "status": "open",
+      "priority": "P0"
     },
     {
       "id": "REL-01",
       "title": "Maintain milestone-only physical iPhone acceptance and production release gates",
-      "status": "ongoing"
+      "status": "ongoing",
+      "priority": "P0"
+    },
+    {
+      "id": "DEV-01",
+      "title": "Prepare supported executable assignments for traversal and persistence; verify tests before queue admission",
+      "status": "open",
+      "priority": "P0"
+    },
+    {
+      "id": "DASH-01",
+      "title": "Verify command center refresh workflow and browser rendering",
+      "status": "open",
+      "priority": "P0"
+    },
+    {
+      "id": "DASH-02",
+      "title": "Provide private browser-accessible dashboard; no paid hosting or public disclosure",
+      "status": "open",
+      "priority": "P1"
+    },
+    {
+      "id": "DASH-03",
+      "title": "Add dependency bottlenecks and milestone forecasting using measured throughput",
+      "status": "planned",
+      "priority": "P2"
     }
   ],
   "automation": {
