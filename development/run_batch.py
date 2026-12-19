@@ -9,6 +9,7 @@ if status.get("milestone",{}).get("ready"): raise SystemExit("Milestone acceptan
 original=tests.read_text()
 if not any(t["state"]=="pending" for t in tasks): raise SystemExit("No pending assignments")
 checks={
+"shelter-map":"""test('map reveals shelter only after discovery',async({page})=>{const r=await page.evaluate(()=>{shelterFound=false;openPanel('map');const before=document.getElementById('paneltext').textContent;shelterFound=true;shelterReady=false;openPanel('map');const after=document.getElementById('paneltext').textContent;return [before,after]});expect(r[0]).not.toContain('Shelter:');expect(r[1]).toContain('Shelter: needs repair')});""",
 "cache-checkpoint":"""test('cache checkpoint preserves reward',async({page})=>{const r=await page.evaluate(()=>{px=0;pz=-10;py=floor=2.2;cacheFound=false;reserve=10;use();reserve=0;cacheFound=false;recover();return [reserve,cacheFound]});expect(r).toEqual([16,true])});""",
 "cache-discovery":"""test('cache reward requires elevation',async({page})=>{const r=await page.evaluate(()=>{px=0;pz=-10;py=floor=0;cacheFound=false;reserve=10;use();return [reserve,cacheFound]});expect(r).toEqual([10,false])});""",
 "cache-reward":"""test('cache reward once',async({page})=>{const r=await page.evaluate(()=>{px=0;pz=-10;py=floor=2.2;cacheFound=false;reserve=10;use();const first=reserve;use();return [first,reserve,cacheFound]});expect(r).toEqual([16,16,true])});""",
@@ -30,6 +31,10 @@ for task in tasks:
             assert before.count(old)==1
             game.write_text(before.replace(old,old+"saveCheckpoint();"))
         elif task["id"]=="cache-discovery": pass # independent regression coverage
+        elif task["id"]=="shelter-map":
+            old="'Only explored ground is marked. You are the blue dot.'"
+            assert before.count(old)==1
+            game.write_text(before.replace(old,old+"+(shelterFound?' | Shelter: '+(shelterReady?'restored':'needs repair'):'')"))
         else: raise ValueError("Unknown assignment")
         active=[t["id"] for t in tasks if t["state"]=="passed"]+[task["id"]]
         tests.write_text(original+"\n"+"\n".join(checks[k] for k in active if checks[k] not in original)+"\n")
