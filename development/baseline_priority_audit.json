@@ -73,7 +73,19 @@
         "shelter-marker",
         "cache-checkpoint"
       ],
-      "reconciliation": "partial_overlap_not_equivalence"
+      "reconciliation": "partial_overlap_not_equivalence",
+      "atomic_drafts": [
+        {
+          "id": "BASE-MAP-02-OBS",
+          "actor": "player or world simulation as applicable",
+          "behavior": "Discovered routes and landmarks appear on physical map",
+          "source_page": 9,
+          "status": "draft",
+          "test_id": "TEST-BASE-MAP-02-OBS",
+          "acceptance": "Discover landmark; verify map marker and persistence after recovery",
+          "blocker": "Split compound behavior where necessary; confirm source, fixtures and executable test before admission"
+        }
+      ]
     },
     {
       "id": "BASE-TRV-01",
@@ -125,7 +137,19 @@
       "blocker": "Full semantic reconciliation and acceptance coverage pending; existing assignments are partial evidence only",
       "related_source_clauses": [],
       "existing_assignment_candidates": [],
-      "reconciliation": "no match in reviewed subset"
+      "reconciliation": "no match in reviewed subset",
+      "atomic_drafts": [
+        {
+          "id": "BASE-TRV-02-OBS",
+          "actor": "player or world simulation as applicable",
+          "behavior": "Natural obstacles and equipment gates replace invisible walls",
+          "source_page": 10,
+          "status": "draft",
+          "test_id": "TEST-BASE-TRV-02-OBS",
+          "acceptance": "Inspect each blocked route for visible physical cause and verify eligible alternate route",
+          "blocker": "Split compound behavior where necessary; confirm source, fixtures and executable test before admission"
+        }
+      ]
     },
     {
       "id": "BASE-SAVE-01",
@@ -144,7 +168,19 @@
       "existing_assignment_candidates": [
         "shelter-recovery"
       ],
-      "reconciliation": "partial_overlap_not_equivalence"
+      "reconciliation": "partial_overlap_not_equivalence",
+      "atomic_drafts": [
+        {
+          "id": "BASE-SAVE-01-OBS",
+          "actor": "player or world simulation as applicable",
+          "behavior": "Repaired routes persist through recovery and narrative transitions",
+          "source_page": 3,
+          "status": "draft",
+          "test_id": "TEST-BASE-SAVE-01-OBS",
+          "acceptance": "Repair route, recover and advance world state; route remains repaired",
+          "blocker": "Split compound behavior where necessary; confirm source, fixtures and executable test before admission"
+        }
+      ]
     },
     {
       "id": "BASE-SAVE-02",
@@ -202,7 +238,19 @@
         "DS-WORLD-007"
       ],
       "existing_assignment_candidates": [],
-      "reconciliation": "partial_overlap_not_equivalence"
+      "reconciliation": "partial_overlap_not_equivalence",
+      "atomic_drafts": [
+        {
+          "id": "BASE-SAVE-03-OBS",
+          "actor": "player or world simulation as applicable",
+          "behavior": "Important quest outcomes persist through narrative transitions",
+          "source_page": 3,
+          "status": "draft",
+          "test_id": "TEST-BASE-SAVE-03-OBS",
+          "acceptance": "Complete quest and advance chapter; outcome retained",
+          "blocker": "Split compound behavior where necessary; confirm source, fixtures and executable test before admission"
+        }
+      ]
     },
     {
       "id": "BASE-REST-01",
@@ -218,7 +266,19 @@
       "existing_assignment_candidates": [
         "shelter-repair-cost"
       ],
-      "reconciliation": "no match in reviewed subset"
+      "reconciliation": "no match in reviewed subset",
+      "atomic_drafts": [
+        {
+          "id": "BASE-REST-01-OBS",
+          "actor": "player or world simulation as applicable",
+          "behavior": "Previously collected repair parts count toward repair requirements",
+          "source_page": 12,
+          "status": "draft",
+          "test_id": "TEST-BASE-REST-01-OBS",
+          "acceptance": "Collect required part before accepting repair quest; verify no duplicate collection required",
+          "blocker": "Split compound behavior where necessary; confirm source, fixtures and executable test before admission"
+        }
+      ]
     },
     {
       "id": "BASE-REST-02",
@@ -274,7 +334,19 @@
         "DS-WORLD-013"
       ],
       "existing_assignment_candidates": [],
-      "reconciliation": "partial_overlap_not_equivalence"
+      "reconciliation": "partial_overlap_not_equivalence",
+      "atomic_drafts": [
+        {
+          "id": "BASE-REST-03-OBS",
+          "actor": "player or world simulation as applicable",
+          "behavior": "Restoration produces visible physical repairs",
+          "source_page": 12,
+          "status": "draft",
+          "test_id": "TEST-BASE-REST-03-OBS",
+          "acceptance": "Capture before and after state of restored infrastructure; verify visible change persists",
+          "blocker": "Split compound behavior where necessary; confirm source, fixtures and executable test before admission"
+        }
+      ]
     },
     {
       "id": "BASE-UI-01",
@@ -288,7 +360,19 @@
       "blocker": "Full semantic reconciliation and acceptance coverage pending; existing assignments are partial evidence only",
       "related_source_clauses": [],
       "existing_assignment_candidates": [],
-      "reconciliation": "no match in reviewed subset"
+      "reconciliation": "no match in reviewed subset",
+      "atomic_drafts": [
+        {
+          "id": "BASE-UI-01-OBS",
+          "actor": "player or world simulation as applicable",
+          "behavior": "Quest-critical and traversal items cannot be accidentally discarded",
+          "source_page": 16,
+          "status": "draft",
+          "test_id": "TEST-BASE-UI-01-OBS",
+          "acceptance": "Attempt discard through inventory controls; critical item remains",
+          "blocker": "Split compound behavior where necessary; confirm source, fixtures and executable test before admission"
+        }
+      ]
     },
     {
       "id": "BASE-UI-02",
@@ -304,7 +388,19 @@
         "DS-TRACE-006"
       ],
       "existing_assignment_candidates": [],
-      "reconciliation": "partial_overlap_not_equivalence"
+      "reconciliation": "partial_overlap_not_equivalence",
+      "atomic_drafts": [
+        {
+          "id": "BASE-UI-02-OBS",
+          "actor": "player or world simulation as applicable",
+          "behavior": "HUD fades during exploration when information is not needed",
+          "source_page": 16,
+          "status": "draft",
+          "test_id": "TEST-BASE-UI-02-OBS",
+          "acceptance": "Enter safe exploration; verify HUD fades and returns on relevant interaction",
+          "blocker": "Split compound behavior where necessary; confirm source, fixtures and executable test before admission"
+        }
+      ]
     },
     {
       "id": "BASE-NAR-01",
@@ -321,7 +417,19 @@
         "DS-DOMINION-TERRAIN-012"
       ],
       "existing_assignment_candidates": [],
-      "reconciliation": "partial_overlap_not_equivalence"
+      "reconciliation": "partial_overlap_not_equivalence",
+      "atomic_drafts": [
+        {
+          "id": "BASE-NAR-01-OBS",
+          "actor": "player or world simulation as applicable",
+          "behavior": "First Dominion sighting occurs in 2045 without immediate combat or boss label",
+          "source_page": 7,
+          "status": "draft",
+          "test_id": "TEST-BASE-NAR-01-OBS",
+          "acceptance": "Review chapter 3 encounter and verify no combat or boss label",
+          "blocker": "Split compound behavior where necessary; confirm source, fixtures and executable test before admission"
+        }
+      ]
     },
     {
       "id": "BASE-NAR-02",
@@ -337,7 +445,19 @@
         "DS-CAMPAIGN-006"
       ],
       "existing_assignment_candidates": [],
-      "reconciliation": "partial_overlap_not_equivalence"
+      "reconciliation": "partial_overlap_not_equivalence",
+      "atomic_drafts": [
+        {
+          "id": "BASE-NAR-02-OBS",
+          "actor": "player or world simulation as applicable",
+          "behavior": "Full ORIGIN reveal occurs in chapter five",
+          "source_page": 4,
+          "status": "draft",
+          "test_id": "TEST-BASE-NAR-02-OBS",
+          "acceptance": "Audit chapter scripts and discoverable content for premature full reveal",
+          "blocker": "Split compound behavior where necessary; confirm source, fixtures and executable test before admission"
+        }
+      ]
     },
     {
       "id": "BASE-WORLD-01",
@@ -353,7 +473,19 @@
         "DS-WORLD-001"
       ],
       "existing_assignment_candidates": [],
-      "reconciliation": "partial_overlap_not_equivalence"
+      "reconciliation": "partial_overlap_not_equivalence",
+      "atomic_drafts": [
+        {
+          "id": "BASE-WORLD-01-OBS",
+          "actor": "player or world simulation as applicable",
+          "behavior": "Long-term vegetation growth advances primarily at narrative time jumps",
+          "source_page": 3,
+          "status": "draft",
+          "test_id": "TEST-BASE-WORLD-01-OBS",
+          "acceptance": "Compare 2042 and later chapter environments; ordinary gameplay does not accelerate decade-scale growth",
+          "blocker": "Split compound behavior where necessary; confirm source, fixtures and executable test before admission"
+        }
+      ]
     }
   ]
 }
