@@ -7,19 +7,24 @@
       "title": "Living NPC populations and daily routines",
       "status": "approved_committed",
       "requirement": "DS-NPC-01",
-      "commit": "635dbc3197883c704c6f56734c327bff43f2c631"
+      "commit": "635dbc3197883c704c6f56734c327bff43f2c631",
+      "additional_requirements": [
+        "DS-NPC-01-PETS"
+      ]
     },
     {
       "id": 2,
       "category": "Humanity and characters",
       "title": "Recurring human stories throughout the decade",
-      "status": "under_review"
+      "status": "approved_committed",
+      "requirement": "DS-HUMAN-02",
+      "commit": "5425de37754ab5c4a1c2bfc336eb419d4357e6d2"
     },
     {
       "id": 3,
       "category": "Humanity and characters",
       "title": "Human culture, faith, traditions and celebrations",
-      "status": "open"
+      "status": "under_review"
     },
     {
       "id": 4,
