@@ -1,0 +1,67 @@
+{
+  "primary": "Computer Sponsorship",
+  "secondary": "DEAD SIGNAL game development",
+  "attention": {
+    "sponsorship": 80,
+    "game_oversight": 20,
+    "meaning": "Direct attention only, not compute quotas"
+  },
+  "constraints": [
+    "Zero additional spending",
+    "No fixed sponsor deadlines or commercial guarantees",
+    "Retain IP and creative control",
+    "No outreach or publication without approval"
+  ],
+  "game": {
+    "continue": [
+      "requirements",
+      "traceability",
+      "approved automated development",
+      "testing",
+      "critical defects",
+      "infrastructure"
+    ],
+    "deprioritize": [
+      "new creative reviews",
+      "noncritical feature expansion"
+    ],
+    "defer": [
+      "advanced graphics implementation",
+      "engine migration"
+    ]
+  },
+  "sponsorship": {
+    "milestones": [
+      "SP1 Project foundation",
+      "SP2 Workstation specifications",
+      "SP3 Sponsorship proposal",
+      "SP4 Branding and artwork",
+      "SP5 Cinematic trailer",
+      "SP6 Marketing",
+      "SP7 Sponsor research and outreach",
+      "SP8 Acquisition",
+      "SP9 Delivery and validation",
+      "SP10 Development enablement"
+    ],
+    "parallel": [
+      "proposal",
+      "art",
+      "sponsor research",
+      "free tooling"
+    ],
+    "next": "Validate free 10–15 second cinematic proof of concept",
+    "trailer": {
+      "independent_of_game_milestones": true,
+      "duration_seconds": 90,
+      "themes": [
+        "humanity",
+        "love",
+        "perseverance"
+      ],
+      "music": "Original acoustic guitar with piano, cello and strings",
+      "dominion": "Distant reveal with rapid combat and chaos montage",
+      "disclosure": "Cinematic concept, not gameplay"
+    }
+  },
+  "reporting": "Separate backlogs and milestone gates; recommend next autonomous priority and user decision or none after each cycle."
+}
