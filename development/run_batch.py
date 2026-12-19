@@ -9,6 +9,10 @@ if status.get("milestone",{}).get("ready"): raise SystemExit("Milestone acceptan
 original=tests.read_text()
 if not any(t["state"]=="pending" for t in tasks): raise SystemExit("No pending assignments")
 checks={
+"shelter-no-component":"""test('shelter requires component',async({page})=>{const r=await page.evaluate(()=>{px=shelter.x;pz=shelter.z;py=floor=0;shelterReady=false;salvage=0;hp=30;use();return [salvage,hp,shelterReady,shelterFound]});expect(r).toEqual([0,30,false,true])});""",
+"shelter-recovery":"""test('shelter restoration persists',async({page})=>{const r=await page.evaluate(()=>{px=shelter.x;pz=shelter.z;py=floor=0;shelterReady=false;salvage=2;use();shelterReady=false;shelterFound=false;salvage=9;recover();return [salvage,shelterReady,shelterFound]});expect(r).toEqual([1,true,true])});""",
+"shelter-reuse":"""test('restored shelter heals without consuming component',async({page})=>{const r=await page.evaluate(()=>{px=shelter.x;pz=shelter.z;py=floor=0;shelterReady=true;salvage=2;hp=30;use();return [salvage,hp]});expect(r).toEqual([2,100])});""",
+"salvage-active-guard":"""test('active machine cannot be salvaged',async({page})=>{const r=await page.evaluate(()=>{px=bot.x;pz=bot.z;py=floor=0;bot.active=true;bot.salvaged=false;reserve=10;salvage=0;use();return [reserve,salvage,bot.salvaged]});expect(r).toEqual([10,0,false])});""",
 "salvage-once":"""test('machine salvage reward cannot repeat',async({page})=>{const r=await page.evaluate(()=>{px=bot.x;pz=bot.z;py=floor=0;bot.active=false;bot.salvaged=false;reserve=10;salvage=0;use();use();return [reserve,salvage]});expect(r).toEqual([16,1])});""",
 "shelter-repair-cost":"""test('shelter repair consumes one component only',async({page})=>{const r=await page.evaluate(()=>{px=shelter.x;pz=shelter.z;py=floor=0;shelterReady=false;salvage=2;hp=30;use();use();return [salvage,hp,shelterReady]});expect(r).toEqual([1,100,true])});""",
 "salvage-checkpoint":"""test('machine salvage persists after recovery',async({page})=>{const r=await page.evaluate(()=>{px=bot.x;pz=bot.z;py=floor=0;bot.active=false;bot.salvaged=false;reserve=10;salvage=0;use();reserve=0;salvage=0;bot.salvaged=false;recover();return [reserve,salvage,bot.salvaged]});expect(r).toEqual([16,1,true])});""",
@@ -45,7 +49,7 @@ for task in tasks:
             old="m.fillStyle='#235d92';m.beginPath();"
             assert before.count(old)==1
             game.write_text(before.replace(old,"if(shelterFound){m.fillStyle=shelterReady?'#356b48':'#a66b27';m.fillRect(300+shelter.x/5*12-3,210+shelter.z/5*8-3,7,7)}"+old))
-        elif task["id"] in ("salvage-once","shelter-repair-cost"): pass
+        elif task["id"] in ("salvage-once","shelter-repair-cost","shelter-no-component","shelter-recovery","shelter-reuse","salvage-active-guard"): pass
         elif task["id"]=="salvage-checkpoint":
             old="bot.salvaged=true;reserve+=6;salvage++;"
             assert before.count(old)==1
