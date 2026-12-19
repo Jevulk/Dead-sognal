@@ -19,7 +19,7 @@ jobs:
         run: |
           curl -fsSL https://ollama.com/install.sh | sh
           ollama serve > /tmp/ollama.log 2>&1 &
-          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:11434/api/tags && break; sleep 2; done
+          for _ in $(seq 1 30); do curl -fsS http://127.0.0.1:11434/api/tags && break; sleep 2; done
           ollama pull qwen2.5-coder:1.5b
       - name: Validate runner syntax
         run: python -m py_compile development/runner.py
