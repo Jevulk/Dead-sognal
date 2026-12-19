@@ -90,9 +90,13 @@ jobs:
           BASE="$GITHUB_SHA"
           LATEST="$(git rev-parse origin/develop)"
           if [ "$LATEST" != "$BASE" ]; then
-            git merge-base --is-ancestor "$BASE" "$LATEST" || { echo "::notice::Diverged history; retry required"; exit 0; }
-            # Only explicitly non-runtime planning records may advance during validation.
-            if git diff --name-only "$BASE" "$LATEST" | grep -Ev '^development/(program_backlog\.json|baseline_priority_audit\.json|design_review_tracker\.json|command_center\.html)
+            git merge-base --is-ancestor "$BASE" "$LATEST" || exit 0
+            if git diff --name-only "$BASE" "$LATEST" | grep -Ev '^development/(program_backlog[.]json|baseline_priority_audit[.]json|design_review_tracker[.]json|command_center[.]html)$' | grep -q .; then
+              echo "::notice::Runtime or unclassified changes superseded candidate"
+              exit 0
+            fi
+            git merge --ff-only "$LATEST"
+          fi
           python - <<'PY'
           import json,pathlib,os
           p=pathlib.Path("development/status.json")
