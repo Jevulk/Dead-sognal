@@ -75,17 +75,19 @@
       "id": 7,
       "category": "Humanity and characters",
       "title": "Companion behavior and relationships",
-      "status": "under_review",
+      "status": "approved_committed",
       "additional_requirements": [
         "DS-COMPANION-07-ADAPTIVE"
       ],
-      "adaptive_requirement_commit": "95d2e2959554e9985e21a5d2c3d3847482287b06"
+      "adaptive_requirement_commit": "95d2e2959554e9985e21a5d2c3d3847482287b06",
+      "requirement": "DS-COMPANION-07",
+      "commit": "756f5eb90766cb1c4b0462b8b088d8e46e996c6c"
     },
     {
       "id": 8,
       "category": "Humanity and characters",
       "title": "Settlement population and community evolution",
-      "status": "open"
+      "status": "under_review"
     },
     {
       "id": 9,
