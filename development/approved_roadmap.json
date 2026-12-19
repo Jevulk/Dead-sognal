@@ -39,5 +39,29 @@
       "shelter-restored"
     ],
     "requirement": "Draw discovered shelter on map"
+  },
+  {
+    "id": "salvage-once",
+    "priority": 6,
+    "requires": [
+      "shelter-marker"
+    ],
+    "requirement": "Verify machine salvage grants rewards only once"
+  },
+  {
+    "id": "shelter-repair-cost",
+    "priority": 7,
+    "requires": [
+      "salvage-once"
+    ],
+    "requirement": "Verify shelter repair consumes exactly one component and restores health"
+  },
+  {
+    "id": "salvage-checkpoint",
+    "priority": 8,
+    "requires": [
+      "shelter-repair-cost"
+    ],
+    "requirement": "Preserve recovered machine component and ammunition after checkpoint recovery"
   }
 ]
