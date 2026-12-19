@@ -23,5 +23,21 @@
       "cache-discovery"
     ],
     "requirement": "Show discovered shelter repair status on field map"
+  },
+  {
+    "id": "shelter-restored",
+    "priority": 4,
+    "requires": [
+      "shelter-map"
+    ],
+    "requirement": "Verify restored shelter status"
+  },
+  {
+    "id": "shelter-marker",
+    "priority": 5,
+    "requires": [
+      "shelter-restored"
+    ],
+    "requirement": "Draw discovered shelter on map"
   }
 ]
