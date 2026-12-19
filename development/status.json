@@ -1,6 +1,6 @@
 {
   "phase": "World interaction",
-  "activity": "Integrated candidate mobile regression passed",
+  "activity": "AI batch validated; see GitHub run for integration outcome",
   "tasks": [
     {
       "name": "Gameplay stability",
@@ -58,7 +58,7 @@
   },
   "runner": {
     "state": "batch_validated",
-    "runId": "50456356913",
+    "runId": "50521473642",
     "detail": "All queued assignments passed mobile tests; integration attempted by fast-forward push."
   }
 }

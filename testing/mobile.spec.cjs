@@ -21,3 +21,9 @@ test('map reveals shelter only after discovery',async({page})=>{const r=await pa
 test('restored shelter map status',async({page})=>{const r=await page.evaluate(()=>{shelterFound=true;shelterReady=true;openPanel('map');return document.getElementById('paneltext').textContent});expect(r).toContain('Shelter: restored')});
 
 test('shelter marker respects discovery',async({page})=>{const r=await page.evaluate(()=>{const c=document.getElementById('mapcanvas').getContext('2d');shelterFound=false;openPanel('map');const a=Array.from(c.getImageData(293,135,1,1).data);shelterFound=true;openPanel('map');const b=Array.from(c.getImageData(293,135,1,1).data);return [a,b]});expect(r[0]).not.toEqual(r[1])});
+
+test('machine salvage reward cannot repeat',async({page})=>{const r=await page.evaluate(()=>{px=bot.x;pz=bot.z;py=floor=0;bot.active=false;bot.salvaged=false;reserve=10;salvage=0;use();use();return [reserve,salvage]});expect(r).toEqual([16,1])});
+
+test('shelter repair consumes one component only',async({page})=>{const r=await page.evaluate(()=>{px=shelter.x;pz=shelter.z;py=floor=0;shelterReady=false;salvage=2;hp=30;use();use();return [salvage,hp,shelterReady]});expect(r).toEqual([1,100,true])});
+
+test('machine salvage persists after recovery',async({page})=>{const r=await page.evaluate(()=>{px=bot.x;pz=bot.z;py=floor=0;bot.active=false;bot.salvaged=false;reserve=10;salvage=0;use();reserve=0;salvage=0;bot.salvaged=false;recover();return [reserve,salvage,bot.salvaged]});expect(r).toEqual([16,1,true])});
