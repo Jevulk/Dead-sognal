@@ -122,7 +122,12 @@
       "id": 16,
       "category": "World and environment",
       "title": "Weather, seasons and day/night cycles",
-      "status": "open"
+      "status": "open",
+      "additional_requirements": [
+        "DS-WORLD-16-SEASONAL"
+      ],
+      "seasonal_requirement_commit": "2e79dacf6f264aa8403ee2fe640d6c571c1a5266",
+      "review_note": "Mandatory seasonal alignment added; exact chapter seasons provisional pending reviews 16 and 19."
     },
     {
       "id": 17,
