@@ -123,7 +123,38 @@
           "acceptance": "Observe contextual ladder permits descent to valid lower landing; verify on supported candidate with relevant precondition and negative control.",
           "blocker": "Confirm source semantics, fixture, exact expected values and executable test before admission"
         }
-      ]
+      ],
+      "pilot": {
+        "milestone": "M1 core gameplay",
+        "status": "partial_test_mapping",
+        "existing_test": {
+          "path": "testing/mobile.spec.cjs",
+          "name": "ladder pause reverse and resume",
+          "coverage": "ascent, pause, partial reversal, resumed ascent to upper landing; not full descent"
+        },
+        "missing": [
+          "Full descent from upper landing to lower landing",
+          "Exact candidate browser evidence",
+          "Physical iPhone milestone acceptance"
+        ],
+        "acceptance_cases": [
+          {
+            "id": "TEST-BASE-TRV-01-UP",
+            "given": "Player aligned at ladder base",
+            "when": "Ascend, pause, reverse briefly and resume",
+            "then": "Upper landing reached at valid height; no stuck climb",
+            "test_path": "testing/mobile.spec.cjs",
+            "state": "mapped_unverified"
+          },
+          {
+            "id": "TEST-BASE-TRV-01-DOWN",
+            "given": "Player aligned at upper ladder landing",
+            "when": "Descend continuously",
+            "then": "Lower landing reached at valid height; no stuck climb",
+            "state": "test_missing"
+          }
+        ]
+      }
     },
     {
       "id": "BASE-TRV-02",
