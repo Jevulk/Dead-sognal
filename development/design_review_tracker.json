@@ -24,13 +24,26 @@
       "id": 3,
       "category": "Humanity and characters",
       "title": "Human culture, faith, traditions and celebrations",
-      "status": "under_review"
+      "status": "approved_committed",
+      "requirement": "DS-CULTURE-03",
+      "commit": "4d2c152d1439c9de9063b7a0c384d33de697eae2"
+    },
+    {
+      "id": "03A",
+      "category": "Humanity and characters",
+      "title": "Jack's interpersonal and emotional journey",
+      "status": "approved_committed",
+      "requirement": "DS-EMOTION-03A",
+      "additional_requirements": [
+        "DS-EMOTION-EXPRESSION"
+      ],
+      "commit": "4d2c152d1439c9de9063b7a0c384d33de697eae2"
     },
     {
       "id": 4,
       "category": "Humanity and characters",
       "title": "Human encounters outside settlements",
-      "status": "open"
+      "status": "under_review"
     },
     {
       "id": 5,
