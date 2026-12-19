@@ -1,7 +1,7 @@
 {
   "source": "DEAD_SIGNAL_Master_Game_Design.pdf",
   "scope": "Initial priority audit; not exhaustive; page references are printed PDF pages",
-  "status": "partial",
+  "status": "partial_crosswalk",
   "requirements": [
     {
       "id": "BASE-MAP-01",
@@ -12,7 +12,16 @@
       "status": "draft",
       "assignment_id": "ENG-BASE-MAP-01",
       "test_id": "TEST-BASE-MAP-01",
-      "blocker": "Reconcile with supplement registry and verify executable test specification before admission"
+      "blocker": "Full semantic reconciliation and acceptance coverage pending; existing assignments are partial evidence only",
+      "related_source_clauses": [
+        "DS-TRACE-006",
+        "DS-SETTLEMENT-08-016"
+      ],
+      "existing_assignment_candidates": [
+        "shelter-map",
+        "shelter-marker"
+      ],
+      "reconciliation": "partial_overlap_not_equivalence"
     },
     {
       "id": "BASE-MAP-02",
@@ -23,7 +32,16 @@
       "status": "draft",
       "assignment_id": "ENG-BASE-MAP-02",
       "test_id": "TEST-BASE-MAP-02",
-      "blocker": "Reconcile with supplement registry and verify executable test specification before admission"
+      "blocker": "Full semantic reconciliation and acceptance coverage pending; existing assignments are partial evidence only",
+      "related_source_clauses": [
+        "DS-WORLD-007",
+        "DS-TRACE-006"
+      ],
+      "existing_assignment_candidates": [
+        "shelter-marker",
+        "cache-checkpoint"
+      ],
+      "reconciliation": "partial_overlap_not_equivalence"
     },
     {
       "id": "BASE-TRV-01",
@@ -34,7 +52,12 @@
       "status": "draft",
       "assignment_id": "ENG-BASE-TRV-01",
       "test_id": "TEST-BASE-TRV-01",
-      "blocker": "Reconcile with supplement registry and verify executable test specification before admission"
+      "blocker": "Full semantic reconciliation and acceptance coverage pending; existing assignments are partial evidence only",
+      "related_source_clauses": [
+        "DS-ANIMATION-06-003"
+      ],
+      "existing_assignment_candidates": [],
+      "reconciliation": "partial_overlap_not_equivalence"
     },
     {
       "id": "BASE-TRV-02",
@@ -45,7 +68,10 @@
       "status": "draft",
       "assignment_id": "ENG-BASE-TRV-02",
       "test_id": "TEST-BASE-TRV-02",
-      "blocker": "Reconcile with supplement registry and verify executable test specification before admission"
+      "blocker": "Full semantic reconciliation and acceptance coverage pending; existing assignments are partial evidence only",
+      "related_source_clauses": [],
+      "existing_assignment_candidates": [],
+      "reconciliation": "no match in reviewed subset"
     },
     {
       "id": "BASE-SAVE-01",
@@ -56,7 +82,15 @@
       "status": "draft",
       "assignment_id": "ENG-BASE-SAVE-01",
       "test_id": "TEST-BASE-SAVE-01",
-      "blocker": "Reconcile with supplement registry and verify executable test specification before admission"
+      "blocker": "Full semantic reconciliation and acceptance coverage pending; existing assignments are partial evidence only",
+      "related_source_clauses": [
+        "DS-WORLD-007",
+        "DS-WORLD-013"
+      ],
+      "existing_assignment_candidates": [
+        "shelter-recovery"
+      ],
+      "reconciliation": "partial_overlap_not_equivalence"
     },
     {
       "id": "BASE-SAVE-02",
@@ -67,7 +101,16 @@
       "status": "draft",
       "assignment_id": "ENG-BASE-SAVE-02",
       "test_id": "TEST-BASE-SAVE-02",
-      "blocker": "Reconcile with supplement registry and verify executable test specification before admission"
+      "blocker": "Full semantic reconciliation and acceptance coverage pending; existing assignments are partial evidence only",
+      "related_source_clauses": [
+        "DS-WORLD-007",
+        "DS-WORLD-013"
+      ],
+      "existing_assignment_candidates": [
+        "cache-checkpoint",
+        "shelter-recovery"
+      ],
+      "reconciliation": "partial_overlap_not_equivalence"
     },
     {
       "id": "BASE-SAVE-03",
@@ -78,7 +121,12 @@
       "status": "draft",
       "assignment_id": "ENG-BASE-SAVE-03",
       "test_id": "TEST-BASE-SAVE-03",
-      "blocker": "Reconcile with supplement registry and verify executable test specification before admission"
+      "blocker": "Full semantic reconciliation and acceptance coverage pending; existing assignments are partial evidence only",
+      "related_source_clauses": [
+        "DS-WORLD-007"
+      ],
+      "existing_assignment_candidates": [],
+      "reconciliation": "partial_overlap_not_equivalence"
     },
     {
       "id": "BASE-REST-01",
@@ -89,7 +137,12 @@
       "status": "draft",
       "assignment_id": "ENG-BASE-REST-01",
       "test_id": "TEST-BASE-REST-01",
-      "blocker": "Reconcile with supplement registry and verify executable test specification before admission"
+      "blocker": "Full semantic reconciliation and acceptance coverage pending; existing assignments are partial evidence only",
+      "related_source_clauses": [],
+      "existing_assignment_candidates": [
+        "shelter-repair-cost"
+      ],
+      "reconciliation": "no match in reviewed subset"
     },
     {
       "id": "BASE-REST-02",
@@ -100,7 +153,14 @@
       "status": "draft",
       "assignment_id": "ENG-BASE-REST-02",
       "test_id": "TEST-BASE-REST-02",
-      "blocker": "Reconcile with supplement registry and verify executable test specification before admission"
+      "blocker": "Full semantic reconciliation and acceptance coverage pending; existing assignments are partial evidence only",
+      "related_source_clauses": [
+        "DS-SETTLEMENT-08-016"
+      ],
+      "existing_assignment_candidates": [
+        "shelter-map"
+      ],
+      "reconciliation": "partial_overlap_not_equivalence"
     },
     {
       "id": "BASE-REST-03",
@@ -111,7 +171,12 @@
       "status": "draft",
       "assignment_id": "ENG-BASE-REST-03",
       "test_id": "TEST-BASE-REST-03",
-      "blocker": "Reconcile with supplement registry and verify executable test specification before admission"
+      "blocker": "Full semantic reconciliation and acceptance coverage pending; existing assignments are partial evidence only",
+      "related_source_clauses": [
+        "DS-WORLD-013"
+      ],
+      "existing_assignment_candidates": [],
+      "reconciliation": "partial_overlap_not_equivalence"
     },
     {
       "id": "BASE-UI-01",
@@ -122,7 +187,10 @@
       "status": "draft",
       "assignment_id": "ENG-BASE-UI-01",
       "test_id": "TEST-BASE-UI-01",
-      "blocker": "Reconcile with supplement registry and verify executable test specification before admission"
+      "blocker": "Full semantic reconciliation and acceptance coverage pending; existing assignments are partial evidence only",
+      "related_source_clauses": [],
+      "existing_assignment_candidates": [],
+      "reconciliation": "no match in reviewed subset"
     },
     {
       "id": "BASE-UI-02",
@@ -133,7 +201,12 @@
       "status": "draft",
       "assignment_id": "ENG-BASE-UI-02",
       "test_id": "TEST-BASE-UI-02",
-      "blocker": "Reconcile with supplement registry and verify executable test specification before admission"
+      "blocker": "Full semantic reconciliation and acceptance coverage pending; existing assignments are partial evidence only",
+      "related_source_clauses": [
+        "DS-TRACE-006"
+      ],
+      "existing_assignment_candidates": [],
+      "reconciliation": "partial_overlap_not_equivalence"
     },
     {
       "id": "BASE-NAR-01",
@@ -144,7 +217,13 @@
       "status": "draft",
       "assignment_id": "ENG-BASE-NAR-01",
       "test_id": "TEST-BASE-NAR-01",
-      "blocker": "Reconcile with supplement registry and verify executable test specification before admission"
+      "blocker": "Full semantic reconciliation and acceptance coverage pending; existing assignments are partial evidence only",
+      "related_source_clauses": [
+        "DS-CAMPAIGN-011",
+        "DS-DOMINION-TERRAIN-012"
+      ],
+      "existing_assignment_candidates": [],
+      "reconciliation": "partial_overlap_not_equivalence"
     },
     {
       "id": "BASE-NAR-02",
@@ -155,7 +234,12 @@
       "status": "draft",
       "assignment_id": "ENG-BASE-NAR-02",
       "test_id": "TEST-BASE-NAR-02",
-      "blocker": "Reconcile with supplement registry and verify executable test specification before admission"
+      "blocker": "Full semantic reconciliation and acceptance coverage pending; existing assignments are partial evidence only",
+      "related_source_clauses": [
+        "DS-CAMPAIGN-006"
+      ],
+      "existing_assignment_candidates": [],
+      "reconciliation": "partial_overlap_not_equivalence"
     },
     {
       "id": "BASE-WORLD-01",
@@ -166,7 +250,12 @@
       "status": "draft",
       "assignment_id": "ENG-BASE-WORLD-01",
       "test_id": "TEST-BASE-WORLD-01",
-      "blocker": "Reconcile with supplement registry and verify executable test specification before admission"
+      "blocker": "Full semantic reconciliation and acceptance coverage pending; existing assignments are partial evidence only",
+      "related_source_clauses": [
+        "DS-WORLD-001"
+      ],
+      "existing_assignment_candidates": [],
+      "reconciliation": "partial_overlap_not_equivalence"
     }
   ]
 }
