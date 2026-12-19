@@ -133,6 +133,7 @@ jobs:
         with:
           node-version: 22
       - name: Independently verify integrated candidate
+        id: mobile
         run: |
           npm install --no-save --no-package-lock @playwright/test@1.56.1
           npx playwright install --with-deps webkit chromium
@@ -170,3 +171,25 @@ jobs:
           if [ "$CHANGED" = true ] && [ "$(python development/continuation.py "$remaining")" = continue ]; then
             gh workflow run ai-development-batch.yml --ref develop -f remaining="$remaining"
           fi
+      - name: Record failed verification without advancing
+        if: failure() && steps.mobile.outcome == 'failure'
+        env:
+          CANDIDATE: ${{ needs.publish.outputs.candidate }}
+        run: |
+          git fetch origin develop
+          if [ "$(git rev-parse origin/develop)" != "$CANDIDATE" ]; then exit 0; fi
+          test "$(git rev-parse HEAD)" = "$CANDIDATE"
+          python - <<'PY'
+          import json,pathlib,os,datetime
+          p=pathlib.Path("development/status.json")
+          s=json.loads(p.read_text())
+          now=datetime.datetime.now(datetime.timezone.utc).isoformat()
+          s["candidate"]={"sha":os.environ["CANDIDATE"],"verification":"failed","runId":os.environ["GITHUB_RUN_ID"]}
+          s["execution"]={"state":"blocked","startedAt":now,"heartbeatAt":now,"detail":"Integrated candidate mobile gate failed; diagnose before continuing"}
+          p.write_text(json.dumps(s,indent=2)+"\n")
+          PY
+          git config user.name dead-signal-runner
+          git config user.email dead-signal-runner@users.noreply.github.com
+          git add development/status.json
+          git commit -m "Record failed integrated candidate verification"
+          git push origin HEAD:refs/heads/develop
