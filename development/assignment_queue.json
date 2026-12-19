@@ -1,12 +1,12 @@
 [
   {
     "id": "cache-reward",
-    "state": "pending",
+    "state": "passed",
     "requirement": "Grant six rounds once on hidden cache collection"
   },
   {
     "id": "cache-feedback",
-    "state": "pending",
+    "state": "passed",
     "requirement": "Clearly communicate recovered ammunition in cache message"
   }
 ]

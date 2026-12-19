@@ -1,6 +1,6 @@
 {
   "phase": "World interaction",
-  "activity": "Ladder regression observation corrected; CI verification pending",
+  "activity": "AI batch validated; see GitHub run for integration outcome",
   "tasks": [
     {
       "name": "Gameplay stability",
@@ -55,9 +55,8 @@
     "verification": "pending"
   },
   "runner": {
-    "state": "retest_pending",
-    "failedRun": 50450344838,
-    "candidate": "8b291c63bd4ceec12521b10582578ab697460427",
-    "detail": "Clamp passed; distance generated correct code on third attempt but validator incorrectly accessed Pow.right. Corrected BinOp validation; new workflow pending. Gameplay writes disabled."
+    "state": "batch_validated",
+    "runId": "50454864881",
+    "detail": "All queued assignments passed mobile tests; integration attempted by fast-forward push."
   }
 }
