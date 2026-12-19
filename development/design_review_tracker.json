@@ -54,13 +54,15 @@
       "id": 5,
       "category": "Humanity and characters",
       "title": "Character aging, appearance and clothing",
-      "status": "under_review"
+      "status": "approved_committed",
+      "requirement": "DS-CHARACTER-05",
+      "commit": "743138e6ef676c048b264a4fdb9c2c3b0bb89ac9"
     },
     {
       "id": 6,
       "category": "Humanity and characters",
       "title": "Facial expressions and character animations",
-      "status": "open"
+      "status": "under_review"
     },
     {
       "id": 7,
