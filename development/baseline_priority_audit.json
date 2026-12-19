@@ -53,7 +53,46 @@
           "acceptance": "Observe undiscovered locations do not contribute to displayed totals; verify on supported candidate with relevant precondition and negative control.",
           "blocker": "Confirm source semantics, fixture, exact expected values and executable test before admission"
         }
-      ]
+      ],
+      "test_plan": {
+        "status": "draft",
+        "cases": [
+          {
+            "id": "TEST-BASE-MAP-01-MARKER",
+            "given": "Known and undiscovered locations exist in fixture",
+            "when": "Open player-facing map or settlement tracker",
+            "then": "Undiscovered location has no rendered map marker",
+            "negative_control": "Compare known versus undiscovered location; do not infer coverage from a different feature",
+            "existing_candidates": [
+              "shelter-map",
+              "shelter-marker"
+            ]
+          },
+          {
+            "id": "TEST-BASE-MAP-01-HINT",
+            "given": "Known and undiscovered locations exist in fixture",
+            "when": "Open player-facing map or settlement tracker",
+            "then": "Undiscovered location has no textual hint or label",
+            "negative_control": "Compare known versus undiscovered location; do not infer coverage from a different feature",
+            "existing_candidates": [
+              "shelter-map",
+              "shelter-marker"
+            ]
+          },
+          {
+            "id": "TEST-BASE-MAP-01-TOTAL",
+            "given": "Known and undiscovered locations exist in fixture",
+            "when": "Open player-facing map or settlement tracker",
+            "then": "Undiscovered locations do not contribute to displayed totals",
+            "negative_control": "Compare known versus undiscovered location; do not infer coverage from a different feature",
+            "existing_candidates": [
+              "shelter-map",
+              "shelter-marker"
+            ]
+          }
+        ],
+        "blocker": "Inspect executable fixtures and implement missing cases before admission"
+      }
     },
     {
       "id": "BASE-MAP-02",
@@ -261,7 +300,35 @@
           "acceptance": "Observe discovered location remains discovered after narrative transition; verify on supported candidate with relevant precondition and negative control.",
           "blocker": "Confirm source semantics, fixture, exact expected values and executable test before admission"
         }
-      ]
+      ],
+      "test_plan": {
+        "status": "draft",
+        "cases": [
+          {
+            "id": "TEST-BASE-SAVE-02-RECOVERY",
+            "given": "Known location discovered and checkpoint saved",
+            "when": "Recover checkpoint or advance narrative as specified",
+            "then": "Discovered location remains discovered after checkpoint recovery",
+            "negative_control": "Compare known versus undiscovered location; do not infer coverage from a different feature",
+            "existing_candidates": [
+              "cache-checkpoint",
+              "shelter-recovery"
+            ]
+          },
+          {
+            "id": "TEST-BASE-SAVE-02-CHAPTER",
+            "given": "Known location discovered and checkpoint saved",
+            "when": "Recover checkpoint or advance narrative as specified",
+            "then": "Discovered location remains discovered after narrative transition",
+            "negative_control": "Compare known versus undiscovered location; do not infer coverage from a different feature",
+            "existing_candidates": [
+              "cache-checkpoint",
+              "shelter-recovery"
+            ]
+          }
+        ],
+        "blocker": "Inspect executable fixtures and implement missing cases before admission"
+      }
     },
     {
       "id": "BASE-SAVE-03",
@@ -357,7 +424,33 @@
           "acceptance": "Observe tracker totals exclude undiscovered settlements; verify on supported candidate with relevant precondition and negative control.",
           "blocker": "Confirm source semantics, fixture, exact expected values and executable test before admission"
         }
-      ]
+      ],
+      "test_plan": {
+        "status": "draft",
+        "cases": [
+          {
+            "id": "TEST-BASE-REST-02-ENTRY",
+            "given": "Known and undiscovered locations exist in fixture",
+            "when": "Open player-facing map or settlement tracker",
+            "then": "Undiscovered settlement is absent from tracker",
+            "negative_control": "Compare known versus undiscovered location; do not infer coverage from a different feature",
+            "existing_candidates": [
+              "shelter-map"
+            ]
+          },
+          {
+            "id": "TEST-BASE-REST-02-COUNT",
+            "given": "Known and undiscovered locations exist in fixture",
+            "when": "Open player-facing map or settlement tracker",
+            "then": "Tracker totals exclude undiscovered settlements",
+            "negative_control": "Compare known versus undiscovered location; do not infer coverage from a different feature",
+            "existing_candidates": [
+              "shelter-map"
+            ]
+          }
+        ],
+        "blocker": "Inspect executable fixtures and implement missing cases before admission"
+      }
     },
     {
       "id": "BASE-REST-03",
