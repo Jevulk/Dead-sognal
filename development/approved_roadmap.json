@@ -15,5 +15,13 @@
       "cache-checkpoint"
     ],
     "requirement": "Verify cache requires elevation"
+  },
+  {
+    "id": "shelter-map",
+    "priority": 3,
+    "requires": [
+      "cache-discovery"
+    ],
+    "requirement": "Show discovered shelter repair status on field map"
   }
 ]
