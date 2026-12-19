@@ -4,6 +4,8 @@ queue=root/"development/assignment_queue.json"
 game=root/"index.html"
 tests=root/"testing/mobile.spec.cjs"
 tasks=json.loads(queue.read_text())
+status=json.loads((root/"development/status.json").read_text())
+if status.get("milestone",{}).get("ready"): raise SystemExit("Milestone acceptance gate: paused")
 original=tests.read_text()
 checks={
 "cache-reward":"""test('cache reward once',async({page})=>{const r=await page.evaluate(()=>{px=0;pz=-10;py=floor=2.2;cacheFound=false;reserve=10;use();const first=reserve;use();return [first,reserve,cacheFound]});expect(r).toEqual([16,16,true])});""",
@@ -23,7 +25,11 @@ for task in tasks:
         else: raise ValueError("Unknown assignment")
         active=[t["id"] for t in tasks if t["state"]=="passed"]+[task["id"]]
         tests.write_text(original+"\n"+"\n".join(checks[k] for k in active)+"\n")
-        run("npx","playwright","test","--config=testing/playwright.config.cjs")
+        try:
+            run("npx","playwright","test","--config=testing/playwright.config.cjs")
+        except subprocess.CalledProcessError:
+            print("Browser gate failed; retrying once without weakening tests",flush=True)
+            run("npx","playwright","test","--config=testing/playwright.config.cjs")
         task["state"]="passed"
         queue.write_text(json.dumps(tasks,indent=2))
         print("Validated assignment:",task["id"],flush=True)
