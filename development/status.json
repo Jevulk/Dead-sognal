@@ -1,6 +1,6 @@
 {
   "phase": "World interaction",
-  "activity": "Idle — awaiting implementation",
+  "activity": "Depot interaction implemented; candidate mobile regression verification pending",
   "tasks": [
     {
       "name": "Gameplay stability",
@@ -9,8 +9,8 @@
     },
     {
       "name": "World interaction",
-      "status": "Queued",
-      "detail": "Accessible buildings, environmental puzzles, unlockable routes."
+      "status": "Testing",
+      "detail": "Physical power-controlled depot gate, accessible interior, radio relocated inside; checkpoint gate restoration regression added."
     },
     {
       "name": "Exploration",
@@ -42,5 +42,17 @@
   "blockers": [
     "Branch protection is not enforced; release gate is procedural."
   ],
-  "production": "v0.3.0"
+  "production": "v0.3.0",
+  "designValidation": "Scoped 2042 civilian infrastructure puzzle; existing controls and canon preserved. Visual realism remains prototype quality.",
+  "execution": {
+    "state": "testing",
+    "startedAt": "2026-12-19T04:57:57.463Z",
+    "heartbeatAt": "2026-12-19T04:57:57.463Z",
+    "detail": "Depot interaction implemented; candidate mobile regression verification pending"
+  },
+  "candidate": {
+    "sha": "b2bfa974b1d498fb0f45eb821006b7e4dff1c1b8",
+    "verification": "pending",
+    "run": 50446130318
+  }
 }
