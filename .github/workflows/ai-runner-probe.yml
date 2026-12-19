@@ -2,7 +2,7 @@ name: Zero-cost AI runner capability probe
 on:
   push:
     branches: [develop]
-    paths: ['.github/workflows/ai-runner-probe.yml']
+    paths: ['.github/workflows/ai-runner-probe.yml', 'development/runner.py']
   workflow_dispatch:
 permissions:
   contents: read
@@ -21,6 +21,8 @@ jobs:
           ollama serve > /tmp/ollama.log 2>&1 &
           for i in $(seq 1 30); do curl -fsS http://127.0.0.1:11434/api/tags && break; sleep 2; done
           ollama pull qwen2.5-coder:1.5b
+      - name: Validate runner syntax
+        run: python -m py_compile development/runner.py
       - name: Three bounded coding and testing cycles
         run: python development/runner.py
       - uses: actions/upload-artifact@v4
