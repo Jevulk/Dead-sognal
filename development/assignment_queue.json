@@ -72,5 +72,39 @@
     ],
     "requirement": "Preserve recovered machine component and ammunition after checkpoint recovery",
     "state": "passed"
+  },
+  {
+    "id": "shelter-no-component",
+    "priority": 9,
+    "requires": [
+      "salvage-checkpoint"
+    ],
+    "requirement": "Shelter cannot repair without component",
+    "trace": [
+      "BASE-REST-01"
+    ],
+    "state": "passed"
+  },
+  {
+    "id": "shelter-recovery",
+    "priority": 10,
+    "requires": [
+      "shelter-no-component"
+    ],
+    "requirement": "Shelter restoration survives checkpoint recovery",
+    "trace": [
+      "BASE-SAVE-01",
+      "BASE-SAVE-02"
+    ],
+    "state": "passed"
+  },
+  {
+    "id": "shelter-reuse",
+    "priority": 11,
+    "requires": [
+      "shelter-recovery"
+    ],
+    "requirement": "Restored shelter heals without extra component",
+    "state": "passed"
   }
 ]

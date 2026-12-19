@@ -27,3 +27,9 @@ test('machine salvage reward cannot repeat',async({page})=>{const r=await page.e
 test('shelter repair consumes one component only',async({page})=>{const r=await page.evaluate(()=>{px=shelter.x;pz=shelter.z;py=floor=0;shelterReady=false;salvage=2;hp=30;use();use();return [salvage,hp,shelterReady]});expect(r).toEqual([1,100,true])});
 
 test('machine salvage persists after recovery',async({page})=>{const r=await page.evaluate(()=>{px=bot.x;pz=bot.z;py=floor=0;bot.active=false;bot.salvaged=false;reserve=10;salvage=0;use();reserve=0;salvage=0;bot.salvaged=false;recover();return [reserve,salvage,bot.salvaged]});expect(r).toEqual([16,1,true])});
+
+test('shelter requires component',async({page})=>{const r=await page.evaluate(()=>{px=shelter.x;pz=shelter.z;py=floor=0;shelterReady=false;salvage=0;hp=30;use();return [salvage,hp,shelterReady,shelterFound]});expect(r).toEqual([0,30,false,true])});
+
+test('shelter restoration persists',async({page})=>{const r=await page.evaluate(()=>{px=shelter.x;pz=shelter.z;py=floor=0;shelterReady=false;salvage=2;use();shelterReady=false;shelterFound=false;salvage=9;recover();return [salvage,shelterReady,shelterFound]});expect(r).toEqual([1,true,true])});
+
+test('restored shelter heals without consuming component',async({page})=>{const r=await page.evaluate(()=>{px=shelter.x;pz=shelter.z;py=floor=0;shelterReady=true;salvage=2;hp=30;use();return [salvage,hp]});expect(r).toEqual([2,100])});
