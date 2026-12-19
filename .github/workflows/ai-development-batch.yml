@@ -1,0 +1,53 @@
+name: Bounded AI development batch
+on:
+  push:
+    branches: [develop]
+    paths: ['.github/workflows/ai-development-batch.yml', 'development/assignment_queue.json']
+permissions:
+  contents: read
+concurrency:
+  group: ai-development-batch
+  cancel-in-progress: false
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          ollama serve >/tmp/ollama.log 2>&1 &
+          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:11434/api/tags && break; sleep 2; done
+          ollama pull qwen2.5-coder:1.5b
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: |
+          npm install --no-save --no-package-lock @playwright/test@1.56.1
+          npx playwright install --with-deps webkit chromium
+          python development/run_batch.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: validated-batch
+          path: |
+            index.html
+            testing/mobile.spec.cjs
+            development/assignment_queue.json
+  publish:
+    needs: validate
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: validated-batch
+      - run: |
+          git config user.name "dead-signal-runner"
+          git config user.email "dead-signal-runner@users.noreply.github.com"
+          git add index.html testing/mobile.spec.cjs development/assignment_queue.json
+          git commit -m "Validated bounded gameplay batch"
+          git push origin HEAD:refs/heads/ai-candidate/${GITHUB_RUN_ID}
