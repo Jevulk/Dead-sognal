@@ -39,3 +39,28 @@ test('BASE-TRV-01-DOWN full contextual ladder descent',async({page})=>{await pag
 test('BASE-MAP-01 undiscovered shelter has no marker or hint',async({page})=>{const r=await page.evaluate(()=>{visited.clear();px=0;pz=0;shelterFound=false;openPanel('map');const c=$('mapcanvas').getContext('2d');const before={text:$('paneltext').textContent,pixel:Array.from(c.getImageData(293,135,1,1).data)};shelterFound=true;openPanel('map');return {before,after:{text:$('paneltext').textContent,pixel:Array.from(c.getImageData(293,135,1,1).data)}}});expect(r.before.text).not.toMatch(/shelter|settlement|undiscovered|\d+\s*\/\s*\d+/i);expect(r.before.pixel[3]).toBe(0);expect(r.after.text).toContain('Shelter:');expect(r.after.pixel[3]).toBe(255)});
 test('BASE-SAVE-02 discovery survives recovery without granting repair',async({page})=>{const r=await page.evaluate(()=>{shelterFound=false;shelterReady=false;saveCheckpoint();shelterFound=true;visited.add('7,-9');recover();openPanel('map');return {discovered:shelterFound,repaired:shelterReady,visited:visited.has('7,-9'),text:$('paneltext').textContent}});expect(r).toEqual({discovered:true,repaired:false,visited:true,text:'Only explored ground is marked. You are the blue dot. | Shelter: needs repair'})});
 test('BASE-SAVE-02 recovery does not reveal unknown shelter',async({page})=>{const r=await page.evaluate(()=>{shelterFound=false;shelterReady=false;saveCheckpoint();recover();openPanel('map');return {discovered:shelterFound,text:$('paneltext').textContent}});expect(r.discovered).toBe(false);expect(r.text).not.toContain('Shelter:')});
+
+test('TEST-DS-REFUGE-02 | family search survives radio completion without spoilers',async({page})=>{
+  const result=await page.evaluate(()=>{
+    const intro=$('start').textContent;
+    power=false;found=false;shelterFound=false;openPanel('pack');
+    const first=$('paneltext').textContent;
+    panelMode='';power=true;found=true;openPanel('pack');
+    return [intro,first,$('paneltext').textContent]
+  });
+  expect(result[0]).toContain('Jack Mercer');
+  expect(result[1]).toContain('Find Claire and Emma');
+  expect(result[2]).toContain('still missing');
+  expect(result.join(' ')).not.toMatch(/Refuge|Ascended|ORIGIN|Dominion/i);
+});
+test('TEST-DS-REFUGE-03 | local aid follows discovery and checkpoint',async({page})=>{
+  const goals=await page.evaluate(()=>{
+    shelterFound=shelterReady=false;const before=storyGoal();
+    px=shelter.x;pz=shelter.z;py=floor=0;salvage=0;use();const need=storyGoal();
+    salvage=1;use();shelterReady=false;recover();return [before,need,storyGoal(),salvage]
+  });
+  expect(goals[0]).not.toContain('shelter');
+  expect(goals[1]).toContain('Help evacuees');
+  expect(goals[2]).toContain('safe for evacuees');
+  expect(goals[3]).toBe(0);
+});

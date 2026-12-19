@@ -273,6 +273,205 @@
       "priority": "P0",
       "status": "open",
       "requires": []
+    },
+    {
+      "id": "ENG-DS-REFUGE-01",
+      "title": "2042 · Introduce the search",
+      "track": "A",
+      "priority": "P1",
+      "status": "planned",
+      "requires": [],
+      "requirement": "DS-REFUGE-01",
+      "test_id": "TEST-DS-REFUGE-01",
+      "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#DS-REFUGE-01",
+      "code_target": "index.html",
+      "milestone": "M2",
+      "action": "Open on an ordinary family morning and Emma’s recovery through GENESIS. Establish HAVEN as trusted emergency AI before the outage.",
+      "acceptance": "At loss of power let players name who is missing and why Jack needs the radio. Leave the cause and fate of evacuees uncertain.",
+      "coverage": "Planned campaign work. No gameplay verification yet."
+    },
+    {
+      "id": "ENG-DS-REFUGE-02",
+      "title": "2042 · Keep the objective readable",
+      "track": "A",
+      "priority": "P1",
+      "status": "planned",
+      "requires": [
+        "ENG-DS-REFUGE-01"
+      ],
+      "requirement": "DS-REFUGE-02",
+      "test_id": "TEST-DS-REFUGE-02",
+      "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#DS-REFUGE-02",
+      "code_target": "index.html",
+      "milestone": "M2",
+      "action": "Tie depot power and the radio to finding Claire and Emma. Show why blocked routes make people fear HAVEN.",
+      "acceptance": "Check launch, pack and radio completion. Distinguish demo completion from finding family. No future faction, camp or treatment reveal.",
+      "coverage": "Partial Brookhaven text and regression case only. Campaign acceptance pending."
+    },
+    {
+      "id": "ENG-DS-REFUGE-03",
+      "title": "2042 · Show who benefits from repairs",
+      "track": "A",
+      "priority": "P1",
+      "status": "planned",
+      "requires": [
+        "ENG-DS-REFUGE-02"
+      ],
+      "requirement": "DS-REFUGE-03",
+      "test_id": "TEST-DS-REFUGE-03",
+      "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#DS-REFUGE-03",
+      "code_target": "index.html",
+      "milestone": "M2",
+      "action": "On discovery explain how restoring the local shelter protects evacuees. Keep Brookhaven distinct from Refuge.",
+      "acceptance": "Hide before discovery. Check missing salvage, pre-collected parts, one charge, visible repair, rest and checkpoint recovery. Never award Refuge progress.",
+      "coverage": "Partial Brookhaven text and regression case only. Campaign acceptance pending."
+    },
+    {
+      "id": "ENG-DS-REFUGE-04",
+      "title": "2043 · Earn and overturn trust",
+      "track": "A",
+      "priority": "P2",
+      "status": "planned",
+      "requires": [
+        "ENG-DS-REFUGE-02"
+      ],
+      "requirement": "DS-REFUGE-04",
+      "test_id": "TEST-DS-REFUGE-04",
+      "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#DS-REFUGE-04",
+      "code_target": "index.html",
+      "milestone": "M4",
+      "action": "Let survivors welcome the Ascended as rescuers who blame HAVEN. Stage the Enforcer threat and a HAVEN unit shielding civilians.",
+      "acceptance": "Before the rescue players can explain why they trust the Ascended. Afterward they can identify who attacked and who protected them. Keep the containment explanation for 2045.",
+      "coverage": "Planned campaign work. No gameplay verification yet."
+    },
+    {
+      "id": "ENG-DS-REFUGE-05",
+      "title": "2043 · A safe place to sleep",
+      "track": "A",
+      "priority": "P2",
+      "status": "planned",
+      "requires": [
+        "ENG-DS-REFUGE-03"
+      ],
+      "requirement": "DS-REFUGE-05",
+      "test_id": "TEST-DS-REFUGE-05",
+      "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#DS-REFUGE-05",
+      "code_target": "index.html",
+      "milestone": "M3",
+      "action": "After the rescue discover Refuge at the railway depot. Help Walter power the shelter using the diagnostic tool, module, actuator, HAVEN control unit and wiring.",
+      "acceptance": "Show only missing parts. Honor prior finds, prevent duplicate consumption, restore light and show families using the shelter. Revisit after reload. Skipping optional aid never blocks the search.",
+      "coverage": "Planned campaign work. No gameplay verification yet."
+    },
+    {
+      "id": "ENG-DS-REFUGE-06",
+      "title": "2043–2045 · Let Refuge help Jack",
+      "track": "A",
+      "priority": "P2",
+      "status": "planned",
+      "requires": [
+        "ENG-DS-REFUGE-04",
+        "ENG-DS-REFUGE-05"
+      ],
+      "requirement": "DS-REFUGE-06",
+      "test_id": "TEST-DS-REFUGE-06",
+      "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#DS-REFUGE-06",
+      "code_target": "index.html",
+      "milestone": "M4",
+      "action": "After assistance a resident offers to listen for Claire and Emma. On return a recognizable person remembers the repair.",
+      "acceptance": "Compare assisted and skipped saves. Only earned dialogue refers to Jack’s help. A different path still delivers the essential family lead.",
+      "coverage": "Planned campaign work. No gameplay verification yet."
+    },
+    {
+      "id": "ENG-DS-REFUGE-07",
+      "title": "2045 · Explain the isolation",
+      "track": "A",
+      "priority": "P2",
+      "status": "planned",
+      "requires": [
+        "ENG-DS-REFUGE-04"
+      ],
+      "requirement": "DS-REFUGE-07",
+      "test_id": "TEST-DS-REFUGE-07",
+      "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#DS-REFUGE-07",
+      "code_target": "index.html",
+      "milestone": "M4",
+      "action": "Scientists explain that a military adaptation of GENESIS links minds and the Ascended intend to force it on everyone. HAVEN cut communications to contain it. Reunite the family by this chapter.",
+      "acceptance": "Keep the grid failure and individual disappearances distinct from confirmed isolation. Show Dominion at distance only. No label, combat or ORIGIN explanation.",
+      "coverage": "Planned campaign work. No gameplay verification yet."
+    },
+    {
+      "id": "ENG-DS-REFUGE-08",
+      "title": "2047 · Rebuild the valley",
+      "track": "A",
+      "priority": "P2",
+      "status": "planned",
+      "requires": [
+        "ENG-DS-REFUGE-05"
+      ],
+      "requirement": "DS-REFUGE-08",
+      "test_id": "TEST-DS-REFUGE-08",
+      "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#DS-REFUGE-08",
+      "code_target": "index.html",
+      "milestone": "M3",
+      "action": "After reunion offer a reason to return. Restore Mercer Dam and improve protection. Show residents operating a clinic, growing food and teaching repairs.",
+      "acceptance": "Compare 2043, 2045 and 2047 visits. Preserve depot landmarks, distinguish community growth from earned upgrades, show the effect on residents and persist defenses.",
+      "coverage": "Planned campaign work. No gameplay verification yet."
+    },
+    {
+      "id": "ENG-DS-REFUGE-09",
+      "title": "2050 · Give the fight a purpose",
+      "track": "A",
+      "priority": "P2",
+      "status": "planned",
+      "requires": [
+        "ENG-DS-REFUGE-07"
+      ],
+      "requirement": "DS-REFUGE-09",
+      "test_id": "TEST-DS-REFUGE-09",
+      "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#DS-REFUGE-09",
+      "code_target": "index.html",
+      "milestone": "M5",
+      "action": "Reveal Claire’s ORIGIN work in chapter five. Explain that breaking the link can restore choice without losing medical benefits. Dominion blocks access to Site Zero.",
+      "acceptance": "Before combat players can name whom the research could help, why the Ascended want it destroyed and why Jack must get through. Preserve Voss as the final antagonist.",
+      "coverage": "Planned campaign work. No gameplay verification yet."
+    },
+    {
+      "id": "ENG-DS-REFUGE-10",
+      "title": "2052 · Defend freedom together",
+      "track": "A",
+      "priority": "P2",
+      "status": "planned",
+      "requires": [
+        "ENG-DS-REFUGE-08",
+        "ENG-DS-REFUGE-09"
+      ],
+      "requirement": "DS-REFUGE-10",
+      "test_id": "TEST-DS-REFUGE-10",
+      "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#DS-REFUGE-10",
+      "code_target": "index.html",
+      "milestone": "M6",
+      "action": "Show a thriving Refuge. Voss offers peace at the cost of choice. Defend ORIGIN alongside HAVEN and transmit the research to other communities.",
+      "acceptance": "Show the alliance in action and confirm transmission. Keep recovery gradual and leave individual choices intact.",
+      "coverage": "Planned campaign work. No gameplay verification yet."
+    },
+    {
+      "id": "ENG-DS-REFUGE-11",
+      "title": "2053 · Make room at the table",
+      "track": "A",
+      "priority": "P2",
+      "status": "planned",
+      "requires": [
+        "ENG-DS-REFUGE-06",
+        "ENG-DS-REFUGE-10"
+      ],
+      "requirement": "DS-REFUGE-11",
+      "test_id": "TEST-DS-REFUGE-11",
+      "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#DS-REFUGE-11",
+      "code_target": "index.html",
+      "milestone": "M6",
+      "action": "Return to the depot for the final radio message. An older resident now welcomes a displaced family. Echo Emma’s breakfast and show people still rebuilding.",
+      "acceptance": "Compare aided, skipped and restored saves. Recognize the child only when previously met. Players can describe how people learned to help one another beyond Jack’s intervention.",
+      "coverage": "Planned campaign work. No gameplay verification yet."
     }
   ],
   "automation": {

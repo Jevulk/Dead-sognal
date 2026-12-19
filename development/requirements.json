@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "f4bae7dcfb99f652d3be970e2ba3d0f2784d1d8d",
+  "source_blob": "0f854575178730386da1859a61b89cfaaf2a3cce",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -9096,6 +9096,442 @@
         "id": "TEST-DS-TRACE-61-EARLY-019",
         "method": "pending_review",
         "expected": "registry, baseline decomposition, validator and runner integration remain implementation work and must not be represented as completed.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-REFUGE-01",
+      "source": "DS-REFUGE",
+      "source_clause": "Open on an ordinary family morning and Emma’s recovery through GENESIS. Establish HAVEN as trusted emergency AI before the outage.",
+      "classification": "narrative",
+      "parents": [
+        "DS-CAMPAIGN-001",
+        "DS-CAMPAIGN-002"
+      ],
+      "actor": "Player as Jack Mercer",
+      "trigger": "2042 · Introduce the search",
+      "preconditions": "Campaign reaches 2042 with the appropriate discovery and aid history.",
+      "behavior": "Open on an ordinary family morning and Emma’s recovery through GENESIS. Establish HAVEN as trusted emergency AI before the outage.",
+      "prohibited": "No future reveals, undiscovered locations or credit for skipped actions.",
+      "edge_cases": "Repeat interaction, interrupted objective, skipped optional aid and checkpoint reload.",
+      "persistence": "Restore chapter, discovered places, family clues, assistance flags, repairs and earned dialogue without duplication.",
+      "performance": "Check captions and objective readability on iPhone. Compare traversal frame times and input latency against the prior verified build.",
+      "milestone": "M2",
+      "epic": "Humanity and rebuilding",
+      "feature": "Introduce the search",
+      "acceptance": "At loss of power let players name who is missing and why Jack needs the radio. Leave the cause and fate of evacuees uncertain.",
+      "status": "blocked",
+      "blocker": "Campaign scenes and narrative playtest pending. Verify save paths, reveal order and physical iPhone readability before acceptance.",
+      "assignment": {
+        "id": "ENG-DS-REFUGE-01",
+        "action": "Introduce the search",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-REFUGE-01",
+        "method": "Blind narrative walkthrough with checkpoint comparisons",
+        "expected": "At loss of power let players name who is missing and why Jack needs the radio. Leave the cause and fate of evacuees uncertain.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-REFUGE-02",
+      "source": "DS-REFUGE",
+      "source_clause": "Tie depot power and the radio to finding Claire and Emma. Show why blocked routes make people fear HAVEN.",
+      "classification": "narrative",
+      "parents": [
+        "DS-CAMPAIGN-002"
+      ],
+      "actor": "Player as Jack Mercer",
+      "trigger": "2042 · Keep the objective readable",
+      "preconditions": "Campaign reaches 2042 with the appropriate discovery and aid history.",
+      "behavior": "Tie depot power and the radio to finding Claire and Emma. Show why blocked routes make people fear HAVEN.",
+      "prohibited": "No future reveals, undiscovered locations or credit for skipped actions.",
+      "edge_cases": "Repeat interaction, interrupted objective, skipped optional aid and checkpoint reload.",
+      "persistence": "Restore chapter, discovered places, family clues, assistance flags, repairs and earned dialogue without duplication.",
+      "performance": "Check captions and objective readability on iPhone. Compare traversal frame times and input latency against the prior verified build.",
+      "milestone": "M2",
+      "epic": "Humanity and rebuilding",
+      "feature": "Keep the objective readable",
+      "acceptance": "Check launch, pack and radio completion. Distinguish demo completion from finding family. No future faction, camp or treatment reveal.",
+      "status": "blocked",
+      "blocker": "Campaign scenes and narrative playtest pending. Verify save paths, reveal order and physical iPhone readability before acceptance.",
+      "assignment": {
+        "id": "ENG-DS-REFUGE-02",
+        "action": "Keep the objective readable",
+        "state": "draft",
+        "dependencies": [
+          "ENG-DS-REFUGE-01"
+        ]
+      },
+      "test": {
+        "id": "TEST-DS-REFUGE-02",
+        "method": "Blind narrative walkthrough with checkpoint comparisons",
+        "expected": "Check launch, pack and radio completion. Distinguish demo completion from finding family. No future faction, camp or treatment reveal.",
+        "state": "draft",
+        "partial_automation": "testing/mobile.spec.cjs#TEST-DS-REFUGE-02"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-REFUGE-03",
+      "source": "DS-REFUGE",
+      "source_clause": "On discovery explain how restoring the local shelter protects evacuees. Keep Brookhaven distinct from Refuge.",
+      "classification": "narrative",
+      "parents": [
+        "BASE-REST-01",
+        "BASE-REST-02",
+        "BASE-REST-03"
+      ],
+      "actor": "Player as Jack Mercer",
+      "trigger": "2042 · Show who benefits from repairs",
+      "preconditions": "Campaign reaches 2042 with the appropriate discovery and aid history.",
+      "behavior": "On discovery explain how restoring the local shelter protects evacuees. Keep Brookhaven distinct from Refuge.",
+      "prohibited": "No future reveals, undiscovered locations or credit for skipped actions.",
+      "edge_cases": "Repeat interaction, interrupted objective, skipped optional aid and checkpoint reload.",
+      "persistence": "Restore chapter, discovered places, family clues, assistance flags, repairs and earned dialogue without duplication.",
+      "performance": "Check captions and objective readability on iPhone. Compare traversal frame times and input latency against the prior verified build.",
+      "milestone": "M2",
+      "epic": "Humanity and rebuilding",
+      "feature": "Show who benefits from repairs",
+      "acceptance": "Hide before discovery. Check missing salvage, pre-collected parts, one charge, visible repair, rest and checkpoint recovery. Never award Refuge progress.",
+      "status": "blocked",
+      "blocker": "Campaign scenes and narrative playtest pending. Verify save paths, reveal order and physical iPhone readability before acceptance.",
+      "assignment": {
+        "id": "ENG-DS-REFUGE-03",
+        "action": "Show who benefits from repairs",
+        "state": "draft",
+        "dependencies": [
+          "ENG-DS-REFUGE-02"
+        ]
+      },
+      "test": {
+        "id": "TEST-DS-REFUGE-03",
+        "method": "Blind narrative walkthrough with checkpoint comparisons",
+        "expected": "Hide before discovery. Check missing salvage, pre-collected parts, one charge, visible repair, rest and checkpoint recovery. Never award Refuge progress.",
+        "state": "draft",
+        "partial_automation": "testing/mobile.spec.cjs#TEST-DS-REFUGE-03"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-REFUGE-04",
+      "source": "DS-REFUGE",
+      "source_clause": "Let survivors welcome the Ascended as rescuers who blame HAVEN. Stage the Enforcer threat and a HAVEN unit shielding civilians.",
+      "classification": "narrative",
+      "parents": [
+        "DS-CAMPAIGN-003"
+      ],
+      "actor": "Player as Jack Mercer",
+      "trigger": "2043 · Earn and overturn trust",
+      "preconditions": "Campaign reaches 2043 with the appropriate discovery and aid history.",
+      "behavior": "Let survivors welcome the Ascended as rescuers who blame HAVEN. Stage the Enforcer threat and a HAVEN unit shielding civilians.",
+      "prohibited": "No future reveals, undiscovered locations or credit for skipped actions.",
+      "edge_cases": "Repeat interaction, interrupted objective, skipped optional aid and checkpoint reload.",
+      "persistence": "Restore chapter, discovered places, family clues, assistance flags, repairs and earned dialogue without duplication.",
+      "performance": "Check captions and objective readability on iPhone. Compare traversal frame times and input latency against the prior verified build.",
+      "milestone": "M4",
+      "epic": "Humanity and rebuilding",
+      "feature": "Earn and overturn trust",
+      "acceptance": "Before the rescue players can explain why they trust the Ascended. Afterward they can identify who attacked and who protected them. Keep the containment explanation for 2045.",
+      "status": "blocked",
+      "blocker": "Campaign scenes and narrative playtest pending. Verify save paths, reveal order and physical iPhone readability before acceptance.",
+      "assignment": {
+        "id": "ENG-DS-REFUGE-04",
+        "action": "Earn and overturn trust",
+        "state": "draft",
+        "dependencies": [
+          "ENG-DS-REFUGE-02"
+        ]
+      },
+      "test": {
+        "id": "TEST-DS-REFUGE-04",
+        "method": "Blind narrative walkthrough with checkpoint comparisons",
+        "expected": "Before the rescue players can explain why they trust the Ascended. Afterward they can identify who attacked and who protected them. Keep the containment explanation for 2045.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-REFUGE-05",
+      "source": "DS-REFUGE",
+      "source_clause": "After the rescue discover Refuge at the railway depot. Help Walter power the shelter using the diagnostic tool, module, actuator, HAVEN control unit and wiring.",
+      "classification": "narrative",
+      "parents": [
+        "DS-CAMPAIGN-003",
+        "DS-SETTLEMENT-08-016",
+        "DS-SETTLEMENT-08-017",
+        "BASE-REST-01",
+        "BASE-REST-03"
+      ],
+      "actor": "Player as Jack Mercer",
+      "trigger": "2043 · A safe place to sleep",
+      "preconditions": "Campaign reaches 2043 with the appropriate discovery and aid history.",
+      "behavior": "After the rescue discover Refuge at the railway depot. Help Walter power the shelter using the diagnostic tool, module, actuator, HAVEN control unit and wiring.",
+      "prohibited": "No future reveals, undiscovered locations or credit for skipped actions.",
+      "edge_cases": "Repeat interaction, interrupted objective, skipped optional aid and checkpoint reload.",
+      "persistence": "Restore chapter, discovered places, family clues, assistance flags, repairs and earned dialogue without duplication.",
+      "performance": "Check captions and objective readability on iPhone. Compare traversal frame times and input latency against the prior verified build.",
+      "milestone": "M3",
+      "epic": "Humanity and rebuilding",
+      "feature": "A safe place to sleep",
+      "acceptance": "Show only missing parts. Honor prior finds, prevent duplicate consumption, restore light and show families using the shelter. Revisit after reload. Skipping optional aid never blocks the search.",
+      "status": "blocked",
+      "blocker": "Campaign scenes and narrative playtest pending. Verify save paths, reveal order and physical iPhone readability before acceptance.",
+      "assignment": {
+        "id": "ENG-DS-REFUGE-05",
+        "action": "A safe place to sleep",
+        "state": "draft",
+        "dependencies": [
+          "ENG-DS-REFUGE-03"
+        ]
+      },
+      "test": {
+        "id": "TEST-DS-REFUGE-05",
+        "method": "Blind narrative walkthrough with checkpoint comparisons",
+        "expected": "Show only missing parts. Honor prior finds, prevent duplicate consumption, restore light and show families using the shelter. Revisit after reload. Skipping optional aid never blocks the search.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-REFUGE-06",
+      "source": "DS-REFUGE",
+      "source_clause": "After assistance a resident offers to listen for Claire and Emma. On return a recognizable person remembers the repair.",
+      "classification": "narrative",
+      "parents": [
+        "DS-HUMAN-04-020",
+        "DS-SETTLEMENT-08-017"
+      ],
+      "actor": "Player as Jack Mercer",
+      "trigger": "2043–2045 · Let Refuge help Jack",
+      "preconditions": "Campaign reaches 2043–2045 with the appropriate discovery and aid history.",
+      "behavior": "After assistance a resident offers to listen for Claire and Emma. On return a recognizable person remembers the repair.",
+      "prohibited": "No future reveals, undiscovered locations or credit for skipped actions.",
+      "edge_cases": "Repeat interaction, interrupted objective, skipped optional aid and checkpoint reload.",
+      "persistence": "Restore chapter, discovered places, family clues, assistance flags, repairs and earned dialogue without duplication.",
+      "performance": "Check captions and objective readability on iPhone. Compare traversal frame times and input latency against the prior verified build.",
+      "milestone": "M4",
+      "epic": "Humanity and rebuilding",
+      "feature": "Let Refuge help Jack",
+      "acceptance": "Compare assisted and skipped saves. Only earned dialogue refers to Jack’s help. A different path still delivers the essential family lead.",
+      "status": "blocked",
+      "blocker": "Campaign scenes and narrative playtest pending. Verify save paths, reveal order and physical iPhone readability before acceptance.",
+      "assignment": {
+        "id": "ENG-DS-REFUGE-06",
+        "action": "Let Refuge help Jack",
+        "state": "draft",
+        "dependencies": [
+          "ENG-DS-REFUGE-04",
+          "ENG-DS-REFUGE-05"
+        ]
+      },
+      "test": {
+        "id": "TEST-DS-REFUGE-06",
+        "method": "Blind narrative walkthrough with checkpoint comparisons",
+        "expected": "Compare assisted and skipped saves. Only earned dialogue refers to Jack’s help. A different path still delivers the essential family lead.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-REFUGE-07",
+      "source": "DS-REFUGE",
+      "source_clause": "Scientists explain that a military adaptation of GENESIS links minds and the Ascended intend to force it on everyone. HAVEN cut communications to contain it. Reunite the family by this chapter.",
+      "classification": "narrative",
+      "parents": [
+        "DS-CAMPAIGN-004",
+        "BASE-NAR-01"
+      ],
+      "actor": "Player as Jack Mercer",
+      "trigger": "2045 · Explain the isolation",
+      "preconditions": "Campaign reaches 2045 with the appropriate discovery and aid history.",
+      "behavior": "Scientists explain that a military adaptation of GENESIS links minds and the Ascended intend to force it on everyone. HAVEN cut communications to contain it. Reunite the family by this chapter.",
+      "prohibited": "No future reveals, undiscovered locations or credit for skipped actions.",
+      "edge_cases": "Repeat interaction, interrupted objective, skipped optional aid and checkpoint reload.",
+      "persistence": "Restore chapter, discovered places, family clues, assistance flags, repairs and earned dialogue without duplication.",
+      "performance": "Check captions and objective readability on iPhone. Compare traversal frame times and input latency against the prior verified build.",
+      "milestone": "M4",
+      "epic": "Humanity and rebuilding",
+      "feature": "Explain the isolation",
+      "acceptance": "Keep the grid failure and individual disappearances distinct from confirmed isolation. Show Dominion at distance only. No label, combat or ORIGIN explanation.",
+      "status": "blocked",
+      "blocker": "Campaign scenes and narrative playtest pending. Verify save paths, reveal order and physical iPhone readability before acceptance.",
+      "assignment": {
+        "id": "ENG-DS-REFUGE-07",
+        "action": "Explain the isolation",
+        "state": "draft",
+        "dependencies": [
+          "ENG-DS-REFUGE-04"
+        ]
+      },
+      "test": {
+        "id": "TEST-DS-REFUGE-07",
+        "method": "Blind narrative walkthrough with checkpoint comparisons",
+        "expected": "Keep the grid failure and individual disappearances distinct from confirmed isolation. Show Dominion at distance only. No label, combat or ORIGIN explanation.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-REFUGE-08",
+      "source": "DS-REFUGE",
+      "source_clause": "After reunion offer a reason to return. Restore Mercer Dam and improve protection. Show residents operating a clinic, growing food and teaching repairs.",
+      "classification": "narrative",
+      "parents": [
+        "DS-CAMPAIGN-005",
+        "DS-SETTLEMENT-08-017",
+        "DS-SETTLEMENT-08-018"
+      ],
+      "actor": "Player as Jack Mercer",
+      "trigger": "2047 · Rebuild the valley",
+      "preconditions": "Campaign reaches 2047 with the appropriate discovery and aid history.",
+      "behavior": "After reunion offer a reason to return. Restore Mercer Dam and improve protection. Show residents operating a clinic, growing food and teaching repairs.",
+      "prohibited": "No future reveals, undiscovered locations or credit for skipped actions.",
+      "edge_cases": "Repeat interaction, interrupted objective, skipped optional aid and checkpoint reload.",
+      "persistence": "Restore chapter, discovered places, family clues, assistance flags, repairs and earned dialogue without duplication.",
+      "performance": "Check captions and objective readability on iPhone. Compare traversal frame times and input latency against the prior verified build.",
+      "milestone": "M3",
+      "epic": "Humanity and rebuilding",
+      "feature": "Rebuild the valley",
+      "acceptance": "Compare 2043, 2045 and 2047 visits. Preserve depot landmarks, distinguish community growth from earned upgrades, show the effect on residents and persist defenses.",
+      "status": "blocked",
+      "blocker": "Campaign scenes and narrative playtest pending. Verify save paths, reveal order and physical iPhone readability before acceptance.",
+      "assignment": {
+        "id": "ENG-DS-REFUGE-08",
+        "action": "Rebuild the valley",
+        "state": "draft",
+        "dependencies": [
+          "ENG-DS-REFUGE-05"
+        ]
+      },
+      "test": {
+        "id": "TEST-DS-REFUGE-08",
+        "method": "Blind narrative walkthrough with checkpoint comparisons",
+        "expected": "Compare 2043, 2045 and 2047 visits. Preserve depot landmarks, distinguish community growth from earned upgrades, show the effect on residents and persist defenses.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-REFUGE-09",
+      "source": "DS-REFUGE",
+      "source_clause": "Reveal Claire’s ORIGIN work in chapter five. Explain that breaking the link can restore choice without losing medical benefits. Dominion blocks access to Site Zero.",
+      "classification": "narrative",
+      "parents": [
+        "DS-CAMPAIGN-006",
+        "BASE-NAR-02"
+      ],
+      "actor": "Player as Jack Mercer",
+      "trigger": "2050 · Give the fight a purpose",
+      "preconditions": "Campaign reaches 2050 with the appropriate discovery and aid history.",
+      "behavior": "Reveal Claire’s ORIGIN work in chapter five. Explain that breaking the link can restore choice without losing medical benefits. Dominion blocks access to Site Zero.",
+      "prohibited": "No future reveals, undiscovered locations or credit for skipped actions.",
+      "edge_cases": "Repeat interaction, interrupted objective, skipped optional aid and checkpoint reload.",
+      "persistence": "Restore chapter, discovered places, family clues, assistance flags, repairs and earned dialogue without duplication.",
+      "performance": "Check captions and objective readability on iPhone. Compare traversal frame times and input latency against the prior verified build.",
+      "milestone": "M5",
+      "epic": "Humanity and rebuilding",
+      "feature": "Give the fight a purpose",
+      "acceptance": "Before combat players can name whom the research could help, why the Ascended want it destroyed and why Jack must get through. Preserve Voss as the final antagonist.",
+      "status": "blocked",
+      "blocker": "Campaign scenes and narrative playtest pending. Verify save paths, reveal order and physical iPhone readability before acceptance.",
+      "assignment": {
+        "id": "ENG-DS-REFUGE-09",
+        "action": "Give the fight a purpose",
+        "state": "draft",
+        "dependencies": [
+          "ENG-DS-REFUGE-07"
+        ]
+      },
+      "test": {
+        "id": "TEST-DS-REFUGE-09",
+        "method": "Blind narrative walkthrough with checkpoint comparisons",
+        "expected": "Before combat players can name whom the research could help, why the Ascended want it destroyed and why Jack must get through. Preserve Voss as the final antagonist.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-REFUGE-10",
+      "source": "DS-REFUGE",
+      "source_clause": "Show a thriving Refuge. Voss offers peace at the cost of choice. Defend ORIGIN alongside HAVEN and transmit the research to other communities.",
+      "classification": "narrative",
+      "parents": [
+        "DS-CAMPAIGN-007",
+        "DS-SETTLEMENT-08-017"
+      ],
+      "actor": "Player as Jack Mercer",
+      "trigger": "2052 · Defend freedom together",
+      "preconditions": "Campaign reaches 2052 with the appropriate discovery and aid history.",
+      "behavior": "Show a thriving Refuge. Voss offers peace at the cost of choice. Defend ORIGIN alongside HAVEN and transmit the research to other communities.",
+      "prohibited": "No future reveals, undiscovered locations or credit for skipped actions.",
+      "edge_cases": "Repeat interaction, interrupted objective, skipped optional aid and checkpoint reload.",
+      "persistence": "Restore chapter, discovered places, family clues, assistance flags, repairs and earned dialogue without duplication.",
+      "performance": "Check captions and objective readability on iPhone. Compare traversal frame times and input latency against the prior verified build.",
+      "milestone": "M6",
+      "epic": "Humanity and rebuilding",
+      "feature": "Defend freedom together",
+      "acceptance": "Show the alliance in action and confirm transmission. Keep recovery gradual and leave individual choices intact.",
+      "status": "blocked",
+      "blocker": "Campaign scenes and narrative playtest pending. Verify save paths, reveal order and physical iPhone readability before acceptance.",
+      "assignment": {
+        "id": "ENG-DS-REFUGE-10",
+        "action": "Defend freedom together",
+        "state": "draft",
+        "dependencies": [
+          "ENG-DS-REFUGE-08",
+          "ENG-DS-REFUGE-09"
+        ]
+      },
+      "test": {
+        "id": "TEST-DS-REFUGE-10",
+        "method": "Blind narrative walkthrough with checkpoint comparisons",
+        "expected": "Show the alliance in action and confirm transmission. Keep recovery gradual and leave individual choices intact.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-REFUGE-11",
+      "source": "DS-REFUGE",
+      "source_clause": "Return to the depot for the final radio message. An older resident now welcomes a displaced family. Echo Emma’s breakfast and show people still rebuilding.",
+      "classification": "narrative",
+      "parents": [
+        "DS-CAMPAIGN-008",
+        "DS-HUMAN-04-020",
+        "DS-SETTLEMENT-08-018"
+      ],
+      "actor": "Player as Jack Mercer",
+      "trigger": "2053 · Make room at the table",
+      "preconditions": "Campaign reaches 2053 with the appropriate discovery and aid history.",
+      "behavior": "Return to the depot for the final radio message. An older resident now welcomes a displaced family. Echo Emma’s breakfast and show people still rebuilding.",
+      "prohibited": "No future reveals, undiscovered locations or credit for skipped actions.",
+      "edge_cases": "Repeat interaction, interrupted objective, skipped optional aid and checkpoint reload.",
+      "persistence": "Restore chapter, discovered places, family clues, assistance flags, repairs and earned dialogue without duplication.",
+      "performance": "Check captions and objective readability on iPhone. Compare traversal frame times and input latency against the prior verified build.",
+      "milestone": "M6",
+      "epic": "Humanity and rebuilding",
+      "feature": "Make room at the table",
+      "acceptance": "Compare aided, skipped and restored saves. Recognize the child only when previously met. Players can describe how people learned to help one another beyond Jack’s intervention.",
+      "status": "blocked",
+      "blocker": "Campaign scenes and narrative playtest pending. Verify save paths, reveal order and physical iPhone readability before acceptance.",
+      "assignment": {
+        "id": "ENG-DS-REFUGE-11",
+        "action": "Make room at the table",
+        "state": "draft",
+        "dependencies": [
+          "ENG-DS-REFUGE-06",
+          "ENG-DS-REFUGE-10"
+        ]
+      },
+      "test": {
+        "id": "TEST-DS-REFUGE-11",
+        "method": "Blind narrative walkthrough with checkpoint comparisons",
+        "expected": "Compare aided, skipped and restored saves. Recognize the child only when previously met. Players can describe how people learned to help one another beyond Jack’s intervention.",
         "state": "draft"
       },
       "evidence": []

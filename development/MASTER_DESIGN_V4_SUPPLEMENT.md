@@ -85,3 +85,80 @@ Target 18 persistent communities: four major (Refuge railway depot, medicine/edu
 
 ## DS-TRACE-61-EARLY — Mandatory requirements engineering and delivery traceability
 User requires all approved design details to translate into codable requirements without omissions. Establish bidirectional traceability from each approved source clause (including tables, examples distinguished from mandatory behavior, visual/audio/asset requirements and acceptance criteria) to atomic stable requirement IDs, milestone/epic/feature, engineering assignments, dependencies, code/assets/configuration, verification cases and exact candidate/release evidence. Each requirement specifies actor, preconditions, trigger, observable behavior, prohibited behavior, edge/failure cases, persistence, applicable platform/performance constraints, acceptance criteria and source reference; unresolved values explicitly TBD with owner/decision gate, never silently guessed. Classify functional, nonfunctional, content/asset, narrative, integration and technical requirements. Preserve original canon and approved additions; no unapproved creative changes. Audit existing approved reviews 01–08 and 03A plus independently approved seasonal/elevation and Dominion additions and original v3.0 baseline; reconcile every source clause, record omissions/ambiguities/duplicates and disposition. Future reviews require decomposition and coverage audit before engineering-ready status; design approval is distinct from requirements readiness, implementation, verification and release. Track planned, ready, in progress, implemented, verified, released, blocked and deferred with evidence; no status promotion based solely on prose or commit existence. Automated validation should reject orphan requirements, assignments/tests, missing mandatory fields, unresolved blocking dependencies, and claimed verification without exact evidence; report coverage separately for decomposition, assignment, implementation, tests, verification and release. Human review remains necessary for visual/emotional quality and physical iPhone milestone acceptance. Use existing repository development process, bounded free tooling and no production deployment from documentation alone. This policy is approved direction; registry, baseline decomposition, validator and runner integration remain implementation work and must not be represented as completed.
+
+
+## DS-REFUGE — From looking for family to rebuilding a home
+
+Jack needs a working radio to find Claire and Emma. People at Refuge help carry that search. Finding his family gives him a reason to protect the future they can share. Show what changes through playable actions, familiar faces, radio traffic and visible repairs. At each transition give the player a short immediate objective, its human purpose and a way to recall it without relying on the pitch or optional lore. Preserve captions, replay and checkpoint state. Avoid omniscient map labels, forced repeat scavenging and unearned gratitude.
+
+The presentation compresses years and reveals spoilers. The playable campaign follows the dates below. Keep exact dialogue, the returning child and staging illustrative until narrative review. The 2042 emergency shelter is distinct from the 2043 camp. Preserve the 2052 defense and the 2053 epilogue. Target milestones are planning references only and do not expand release scope.
+
+### DS-REFUGE-01 · 2042 · Introduce the search
+
+Open on an ordinary family morning and Emma’s recovery through GENESIS. Establish HAVEN as trusted emergency AI before the outage.
+
+At loss of power let players name who is missing and why Jack needs the radio. Leave the cause and fate of evacuees uncertain.
+
+### DS-REFUGE-02 · 2042 · Keep the objective readable
+
+Tie depot power and the radio to finding Claire and Emma. Show why blocked routes make people fear HAVEN.
+
+Check launch, pack and radio completion. Distinguish demo completion from finding family. No future faction, camp or treatment reveal.
+
+### DS-REFUGE-03 · 2042 · Show who benefits from repairs
+
+On discovery explain how restoring the local shelter protects evacuees. Keep Brookhaven distinct from Refuge.
+
+Hide before discovery. Check missing salvage, pre-collected parts, one charge, visible repair, rest and checkpoint recovery. Never award Refuge progress.
+
+### DS-REFUGE-04 · 2043 · Earn and overturn trust
+
+Let survivors welcome the Ascended as rescuers who blame HAVEN. Stage the Enforcer threat and a HAVEN unit shielding civilians.
+
+Before the rescue players can explain why they trust the Ascended. Afterward they can identify who attacked and who protected them. Keep the containment explanation for 2045.
+
+### DS-REFUGE-05 · 2043 · A safe place to sleep
+
+After the rescue discover Refuge at the railway depot. Help Walter power the shelter using the diagnostic tool, module, actuator, HAVEN control unit and wiring.
+
+Show only missing parts. Honor prior finds, prevent duplicate consumption, restore light and show families using the shelter. Revisit after reload. Skipping optional aid never blocks the search.
+
+### DS-REFUGE-06 · 2043–2045 · Let Refuge help Jack
+
+After assistance a resident offers to listen for Claire and Emma. On return a recognizable person remembers the repair.
+
+Compare assisted and skipped saves. Only earned dialogue refers to Jack’s help. A different path still delivers the essential family lead.
+
+### DS-REFUGE-07 · 2045 · Explain the isolation
+
+Scientists explain that a military adaptation of GENESIS links minds and the Ascended intend to force it on everyone. HAVEN cut communications to contain it. Reunite the family by this chapter.
+
+Keep the grid failure and individual disappearances distinct from confirmed isolation. Show Dominion at distance only. No label, combat or ORIGIN explanation.
+
+### DS-REFUGE-08 · 2047 · Rebuild the valley
+
+After reunion offer a reason to return. Restore Mercer Dam and improve protection. Show residents operating a clinic, growing food and teaching repairs.
+
+Compare 2043, 2045 and 2047 visits. Preserve depot landmarks, distinguish community growth from earned upgrades, show the effect on residents and persist defenses.
+
+### DS-REFUGE-09 · 2050 · Give the fight a purpose
+
+Reveal Claire’s ORIGIN work in chapter five. Explain that breaking the link can restore choice without losing medical benefits. Dominion blocks access to Site Zero.
+
+Before combat players can name whom the research could help, why the Ascended want it destroyed and why Jack must get through. Preserve Voss as the final antagonist.
+
+### DS-REFUGE-10 · 2052 · Defend freedom together
+
+Show a thriving Refuge. Voss offers peace at the cost of choice. Defend ORIGIN alongside HAVEN and transmit the research to other communities.
+
+Show the alliance in action and confirm transmission. Keep recovery gradual and leave individual choices intact.
+
+### DS-REFUGE-11 · 2053 · Make room at the table
+
+Return to the depot for the final radio message. An older resident now welcomes a displaced family. Echo Emma’s breakfast and show people still rebuilding.
+
+Compare aided, skipped and restored saves. Recognize the child only when previously met. Players can describe how people learned to help one another beyond Jack’s intervention.
+
+### Review and evidence
+
+For every DS-REFUGE row follow its ENG assignment in program_backlog.json and its TEST scenario in requirements.json. During a first playthrough ask what the player wants to do next, who benefits and what changed their mind. Record answers before prompting, both save histories, candidate SHA, platform, screenshots and observed results against each test ID. A structural validation pass or the Brookhaven demo alone cannot establish comprehension. Keep assignments outside the executable runner until supported, reviewed and tested.
