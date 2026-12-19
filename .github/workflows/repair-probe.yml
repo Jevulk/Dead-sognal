@@ -1,0 +1,56 @@
+name: Controlled repair probe
+on:
+  push:
+    branches: [feature/bounded-code-repair]
+    paths: ['.github/workflows/repair-probe.yml','development/repair.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: |
+          npm install --no-save --no-package-lock @playwright/test@1.56.1
+          npx playwright install --with-deps webkit chromium
+          curl -fsSL https://ollama.com/install.sh | sh
+          ollama serve >/tmp/ollama.log 2>&1 &
+          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:11434/api/tags && break; sleep 2; done
+          ollama pull qwen2.5-coder:1.5b
+      - run: |
+          python development/repair.py
+          PYTHONPATH=development python - <<'PY'
+          import repair, subprocess
+          original=repair.GAME.read_text()
+          anchor="reserve+=cacheFound?0:6;"
+          assert original.count(anchor)==1
+          broken=original.replace(anchor,"reserve+=cacheFound?0:4;")
+          try:
+              repair.GAME.write_text(broken)
+              baseline=subprocess.run(["npx","playwright","test","--config=testing/playwright.config.cjs","-g","cache reward once"],cwd=repair.ROOT)
+              assert baseline.returncode==1, "Controlled defect must fail"
+              real_ask=repair.ask
+              repair.ask=lambda _: {"value":7}
+              assert not repair.repair("cache_reward","Controlled invalid proposal")
+              assert repair.GAME.read_text()==broken
+              repair.ask=real_ask
+              assert repair.repair("cache_reward","Expected six rounds, actual four")
+              assert repair.GAME.read_text()==original
+          finally:
+              repair.GAME.write_text(original)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: repair-evidence
+          path: |
+            development/repair-report.json
+            test-results/
+            playwright-report/
