@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "0f854575178730386da1859a61b89cfaaf2a3cce",
+  "source_blob": "d6197315143cfc04309dc6e900891bed531006c6",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -9532,6 +9532,222 @@
         "id": "TEST-DS-REFUGE-11",
         "method": "Blind narrative walkthrough with checkpoint comparisons",
         "expected": "Compare aided, skipped and restored saves. Recognize the child only when previously met. Players can describe how people learned to help one another beyond Jack’s intervention.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-AUDIO-01",
+      "source": "DS-AUDIO",
+      "source_clause": "Center the family theme on a real acoustic guitar performance with audible pick contact, string decay, breathing space and small changes in timing. Keep the low register and urgency.",
+      "parents": [
+        "DS-EMOTION-03A-023"
+      ],
+      "classification": "content/asset",
+      "status": "blocked",
+      "blocker": "Recorded assets, source permissions and human listening review pending.",
+      "actor": "Player or preview listener",
+      "trigger": "Performance",
+      "preconditions": "Relevant scene and mix available for review.",
+      "behavior": "Center the family theme on a real acoustic guitar performance with audible pick contact, string decay, breathing space and small changes in timing. Keep the low register and urgency.",
+      "prohibited": "Audibly artificial timbres, repeated samples or uncleared sources.",
+      "edge_cases": "Repeat playback, mono fold-down, transition interrupts and quiet listening.",
+      "persistence": "Restore context and audio settings without duplicate playback.",
+      "performance": "Check latency, clipping, dropouts and frame-time impact on target device.",
+      "milestone": "M2",
+      "epic": "Audio realism",
+      "feature": "Performance",
+      "acceptance": "Audition an exposed phrase and its return at Refuge without picture. Reject identical attacks, metallic keyboard tone, hard quantization and audible loop seams.",
+      "assignment": {
+        "id": "ENG-DS-AUDIO-01",
+        "action": "Center the family theme on a real acoustic guitar performance with audible pick contact, string decay, breathing space and small changes in timing. Keep the low register and urgency.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-AUDIO-01",
+        "method": "Human listening review with scene and source records",
+        "expected": "Audition an exposed phrase and its return at Refuge without picture. Reject identical attacks, metallic keyboard tone, hard quantization and audible loop seams.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-AUDIO-02",
+      "source": "DS-AUDIO",
+      "source_clause": "Use expressive human performances and natural pauses. Keep Jack intelligible under stress. Let physical distance, barriers and the radio speaker change the sound.",
+      "parents": [
+        "DS-EMOTION-03A-022"
+      ],
+      "classification": "content/asset",
+      "status": "blocked",
+      "blocker": "Recorded assets, source permissions and human listening review pending.",
+      "actor": "Player or preview listener",
+      "trigger": "Voices and radio",
+      "preconditions": "Relevant scene and mix available for review.",
+      "behavior": "Use expressive human performances and natural pauses. Keep Jack intelligible under stress. Let physical distance, barriers and the radio speaker change the sound.",
+      "prohibited": "Audibly artificial timbres, repeated samples or uncleared sources.",
+      "edge_cases": "Repeat playback, mono fold-down, transition interrupts and quiet listening.",
+      "persistence": "Restore context and audio settings without duplicate playback.",
+      "performance": "Check latency, clipping, dropouts and frame-time impact on target device.",
+      "milestone": "M2",
+      "epic": "Audio realism",
+      "feature": "Voices and radio",
+      "acceptance": "Compare Jack in the room, behind a door and over a weak radio. Listeners can distinguish the sources and understand the essential line without clipped or robotic speech.",
+      "assignment": {
+        "id": "ENG-DS-AUDIO-02",
+        "action": "Use expressive human performances and natural pauses. Keep Jack intelligible under stress. Let physical distance, barriers and the radio speaker change the sound.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-AUDIO-02",
+        "method": "Human listening review with scene and source records",
+        "expected": "Compare Jack in the room, behind a door and over a weak radio. Listeners can distinguish the sources and understand the essential line without clipped or robotic speech.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-AUDIO-03",
+      "source": "DS-AUDIO",
+      "source_clause": "Give each location a credible acoustic space. At the blackout let powered appliances fall silent while breath, clothing, weather and distant neighbors remain. Match steps to terrain, pace and load.",
+      "parents": [
+        "DS-HUMAN-04-027"
+      ],
+      "classification": "content/asset",
+      "status": "blocked",
+      "blocker": "Recorded assets, source permissions and human listening review pending.",
+      "actor": "Player or preview listener",
+      "trigger": "Living environments",
+      "preconditions": "Relevant scene and mix available for review.",
+      "behavior": "Give each location a credible acoustic space. At the blackout let powered appliances fall silent while breath, clothing, weather and distant neighbors remain. Match steps to terrain, pace and load.",
+      "prohibited": "Audibly artificial timbres, repeated samples or uncleared sources.",
+      "edge_cases": "Repeat playback, mono fold-down, transition interrupts and quiet listening.",
+      "persistence": "Restore context and audio settings without duplicate playback.",
+      "performance": "Check latency, clipping, dropouts and frame-time impact on target device.",
+      "milestone": "M2",
+      "epic": "Audio realism",
+      "feature": "Living environments",
+      "acceptance": "Walk through shelter, street and dirt in both directions. Listen for material changes, believable tails, varying footfalls, plausible silence and no repeated ambience seam.",
+      "assignment": {
+        "id": "ENG-DS-AUDIO-03",
+        "action": "Give each location a credible acoustic space. At the blackout let powered appliances fall silent while breath, clothing, weather and distant neighbors remain. Match steps to terrain, pace and load.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-AUDIO-03",
+        "method": "Human listening review with scene and source records",
+        "expected": "Walk through shelter, street and dirt in both directions. Listen for material changes, believable tails, varying footfalls, plausible silence and no repeated ambience seam.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-AUDIO-04",
+      "source": "DS-AUDIO",
+      "source_clause": "Build Dominion from weight transfer, actuators, stressed metal, ground movement and delayed reflections. Keep the first distant sighting quiet. Use performed low strings and real drums for urgent combat.",
+      "parents": [
+        "DS-CAMPAIGN-006"
+      ],
+      "classification": "content/asset",
+      "status": "blocked",
+      "blocker": "Recorded assets, source permissions and human listening review pending.",
+      "actor": "Player or preview listener",
+      "trigger": "Dominion and combat",
+      "preconditions": "Relevant scene and mix available for review.",
+      "behavior": "Build Dominion from weight transfer, actuators, stressed metal, ground movement and delayed reflections. Keep the first distant sighting quiet. Use performed low strings and real drums for urgent combat.",
+      "prohibited": "Audibly artificial timbres, repeated samples or uncleared sources.",
+      "edge_cases": "Repeat playback, mono fold-down, transition interrupts and quiet listening.",
+      "persistence": "Restore context and audio settings without duplicate playback.",
+      "performance": "Check latency, clipping, dropouts and frame-time impact on target device.",
+      "milestone": "M5",
+      "epic": "Audio realism",
+      "feature": "Dominion and combat",
+      "acceptance": "Compare distant 2045 sighting with 2050 battle. Identify distance and machine motion by ear. Check repeated impacts, weapon reports and cover. Preserve dialogue and warning cues through the loudest passage.",
+      "assignment": {
+        "id": "ENG-DS-AUDIO-04",
+        "action": "Build Dominion from weight transfer, actuators, stressed metal, ground movement and delayed reflections. Keep the first distant sighting quiet. Use performed low strings and real drums for urgent combat.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-AUDIO-04",
+        "method": "Human listening review with scene and source records",
+        "expected": "Compare distant 2045 sighting with 2050 battle. Identify distance and machine motion by ear. Check repeated impacts, weapon reports and cover. Preserve dialogue and warning cues through the loudest passage.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-AUDIO-05",
+      "source": "DS-AUDIO",
+      "source_clause": "Tie changes in music to what Jack hears and sees. Favor physical feedback such as a relay closing over stock alert, reward, detection and victory sounds. Retain accessible equivalents for important cues.",
+      "parents": [
+        "DS-CAMPAIGN-001"
+      ],
+      "classification": "content/asset",
+      "status": "blocked",
+      "blocker": "Recorded assets, source permissions and human listening review pending.",
+      "actor": "Player or preview listener",
+      "trigger": "Transitions and feedback",
+      "preconditions": "Relevant scene and mix available for review.",
+      "behavior": "Tie changes in music to what Jack hears and sees. Favor physical feedback such as a relay closing over stock alert, reward, detection and victory sounds. Retain accessible equivalents for important cues.",
+      "prohibited": "Audibly artificial timbres, repeated samples or uncleared sources.",
+      "edge_cases": "Repeat playback, mono fold-down, transition interrupts and quiet listening.",
+      "persistence": "Restore context and audio settings without duplicate playback.",
+      "performance": "Check latency, clipping, dropouts and frame-time impact on target device.",
+      "milestone": "M2",
+      "epic": "Audio realism",
+      "feature": "Transitions and feedback",
+      "acceptance": "Cross alert thresholds repeatedly, pause and resume, open the pack and restore power. No artificial stingers, abrupt cuts, phasing, double triggers or lost accessibility cues.",
+      "assignment": {
+        "id": "ENG-DS-AUDIO-05",
+        "action": "Tie changes in music to what Jack hears and sees. Favor physical feedback such as a relay closing over stock alert, reward, detection and victory sounds. Retain accessible equivalents for important cues.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-AUDIO-05",
+        "method": "Human listening review with scene and source records",
+        "expected": "Cross alert thresholds repeatedly, pause and resume, open the pack and restore power. No artificial stingers, abrupt cuts, phasing, double triggers or lost accessibility cues.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-AUDIO-06",
+      "source": "DS-AUDIO",
+      "source_clause": "Apply the same standard to gameplay, trailers, sponsor reels and short previews. Use original or permission-documented performances and recordings. Record origin and permitted uses for every layer.",
+      "parents": [
+        "DS-EMOTION-03A-023"
+      ],
+      "classification": "content/asset",
+      "status": "blocked",
+      "blocker": "Recorded assets, source permissions and human listening review pending.",
+      "actor": "Player or preview listener",
+      "trigger": "Source and listening review",
+      "preconditions": "Relevant scene and mix available for review.",
+      "behavior": "Apply the same standard to gameplay, trailers, sponsor reels and short previews. Use original or permission-documented performances and recordings. Record origin and permitted uses for every layer.",
+      "prohibited": "Audibly artificial timbres, repeated samples or uncleared sources.",
+      "edge_cases": "Repeat playback, mono fold-down, transition interrupts and quiet listening.",
+      "persistence": "Restore context and audio settings without duplicate playback.",
+      "performance": "Check latency, clipping, dropouts and frame-time impact on target device.",
+      "milestone": "M2",
+      "epic": "Audio realism",
+      "feature": "Source and listening review",
+      "acceptance": "Review a 15-second scene dry and in context on phone speaker and headphones. Log files, performers, permission for each intended use, attribution, edit rights, mix revision and listener verdict. Hold any unverified or synthetic-sounding layer.",
+      "assignment": {
+        "id": "ENG-DS-AUDIO-06",
+        "action": "Apply the same standard to gameplay, trailers, sponsor reels and short previews. Use original or permission-documented performances and recordings. Record origin and permitted uses for every layer.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-AUDIO-06",
+        "method": "Human listening review with scene and source records",
+        "expected": "Review a 15-second scene dry and in context on phone speaker and headphones. Log files, performers, permission for each intended use, attribution, edit rights, mix revision and listener verdict. Hold any unverified or synthetic-sounding layer.",
         "state": "draft"
       },
       "evidence": []

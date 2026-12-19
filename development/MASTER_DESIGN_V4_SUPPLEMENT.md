@@ -162,3 +162,46 @@ Compare aided, skipped and restored saves. Recognize the child only when previou
 ### Review and evidence
 
 For every DS-REFUGE row follow its ENG assignment in program_backlog.json and its TEST scenario in requirements.json. During a first playthrough ask what the player wants to do next, who benefits and what changed their mind. Record answers before prompting, both save histories, candidate SHA, platform, screenshots and observed results against each test ID. A structural validation pass or the Brookhaven demo alone cannot establish comprehension. Keep assignments outside the executable runner until supported, reviewed and tested.
+
+
+## DS-AUDIO — Realism across every listening context
+
+The sound should hold up if the listener closes their eyes. Preserve the intimate family theme, deep bass and fast battle intensity. Reject audible synthesizer leads, preset effects and mechanical repetition. This direction supersedes earlier permission for electronic score textures wherever those textures sound synthetic. Electronic devices in the world should sound like the actual equipment. Existing generated cues are private timing references only. Do not promote them to shipping audio or approved promotional material.
+
+First listening test: a player brushes a low guitar chord at breakfast. The power cuts, the refrigerator falls silent, a chair scrapes and Jack tries the radio. Leave space to hear the room before the next phrase. This is a proposed audition, not a recorded asset. Use zero-cost sources only and obtain approval before spending or contacting anyone.
+
+### DS-AUDIO-01 · Performance
+
+Center the family theme on a real acoustic guitar performance with audible pick contact, string decay, breathing space and small changes in timing. Keep the low register and urgency.
+
+Audition an exposed phrase and its return at Refuge without picture. Reject identical attacks, metallic keyboard tone, hard quantization and audible loop seams.
+
+### DS-AUDIO-02 · Voices and radio
+
+Use expressive human performances and natural pauses. Keep Jack intelligible under stress. Let physical distance, barriers and the radio speaker change the sound.
+
+Compare Jack in the room, behind a door and over a weak radio. Listeners can distinguish the sources and understand the essential line without clipped or robotic speech.
+
+### DS-AUDIO-03 · Living environments
+
+Give each location a credible acoustic space. At the blackout let powered appliances fall silent while breath, clothing, weather and distant neighbors remain. Match steps to terrain, pace and load.
+
+Walk through shelter, street and dirt in both directions. Listen for material changes, believable tails, varying footfalls, plausible silence and no repeated ambience seam.
+
+### DS-AUDIO-04 · Dominion and combat
+
+Build Dominion from weight transfer, actuators, stressed metal, ground movement and delayed reflections. Keep the first distant sighting quiet. Use performed low strings and real drums for urgent combat.
+
+Compare distant 2045 sighting with 2050 battle. Identify distance and machine motion by ear. Check repeated impacts, weapon reports and cover. Preserve dialogue and warning cues through the loudest passage.
+
+### DS-AUDIO-05 · Transitions and feedback
+
+Tie changes in music to what Jack hears and sees. Favor physical feedback such as a relay closing over stock alert, reward, detection and victory sounds. Retain accessible equivalents for important cues.
+
+Cross alert thresholds repeatedly, pause and resume, open the pack and restore power. No artificial stingers, abrupt cuts, phasing, double triggers or lost accessibility cues.
+
+### DS-AUDIO-06 · Source and listening review
+
+Apply the same standard to gameplay, trailers, sponsor reels and short previews. Use original or permission-documented performances and recordings. Record origin and permitted uses for every layer.
+
+Review a 15-second scene dry and in context on phone speaker and headphones. Log files, performers, permission for each intended use, attribution, edit rights, mix revision and listener verdict. Hold any unverified or synthetic-sounding layer.

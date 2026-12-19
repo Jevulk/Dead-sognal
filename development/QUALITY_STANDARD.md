@@ -8,3 +8,5 @@ Applies to all tracks and every gameplay increment. Quality is not deferred to f
 - Visual and physical-device acceptance at major milestones; automated checks do not establish photorealism or absence of all defects.
 - Keep independent eligible tracks progressing when a feature is isolated. No additional spending or production promotion without existing authorization gates.
 - Routine quality fixes are preapproved; ask only for material design conflicts or major decisions.
+
+- Audio realism applies to the entire game, trailers and previews. Follow DS-AUDIO in MASTER_DESIGN_V4_SUPPLEMENT.md. Require source records and human listening evidence for the actual mix on phone speaker and headphones. Temporary synthetic demos, automated checks and loudness readings alone cannot establish realism.
