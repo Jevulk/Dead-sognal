@@ -4,6 +4,11 @@ on:
     branches: [develop]
     paths: ['.github/workflows/ai-development-batch.yml', 'development/assignment_queue.json', 'development/approved_roadmap.json']
   workflow_dispatch:
+    inputs:
+      remaining:
+        description: Additional bounded workflows allowed
+        type: number
+        default: 1
 permissions:
   contents: read
 concurrency:
@@ -30,6 +35,12 @@ jobs:
           npx playwright install --with-deps webkit chromium
           set -o pipefail
           for cycle in 1 2 3; do
+            decision=$(python development/continuation.py 1)
+            if [ "$decision" != continue ]; then
+              echo "Continuation: $decision"
+              if [ "$decision" = roadmap_exhausted ]; then python development/ai_planner.py plan || true; fi
+              break
+            fi
             python development/orchestrator.py
             if ! python -c 'import json,sys;sys.exit(not any(t["state"]=="pending" for t in json.load(open("development/assignment_queue.json"))))'; then
               echo "No eligible pending assignments; stopping bounded cycle"
@@ -61,12 +72,15 @@ jobs:
     runs-on: ubuntu-24.04
     permissions:
       contents: write
+      actions: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
         with:
           name: validated-batch
       - name: Integrate exact tested batch if develop has not moved
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           git fetch origin develop
           if [ "$(git rev-parse origin/develop)" != "$GITHUB_SHA" ]; then
@@ -91,4 +105,9 @@ jobs:
           git commit -m "Validated bounded gameplay batch"
           git push origin HEAD:refs/heads/ai-candidate/${GITHUB_RUN_ID}
           git push origin HEAD:refs/heads/develop
-          echo 'Batch integrated. Queue exhausted: stop rather than loop indefinitely.'
+          echo 'Batch integrated.'
+          remaining="${{ github.event_name == 'workflow_dispatch' && inputs.remaining == 0 && '0' || '1' }}"
+          if [ "$remaining" -gt 1 ]; then remaining=1; fi
+          if [ "$remaining" -gt 0 ] && [ "$(python development/continuation.py "$remaining")" = continue ]; then
+            GH_TOKEN="$GITHUB_TOKEN" gh workflow run ai-development-batch.yml --ref develop -f remaining=0
+          fi
