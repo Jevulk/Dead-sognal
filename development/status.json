@@ -1,6 +1,6 @@
 {
   "phase": "World interaction",
-  "activity": "Depot interaction implemented; candidate mobile regression verification pending",
+  "activity": "Doorway collision fix committed; retesting pending",
   "tasks": [
     {
       "name": "Gameplay stability",
@@ -10,7 +10,7 @@
     {
       "name": "World interaction",
       "status": "Testing",
-      "detail": "Physical power-controlled depot gate, accessible interior, radio relocated inside; checkpoint gate restoration regression added."
+      "detail": "Initial mobile run 50446130318: 15 passed, 3 failed; overhead lintel incorrectly blocked player. Vertical collision clearance corrected; full regression pending."
     },
     {
       "name": "Exploration",
@@ -46,13 +46,12 @@
   "designValidation": "Scoped 2042 civilian infrastructure puzzle; existing controls and canon preserved. Visual realism remains prototype quality.",
   "execution": {
     "state": "testing",
-    "startedAt": "2026-12-19T04:57:57.463Z",
-    "heartbeatAt": "2026-12-19T04:57:57.463Z",
-    "detail": "Depot interaction implemented; candidate mobile regression verification pending"
+    "startedAt": "2026-12-19T05:01:16.861Z",
+    "heartbeatAt": "2026-12-19T05:01:16.865Z",
+    "detail": "Doorway collision fix committed; retesting pending"
   },
   "candidate": {
-    "sha": "b2bfa974b1d498fb0f45eb821006b7e4dff1c1b8",
-    "verification": "pending",
-    "run": 50446130318
+    "sha": "5f618bbedeaafaf1a9c9ee3cd4a67fdec8b89e89",
+    "verification": "pending"
   }
 }
