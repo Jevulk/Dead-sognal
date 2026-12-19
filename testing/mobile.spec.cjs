@@ -15,3 +15,5 @@ test('cache reward feedback',async({page})=>{const r=await page.evaluate(()=>{px
 
 test('cache checkpoint preserves reward',async({page})=>{const r=await page.evaluate(()=>{px=0;pz=-10;py=floor=2.2;cacheFound=false;reserve=10;use();reserve=0;cacheFound=false;recover();return [reserve,cacheFound]});expect(r).toEqual([16,true])});
 test('cache reward requires elevation',async({page})=>{const r=await page.evaluate(()=>{px=0;pz=-10;py=floor=0;cacheFound=false;reserve=10;use();return [reserve,cacheFound]});expect(r).toEqual([10,false])});
+
+test('map reveals shelter only after discovery',async({page})=>{const r=await page.evaluate(()=>{shelterFound=false;openPanel('map');const before=document.getElementById('paneltext').textContent;shelterFound=true;shelterReady=false;openPanel('map');const after=document.getElementById('paneltext').textContent;return [before,after]});expect(r[0]).not.toContain('Shelter:');expect(r[1]).toContain('Shelter: needs repair')});

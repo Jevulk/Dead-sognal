@@ -18,5 +18,14 @@
     "id": "cache-discovery",
     "state": "passed",
     "requirement": "Verify cache cannot be collected from ground"
+  },
+  {
+    "id": "shelter-map",
+    "priority": 3,
+    "requires": [
+      "cache-discovery"
+    ],
+    "requirement": "Show discovered shelter repair status on field map",
+    "state": "passed"
   }
 ]
