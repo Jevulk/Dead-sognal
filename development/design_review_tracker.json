@@ -414,7 +414,12 @@
       "id": 61,
       "category": "Technical and production design",
       "title": "Design-to-development traceability",
-      "status": "open"
+      "status": "open",
+      "additional_requirements": [
+        "DS-TRACE-61-EARLY"
+      ],
+      "traceability_policy_commit": "6ab3cce75e8ecfe733396d21670cd8c4b8fa07ad",
+      "note": "Mandatory early policy committed; baseline decomposition, validation and runner integration pending. Review 09 remains under review."
     },
     {
       "id": 62,
