@@ -9,6 +9,8 @@ if status.get("milestone",{}).get("ready"): raise SystemExit("Milestone acceptan
 original=tests.read_text()
 if not any(t["state"]=="pending" for t in tasks): raise SystemExit("No pending assignments")
 checks={
+"shelter-restored":"""test('restored shelter map status',async({page})=>{const r=await page.evaluate(()=>{shelterFound=true;shelterReady=true;openPanel('map');return document.getElementById('paneltext').textContent});expect(r).toContain('Shelter: restored')});""",
+"shelter-marker":"""test('shelter marker respects discovery',async({page})=>{const r=await page.evaluate(()=>{const c=document.getElementById('mapcanvas').getContext('2d');shelterFound=false;openPanel('map');const a=Array.from(c.getImageData(293,135,1,1).data);shelterFound=true;openPanel('map');const b=Array.from(c.getImageData(293,135,1,1).data);return [a,b]});expect(r[0]).not.toEqual(r[1])});""",
 "shelter-map":"""test('map reveals shelter only after discovery',async({page})=>{const r=await page.evaluate(()=>{shelterFound=false;openPanel('map');const before=document.getElementById('paneltext').textContent;shelterFound=true;shelterReady=false;openPanel('map');const after=document.getElementById('paneltext').textContent;return [before,after]});expect(r[0]).not.toContain('Shelter:');expect(r[1]).toContain('Shelter: needs repair')});""",
 "cache-checkpoint":"""test('cache checkpoint preserves reward',async({page})=>{const r=await page.evaluate(()=>{px=0;pz=-10;py=floor=2.2;cacheFound=false;reserve=10;use();reserve=0;cacheFound=false;recover();return [reserve,cacheFound]});expect(r).toEqual([16,true])});""",
 "cache-discovery":"""test('cache reward requires elevation',async({page})=>{const r=await page.evaluate(()=>{px=0;pz=-10;py=floor=0;cacheFound=false;reserve=10;use();return [reserve,cacheFound]});expect(r).toEqual([10,false])});""",
@@ -35,6 +37,11 @@ for task in tasks:
             old="'Only explored ground is marked. You are the blue dot.'"
             assert before.count(old)==1
             game.write_text(before.replace(old,old+"+(shelterFound?' | Shelter: '+(shelterReady?'restored':'needs repair'):'')"))
+        elif task["id"]=="shelter-restored": pass
+        elif task["id"]=="shelter-marker":
+            old="m.fillStyle='#235d92';m.beginPath();"
+            assert before.count(old)==1
+            game.write_text(before.replace(old,"if(shelterFound){m.fillStyle=shelterReady?'#356b48':'#a66b27';m.fillRect(300+shelter.x/5*12-3,210+shelter.z/5*8-3,7,7)}"+old))
         else: raise ValueError("Unknown assignment")
         active=[t["id"] for t in tasks if t["state"]=="passed"]+[task["id"]]
         tests.write_text(original+"\n"+"\n".join(checks[k] for k in active if checks[k] not in original)+"\n")
