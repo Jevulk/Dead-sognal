@@ -6,8 +6,8 @@ MODEL="qwen2.5-coder:1.5b"
 tasks=[("clamp","def clamp(n, low, high):","assert clamp(8,0,5)==5; assert clamp(-2,0,5)==0; assert clamp(3,0,5)==3"),("distance","def distance(x,z):","assert distance(3,4)==5; assert distance(0,0)==0"),("reward","def reward(taken, amount):","assert reward(True,12)==0; assert reward(False,12)==12")]
 results=[]
 for name,signature,test in tasks:
-    for attempt in range(2):
-        prompt=f"Return only Python code implementing {signature}. Task: {name}. Tests: {test}. No imports, no markdown. Previous failure: {results[-1] if attempt else 'none'}"
+    for attempt in range(3):
+        prompt=f"Return only Python code implementing {signature}. Use a single function with a return expression, no assignments or annotations. Task: {name}. Tests: {test}. No imports, no markdown. Previous failure: {results[-1] if attempt else 'none'}"
         req=urllib.request.Request(URL,data=json.dumps({"model":MODEL,"prompt":prompt,"stream":False,"options":{"temperature":0,"num_predict":256}}).encode(),headers={"Content-Type":"application/json"})
         with urllib.request.urlopen(req,timeout=180) as response:
             code=json.load(response)["response"].strip()
@@ -21,12 +21,14 @@ for name,signature,test in tasks:
             assert all(isinstance(n,allowed) for n in ast.walk(tree))
             assert all(not isinstance(n,ast.Call) or isinstance(n.func,ast.Name) and n.func.id in ("min","max","abs") for n in ast.walk(tree))
             assert all(not isinstance(n,ast.Constant) or type(n.value) in (int,float,bool) and abs(n.value)<=10000 for n in ast.walk(tree))
-            assert all(not isinstance(n,ast.Pow) or True for n in ast.walk(tree))
+            assert len(list(ast.walk(tree))) <= 100
+            assert not any(isinstance(n,ast.Pow) and not (isinstance(n.right,ast.Constant) and n.right.value in (0.5,2)) for n in ast.walk(tree))
             p=subprocess.run(["python","-I","-c",code+"\n"+test],capture_output=True,text=True,timeout=5)
             ok=p.returncode==0
             detail=p.stderr[-500:]
         except Exception as e:
-            ok=False;detail=str(e)
+            ok=False;detail=repr(e)
+        print(json.dumps({"task":name,"attempt":attempt+1,"passed":ok,"detail":detail,"generated":code}),flush=True)
         results.append({"task":name,"attempt":attempt+1,"passed":ok,"detail":detail})
         pathlib.Path("runner-results.json").write_text(json.dumps(results,indent=2))
         if ok: break
