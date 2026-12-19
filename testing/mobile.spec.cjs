@@ -17,3 +17,7 @@ test('cache checkpoint preserves reward',async({page})=>{const r=await page.eval
 test('cache reward requires elevation',async({page})=>{const r=await page.evaluate(()=>{px=0;pz=-10;py=floor=0;cacheFound=false;reserve=10;use();return [reserve,cacheFound]});expect(r).toEqual([10,false])});
 
 test('map reveals shelter only after discovery',async({page})=>{const r=await page.evaluate(()=>{shelterFound=false;openPanel('map');const before=document.getElementById('paneltext').textContent;shelterFound=true;shelterReady=false;openPanel('map');const after=document.getElementById('paneltext').textContent;return [before,after]});expect(r[0]).not.toContain('Shelter:');expect(r[1]).toContain('Shelter: needs repair')});
+
+test('restored shelter map status',async({page})=>{const r=await page.evaluate(()=>{shelterFound=true;shelterReady=true;openPanel('map');return document.getElementById('paneltext').textContent});expect(r).toContain('Shelter: restored')});
+
+test('shelter marker respects discovery',async({page})=>{const r=await page.evaluate(()=>{const c=document.getElementById('mapcanvas').getContext('2d');shelterFound=false;openPanel('map');const a=Array.from(c.getImageData(293,135,1,1).data);shelterFound=true;openPanel('map');const b=Array.from(c.getImageData(293,135,1,1).data);return [a,b]});expect(r[0]).not.toEqual(r[1])});
