@@ -1,0 +1,1004 @@
+{
+  "project": "DEAD SIGNAL Computer Sponsorship",
+  "budget_usd": 0,
+  "policy": "No fixed deadlines, retain IP and creative control, no external outreach or publication without approval; game development continues independently.",
+  "milestones": [
+    {
+      "id": "SP1",
+      "title": "Foundation",
+      "status": "open"
+    },
+    {
+      "id": "SP2",
+      "title": "Workstation specifications",
+      "status": "open"
+    },
+    {
+      "id": "SP3",
+      "title": "Proposal",
+      "status": "open"
+    },
+    {
+      "id": "SP4",
+      "title": "Artwork",
+      "status": "open"
+    },
+    {
+      "id": "SP5",
+      "title": "Trailer",
+      "status": "open"
+    },
+    {
+      "id": "SP6",
+      "title": "Marketing",
+      "status": "open"
+    },
+    {
+      "id": "SP7",
+      "title": "Sponsor research",
+      "status": "open"
+    },
+    {
+      "id": "SP8",
+      "title": "Acquisition",
+      "status": "open"
+    },
+    {
+      "id": "SP9",
+      "title": "Delivery",
+      "status": "open"
+    },
+    {
+      "id": "SP10",
+      "title": "Enablement",
+      "status": "open"
+    }
+  ],
+  "hardware": {
+    "cpu": "8 cores minimum; 16–32 preferred",
+    "gpu": "12 GB VRAM minimum; 24 GB preferred; DX12 SM6 hardware ray tracing",
+    "ram": "32 GB minimum; 64–128 preferred",
+    "storage": "1 TB NVMe system + 1 TB project minimum; 2 TB + 4 TB preferred",
+    "backup": "2 TB minimum; 4–8 TB preferred",
+    "os": "Licensed Windows 11",
+    "other": "Compatible expandable motherboard, adequate PSU and cooling, Ethernet, monitor, keyboard, mouse, headphones, microphone, controller, surge protection or UPS, sponsor-paid insured shipping"
+  },
+  "tools": [
+    {
+      "name": "Unreal Engine",
+      "status": "license and free access verification pending"
+    },
+    {
+      "name": "Godot",
+      "status": "license and free access verification pending"
+    },
+    {
+      "name": "Blender",
+      "status": "license and free access verification pending"
+    },
+    {
+      "name": "MetaHuman",
+      "status": "license and free access verification pending"
+    },
+    {
+      "name": "Mixamo",
+      "status": "license and free access verification pending"
+    },
+    {
+      "name": "Poly Haven",
+      "status": "license and free access verification pending"
+    },
+    {
+      "name": "ambientCG",
+      "status": "license and free access verification pending"
+    },
+    {
+      "name": "Fab",
+      "status": "license and free access verification pending"
+    },
+    {
+      "name": "GIMP",
+      "status": "license and free access verification pending"
+    },
+    {
+      "name": "Krita",
+      "status": "license and free access verification pending"
+    },
+    {
+      "name": "iMovie",
+      "status": "license and free access verification pending"
+    },
+    {
+      "name": "DaVinci Resolve Free",
+      "status": "license and free access verification pending"
+    },
+    {
+      "name": "Kdenlive",
+      "status": "license and free access verification pending"
+    },
+    {
+      "name": "GarageBand",
+      "status": "license and free access verification pending"
+    },
+    {
+      "name": "Audacity",
+      "status": "license and free access verification pending"
+    },
+    {
+      "name": "LMMS",
+      "status": "license and free access verification pending"
+    },
+    {
+      "name": "Freesound",
+      "status": "license and free access verification pending"
+    },
+    {
+      "name": "FFmpeg",
+      "status": "license and free access verification pending"
+    },
+    {
+      "name": "GitHub",
+      "status": "license and free access verification pending"
+    },
+    {
+      "name": "Ollama",
+      "status": "license and free access verification pending"
+    },
+    {
+      "name": "Playwright",
+      "status": "license and free access verification pending"
+    }
+  ],
+  "risks": [
+    "Free video generation limits and commercial rights",
+    "Character continuity",
+    "No confirmed sponsor",
+    "No development workstation",
+    "Automation availability"
+  ],
+  "tasks": [
+    {
+      "id": "A01",
+      "track": "Project management",
+      "title": "Establish charter",
+      "priority": "P0",
+      "dependencies": [],
+      "status": "approved",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "A02",
+      "track": "Project management",
+      "title": "Define milestone acceptance criteria",
+      "priority": "P0",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "A03",
+      "track": "Project management",
+      "title": "Establish tracker and dashboard",
+      "priority": "P0",
+      "dependencies": [
+        "A01"
+      ],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "A04",
+      "track": "Project management",
+      "title": "Define zero-spending controls",
+      "priority": "P0",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "A05",
+      "track": "Project management",
+      "title": "Establish risk and dependency register",
+      "priority": "P1",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "A06",
+      "track": "Project management",
+      "title": "Automated progress reporting",
+      "priority": "P0",
+      "dependencies": [
+        "A03"
+      ],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "B01",
+      "track": "Hardware",
+      "title": "Finalize workstation specifications",
+      "priority": "P0",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "B02",
+      "track": "Hardware",
+      "title": "Identify refurbished workstations",
+      "priority": "P1",
+      "dependencies": [
+        "B01"
+      ],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "B03",
+      "track": "Hardware",
+      "title": "Validate software licensing",
+      "priority": "P0",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "B04",
+      "track": "Hardware",
+      "title": "Installation plan",
+      "priority": "P1",
+      "dependencies": [
+        "B01",
+        "B03"
+      ],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "B05",
+      "track": "Hardware",
+      "title": "Performance tests",
+      "priority": "P1",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "B06",
+      "track": "Hardware",
+      "title": "Storage and backup strategy",
+      "priority": "P1",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "B07",
+      "track": "Hardware",
+      "title": "Secure remote access",
+      "priority": "P1",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "B08",
+      "track": "Hardware",
+      "title": "Engine feasibility",
+      "priority": "P1",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "C01",
+      "track": "Proposal",
+      "title": "Undated roadmap proposal",
+      "priority": "P0",
+      "dependencies": [
+        "B01",
+        "C04"
+      ],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "C02",
+      "track": "Proposal",
+      "title": "Professional biography",
+      "priority": "P0",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "C03",
+      "track": "Proposal",
+      "title": "Outreach email templates",
+      "priority": "P1",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "C04",
+      "track": "Proposal",
+      "title": "Sponsorship terms",
+      "priority": "P0",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "C05",
+      "track": "Proposal",
+      "title": "One-page summary",
+      "priority": "P1",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "C06",
+      "track": "Proposal",
+      "title": "Presentation",
+      "priority": "P1",
+      "dependencies": [
+        "C01",
+        "C02"
+      ],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "C07",
+      "track": "Proposal",
+      "title": "Prototype demonstration",
+      "priority": "P1",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "C08",
+      "track": "Proposal",
+      "title": "Sponsor FAQ",
+      "priority": "P1",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "D01",
+      "track": "Artwork",
+      "title": "Official logo",
+      "priority": "P0",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "D02",
+      "track": "Artwork",
+      "title": "Visual identity",
+      "priority": "P1",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "D03",
+      "track": "Artwork",
+      "title": "Jack reference",
+      "priority": "P0",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "D04",
+      "track": "Artwork",
+      "title": "Claire and Emma references",
+      "priority": "P0",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "D05",
+      "track": "Artwork",
+      "title": "Dominion reference",
+      "priority": "P0",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "D06",
+      "track": "Artwork",
+      "title": "Brookhaven artwork",
+      "priority": "P1",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "D07",
+      "track": "Artwork",
+      "title": "Settlement artwork",
+      "priority": "P1",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "D08",
+      "track": "Artwork",
+      "title": "Posters",
+      "priority": "P1",
+      "dependencies": [
+        "D01",
+        "D02"
+      ],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "D09",
+      "track": "Artwork",
+      "title": "Asset provenance",
+      "priority": "P1",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "D10",
+      "track": "Artwork",
+      "title": "Social templates",
+      "priority": "P1",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "E01",
+      "track": "Trailer",
+      "title": "Screenplay",
+      "priority": "P0",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "E02",
+      "track": "Trailer",
+      "title": "90-second storyboard",
+      "priority": "P0",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "E03",
+      "track": "Trailer",
+      "title": "Free video tool feasibility",
+      "priority": "P0",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "E04",
+      "track": "Trailer",
+      "title": "Character consistency pipeline",
+      "priority": "P0",
+      "dependencies": [
+        "D03",
+        "D04",
+        "D05"
+      ],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "E05",
+      "track": "Trailer",
+      "title": "Family scenes",
+      "priority": "P1",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "E06",
+      "track": "Trailer",
+      "title": "Night of Silence",
+      "priority": "P1",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "E07",
+      "track": "Trailer",
+      "title": "Reclaimed environments",
+      "priority": "P1",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "E08",
+      "track": "Trailer",
+      "title": "Exploration scenes",
+      "priority": "P1",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "E09",
+      "track": "Trailer",
+      "title": "Dominion and chaos montage",
+      "priority": "P1",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "E10",
+      "track": "Trailer",
+      "title": "Restoration scenes",
+      "priority": "P1",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "E11",
+      "track": "Trailer",
+      "title": "Original acoustic guitar",
+      "priority": "P0",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "E12",
+      "track": "Trailer",
+      "title": "Narration and sound",
+      "priority": "P1",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "E13",
+      "track": "Trailer",
+      "title": "Render trailer",
+      "priority": "P1",
+      "dependencies": [
+        "E16",
+        "E05",
+        "E06",
+        "E07",
+        "E08",
+        "E09",
+        "E10",
+        "E12"
+      ],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "E14",
+      "track": "Trailer",
+      "title": "Continuity and realism review",
+      "priority": "P1",
+      "dependencies": [
+        "E13"
+      ],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "E15",
+      "track": "Trailer",
+      "title": "Captions and short edits",
+      "priority": "P1",
+      "dependencies": [
+        "E14"
+      ],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "E16",
+      "track": "Trailer",
+      "title": "10–15 second proof of concept",
+      "priority": "P0",
+      "dependencies": [
+        "E03",
+        "E04",
+        "E11"
+      ],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "F01",
+      "track": "Marketing",
+      "title": "Positioning",
+      "priority": "P1",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "F02",
+      "track": "Marketing",
+      "title": "Website",
+      "priority": "P1",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "F03",
+      "track": "Marketing",
+      "title": "Media kit",
+      "priority": "P1",
+      "dependencies": [
+        "C01",
+        "D08",
+        "E14"
+      ],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "F04",
+      "track": "Marketing",
+      "title": "Sponsor page",
+      "priority": "P1",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "F05",
+      "track": "Marketing",
+      "title": "Social strategy",
+      "priority": "P1",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "F06",
+      "track": "Marketing",
+      "title": "Publish approved artwork",
+      "priority": "P1",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": true
+    },
+    {
+      "id": "F07",
+      "track": "Marketing",
+      "title": "Publish approved trailer",
+      "priority": "P1",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": true
+    },
+    {
+      "id": "F08",
+      "track": "Marketing",
+      "title": "Feedback channels",
+      "priority": "P1",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "F09",
+      "track": "Marketing",
+      "title": "Engagement tracking",
+      "priority": "P1",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "G01",
+      "track": "Acquisition",
+      "title": "Hardware manufacturers",
+      "priority": "P1",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "G02",
+      "track": "Acquisition",
+      "title": "Workstation manufacturers",
+      "priority": "P1",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "G03",
+      "track": "Acquisition",
+      "title": "Surplus programs",
+      "priority": "P1",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "G04",
+      "track": "Acquisition",
+      "title": "Grants",
+      "priority": "P1",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "G05",
+      "track": "Acquisition",
+      "title": "Verify eligibility and contacts",
+      "priority": "P0",
+      "dependencies": [],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "G06",
+      "track": "Acquisition",
+      "title": "Rank sponsors",
+      "priority": "P1",
+      "dependencies": [
+        "G05"
+      ],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "G07",
+      "track": "Acquisition",
+      "title": "Personalize proposals",
+      "priority": "P1",
+      "dependencies": [
+        "G06",
+        "C01"
+      ],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "G08",
+      "track": "Acquisition",
+      "title": "Approved outreach",
+      "priority": "P1",
+      "dependencies": [
+        "G07",
+        "F03"
+      ],
+      "status": "open",
+      "evidence": [],
+      "approval_required": true
+    },
+    {
+      "id": "G09",
+      "track": "Acquisition",
+      "title": "Responses and follow-ups",
+      "priority": "P1",
+      "dependencies": [
+        "G08"
+      ],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "G10",
+      "track": "Acquisition",
+      "title": "Evaluate offers",
+      "priority": "P1",
+      "dependencies": [
+        "G09"
+      ],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "G11",
+      "track": "Acquisition",
+      "title": "Approve agreement",
+      "priority": "P0",
+      "dependencies": [
+        "G10"
+      ],
+      "status": "open",
+      "evidence": [],
+      "approval_required": true
+    },
+    {
+      "id": "H01",
+      "track": "Delivery",
+      "title": "Shipping arrangements",
+      "priority": "P0",
+      "dependencies": [
+        "G11"
+      ],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "H02",
+      "track": "Delivery",
+      "title": "Inspect hardware",
+      "priority": "P0",
+      "dependencies": [
+        "H01"
+      ],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "H03",
+      "track": "Delivery",
+      "title": "Install software",
+      "priority": "P0",
+      "dependencies": [
+        "H02",
+        "B03"
+      ],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "H04",
+      "track": "Delivery",
+      "title": "Security and backups",
+      "priority": "P0",
+      "dependencies": [
+        "H03"
+      ],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "H05",
+      "track": "Delivery",
+      "title": "Benchmark",
+      "priority": "P0",
+      "dependencies": [
+        "H04"
+      ],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "H06",
+      "track": "Delivery",
+      "title": "GitHub integration",
+      "priority": "P1",
+      "dependencies": [
+        "H05"
+      ],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "H07",
+      "track": "Delivery",
+      "title": "Engine proof of concept",
+      "priority": "P1",
+      "dependencies": [
+        "H05"
+      ],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    },
+    {
+      "id": "H08",
+      "track": "Delivery",
+      "title": "Sponsor recognition",
+      "priority": "P1",
+      "dependencies": [
+        "H02"
+      ],
+      "status": "open",
+      "evidence": [],
+      "approval_required": false
+    }
+  ],
+  "next": [
+    "A03",
+    "A06",
+    "E03",
+    "B01",
+    "C04",
+    "G05"
+  ],
+  "trailer": "90-second cinematic concept, humanity love perseverance, acoustic guitar, distant Dominion and rapid combat montage; 10–15 second feasibility gate; no gameplay misrepresentation"
+}
