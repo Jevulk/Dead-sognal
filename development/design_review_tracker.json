@@ -62,13 +62,20 @@
       "id": 6,
       "category": "Humanity and characters",
       "title": "Facial expressions and character animations",
-      "status": "under_review"
+      "status": "approved_committed",
+      "requirement": "DS-ANIMATION-06",
+      "additional_requirements": [
+        "DS-EMOTION-EXPRESSION",
+        "DS-WORLD-16-SEASONAL",
+        "DS-WORLD-16-ELEVATION"
+      ],
+      "commit": "a95137a7621cd5f3673e42f4a670dad96d333c78"
     },
     {
       "id": 7,
       "category": "Humanity and characters",
       "title": "Companion behavior and relationships",
-      "status": "open"
+      "status": "under_review"
     },
     {
       "id": 8,
