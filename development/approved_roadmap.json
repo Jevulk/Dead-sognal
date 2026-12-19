@@ -63,5 +63,37 @@
       "shelter-repair-cost"
     ],
     "requirement": "Preserve recovered machine component and ammunition after checkpoint recovery"
+  },
+  {
+    "id": "shelter-no-component",
+    "priority": 9,
+    "requires": [
+      "salvage-checkpoint"
+    ],
+    "requirement": "Shelter cannot repair without component"
+  },
+  {
+    "id": "shelter-recovery",
+    "priority": 10,
+    "requires": [
+      "shelter-no-component"
+    ],
+    "requirement": "Shelter restoration survives checkpoint recovery"
+  },
+  {
+    "id": "shelter-reuse",
+    "priority": 11,
+    "requires": [
+      "shelter-recovery"
+    ],
+    "requirement": "Restored shelter heals without extra component"
+  },
+  {
+    "id": "salvage-active-guard",
+    "priority": 12,
+    "requires": [
+      "shelter-reuse"
+    ],
+    "requirement": "Active machine cannot grant salvage"
   }
 ]
