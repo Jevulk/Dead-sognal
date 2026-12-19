@@ -3,6 +3,7 @@ on:
   push:
     branches: [develop]
     paths: ['.github/workflows/ai-development-batch.yml', 'development/assignment_queue.json']
+  workflow_dispatch:
 permissions:
   contents: read
 concurrency:
@@ -64,3 +65,4 @@ jobs:
           git commit -m "Validated bounded gameplay batch"
           git push origin HEAD:refs/heads/ai-candidate/${GITHUB_RUN_ID}
           git push origin HEAD:refs/heads/develop
+          echo 'Batch integrated. Queue exhausted: stop rather than loop indefinitely.'
