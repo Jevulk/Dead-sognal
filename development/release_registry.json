@@ -42,7 +42,18 @@
         "physical_iphone": false,
         "production_authorization": false
       },
-      "scope_status": "provisional baseline subset; combat, input and exploration coverage still to reconcile"
+      "scope_status": "provisional baseline subset; combat, input and exploration coverage still to reconcile",
+      "quality_target": {
+        "approved": true,
+        "level": "Polished prototype",
+        "acceptance": [
+          "Responsive controls and smooth frame delivery on target device",
+          "Believable movement, camera, collision and interaction",
+          "Cohesive visuals and audio without known immersion-breaking defects",
+          "Exact candidate regression and physical iPhone acceptance"
+        ],
+        "scope_limit": "Final production assets not required; no obvious placeholders within accepted scope"
+      }
     },
     {
       "id": "M2",
@@ -57,6 +68,16 @@
         "automated_regression": false,
         "physical_iphone": false,
         "production_authorization": false
+      },
+      "quality_target": {
+        "approved": true,
+        "level": "Production-quality Brookhaven vertical slice",
+        "acceptance": [
+          "Representative near-final visuals, animation, audio and gameplay",
+          "Cohesive 20–30 minute experience",
+          "Device performance and exact candidate quality gates"
+        ],
+        "scope_limit": "Quality direction approved; detailed scope and engine feasibility remain unresolved"
       }
     },
     {
