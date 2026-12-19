@@ -2,7 +2,7 @@
 import json,re
 from pathlib import Path
 root=Path(__file__).resolve().parent
-names=["design_review_tracker","requirements","program_backlog","assignment_queue","status","approved_roadmap","baseline_priority_audit"]
+names=["design_review_tracker","requirements","program_backlog","assignment_queue","status","approved_roadmap","baseline_priority_audit","release_registry"]
 data={n:json.loads((root/(n+".json")).read_text()) for n in names}
 p=root/"command_center.html"
 s=p.read_text()
