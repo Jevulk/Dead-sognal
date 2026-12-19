@@ -361,7 +361,17 @@
       "Quality and visibility",
       "Free-resource efficiency"
     ],
-    "constraints": "Never claim unverified completion; no additional spending; preserve approval gates."
+    "constraints": "Never claim unverified completion; no additional spending; preserve approval gates.",
+    "user_decision_recommendation": {
+      "frequency": "Every interaction and cycle readout",
+      "required": [
+        "Next autonomous priority",
+        "Highest priority user decision or explicit no intervention needed",
+        "Recommended option and rationale",
+        "Urgency and consequence of deferral"
+      ],
+      "rule": "Never turn routine preapproved work into an approval request; continue independent eligible tracks."
+    }
   },
   "autonomous_execution_authorization": {
     "routine_work": "preapproved",
