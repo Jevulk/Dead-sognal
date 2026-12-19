@@ -338,5 +338,26 @@
       "Free-resource efficiency"
     ],
     "constraints": "Never claim unverified completion; no additional spending; preserve approval gates."
+  },
+  "autonomous_execution_authorization": {
+    "routine_work": "preapproved",
+    "parallel_tracks": true,
+    "priority": "existing priority and dependency order",
+    "background": "maximize within available verified free resources",
+    "requirements": "convert approved requirements into supported executable assignments with acceptance tests and exact evidence",
+    "intervention": [
+      "genuine clarification",
+      "conflicting requirements",
+      "major creative or scope decisions",
+      "physical milestone acceptance",
+      "spending authorization"
+    ],
+    "reporting": "report results and decisions needed; never request routine next-task approval",
+    "constraints": [
+      "serialize conflicting writes",
+      "do not bypass verification",
+      "no additional spending",
+      "no unauthorized production promotion"
+    ]
   }
 }
