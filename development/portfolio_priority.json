@@ -49,18 +49,23 @@
       "sponsor research",
       "free tooling"
     ],
-    "next": "Validate free 10–15 second cinematic proof of concept",
+    "next": "Test one moving searchlight encounter with natural sound at no cost. The still edit tests timing only.",
     "trailer": {
       "independent_of_game_milestones": true,
       "duration_seconds": 90,
       "themes": [
+        "tactical survival without hordes",
+        "missing family",
+        "investigation",
+        "engineering",
         "humanity",
         "love",
         "perseverance"
       ],
-      "music": "Original acoustic guitar with piano, cello and strings",
-      "dominion": "Distant reveal with rapid combat and chaos montage",
-      "disclosure": "Cinematic concept, not gameplay"
+      "music": "Recorded steel-string guitar for reflection, piano and cello, physical impacts and urgent low drums for combat",
+      "dominion": "Close encounters first, then one distant unnamed silhouette. No fight with it in the first look.",
+      "disclosure": "Cinematic concept, not gameplay",
+      "baseline": "sponsorship/CREATIVE_LOCK.md"
     }
   },
   "reporting": "Separate backlogs and milestone gates; recommend next autonomous priority and user decision or none after each cycle."

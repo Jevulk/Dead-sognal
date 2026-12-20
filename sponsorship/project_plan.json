@@ -1101,7 +1101,11 @@
       "art/crossing.png",
       "art/scene1.jpg",
       "art/master-000.jpg",
-      "show.js"
+      "show.js",
+      "art/scene0.jpg",
+      "art/scene2.jpg",
+      "CREDITS.txt",
+      "source-register.csv"
     ],
     "source": "sponsorship/CREATIVE_LOCK.md"
   }
