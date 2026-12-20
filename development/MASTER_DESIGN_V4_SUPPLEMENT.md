@@ -205,3 +205,47 @@ Cross alert thresholds repeatedly, pause and resume, open the pack and restore p
 Apply the same standard to gameplay, trailers, sponsor reels and short previews. Use original or permission-documented performances and recordings. Record origin and permitted uses for every layer.
 
 Review a 15-second scene dry and in context on phone speaker and headphones. Log files, performers, permission for each intended use, attribution, edit rights, mix revision and listener verdict. Hold any unverified or synthetic-sounding layer.
+
+## DS-HUNT · The crossing · 2026-12-19
+
+Locked creative baseline. DEAD SIGNAL · The Quiet Extinction is a grounded single-player post-apocalyptic action-adventure thriller. Lead with survival, intelligent pursuit, exploration, tactical engineering and the mystery of the blackout. Show danger immediately. Love gives Jack motive. Hope, perseverance and community are earned consequences. No hordes in any medium. Preserve the campaign dates, character identities and reveal gates below.
+
+In 2042 show the Golden Age through Emma’s recovery, family life and HAVEN helping a community. Separate Jack on a utility call while Claire and Emma evacuate. The call breaks, the lights fail, people vanish from the evacuation route and the same trusted equipment seals the road. A local emergency radio cannot restore regional service. Jack suspects HAVEN. Keep the precise physical grid trigger and each evacuee’s fate unconfirmed. Show fresh damage before later overgrowth. In 2043 the Ascended visibly help before blaming HAVEN. Reserve their betrayal and HAVEN’s protection for play. Refuge follows that rescue. By 2045 understanding and reunion extend Jack’s mission to other families. He sees Dominion from a distance. In 2047 restore community connections. In 2050 fight for access to Site Zero. In 2052 defend choice against Voss. Recovery is gradual in 2053.
+
+Locked campaign line: “The machines were built to save us. Then the world went dark.” Player line: “Find your family. Survive the machines. Discover what really happened.” Preserve the distinction between machine factions. Use official valley art and K-56 geometry, one legible threat in the first pursuit, natural acoustic strings for reflection, physical impacts and urgent low percussion for action. No named war machine, faction twist or confirmed family voice in first-contact media. Keep concept footage labeled and claims separate from tested play. See sponsorship/CREATIVE_LOCK.md for beats and release checks. Small patrols remain possible. Heavy patrols mean guarded territory and overlapping routes, never mass attacks. Civilians may gather. The exact crossing, clue and return scene are proposals pending review. These clauses do not approve a new machine, reveal the grid cause or change chapter order.
+
+### DS-HUNT-01 · No hordes
+
+Build danger with a single threat or a small, finite team with distinct roles. No hordes, swarm rushes, replenishing waves or kill quotas. Apply to every difficulty, siege, boss and campaign year.
+
+Declare each roster before activation. Compare alert, retreat, repeat entry and checkpoint reload against the roster. Fail on an unlisted replacement, duplicate, mob rush or a hidden difficulty multiplier. Stress can increase through position or coordination.
+
+### DS-HUNT-02 · Lose the searchlight
+
+At the proposed Brookhaven crossing one HAVEN Guardian pursues Jack, searches the last place it saw him and returns to patrol. Communicate each state through head movement, light direction and distinct real sounds.
+
+Reach cover, change direction unseen and wait. Confirm no tracking through opaque cover, bounded search, safe passage and fair reacquisition on re-entry. Repeat muted and on phone headphones.
+
+### DS-HUNT-03 · Disable a system
+
+Allow a no-shot bypass or precise component damage. Losing an optic reduces detection, weapon damage stops fire and damaged mobility limits pursuit. Preserve the threat of unaffected systems.
+
+Complete the crossing undetected with ammunition unchanged. Replay targeting each component independently, check the visible consequence and verify the objective works with the machine intact or disabled.
+
+### DS-HUNT-04 · Follow the evacuation
+
+Show the same rescue unit opening then sealing a road. Keep grid failure, evacuation and network isolation distinct. Proposed clue after the radio demo: a bus identifier on a dispatch log matches the abandoned stop.
+
+A new player names both missing people, explains suspicion of HAVEN and identifies the next route without knowing the grid cause, family fate or later faction reveal. Check the demo still ends at radio contact attempt.
+
+### DS-HUNT-05 · The second crossing
+
+Proposed 2043 return route: help Walter power Refuge and a resident warns Jack about a closed crossing. Skipping aid leaves a visible roadside warning. Keep the main family lead available on either path.
+
+Compare aided and skipped saves, reload both, check warning source and family lead. No early Refuge credit, mandatory settlement grind or repeat consumption.
+
+### DS-HUNT-06 · One campaign identity
+
+Align the game, art, store, sponsor deck, sales copy and all trailer cuts on Jack’s search, one readable danger and a credible way through. Keep the official Dominion silhouette distant and unnamed in first contact.
+
+Review cut with sound and muted. Check era, face, coat, machine silhouette, faction, scale, natural sound, attribution and concept label. Inventory old versions as internal. Reject horde visuals, exposed twists and unsupported gameplay claims.

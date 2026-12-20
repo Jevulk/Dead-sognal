@@ -49,6 +49,28 @@ def report():
             errors.append("Missing mobile case "+key)
     if expected!=set(linked) or len(expected)<11 or len({t["id"] for t in tasks})!=len(tasks):
         errors.append("Missing, duplicate or orphan Refuge backlog records")
+    # Reject drift across campaign, engineering, acceptance and sponsor materials.
+    sponsor=json.loads((ROOT/"sponsorship/project_plan.json").read_text())
+    media={x["id"]:x.get("design_refs",[]) for x in sponsor["tasks"]}
+    hunt={r["id"]:r for r in rows if r["id"].startswith("DS-HUNT-")}
+    jobs={t["id"]:t for t in tasks if t["id"].startswith("ENG-DS-HUNT-")}
+    if not {"DS-HUNT-%02d"%i for i in range(1,7)}<=hunt.keys() or set(jobs)!={"ENG-"+k for k in hunt}:
+        errors.append("Incomplete pursuit inventory")
+    for k,r in hunt.items():
+        j=jobs.get("ENG-"+k,{})
+        clause=design.partition("### "+k+" · ")[2].split("\n### ")[0]
+        refs={m for m,keys in media.items() if k in keys}
+        if not (r["source_clause"] in clause and r["source_clause"]==j.get("action")==r["assignment"]["action"]
+                and r["acceptance"] in clause and r["acceptance"]==j.get("acceptance")==r["test"]["expected"]
+                and r["assignment"]["id"]=="ENG-"+k and j.get("requirement")==k
+                and j.get("test_id")==r["test"]["id"]=="TEST-"+k and j.get("code_target")
+                and j.get("requires")==r["assignment"]["dependencies"] and set(j["requires"])<=jobs.keys()
+                and refs and refs==set(j.get("media_tasks",[])) and set(r["parents"])<=known):
+            errors.append("Broken pursuit trace "+k)
+        if r["test"].get("partial_automation") and "TEST-"+k not in (ROOT/"testing/pursuit.cjs").read_text():
+            errors.append("Missing pursuit case "+k)
+    if any(k not in hunt for keys in media.values() for k in keys if k.startswith("DS-HUNT-")):
+        errors.append("Orphan pursuit material")
     ready=not errors and d["baseline_pdf"]["status"]=="reconciled" and d["semantic_review"]=="complete" and all(r["status"]!="blocked" for r in rows)
     return {"inventory":len(rows),"draft_assignments":sum(r["assignment"]["state"]=="draft" for r in rows),"draft_tests":sum(r["test"]["state"]=="draft" for r in rows),"baseline":d["baseline_pdf"]["status"],"semantic_review":d["semantic_review"],"ready":ready,"errors":errors}
 if __name__=="__main__":

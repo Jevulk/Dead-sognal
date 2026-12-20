@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "d6197315143cfc04309dc6e900891bed531006c6",
+  "source_blob": "fc5544905b6bb748c7e0b5e5a461d9168aabc444",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -9749,6 +9749,200 @@
         "method": "Human listening review with scene and source records",
         "expected": "Review a 15-second scene dry and in context on phone speaker and headphones. Log files, performers, permission for each intended use, attribution, edit rights, mix revision and listener verdict. Hold any unverified or synthetic-sounding layer.",
         "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-HUNT-01",
+      "source": "DS-HUNT",
+      "source_clause": "Build danger with a single threat or a small, finite team with distinct roles. No hordes, swarm rushes, replenishing waves or kill quotas. Apply to every difficulty, siege, boss and campaign year.",
+      "classification": "cross-discipline",
+      "parents": [
+        "DS-ENEMY-003"
+      ],
+      "status": "blocked",
+      "blocker": "Full scenario implementation and device review pending",
+      "actor": "Player or viewer",
+      "trigger": "Encounter roster and spawn budget",
+      "behavior": "Build danger with a single threat or a small, finite team with distinct roles. No hordes, swarm rushes, replenishing waves or kill quotas. Apply to every difficulty, siege, boss and campaign year.",
+      "feature": "No hordes",
+      "epic": "Tactical survival",
+      "milestone": "M2",
+      "acceptance": "Declare each roster before activation. Compare alert, retreat, repeat entry and checkpoint reload against the roster. Fail on an unlisted replacement, duplicate, mob rush or a hidden difficulty multiplier. Stress can increase through position or coordination.",
+      "assignment": {
+        "id": "ENG-DS-HUNT-01",
+        "action": "Build danger with a single threat or a small, finite team with distinct roles. No hordes, swarm rushes, replenishing waves or kill quotas. Apply to every difficulty, siege, boss and campaign year.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-HUNT-01",
+        "state": "draft",
+        "method": "Scenario review and device playtest",
+        "expected": "Declare each roster before activation. Compare alert, retreat, repeat entry and checkpoint reload against the roster. Fail on an unlisted replacement, duplicate, mob rush or a hidden difficulty multiplier. Stress can increase through position or coordination."
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-HUNT-02",
+      "source": "DS-HUNT",
+      "source_clause": "At the proposed Brookhaven crossing one HAVEN Guardian pursues Jack, searches the last place it saw him and returns to patrol. Communicate each state through head movement, light direction and distinct real sounds.",
+      "classification": "cross-discipline",
+      "parents": [
+        "DS-ENEMY-004"
+      ],
+      "status": "blocked",
+      "blocker": "Full scenario implementation and device review pending",
+      "actor": "Player or viewer",
+      "trigger": "Break line of sight",
+      "behavior": "At the proposed Brookhaven crossing one HAVEN Guardian pursues Jack, searches the last place it saw him and returns to patrol. Communicate each state through head movement, light direction and distinct real sounds.",
+      "feature": "Lose the searchlight",
+      "epic": "Tactical survival",
+      "milestone": "M2",
+      "acceptance": "Reach cover, change direction unseen and wait. Confirm no tracking through opaque cover, bounded search, safe passage and fair reacquisition on re-entry. Repeat muted and on phone headphones.",
+      "assignment": {
+        "id": "ENG-DS-HUNT-02",
+        "action": "At the proposed Brookhaven crossing one HAVEN Guardian pursues Jack, searches the last place it saw him and returns to patrol. Communicate each state through head movement, light direction and distinct real sounds.",
+        "state": "draft",
+        "dependencies": [
+          "ENG-DS-HUNT-01"
+        ]
+      },
+      "test": {
+        "id": "TEST-DS-HUNT-02",
+        "state": "draft",
+        "method": "Scenario review and device playtest",
+        "expected": "Reach cover, change direction unseen and wait. Confirm no tracking through opaque cover, bounded search, safe passage and fair reacquisition on re-entry. Repeat muted and on phone headphones.",
+        "partial_automation": "node --test testing/pursuit.cjs"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-HUNT-03",
+      "source": "DS-HUNT",
+      "source_clause": "Allow a no-shot bypass or precise component damage. Losing an optic reduces detection, weapon damage stops fire and damaged mobility limits pursuit. Preserve the threat of unaffected systems.",
+      "classification": "cross-discipline",
+      "parents": [
+        "DS-ENEMY-008"
+      ],
+      "status": "blocked",
+      "blocker": "Full scenario implementation and device review pending",
+      "actor": "Player or viewer",
+      "trigger": "Choose a way past",
+      "behavior": "Allow a no-shot bypass or precise component damage. Losing an optic reduces detection, weapon damage stops fire and damaged mobility limits pursuit. Preserve the threat of unaffected systems.",
+      "feature": "Disable a system",
+      "epic": "Tactical survival",
+      "milestone": "M2",
+      "acceptance": "Complete the crossing undetected with ammunition unchanged. Replay targeting each component independently, check the visible consequence and verify the objective works with the machine intact or disabled.",
+      "assignment": {
+        "id": "ENG-DS-HUNT-03",
+        "action": "Allow a no-shot bypass or precise component damage. Losing an optic reduces detection, weapon damage stops fire and damaged mobility limits pursuit. Preserve the threat of unaffected systems.",
+        "state": "draft",
+        "dependencies": [
+          "ENG-DS-HUNT-02"
+        ]
+      },
+      "test": {
+        "id": "TEST-DS-HUNT-03",
+        "state": "draft",
+        "method": "Scenario review and device playtest",
+        "expected": "Complete the crossing undetected with ammunition unchanged. Replay targeting each component independently, check the visible consequence and verify the objective works with the machine intact or disabled.",
+        "partial_automation": "node --test testing/pursuit.cjs"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-HUNT-04",
+      "source": "DS-HUNT",
+      "source_clause": "Show the same rescue unit opening then sealing a road. Keep grid failure, evacuation and network isolation distinct. Proposed clue after the radio demo: a bus identifier on a dispatch log matches the abandoned stop.",
+      "classification": "cross-discipline",
+      "parents": [
+        "DS-REFUGE-02"
+      ],
+      "status": "blocked",
+      "blocker": "Full scenario implementation and device review pending",
+      "actor": "Player or viewer",
+      "trigger": "Search for Claire and Emma",
+      "behavior": "Show the same rescue unit opening then sealing a road. Keep grid failure, evacuation and network isolation distinct. Proposed clue after the radio demo: a bus identifier on a dispatch log matches the abandoned stop.",
+      "feature": "Follow the evacuation",
+      "epic": "Tactical survival",
+      "milestone": "M2",
+      "acceptance": "A new player names both missing people, explains suspicion of HAVEN and identifies the next route without knowing the grid cause, family fate or later faction reveal. Check the demo still ends at radio contact attempt.",
+      "assignment": {
+        "id": "ENG-DS-HUNT-04",
+        "action": "Show the same rescue unit opening then sealing a road. Keep grid failure, evacuation and network isolation distinct. Proposed clue after the radio demo: a bus identifier on a dispatch log matches the abandoned stop.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-HUNT-04",
+        "state": "draft",
+        "method": "Scenario review and device playtest",
+        "expected": "A new player names both missing people, explains suspicion of HAVEN and identifies the next route without knowing the grid cause, family fate or later faction reveal. Check the demo still ends at radio contact attempt."
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-HUNT-05",
+      "source": "DS-HUNT",
+      "source_clause": "Proposed 2043 return route: help Walter power Refuge and a resident warns Jack about a closed crossing. Skipping aid leaves a visible roadside warning. Keep the main family lead available on either path.",
+      "classification": "cross-discipline",
+      "parents": [
+        "DS-REFUGE-06"
+      ],
+      "status": "blocked",
+      "blocker": "Full scenario implementation and device review pending",
+      "actor": "Player or viewer",
+      "trigger": "See a consequence",
+      "behavior": "Proposed 2043 return route: help Walter power Refuge and a resident warns Jack about a closed crossing. Skipping aid leaves a visible roadside warning. Keep the main family lead available on either path.",
+      "feature": "The second crossing",
+      "epic": "Tactical survival",
+      "milestone": "Campaign",
+      "acceptance": "Compare aided and skipped saves, reload both, check warning source and family lead. No early Refuge credit, mandatory settlement grind or repeat consumption.",
+      "assignment": {
+        "id": "ENG-DS-HUNT-05",
+        "action": "Proposed 2043 return route: help Walter power Refuge and a resident warns Jack about a closed crossing. Skipping aid leaves a visible roadside warning. Keep the main family lead available on either path.",
+        "state": "draft",
+        "dependencies": [
+          "ENG-DS-HUNT-04"
+        ]
+      },
+      "test": {
+        "id": "TEST-DS-HUNT-05",
+        "state": "draft",
+        "method": "Scenario review and device playtest",
+        "expected": "Compare aided and skipped saves, reload both, check warning source and family lead. No early Refuge credit, mandatory settlement grind or repeat consumption."
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-HUNT-06",
+      "source": "DS-HUNT",
+      "source_clause": "Align the game, art, store, sponsor deck, sales copy and all trailer cuts on Jack’s search, one readable danger and a credible way through. Keep the official Dominion silhouette distant and unnamed in first contact.",
+      "classification": "cross-discipline",
+      "parents": [
+        "DS-AUDIO-06"
+      ],
+      "status": "blocked",
+      "blocker": "Art, edit and rights review pending",
+      "actor": "Player or viewer",
+      "trigger": "Review every active edition",
+      "behavior": "Align the game, art, store, sponsor deck, sales copy and all trailer cuts on Jack’s search, one readable danger and a credible way through. Keep the official Dominion silhouette distant and unnamed in first contact.",
+      "feature": "One campaign identity",
+      "epic": "Tactical survival",
+      "milestone": "M2",
+      "acceptance": "Review cut with sound and muted. Check era, face, coat, machine silhouette, faction, scale, natural sound, attribution and concept label. Inventory old versions as internal. Reject horde visuals, exposed twists and unsupported gameplay claims.",
+      "assignment": {
+        "id": "ENG-DS-HUNT-06",
+        "action": "Align the game, art, store, sponsor deck, sales copy and all trailer cuts on Jack’s search, one readable danger and a credible way through. Keep the official Dominion silhouette distant and unnamed in first contact.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-HUNT-06",
+        "state": "draft",
+        "method": "Scenario review and device playtest",
+        "expected": "Review cut with sound and muted. Check era, face, coat, machine silhouette, faction, scale, natural sound, attribution and concept label. Inventory old versions as internal. Reject horde visuals, exposed twists and unsupported gameplay claims."
       },
       "evidence": []
     }

@@ -317,7 +317,10 @@
       ],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "design_refs": [
+        "DS-HUNT-06"
+      ]
     },
     {
       "id": "C02",
@@ -337,7 +340,10 @@
       "dependencies": [],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "design_refs": [
+        "DS-HUNT-06"
+      ]
     },
     {
       "id": "C04",
@@ -357,7 +363,11 @@
       "dependencies": [],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "design_refs": [
+        "DS-HUNT-04",
+        "DS-HUNT-06"
+      ]
     },
     {
       "id": "C06",
@@ -370,7 +380,11 @@
       ],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "design_refs": [
+        "DS-HUNT-05",
+        "DS-HUNT-06"
+      ]
     },
     {
       "id": "C07",
@@ -380,7 +394,10 @@
       "dependencies": [],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "design_refs": [
+        "DS-HUNT-03"
+      ]
     },
     {
       "id": "C08",
@@ -410,7 +427,10 @@
       "dependencies": [],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "design_refs": [
+        "DS-HUNT-06"
+      ]
     },
     {
       "id": "D03",
@@ -460,7 +480,10 @@
       "dependencies": [],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "design_refs": [
+        "DS-HUNT-05"
+      ]
     },
     {
       "id": "D08",
@@ -473,7 +496,11 @@
       ],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "design_refs": [
+        "DS-HUNT-01",
+        "DS-HUNT-06"
+      ]
     },
     {
       "id": "D09",
@@ -483,7 +510,10 @@
       "dependencies": [],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "design_refs": [
+        "DS-HUNT-06"
+      ]
     },
     {
       "id": "D10",
@@ -503,7 +533,11 @@
       "dependencies": [],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "design_refs": [
+        "DS-HUNT-04",
+        "DS-HUNT-06"
+      ]
     },
     {
       "id": "E02",
@@ -513,7 +547,11 @@
       "dependencies": [],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "design_refs": [
+        "DS-HUNT-04",
+        "DS-HUNT-06"
+      ]
     },
     {
       "id": "E03",
@@ -557,7 +595,10 @@
       "dependencies": [],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "design_refs": [
+        "DS-HUNT-02"
+      ]
     },
     {
       "id": "E07",
@@ -577,7 +618,11 @@
       "dependencies": [],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "design_refs": [
+        "DS-HUNT-02",
+        "DS-HUNT-03"
+      ]
     },
     {
       "id": "E09",
@@ -587,7 +632,11 @@
       "dependencies": [],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "design_refs": [
+        "DS-HUNT-01",
+        "DS-HUNT-03"
+      ]
     },
     {
       "id": "E10",
@@ -597,7 +646,10 @@
       "dependencies": [],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "design_refs": [
+        "DS-HUNT-05"
+      ]
     },
     {
       "id": "E11",
@@ -617,7 +669,10 @@
       "dependencies": [],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "design_refs": [
+        "DS-HUNT-02"
+      ]
     },
     {
       "id": "E13",
@@ -648,7 +703,10 @@
       ],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "design_refs": [
+        "DS-HUNT-06"
+      ]
     },
     {
       "id": "E15",
@@ -660,7 +718,10 @@
       ],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "design_refs": [
+        "DS-HUNT-06"
+      ]
     },
     {
       "id": "E16",
@@ -674,7 +735,10 @@
       ],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "design_refs": [
+        "DS-HUNT-06"
+      ]
     },
     {
       "id": "F01",
@@ -684,7 +748,12 @@
       "dependencies": [],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "design_refs": [
+        "DS-HUNT-01",
+        "DS-HUNT-04",
+        "DS-HUNT-06"
+      ]
     },
     {
       "id": "F02",
@@ -694,7 +763,10 @@
       "dependencies": [],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "design_refs": [
+        "DS-HUNT-06"
+      ]
     },
     {
       "id": "F03",
@@ -708,7 +780,10 @@
       ],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "design_refs": [
+        "DS-HUNT-06"
+      ]
     },
     {
       "id": "F04",
@@ -718,7 +793,10 @@
       "dependencies": [],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "design_refs": [
+        "DS-HUNT-06"
+      ]
     },
     {
       "id": "F05",
@@ -728,7 +806,10 @@
       "dependencies": [],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "design_refs": [
+        "DS-HUNT-06"
+      ]
     },
     {
       "id": "F06",
@@ -738,7 +819,10 @@
       "dependencies": [],
       "status": "open",
       "evidence": [],
-      "approval_required": true
+      "approval_required": true,
+      "design_refs": [
+        "DS-HUNT-06"
+      ]
     },
     {
       "id": "F07",
@@ -748,7 +832,10 @@
       "dependencies": [],
       "status": "open",
       "evidence": [],
-      "approval_required": true
+      "approval_required": true,
+      "design_refs": [
+        "DS-HUNT-06"
+      ]
     },
     {
       "id": "F08",
@@ -1000,5 +1087,22 @@
     "C04",
     "G05"
   ],
-  "trailer": "90-second cinematic concept, humanity love perseverance, acoustic guitar, distant Dominion and rapid combat montage; 10–15 second feasibility gate; no gameplay misrepresentation"
+  "trailer": "90s cinematic concept. One rescue machine blocks the search for Claire and Emma. Show evasion and targeted damage, brief acoustic family memory, distant Dominion, then separate close combat. No hordes. Validate 10–15s first. Label concepts and actual prototype captures separately.",
+  "creative_baseline": {
+    "id": "DS-HUNT",
+    "hook": "The machines were built to save us. Then the world went dark.",
+    "player": "Find your family. Survive the machines. Discover what really happened.",
+    "scope": "Single-player action-adventure. No hordes. First look uses one pursuer. Keep Refuge as a consequence, the Golden Age as backstory.",
+    "approval": "Creative direction locked 2026-12-19. Private concepts only. Artwork, footage and outreach require separate release approval.",
+    "materials": [
+      "First-Signal.pdf",
+      "Equipment-Partnership.pdf",
+      "The-Crossing.mp4",
+      "art/crossing.png",
+      "art/scene1.jpg",
+      "art/master-000.jpg",
+      "show.js"
+    ],
+    "source": "sponsorship/CREATIVE_LOCK.md"
+  }
 }

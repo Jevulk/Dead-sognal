@@ -562,6 +562,149 @@
       "action": "Apply the same standard to gameplay, trailers, sponsor reels and short previews. Use original or permission-documented performances and recordings. Record origin and permitted uses for every layer.",
       "acceptance": "Review a 15-second scene dry and in context on phone speaker and headphones. Log files, performers, permission for each intended use, attribution, edit rights, mix revision and listener verdict. Hold any unverified or synthetic-sounding layer.",
       "coverage": "Pending source and listening review"
+    },
+    {
+      "id": "ENG-DS-HUNT-01",
+      "title": "No hordes",
+      "priority": "P0",
+      "status": "planned",
+      "track": "A",
+      "requires": [],
+      "requirement": "DS-HUNT-01",
+      "test_id": "TEST-DS-HUNT-01",
+      "action": "Build danger with a single threat or a small, finite team with distinct roles. No hordes, swarm rushes, replenishing waves or kill quotas. Apply to every difficulty, siege, boss and campaign year.",
+      "acceptance": "Declare each roster before activation. Compare alert, retreat, repeat entry and checkpoint reload against the roster. Fail on an unlisted replacement, duplicate, mob rush or a hidden difficulty multiplier. Stress can increase through position or coordination.",
+      "code_target": "index.html · bot, updateBot, recover, reset",
+      "media_tasks": [
+        "E09",
+        "D08",
+        "F01"
+      ],
+      "coverage": "Manual checks pending",
+      "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#DS-HUNT-01"
+    },
+    {
+      "id": "ENG-DS-HUNT-02",
+      "title": "Lose the searchlight",
+      "priority": "P0",
+      "status": "planned",
+      "track": "A",
+      "requires": [
+        "ENG-DS-HUNT-01"
+      ],
+      "requirement": "DS-HUNT-02",
+      "test_id": "TEST-DS-HUNT-02",
+      "action": "At the proposed Brookhaven crossing one HAVEN Guardian pursues Jack, searches the last place it saw him and returns to patrol. Communicate each state through head movement, light direction and distinct real sounds.",
+      "acceptance": "Reach cover, change direction unseen and wait. Confirm no tracking through opaque cover, bounded search, safe passage and fair reacquisition on re-entry. Repeat muted and on phone headphones.",
+      "code_target": "index.html · visibleBetween, updateBot, render",
+      "media_tasks": [
+        "E06",
+        "E08",
+        "E12"
+      ],
+      "coverage": "node --test testing/pursuit.cjs",
+      "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#DS-HUNT-02"
+    },
+    {
+      "id": "ENG-DS-HUNT-03",
+      "title": "Disable a system",
+      "priority": "P0",
+      "status": "planned",
+      "track": "A",
+      "requires": [
+        "ENG-DS-HUNT-02"
+      ],
+      "requirement": "DS-HUNT-03",
+      "test_id": "TEST-DS-HUNT-03",
+      "action": "Allow a no-shot bypass or precise component damage. Losing an optic reduces detection, weapon damage stops fire and damaged mobility limits pursuit. Preserve the threat of unaffected systems.",
+      "acceptance": "Complete the crossing undetected with ammunition unchanged. Replay targeting each component independently, check the visible consequence and verify the objective works with the machine intact or disabled.",
+      "code_target": "index.html · fire, updateBot, use, saveCheckpoint",
+      "media_tasks": [
+        "C07",
+        "E08",
+        "E09"
+      ],
+      "coverage": "node --test testing/pursuit.cjs",
+      "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#DS-HUNT-03"
+    },
+    {
+      "id": "ENG-DS-HUNT-04",
+      "title": "Follow the evacuation",
+      "priority": "P0",
+      "status": "planned",
+      "track": "A",
+      "requires": [],
+      "requirement": "DS-HUNT-04",
+      "test_id": "TEST-DS-HUNT-04",
+      "action": "Show the same rescue unit opening then sealing a road. Keep grid failure, evacuation and network isolation distinct. Proposed clue after the radio demo: a bus identifier on a dispatch log matches the abandoned stop.",
+      "acceptance": "A new player names both missing people, explains suspicion of HAVEN and identifies the next route without knowing the grid cause, family fate or later faction reveal. Check the demo still ends at radio contact attempt.",
+      "code_target": "index.html · storyGoal, use, openPanel",
+      "media_tasks": [
+        "C05",
+        "E01",
+        "E02",
+        "F01"
+      ],
+      "coverage": "Manual checks pending",
+      "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#DS-HUNT-04"
+    },
+    {
+      "id": "ENG-DS-HUNT-05",
+      "title": "The second crossing",
+      "priority": "P1",
+      "status": "planned",
+      "track": "A",
+      "requires": [
+        "ENG-DS-HUNT-04"
+      ],
+      "requirement": "DS-HUNT-05",
+      "test_id": "TEST-DS-HUNT-05",
+      "action": "Proposed 2043 return route: help Walter power Refuge and a resident warns Jack about a closed crossing. Skipping aid leaves a visible roadside warning. Keep the main family lead available on either path.",
+      "acceptance": "Compare aided and skipped saves, reload both, check warning source and family lead. No early Refuge credit, mandatory settlement grind or repeat consumption.",
+      "code_target": "index.html · use, saveCheckpoint, recover, future Refuge state",
+      "media_tasks": [
+        "C06",
+        "D07",
+        "E10"
+      ],
+      "coverage": "Manual checks pending",
+      "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#DS-HUNT-05"
+    },
+    {
+      "id": "ENG-DS-HUNT-06",
+      "title": "One campaign identity",
+      "priority": "P0",
+      "status": "planned",
+      "track": "A",
+      "requires": [],
+      "requirement": "DS-HUNT-06",
+      "test_id": "TEST-DS-HUNT-06",
+      "action": "Align the game, art, store, sponsor deck, sales copy and all trailer cuts on Jack’s search, one readable danger and a credible way through. Keep the official Dominion silhouette distant and unnamed in first contact.",
+      "acceptance": "Review cut with sound and muted. Check era, face, coat, machine silhouette, faction, scale, natural sound, attribution and concept label. Inventory old versions as internal. Reject horde visuals, exposed twists and unsupported gameplay claims.",
+      "code_target": "sponsorship/project_plan.json · creative_baseline and Command Center",
+      "media_tasks": [
+        "C01",
+        "C03",
+        "C05",
+        "C06",
+        "D02",
+        "D08",
+        "D09",
+        "E01",
+        "E02",
+        "E14",
+        "E15",
+        "E16",
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07"
+      ],
+      "coverage": "Manual checks pending",
+      "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#DS-HUNT-06"
     }
   ],
   "automation": {
