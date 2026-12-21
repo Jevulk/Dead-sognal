@@ -1,6 +1,6 @@
 {
   "phase": "World interaction",
-  "activity": "Reconciled exact develop head mobile CI; intervening changes include gameplay and tests, not metadata only.",
+  "activity": "Exact candidate and metadata-only develop head mobile CI verified; CI handoff implementation remains pending.",
   "tasks": [
     {
       "name": "Gameplay stability",
@@ -9,8 +9,8 @@
     },
     {
       "name": "World interaction",
-      "status": "Testing",
-      "detail": "Run 50446467168: depot gate passed all three browsers; 16/18 overall, two WebKit ladder completion timeouts. Frame-level completion observation added without relaxing height or climb requirements; root cause hypothesis pending verification."
+      "status": "Validated",
+      "detail": "Integrated candidate 86853fa passed mobile quality gate 50559660852; metadata-only head 6b87e58 passed 50648563727."
     },
     {
       "name": "Exploration",
@@ -46,9 +46,9 @@
   "designValidation": "Scoped 2042 civilian infrastructure puzzle; existing controls and canon preserved. Visual realism remains prototype quality.",
   "execution": {
     "state": "idle",
-    "startedAt": "2026-12-20T16:11:14Z",
-    "heartbeatAt": "2026-12-20T16:11:14Z",
-    "detail": "CI reconciliation completed; handoff implementation pending"
+    "startedAt": "2026-12-21T14:16:16Z",
+    "heartbeatAt": "2026-12-21T14:16:16Z",
+    "detail": "Exact CI reconciliation; event-driven handoff still pending."
   },
   "candidate": {
     "sha": "86853faf5dcf2fa99299ae6c89f4d0348549de73",
@@ -66,5 +66,11 @@
     "verification": "passed",
     "runId": "50521473642",
     "gate": "Independent integrated-candidate mobile regression"
+  },
+  "verifiedDevelopHead": {
+    "sha": "6b87e58e9293f7c7b0b7592fa58321fb107d1f27",
+    "runId": "50648563727",
+    "verification": "passed",
+    "metadataOnlySinceCandidate": true
   }
 }
