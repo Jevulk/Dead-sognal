@@ -1,0 +1,304 @@
+{
+  "schema_version": 1,
+  "status": "initial_partial_inventory",
+  "policy": {
+    "unique_ids": true,
+    "approval_evidence_required": true,
+    "bidirectional_links": true,
+    "closure": "All applicable artifact locations verified against approval; implementation and tests tracked separately. Unknown links remain open, never guessed. Reconcile at significant progress gates.",
+    "required_fields": [
+      "approval_evidence",
+      "master_location",
+      "mission_scene_links",
+      "requirement_ids",
+      "artifact_links",
+      "contradictions",
+      "verification",
+      "implementation",
+      "tests"
+    ]
+  },
+  "decisions": [
+    {
+      "id": "DEC-001",
+      "decision": "Seven-year family separation",
+      "approval_evidence": {
+        "reference": "RC-001",
+        "original_source_verification": "pending"
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+      "mission_scene_links": [],
+      "requirement_ids": [],
+      "artifact_links": [
+        {
+          "component": "timeline",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "character aging",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "reunion",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "dialogue",
+          "location": null,
+          "status": "pending"
+        }
+      ],
+      "contradictions": [],
+      "verification": "partial",
+      "implementation": "unverified",
+      "tests": []
+    },
+    {
+      "id": "DEC-002",
+      "decision": "Forced transfer from annex to Voss facility",
+      "approval_evidence": {
+        "reference": "RC-002",
+        "original_source_verification": "pending"
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+      "mission_scene_links": [],
+      "requirement_ids": [],
+      "artifact_links": [
+        {
+          "component": "annex scenes",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "investigation",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "storyline",
+          "location": null,
+          "status": "pending"
+        }
+      ],
+      "contradictions": [],
+      "verification": "partial",
+      "implementation": "unverified",
+      "tests": []
+    },
+    {
+      "id": "DEC-003",
+      "decision": "Claire covert sabotage",
+      "approval_evidence": {
+        "reference": "RC-002",
+        "original_source_verification": "pending"
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+      "mission_scene_links": [],
+      "requirement_ids": [],
+      "artifact_links": [
+        {
+          "component": "captivity",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "machine behavior",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "combat",
+          "location": null,
+          "status": "pending"
+        }
+      ],
+      "contradictions": [],
+      "verification": "partial",
+      "implementation": "unverified",
+      "tests": []
+    },
+    {
+      "id": "DEC-004",
+      "decision": "Playable Emma stealth",
+      "approval_evidence": {
+        "reference": "RC-002",
+        "original_source_verification": "pending"
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+      "mission_scene_links": [],
+      "requirement_ids": [],
+      "artifact_links": [
+        {
+          "component": "missions",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "controls",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "puzzles",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "dialogue",
+          "location": null,
+          "status": "pending"
+        }
+      ],
+      "contradictions": [],
+      "verification": "partial",
+      "implementation": "unverified",
+      "tests": []
+    },
+    {
+      "id": "DEC-005",
+      "decision": "ORIGIN development during captivity",
+      "approval_evidence": {
+        "reference": "RC-002",
+        "original_source_verification": "pending"
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+      "mission_scene_links": [],
+      "requirement_ids": [],
+      "artifact_links": [
+        {
+          "component": "research",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "Site Zero",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "storyline",
+          "location": null,
+          "status": "pending"
+        }
+      ],
+      "contradictions": [],
+      "verification": "partial",
+      "implementation": "unverified",
+      "tests": []
+    },
+    {
+      "id": "DEC-006",
+      "decision": "HAVEN alliance turning point",
+      "approval_evidence": {
+        "reference": "CANON_DECISION_HAVEN_ALLIANCE.md",
+        "original_source_verification": "pending"
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+      "mission_scene_links": [],
+      "requirement_ids": [],
+      "artifact_links": [
+        {
+          "component": "M13–18",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "cinematics",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "dialogue",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "music",
+          "location": null,
+          "status": "pending"
+        }
+      ],
+      "contradictions": [],
+      "verification": "partial",
+      "implementation": "unverified",
+      "tests": []
+    },
+    {
+      "id": "DEC-007",
+      "decision": "Active convoy protection",
+      "approval_evidence": {
+        "reference": "CANON_DECISION_M18_ESCORT.md",
+        "original_source_verification": "pending"
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+      "mission_scene_links": [],
+      "requirement_ids": [],
+      "artifact_links": [
+        {
+          "component": "M18",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "vehicles",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "combat",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "HUD",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "failure rules",
+          "location": null,
+          "status": "pending"
+        }
+      ],
+      "contradictions": [],
+      "verification": "partial",
+      "implementation": "unverified",
+      "tests": []
+    },
+    {
+      "id": "DEC-008",
+      "decision": "Atlas and game map parity",
+      "approval_evidence": {
+        "reference": "CANON_RECONCILIATION.md",
+        "original_source_verification": "pending"
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+      "mission_scene_links": [],
+      "requirement_ids": [],
+      "artifact_links": [
+        {
+          "component": "geography",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "navigation",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "testing",
+          "location": null,
+          "status": "pending"
+        }
+      ],
+      "contradictions": [],
+      "verification": "partial",
+      "implementation": "unverified",
+      "tests": []
+    }
+  ]
+}
