@@ -249,3 +249,29 @@ Compare aided and skipped saves, reload both, check warning source and family le
 Align the game, art, store, sponsor deck, sales copy and all trailer cuts on Jack’s search, one readable danger and a credible way through. Keep the official Dominion silhouette distant and unnamed in first contact.
 
 Review cut with sound and muted. Check era, face, coat, machine silhouette, faction, scale, natural sound, attribution and concept label. Inventory old versions as internal. Reject horde visuals, exposed twists and unsupported gameplay claims.
+
+
+## Canon reconciliation amendment — 2026-12-23
+
+This approved amendment controls M13–18 revelation progression and M18 escort wherever older summaries conflict. It does not certify the original v3.0 PDF or other artifacts as reconciled. Earlier 2045 family reunion and 2047 family scenes conflict with recovered later 2049 reunion chronology: flag for source verification; do not implement those conflicting scenes until resolved. Distinguish 2052 final defense from 2053 epilogue, as already specified in this supplement. Exact mission dates and dialogue outside the approved amendment remain subject to evidence recovery.
+
+Every geographic change must simultaneously update the interactive atlas and Jack's in-game map, with shared coordinates and discovery gating. After significant design progress reconcile master and dependent artifacts before resuming creative reviews.
+
+### HAVEN revelation and alliance — approved 2026-12-23
+User explicitly approved revelation progression and requested lock. Recovered Dec 22 discussion establishes M18 Right of Way as explicit alliance turning point, mandatory Guardian repair, medical escort, confrontation with containment rationale, understanding without forgiveness. M13 doubt, M15 intervention, M16 definitive Ascended enemy recognition, M17 Ethan GENESIS context, M18 active cooperation. Preserve Nexus deployment after M16 recognition, not M18 alliance. Recovered dialogue fragments (not full script): “Containment measures were initiated…” / “Civilian casualties were recorded…” / “Their separation was not an intended outcome.” Recover exact full dialogue before synchronization.
+
+User requests further design of County Route 6 escort player actions; not yet approved. Preserve Refuge–Interchange–Cedar Crossing–Brookhaven, permanent road and post-mission medical traffic, simultaneous atlas/game map updates. Do not reopen approved alliance decision. Apply to storyline, mission sheets, dialogue, requirements, marketing, pitch and Command Center; downstream synchronization remains pending. Continue reconciliation priorities; escort mechanics require review.
+
+### Mission 18 Right of Way — approved additions, 2026-12-23
+User explicitly approved preceding proposal: “I like this, lock it in.” Supersedes earlier proposal that convoy waits indefinitely when Jack wanders off. Preserve existing M18 approvals and spring 2047 chronology.
+
+Jack drives separate escort vehicle, actively protects medical transport, investigates obstructions, clears route and performs mandatory Cedar Crossing Guardian repair. Dynamic operational boundary permits flanking, engineering and local exploration; unrelated abandonment triggers progressive radio/HUD warnings, then attack by predetermined finite Ascended forces, then mission failure if convoy destroyed. No arbitrary small radius or magical spawns. Restart last valid checkpoint. Exact thresholds and difficulty scaling pending specification/testing.
+
+Ascended target independent healthcare to destroy supplies, prevent self-sufficient communities, force reliance on Ascended-controlled facilities and GENESIS, suppress resistance. Ellis seeks regional control; Voss GENESIS dependency.
+
+Brookhaven hospital arrival: Ascended machines already occupy grounds. Jack directs transport to sheltered holding position, investigates approaches, clears machines, protects medical personnel entering hospital. Guardian abandons advantageous position to shield Maya and medical personnel, sustains significant damage. Largest combat encounter of M18; finite forces. Delivery completes and hospital becomes persistent functioning facility with regular medical traffic on County Route 6.
+
+Approved defining alliance cinematic after battle: Jack approaches damaged Guardian. Jack: “You could've walked away.” Guardian: “Civilian survival remained the priority.” Jack: “Even if it meant losing yourself?” Guardian: “Yes.” Jack looks toward medical personnel helping injured, lowers weapon. Jack: “Then help me find my family.” Guardian: “I will.” Restrained music gradually introduces acoustic guitar theme as weapon lowers. Trust moving forward, not forgiveness. Preserve earlier gradual revelation M13–18 and Nexus deployment after M16, not M18. Integrate earlier containment confrontation dialogue without duplication; exact placement pending verification.
+
+Update simultaneously: master story, M18 scenes/dialogue, requirements, HUD warnings, checkpoints, difficulty, encounter simulations, persistent world state, atlas and Jack map (hospital/access roads/medical route with discovery gating), marketing, pitch, Command Center. Exact hospital/clinic naming and coordinates must be reconciled against approved atlas; do not invent. Downstream synchronization and testing not yet completed. Next: finalize encounter details and resume broader canon reconciliation. No spending.
+
