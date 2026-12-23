@@ -16,7 +16,8 @@
       "verification",
       "implementation",
       "tests"
-    ]
+    ],
+    "proactive_impact_analysis": "Before approval assess chronology, character knowledge/location, geography, gameplay, persistent state, feasibility and downstream artifacts; immediately flag material contradictions."
   },
   "decisions": [
     {
@@ -291,6 +292,48 @@
         },
         {
           "component": "testing",
+          "location": null,
+          "status": "pending"
+        }
+      ],
+      "contradictions": [],
+      "verification": "partial",
+      "implementation": "unverified",
+      "tests": []
+    },
+    {
+      "id": "DEC-009",
+      "decision": "Preserve existing map layout unless justified; validate Dominion sightlines with actual terrain and occluders",
+      "approval_evidence": {
+        "reference": "User approval and master commit 62ee38c",
+        "original_source_verification": "current conversation approval"
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#geographic-preservation-and-dominion-visibility--user-approved",
+      "mission_scene_links": [],
+      "requirement_ids": [],
+      "artifact_links": [
+        {
+          "component": "atlas",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "game map",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "terrain",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "Dominion sightings",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "visibility tests",
           "location": null,
           "status": "pending"
         }
