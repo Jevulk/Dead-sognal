@@ -5890,20 +5890,20 @@
     {
       "id": "DS-WORLD-16-SEASONAL-011",
       "source": "DS-WORLD-16-SEASONAL",
-      "source_clause": "Proposed only, pending chronology review: 2042 prologue late summer, chapter 1 autumn",
+      "source_clause": "Earlier seasonal assignments not explicitly approved remain subject to continuity review; use approved mission chronology for M10–M19.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-WORLD-16-SEASONAL-011",
-        "action": "Decompose and implement applicable behavior: Proposed only, pending chronology review: 2042 prologue late summer, chapter 1 autumn",
+        "action": "Decompose and implement applicable behavior: Earlier seasonal assignments not explicitly approved remain subject to continuity review; use approved mission chronology for M10–M19.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-WORLD-16-SEASONAL-011",
         "method": "pending_review",
-        "expected": "Proposed only, pending chronology review: 2042 prologue late summer, chapter 1 autumn",
+        "expected": "Earlier seasonal assignments not explicitly approved remain subject to continuity review; use approved mission chronology for M10–M19.",
         "state": "draft"
       },
       "evidence": []
@@ -5911,20 +5911,20 @@
     {
       "id": "DS-WORLD-16-SEASONAL-012",
       "source": "DS-WORLD-16-SEASONAL",
-      "source_clause": "2043 winter",
+      "source_clause": "M10 early fall 2042; M11 fall 2042; M12 late fall 2042; M13 winter 2043.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-WORLD-16-SEASONAL-012",
-        "action": "Decompose and implement applicable behavior: 2043 winter",
+        "action": "Decompose and implement applicable behavior: M10 early fall 2042; M11 fall 2042; M12 late fall 2042; M13 winter 2043.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-WORLD-16-SEASONAL-012",
         "method": "pending_review",
-        "expected": "2043 winter",
+        "expected": "M10 early fall 2042; M11 fall 2042; M12 late fall 2042; M13 winter 2043.",
         "state": "draft"
       },
       "evidence": []
@@ -5932,20 +5932,20 @@
     {
       "id": "DS-WORLD-16-SEASONAL-013",
       "source": "DS-WORLD-16-SEASONAL",
-      "source_clause": "2045 spring",
+      "source_clause": "M14 fall 2044; M15 early winter 2045; M16 same winter; M17 late winter 2046.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-WORLD-16-SEASONAL-013",
-        "action": "Decompose and implement applicable behavior: 2045 spring",
+        "action": "Decompose and implement applicable behavior: M14 fall 2044; M15 early winter 2045; M16 same winter; M17 late winter 2046.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-WORLD-16-SEASONAL-013",
         "method": "pending_review",
-        "expected": "2045 spring",
+        "expected": "M14 fall 2044; M15 early winter 2045; M16 same winter; M17 late winter 2046.",
         "state": "draft"
       },
       "evidence": []
@@ -5953,20 +5953,20 @@
     {
       "id": "DS-WORLD-16-SEASONAL-014",
       "source": "DS-WORLD-16-SEASONAL",
-      "source_clause": "2047 summer",
+      "source_clause": "M18 spring 2047; M19 summer 2048.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-WORLD-16-SEASONAL-014",
-        "action": "Decompose and implement applicable behavior: 2047 summer",
+        "action": "Decompose and implement applicable behavior: M18 spring 2047; M19 summer 2048.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-WORLD-16-SEASONAL-014",
         "method": "pending_review",
-        "expected": "2047 summer",
+        "expected": "M18 spring 2047; M19 summer 2048.",
         "state": "draft"
       },
       "evidence": []
@@ -6037,20 +6037,20 @@
     {
       "id": "DS-WORLD-16-SEASONAL-018",
       "source": "DS-WORLD-16-SEASONAL",
-      "source_clause": "Exact dates/seasons must be reconciled against elapsed mission time, existing canon and geographic climate in reviews 16 and 19",
+      "source_clause": "Exact local weather and climate remain subject to geographic review; reconcile elapsed mission time and existing canon.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-WORLD-16-SEASONAL-018",
-        "action": "Decompose and implement applicable behavior: Exact dates/seasons must be reconciled against elapsed mission time, existing canon and geographic climate in reviews 16 and 19",
+        "action": "Decompose and implement applicable behavior: Exact local weather and climate remain subject to geographic review; reconcile elapsed mission time and existing canon.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-WORLD-16-SEASONAL-018",
         "method": "pending_review",
-        "expected": "Exact dates/seasons must be reconciled against elapsed mission time, existing canon and geographic climate in reviews 16 and 19",
+        "expected": "Exact local weather and climate remain subject to geographic review; reconcile elapsed mission time and existing canon.",
         "state": "draft"
       },
       "evidence": []
@@ -6058,20 +6058,20 @@
     {
       "id": "DS-WORLD-16-SEASONAL-019",
       "source": "DS-WORLD-16-SEASONAL",
-      "source_clause": "no assignment is canon yet.",
+      "source_clause": "Approved M10–M19 seasonal assignments are canon; earlier and later unapproved assignments remain open.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-WORLD-16-SEASONAL-019",
-        "action": "Decompose and implement applicable behavior: no assignment is canon yet.",
+        "action": "Decompose and implement applicable behavior: Approved M10–M19 seasonal assignments are canon; earlier and later unapproved assignments remain open.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-WORLD-16-SEASONAL-019",
         "method": "pending_review",
-        "expected": "no assignment is canon yet.",
+        "expected": "Approved M10–M19 seasonal assignments are canon; earlier and later unapproved assignments remain open.",
         "state": "draft"
       },
       "evidence": []
