@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [develop]
-    paths: ['development/*.json','development/command_center.html','development/refresh_command_center.py','development/validate_requirements.py','.github/workflows/command-center.yml']
+    paths: ['development/*.json','development/command_center.html','development/unified_command_center.html','sponsorship/project_plan.json','development/refresh_command_center.py','development/validate_requirements.py','.github/workflows/command-center.yml']
 permissions:
   contents: read
 concurrency:
@@ -25,10 +25,18 @@ jobs:
           d=json.loads(re.search(r'<script id="data" type="application/json">(.*?)</script>',h,re.S)[1])
           for name,value in d.items():
               assert value==json.loads((p/(name+'.json')).read_text()),name
-          print('Snapshot matches all five source files')
+          u=(p/'unified_command_center.html').read_text()
+          v=json.loads(re.search(r'<script type="application/json" id="data">(.*?)</script>',u,re.S)[1])
+          assert v['design']['requirements']==d['requirements']['requirements']
+          assert v['design']['reconciliation']==json.loads((p/'canon_sync_manifest.json').read_text())
+          assert v['game']['status']==d['status']
+          assert v['proposal']==json.loads((p.parent/'sponsorship/project_plan.json').read_text())
+          print('Both snapshots match checked source files')
           PY
       - uses: actions/upload-artifact@v4
         with:
           name: command-center
-          path: development/command_center.html
+          path: |
+            development/command_center.html
+            development/unified_command_center.html
           retention-days: 7
