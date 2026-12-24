@@ -184,5 +184,46 @@
       48
     ],
     "distanceStatus": "provisional; not approved physical scale or route lengths"
+  },
+  "knowledgeGates": {
+    "status": "recovered baseline; exact dialogue and scene provenance pending",
+    "rules": [
+      {
+        "mission": 9,
+        "knowledge": "Emma handwriting is a lead; van occupants and destination remain unconfirmed.",
+        "prohibited": "Confirmed family destination or Voss reveal"
+      },
+      {
+        "mission": 11,
+        "knowledge": "Institutional corruption is evident; relief officer remains trustworthy to Jack.",
+        "prohibited": "Personal betrayal or confirmed Voss responsibility"
+      },
+      {
+        "mission": 13,
+        "knowledge": "Officer personally betrays Jack; Guardian protects civilians; Jack questions HAVEN hostility.",
+        "prohibited": "Formal alliance or definitive Ascended recognition"
+      },
+      {
+        "mission": 15,
+        "knowledge": "HAVEN intervenes after civilian evacuation; optional unidentified Dominion silhouette.",
+        "prohibited": "Dominion identification or direct engagement"
+      },
+      {
+        "mission": 16,
+        "knowledge": "Six recordings establish definitive Ascended enemy recognition; Ellis orders Nexus deployment afterward.",
+        "prohibited": "Earlier Nexus deployment or formal HAVEN alliance"
+      },
+      {
+        "mission": 18,
+        "knowledge": "Medical escort culminates in explicit HAVEN alliance and request to help find family.",
+        "prohibited": "Family reunion or completed ORIGIN"
+      },
+      {
+        "stage": "post-reunion",
+        "knowledge": "First close Dominion observation with Emma precedes direct engagement; defeat permits Site Zero access.",
+        "prohibited": "Premature Site Zero access or earlier direct Dominion engagement"
+      }
+    ],
+    "companionPolicy": "Use DS-COMPANION-07-ADAPTIVE; only witnessed or credibly communicated knowledge; no premature combat or exposure; preserve independent responsibilities."
   }
 }
