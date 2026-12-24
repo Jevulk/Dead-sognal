@@ -72,6 +72,8 @@ def validate_semantic_queue(registry, queue, registry_blob, master_text):
     ids = [r.get("id") for r in rows]
     if len(ids) != len(set(ids)):
         errors.append("Duplicate semantic queue IDs")
+    for key in sorted(set(by_id) - set(ids)):
+        errors.append("Missing semantic queue requirement: " + key)
     if queue.get("registryBlob") != registry_blob:
         pending.append("semantic_queue_revision")
     for row in rows:
