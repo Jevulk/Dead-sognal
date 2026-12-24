@@ -64,6 +64,30 @@ def validate_artifacts(artifacts):
             pending.append(key)
     return errors, pending
 
+def validate_semantic_queue(registry, queue, registry_blob, master_text):
+    """Initial review and literal matching are diagnostics, not semantic approval."""
+    errors, pending = [], []
+    rows = queue.get("items", [])
+    by_id = {r["id"]: r for r in registry["requirements"]}
+    ids = [r.get("id") for r in rows]
+    if len(ids) != len(set(ids)):
+        errors.append("Duplicate semantic queue IDs")
+    if queue.get("registryBlob") != registry_blob:
+        pending.append("semantic_queue_revision")
+    for row in rows:
+        key = row.get("id")
+        if key not in by_id:
+            errors.append("Unknown semantic queue requirement: " + str(key))
+            continue
+        if row.get("canonDisposition") != "verified":
+            pending.append("semantic_review:" + key)
+            continue
+        evidence = row.get("closureEvidence", {})
+        if not isinstance(evidence, dict) or not all(evidence.get(k) for k in ("source_reference", "approval_reference", "reviewer", "downstream_review")) or evidence.get("registry_blob") != registry_blob:
+            errors.append("Incomplete semantic closure evidence: " + key)
+    unmatched = [key for key, row in by_id.items() if not row.get("source_clause") or row["source_clause"] not in master_text]
+    return errors, pending, unmatched
+
 def report(root=ROOT):
     folder = root / "development"
     manifest = json.loads((folder / "canon_sync_manifest.json").read_text())
@@ -90,10 +114,20 @@ def report(root=ROOT):
             for obsolete in term["obsolete"]:
                 if obsolete.casefold() in path.read_text().casefold():
                     errors.append("Obsolete terminology in " + str(path))
+    queue_path = folder / "semantic_review_queue.json"
+    unmatched = []
+    if queue_path.exists():
+        queue = json.loads(queue_path.read_text())
+        registry_blob = subprocess.check_output(["git", "hash-object", str(root / manifest["requirements"])], text=True).strip()
+        semantic_errors, semantic_pending, unmatched = validate_semantic_queue(registry, queue, registry_blob, master.read_text())
+        errors.extend(semantic_errors)
+        pending.extend(semantic_pending)
+    else:
+        pending.append("semantic_queue_missing")
     ready = not errors and not pending
     if manifest["gate_status"] == "closed" and not ready:
         errors.append("Invalid gate closure")
-    return {"ready": ready, "errors": errors, "pending": pending}
+    return {"ready": ready, "errors": errors, "pending": pending, "literal_source_review": unmatched}
 if __name__ == "__main__":
     result = report()
     print(json.dumps(result, indent=2))
