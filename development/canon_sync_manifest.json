@@ -38,12 +38,34 @@
     {
       "id": "atlas",
       "status": "pending",
-      "evidence": null
+      "evidence": {
+        "source": "development/campaign_atlas_reconciliation.html",
+        "sharedGeography": "development/ashford_geography.json",
+        "integrationCommit": "d652a1123624f9f7ad05f4a899a1a1682dccbdd0",
+        "browserRun": 51532276816,
+        "verification": "pending",
+        "remaining": [
+          "Unresolved mission placements",
+          "Browser verification",
+          "Published view verification"
+        ]
+      }
     },
     {
       "id": "game_map",
       "status": "pending",
-      "evidence": null
+      "evidence": {
+        "source": "index.html",
+        "sharedGeography": "development/ashford_geography.json",
+        "integrationCommit": "224057c70d5b252b25ff52d7a4210fd46922e80e",
+        "browserRun": 51532276816,
+        "verification": "pending",
+        "remaining": [
+          "Browser verification",
+          "Campaign-wide discovery progression",
+          "Published view verification"
+        ]
+      }
     },
     {
       "id": "gameplay_controls",
