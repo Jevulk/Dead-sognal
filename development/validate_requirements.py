@@ -75,7 +75,10 @@ def report():
             errors.append("Missing pursuit case "+k)
     if any(k not in hunt for keys in media.values() for k in keys if k.startswith("DS-HUNT-")):
         errors.append("Orphan pursuit material")
-    ready=not errors and d["baseline_pdf"]["status"]=="reconciled" and d["semantic_review"]=="complete" and all(r["status"]!="blocked" for r in rows)
+    from validate_canon_sync import report as canon_report
+    canon = canon_report(ROOT)
+    errors.extend(canon["errors"])
+    ready=canon["ready"] and not errors and d["baseline_pdf"]["status"]=="reconciled" and d["semantic_review"]=="complete" and all(r["status"]!="blocked" for r in rows)
     return {"inventory":len(rows),"draft_assignments":sum(r["assignment"]["state"]=="draft" for r in rows),"draft_tests":sum(r["test"]["state"]=="draft" for r in rows),"baseline":d["baseline_pdf"]["status"],"semantic_review":d["semantic_review"],"ready":ready,"errors":errors}
 if __name__=="__main__":
     result=report()
