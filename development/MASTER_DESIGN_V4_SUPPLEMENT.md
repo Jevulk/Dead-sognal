@@ -14,7 +14,7 @@ Ascended are enhanced humans, not aliens; distinguish their automated army from 
 | Ch1 2042 | Search Claire/Emma, HAVEN Guardian | Emerging threats without premature reveal; environmental silence and restrained tension |
 | Ch2 2043 | Ascended reveal, Enforcer, HAVEN rescue, Refuge | Organized patrols and automated security; mystery motif |
 | Ch3 2045 | HAVEN truth, family reunion by this stage, distant Dominion sighting (no battle) | Controlled territories and coordinated forces; reunion theme and ominous mechanical resonance |
-| Ch4 2047 | Mercer Dam, Elena Cross at Blackwood, Marcus Kane at Fort Resolute, Helix exploration | Territorial conflict, heavy patrols; rebuilding acoustic theme; Dominion remains recognizable |
+| Ch4 2047 | Hawthorne Dam, Elena Cross at Blackwood, Marcus Kane at Fort Resolute, Helix exploration | Territorial conflict, heavy patrols; rebuilding acoustic theme; Dominion remains recognizable |
 | Ch5 2050 | ORIGIN reveal, Simon Hale at Helix, Daniel Cole at Northern Relay, final Dominion battle near Site Zero | Intensified forces; emotional sacrifice and distinct Dominion score; permanent wreck |
 | Ch6 2052 | Defense of ORIGIN, Voss final antagonist, reject forced transformation | Coordinated offensive; climactic orchestral/acoustic reprise |
 | Epilogue 2053 | Refuge rebuilding, restored individuals, family and final radio message | Hopeful acoustic reprise, recovering natural and human soundscape |
@@ -137,7 +137,7 @@ Keep the grid failure and individual disappearances distinct from confirmed isol
 
 ### DS-REFUGE-08 · 2047 · Rebuild the valley
 
-After reunion offer a reason to return. Restore Mercer Dam and improve protection. Show residents operating a clinic, growing food and teaching repairs.
+After reunion offer a reason to return. Restore Hawthorne Dam and improve protection. Show residents operating a clinic, growing food and teaching repairs.
 
 Compare 2043, 2045 and 2047 visits. Preserve depot landmarks, distinguish community growth from earned upgrades, show the effect on residents and persist defenses.
 
@@ -277,7 +277,7 @@ Update simultaneously: master story, M18 scenes/dialogue, requirements, HUD warn
 
 
 ### Reconciliation clarifications — user confirmation
-RC-001: seven-year separation authoritative. RC-002: forced transfer to Voss supersedes annex reunion. RC-003: M18 alliance is already approved; correct stale records, do not reopen. RC-004: older chapter matrix places Mercer Dam in 2047; recovered M19 Both Banks is 2048 following M18 spring 2047. Verify exact sequence, elapsed time, season and geographic dependencies; no new date approval inferred. RC-005: calendar dates serve coherent approved story chronology, seasons and aging; 2052 defense/2053 epilogue remain baseline unless reconciliation requires adjustment. Recover every previously approved M1–18 decision from original evidence; no repeated approval unless genuine contradiction or missing decision. Temporary records must be merged at significant progress gates. This amendment is partial master synchronization, not certification of downstream artifacts.
+RC-001: seven-year separation authoritative. RC-002: forced transfer to Voss supersedes annex reunion. RC-003: M18 alliance is already approved; correct stale records, do not reopen. RC-004: older chapter matrix places Hawthorne Dam in 2047; recovered M19 Both Banks is 2048 following M18 spring 2047. Verify exact sequence, elapsed time, season and geographic dependencies; no new date approval inferred. RC-005: calendar dates serve coherent approved story chronology, seasons and aging; 2052 defense/2053 epilogue remain baseline unless reconciliation requires adjustment. Recover every previously approved M1–18 decision from original evidence; no repeated approval unless genuine contradiction or missing decision. Temporary records must be merged at significant progress gates. This amendment is partial master synchronization, not certification of downstream artifacts.
 
 ### RC-002 — recovered approved captivity and ORIGIN arc (2026-12-23)
 Evidence: December 20 design discussions; Story Lock v1.23 B73 and v1.24 B85–B89, recovered historical evidence. At Ashford Medical Annex a nurse and Ascended security forcibly take Claire; she refuses separation from Emma and both are transported to Dr. Adrian Voss's research facility. Independent medical van remains a plausible lead, not confirmed transport for either. Preserve signed handoff and corrected Route 12 entry. Voss requires Claire's medical expertise, GENESIS knowledge, independent critical thinking and clinical judgment; transformation would compromise these. Ellis seeks military control; Voss seeks human transformation. During captivity Claire performs required research, covertly sabotages systems, leaks indirect clues and enables Emma's restricted exploration. Claire secretly develops unfinished ORIGIN. Emma playable stealth/exploration: broken radio, evidence, partially self-aware Ascended contact and outside information route; no direct contact with Jack until sufficiently close. Exact contacts, transmission method, reveal timing and playtime split remain open. Ascended machine malfunction saves Jack in near-death encounter; later matching evidence reveals Claire's sabotage. Seven-year search culminates in 2049 discovery and assault of Voss facility, Ascended personnel/machines and puzzles, freeing Claire and Emma; exact Voss encounter outcome requires original scene verification. ORIGIN unfinished at reunion; Claire leads them toward Site Zero where specialized hardware/software enables completion. Supersedes any earlier annex reunion or 2045 reunion. Exact annex dialogue not recovered; do not invent. Downstream synchronization remains pending.
@@ -335,3 +335,6 @@ TC-07 Permanently liberated or destroyed story locations cannot be reversed by a
 TC-08 Jack's map reflects discovered changes, not omniscient intelligence; atlas parity mandatory.
 TC-09 Communicate changes through environment, dialogue, radio and visible military activity.
 TC-10 Territorial control never prevents required story completion. No repetitive mandatory outpost capture or maintenance.
+
+## Canonical location naming
+Hawthorne Dam is the approved official name. Apply consistently across all current artifacts.
