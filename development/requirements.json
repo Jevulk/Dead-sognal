@@ -9955,14 +9955,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-WP-01",
-        "action": "Reinforcements originate at established faction facilities or staging areas",
+        "action": "Validate reinforcement origin against established staging facilities",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-WP-01",
-        "method": "Scenario simulation and regression review",
-        "expected": "Reinforcements originate at established faction facilities or staging areas",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Attempt dispatch from valid and nonexistent origins; reject nonexistent origin.",
         "state": "draft"
       },
       "evidence": []
@@ -9976,14 +9976,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-WP-02",
-        "action": "Reinforcements physically travel in convoys",
+        "action": "Represent reinforcements as traveling convoy entities",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-WP-02",
-        "method": "Scenario simulation and regression review",
-        "expected": "Reinforcements physically travel in convoys",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Track departure, movement and arrival; receiving strength changes only after arrival.",
         "state": "draft"
       },
       "evidence": []
@@ -9997,14 +9997,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-WP-03",
-        "action": "Maintain designated strategic presence",
+        "action": "Maintain configured strategic presence through eligible dispatch",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-WP-03",
-        "method": "Scenario simulation and regression review",
-        "expected": "Maintain designated strategic presence",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Reduce local strength; verify eligible replenishment respects configured strategic priorities.",
         "state": "draft"
       },
       "evidence": []
@@ -10018,14 +10018,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-WP-04",
-        "action": "Respect finite resources, travel time and territorial control",
+        "action": "Enforce resource, travel and territory constraints",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-WP-04",
-        "method": "Scenario simulation and regression review",
-        "expected": "Respect finite resources, travel time and territorial control",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Exhaust resources, block route and advance insufficient time; reject impossible arrivals.",
         "state": "draft"
       },
       "evidence": []
@@ -10039,14 +10039,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-WP-05",
-        "action": "Never spawn arbitrarily",
+        "action": "Reject unaccounted unit creation",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-WP-05",
-        "method": "Scenario simulation and regression review",
-        "expected": "Never spawn arbitrarily",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Audit every new unit against initial roster or valid reinforcement origin and arrival.",
         "state": "draft"
       },
       "evidence": []
@@ -10060,14 +10060,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-WP-06",
-        "action": "Yield to storyline and scripted variables",
+        "action": "Apply story overrides before simulation updates",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-WP-06",
-        "method": "Scenario simulation and regression review",
-        "expected": "Yield to storyline and scripted variables",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Activate conflicting scripted state; verify simulation yields.",
         "state": "draft"
       },
       "evidence": []
@@ -10081,14 +10081,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-WP-07",
-        "action": "Predetermined battles have controlled forces, reinforcement behavior and outcomes aligned with storyline, campaign timeline and world state",
+        "action": "Configure predetermined battle rosters and outcomes",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-WP-07",
-        "method": "Scenario simulation and regression review",
-        "expected": "Predetermined battles have controlled forces, reinforcement behavior and outcomes aligned with storyline, campaign timeline and world state",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Replay battle across supported world states; compare roster and permitted outcomes to mission specification.",
         "state": "draft"
       },
       "evidence": []
@@ -10102,14 +10102,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-WP-08",
-        "action": "Automated replenishment routes never interfere with active storyline missions",
+        "action": "Protect active mission routes from automated interference",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-WP-08",
-        "method": "Scenario simulation and regression review",
-        "expected": "Automated replenishment routes never interfere with active storyline missions",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Schedule conflicting convoy during mission; verify no interference.",
         "state": "draft"
       },
       "evidence": []
@@ -10123,14 +10123,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-WP-09",
-        "action": "Automated reinforcements are prohibited during predetermined mission encounters unless deliberately designed to strengthen the storyline or mission",
+        "action": "Gate encounter reinforcement on explicit mission authorization",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-WP-09",
-        "method": "Scenario simulation and regression review",
-        "expected": "Automated reinforcements are prohibited during predetermined mission encounters unless deliberately designed to strengthen the storyline or mission",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Compare authorized and unauthorized reinforcement events; reject unauthorized events.",
         "state": "draft"
       },
       "evidence": []
@@ -10144,14 +10144,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-WP-10",
-        "action": "Destroyed Nexus platforms and other designated permanent strategic losses never regenerate",
+        "action": "Persist permanent strategic losses",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-WP-10",
-        "method": "Scenario simulation and regression review",
-        "expected": "Destroyed Nexus platforms and other designated permanent strategic losses never regenerate",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Destroy Nexus, reload and advance time; verify no regeneration.",
         "state": "draft"
       },
       "evidence": []
@@ -10165,14 +10165,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-WP-11",
-        "action": "Military deployments, convoys and replenishment align with historical period and faction development; no wartime reinforcement activity during Golden Age",
+        "action": "Gate military activity by era and faction progression",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-WP-11",
-        "method": "Scenario simulation and regression review",
-        "expected": "Military deployments, convoys and replenishment align with historical period and faction development; no wartime reinforcement activity during Golden Age",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Simulate Golden Age and later wartime states; no wartime replenishment in Golden Age.",
         "state": "draft"
       },
       "evidence": []
@@ -10186,14 +10186,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-WP-12",
-        "action": "Mission-specific reinforcements deliberately designed, finite, difficulty-adjusted and simulation validated",
+        "action": "Validate finite difficulty-specific mission reinforcement rosters",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-WP-12",
-        "method": "Scenario simulation and regression review",
-        "expected": "Mission-specific reinforcements deliberately designed, finite, difficulty-adjusted and simulation validated",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Simulate all difficulty variants; verify bounded configured rosters and outcomes.",
         "state": "draft"
       },
       "evidence": []
@@ -10207,14 +10207,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-CV-01",
-        "action": "Jack can observe, avoid, follow or engage Ascended convoys in unrestricted exploration",
+        "action": "Support optional convoy interaction modes",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-CV-01",
-        "method": "Scenario simulation and regression review",
-        "expected": "Jack can observe, avoid, follow or engage Ascended convoys in unrestricted exploration",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Observe, avoid, follow and engage separate convoy scenarios; no mandatory objective.",
         "state": "draft"
       },
       "evidence": []
@@ -10228,14 +10228,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-CV-02",
-        "action": "Convoys have real destinations and purposes",
+        "action": "Assign convoy purpose and destination",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-CV-02",
-        "method": "Scenario simulation and regression review",
-        "expected": "Convoys have real destinations and purposes",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Inspect dispatch and arrival records; reject missing purpose or destination.",
         "state": "draft"
       },
       "evidence": []
@@ -10249,14 +10249,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-CV-03",
-        "action": "Destroyed supplies never arrive",
+        "action": "Account for destroyed cargo",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-CV-03",
-        "method": "Scenario simulation and regression review",
-        "expected": "Destroyed supplies never arrive",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Destroy cargo in transit; verify zero delivery of destroyed units.",
         "state": "draft"
       },
       "evidence": []
@@ -10270,14 +10270,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-CV-04",
-        "action": "Disruption temporarily reduces receiving strength",
+        "action": "Apply temporary receiving-strength disruption",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-CV-04",
-        "method": "Scenario simulation and regression review",
-        "expected": "Disruption temporarily reduces receiving strength",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Compare intact and disrupted deliveries; verify reduced receiving strength and recovery only through eligible supply.",
         "state": "draft"
       },
       "evidence": []
@@ -10291,14 +10291,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-CV-05",
-        "action": "Survivors react, retreat or request assistance",
+        "action": "Implement survivor response states",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-CV-05",
-        "method": "Scenario simulation and regression review",
-        "expected": "Survivors react, retreat or request assistance",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Exercise survivor retreat, reaction and assistance request scenarios.",
         "state": "draft"
       },
       "evidence": []
@@ -10312,14 +10312,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-CV-06",
-        "action": "Wrecks persist until realistically cleared",
+        "action": "Persist wrecks until credible clearance",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-CV-06",
-        "method": "Scenario simulation and regression review",
-        "expected": "Wrecks persist until realistically cleared",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Reload and advance time before and after clearance; verify wreck persistence.",
         "state": "draft"
       },
       "evidence": []
@@ -10333,14 +10333,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-CV-07",
-        "action": "HAVEN convoys respect their own objectives and relationship with Jack",
+        "action": "Apply HAVEN-specific objectives and relationship gates",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-CV-07",
-        "method": "Scenario simulation and regression review",
-        "expected": "HAVEN convoys respect their own objectives and relationship with Jack",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Compare pre-alliance and post-alliance convoy behavior against approved objectives.",
         "state": "draft"
       },
       "evidence": []
@@ -10354,14 +10354,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-CV-08",
-        "action": "Frequency and composition reflect resources, progression and difficulty",
+        "action": "Configure convoy frequency and composition constraints",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-CV-08",
-        "method": "Scenario simulation and regression review",
-        "expected": "Frequency and composition reflect resources, progression and difficulty",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Vary resources, progression and difficulty; verify configured bounds.",
         "state": "draft"
       },
       "evidence": []
@@ -10375,14 +10375,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-CV-09",
-        "action": "Civilian transport offers rescue opportunities prioritizing civilian survival",
+        "action": "Prioritize civilian survival in rescue encounters",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-CV-09",
-        "method": "Scenario simulation and regression review",
-        "expected": "Civilian transport offers rescue opportunities prioritizing civilian survival",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Exercise rescue and avoidance; verify civilian outcomes and optionality.",
         "state": "draft"
       },
       "evidence": []
@@ -10396,14 +10396,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-CV-10",
-        "action": "Story-critical convoys are mission controlled",
+        "action": "Use mission-controlled story convoys",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-CV-10",
-        "method": "Scenario simulation and regression review",
-        "expected": "Story-critical convoys are mission controlled",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Activate story convoy; verify autonomous scheduler cannot replace or redirect it.",
         "state": "draft"
       },
       "evidence": []
@@ -10417,14 +10417,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-CP-01",
-        "action": "Encounter-specific Nexus checkpoints",
+        "action": "Assign Nexus encounter checkpoints",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-CP-01",
-        "method": "Scenario simulation and regression review",
-        "expected": "Encounter-specific Nexus checkpoints",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Enter encounter and fail; verify designated checkpoint.",
         "state": "draft"
       },
       "evidence": []
@@ -10438,14 +10438,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-CP-02",
-        "action": "Destruction commits on successful encounter completion",
+        "action": "Commit destruction on encounter success",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-CP-02",
-        "method": "Scenario simulation and regression review",
-        "expected": "Destruction commits on successful encounter completion",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Destroy target before success and after success; verify only successful transaction commits.",
         "state": "draft"
       },
       "evidence": []
@@ -10459,14 +10459,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-CP-03",
-        "action": "Unfinished encounters reset on death",
+        "action": "Reset unfinished encounter on death",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-CP-03",
-        "method": "Scenario simulation and regression review",
-        "expected": "Unfinished encounters reset on death",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Fail before completion; verify encounter reset without reversing independent committed state.",
         "state": "draft"
       },
       "evidence": []
@@ -10480,14 +10480,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-CP-04",
-        "action": "Ordinary exploration faction losses persist",
+        "action": "Persist ordinary exploration losses",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-CP-04",
-        "method": "Scenario simulation and regression review",
-        "expected": "Ordinary exploration faction losses persist",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Defeat exploration units, die and reload; verify committed losses remain.",
         "state": "draft"
       },
       "evidence": []
@@ -10501,14 +10501,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-CP-05",
-        "action": "Secured discoveries and completed objectives persist",
+        "action": "Persist secured discoveries and completed objectives",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-CP-05",
-        "method": "Scenario simulation and regression review",
-        "expected": "Secured discoveries and completed objectives persist",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Secure clue and complete objective; fail later; verify both retained.",
         "state": "draft"
       },
       "evidence": []
@@ -10522,14 +10522,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-CP-06",
-        "action": "Committed faction losses never reverse on checkpoint restoration",
+        "action": "Prevent checkpoint rollback of committed faction losses",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-CP-06",
-        "method": "Scenario simulation and regression review",
-        "expected": "Committed faction losses never reverse on checkpoint restoration",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Restore older checkpoint after committed loss; verify loss ledger unchanged.",
         "state": "draft"
       },
       "evidence": []
@@ -10543,14 +10543,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-TC-01",
-        "action": "Territorial control evolves with story, military presence and strategic infrastructure",
+        "action": "Update local control from story and strategic state",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-TC-01",
-        "method": "Scenario simulation and regression review",
-        "expected": "Territorial control evolves with story, military presence and strategic infrastructure",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Change military presence and infrastructure; verify permitted local control transitions.",
         "state": "draft"
       },
       "evidence": []
@@ -10564,14 +10564,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-TC-02",
-        "action": "Control of roads, checkpoints, facilities and crossings does not imply control of entire regions",
+        "action": "Represent control at strategic position granularity",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-TC-02",
-        "method": "Scenario simulation and regression review",
-        "expected": "Control of roads, checkpoints, facilities and crossings does not imply control of entire regions",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Capture crossing; verify unrelated region positions unchanged.",
         "state": "draft"
       },
       "evidence": []
@@ -10585,14 +10585,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-TC-03",
-        "action": "Jack can weaken local control without automatically liberating regions",
+        "action": "Apply local weakening without automatic liberation",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-TC-03",
-        "method": "Scenario simulation and regression review",
-        "expected": "Jack can weaken local control without automatically liberating regions",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Disrupt patrol or checkpoint; verify no region-wide liberation.",
         "state": "draft"
       },
       "evidence": []
@@ -10606,14 +10606,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-TC-04",
-        "action": "Nexus destruction disrupts coordination without eliminating all Ascended presence",
+        "action": "Apply Nexus coordination disruption",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-TC-04",
-        "method": "Scenario simulation and regression review",
-        "expected": "Nexus destruction disrupts coordination without eliminating all Ascended presence",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Destroy Nexus; verify coordination reduced while surviving Ascended remain.",
         "state": "draft"
       },
       "evidence": []
@@ -10627,14 +10627,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-TC-05",
-        "action": "Settlement security, supplies and faction pressure evolve",
+        "action": "Model settlement security, supplies and pressure",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-TC-05",
-        "method": "Scenario simulation and regression review",
-        "expected": "Settlement security, supplies and faction pressure evolve",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Vary deliveries and faction pressure; verify configured settlement state changes.",
         "state": "draft"
       },
       "evidence": []
@@ -10648,14 +10648,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-TC-06",
-        "action": "Factions may reclaim strategic positions through credible movements subject to story restrictions",
+        "action": "Require physical movement for permitted reclamation",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-TC-06",
-        "method": "Scenario simulation and regression review",
-        "expected": "Factions may reclaim strategic positions through credible movements subject to story restrictions",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Attempt reclaim without movement and with valid movement; reject prohibited or impossible reclaim.",
         "state": "draft"
       },
       "evidence": []
@@ -10669,14 +10669,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-TC-07",
-        "action": "Permanently liberated or destroyed story locations cannot be reversed by automation",
+        "action": "Protect permanent story outcomes",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-TC-07",
-        "method": "Scenario simulation and regression review",
-        "expected": "Permanently liberated or destroyed story locations cannot be reversed by automation",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Attempt automated reclaim of permanently liberated or destroyed site; reject.",
         "state": "draft"
       },
       "evidence": []
@@ -10690,14 +10690,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-TC-08",
-        "action": "Jack's map reflects discovered changes, not omniscient intelligence; atlas parity mandatory",
+        "action": "Synchronize discovered control changes with atlas and player map",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-TC-08",
-        "method": "Scenario simulation and regression review",
-        "expected": "Jack's map reflects discovered changes, not omniscient intelligence; atlas parity mandatory",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Change hidden and discovered positions; verify shared geography parity and no hidden intelligence disclosure.",
         "state": "draft"
       },
       "evidence": []
@@ -10711,14 +10711,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-TC-09",
-        "action": "Communicate changes through environment, dialogue, radio and visible military activity",
+        "action": "Expose control changes through contextual cues",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-TC-09",
-        "method": "Scenario simulation and regression review",
-        "expected": "Communicate changes through environment, dialogue, radio and visible military activity",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Exercise environmental, dialogue, radio and visible activity cues; verify knowledge gates.",
         "state": "draft"
       },
       "evidence": []
@@ -10732,14 +10732,14 @@
       "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
       "assignment": {
         "id": "ENG-TC-10",
-        "action": "Territorial control never prevents required story completion",
+        "action": "Protect required story completion from territorial simulation",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-TC-10",
-        "method": "Scenario simulation and regression review",
-        "expected": "Territorial control never prevents required story completion",
+        "method": "planned deterministic scenario simulation",
+        "expected": "Simulate conflicting control changes during required mission; verify viable approved completion path.",
         "state": "draft"
       },
       "evidence": []
