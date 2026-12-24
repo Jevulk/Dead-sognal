@@ -10,7 +10,7 @@
     },
     {
       "id": "REQ-02",
-      "title": "Semantically decompose 433 draft clauses; identify omissions and duplicates",
+      "title": "Semantically review current requirements registry (501 recorded at reconciliation checkpoint); identify omissions and duplicates",
       "status": "open",
       "priority": "P0",
       "track": "B"
@@ -31,7 +31,7 @@
     },
     {
       "id": "DES-09",
-      "title": "Resume geographic review only after REQ-01 through REQ-04 pass",
+      "title": "Resume creative geographic review only after approved baseline reconciliation and verification; future implementation readiness tracked separately",
       "status": "blocked",
       "priority": "P1",
       "track": "C"
