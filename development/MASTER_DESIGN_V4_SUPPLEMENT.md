@@ -308,3 +308,30 @@ User approves five-stage progression: unidentified distant rumbling/scraping; M1
 
 ### Approved world persistence and faction warfare WP-01–06
 User approves finite active forces, controlled redeployment, credible replenishment, persistent outcomes, difficulty independent of persistence, and battle simulation validation. Ongoing war permits replenishment of personnel, machines and resources, including later reinforcement at strategic locations such as Fort Resolute; individual losses permanent, no endless waves or arbitrary respawn. Forced civilian transfers established in earlier missions support Ascended force expansion through GENESIS. Nexus destruction permanently removes platform and prohibits subsequent Nexus security reinforcement; surviving Nexus security immediately suffers coordination disruption, not automatic death or reversal of GENESIS. Exact disrupted behavior remains to be specified. Replenishment is not restricted solely to seasonal transitions; credible later deployments allowed. Checkpoint transaction rules apply. Downstream requirements, AI, maps, mission specs, tests and traceability pending.
+
+## Approved persistence, logistics and checkpoint clarification — 2026-12-23
+The following latest approvals supersede conflicting earlier wording; earlier permanent Nexus security restriction remains binding. WP identifiers here refer to the latest convoy decision set, not earlier numbering. Design approved; downstream reconciliation and implementation verification pending.
+WP-01–06: Reinforcements originate at established faction facilities or staging areas, physically travel in convoys, maintain designated strategic presence, respect finite resources, travel time and territorial control, never spawn arbitrarily, and yield to storyline and scripted variables.
+WP-07: Predetermined battles have controlled forces, reinforcement behavior and outcomes aligned with storyline, campaign timeline and world state.
+WP-08: Automated replenishment routes never interfere with active storyline missions.
+WP-09: Automated reinforcements are prohibited during predetermined mission encounters unless deliberately designed to strengthen the storyline or mission; Claire's sabotaged encounter is one example.
+WP-10: Destroyed Nexus platforms and other designated permanent strategic losses never regenerate.
+WP-11: Military deployments, convoys and replenishment align with historical period and faction development; no wartime reinforcement activity during Golden Age. Ordinary era-appropriate peacetime activity permitted.
+WP-12: Mission-specific reinforcements deliberately designed, finite, difficulty-adjusted and simulation validated.
+
+CV-01–10: Jack can observe, avoid, follow or engage Ascended convoys in unrestricted exploration; convoys have real destinations and purposes; destroyed supplies never arrive; disruption temporarily reduces receiving strength; survivors react, retreat or request assistance; wrecks persist until realistically cleared; HAVEN convoys respect their own objectives and relationship with Jack; frequency/composition reflect resources, progression and difficulty; civilian transport offers rescue opportunities prioritizing civilian survival; story-critical convoys are mission controlled. Optional encounters without repetitive HUD notifications or mandatory objectives. Future story missions cannot be broken by free-roam actions.
+
+CP-01–06 approved: encounter-specific Nexus checkpoints; destruction commits on successful encounter completion; unfinished encounters reset on death; ordinary exploration faction losses persist; secured discoveries/completed objectives persist; committed faction losses never reverse on checkpoint restoration. Reconcile with existing inventory/evidence/checkpoint rules.
+
+Reconcile master design, requirements, mission scripts, dialogue, AI, atlas and Jack map together, HUD, tests, marketing/pitch where affected, and Command Center. Verify synchronization before further creative approvals; flag genuine conflicts, no invented approvals.
+### Approved territorial control TC-01–10
+TC-01 Territorial control evolves with story, military presence and strategic infrastructure.
+TC-02 Control of roads, checkpoints, facilities and crossings does not imply control of entire regions.
+TC-03 Jack can weaken local control without automatically liberating regions.
+TC-04 Nexus destruction disrupts coordination without eliminating all Ascended presence.
+TC-05 Settlement security, supplies and faction pressure evolve.
+TC-06 Factions may reclaim strategic positions through credible movements subject to story restrictions.
+TC-07 Permanently liberated or destroyed story locations cannot be reversed by automation.
+TC-08 Jack's map reflects discovered changes, not omniscient intelligence; atlas parity mandatory.
+TC-09 Communicate changes through environment, dialogue, radio and visible military activity.
+TC-10 Territorial control never prevents required story completion. No repetitive mandatory outpost capture or maintenance.
