@@ -33,6 +33,8 @@ jobs:
           python -m unittest discover -s development -p 'test_*.py'
           python development/cross_track_controller.py > /tmp/cross-track-plan.json
           python -m unittest discover -s development -p test_execution_adapter.py
+          python development/validate_canon_sync.py
+          python development/validate_requirements.py
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -148,6 +150,23 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Verify integrated canon and Command Center source consistency
+        run: |
+          python development/validate_canon_sync.py
+          python development/validate_requirements.py
+          python development/refresh_command_center.py
+          python - <<'PY'
+          import json,re,pathlib
+          p=pathlib.Path("development")
+          d=json.loads(re.search(r'<script id="data" type="application/json">(.*?)</script>',(p/"command_center.html").read_text(),re.S)[1])
+          for name,value in d.items():
+              assert value==json.loads((p/(name+".json")).read_text()),name
+          v=json.loads(re.search(r'<script type="application/json" id="data">(.*?)</script>',(p/"unified_command_center.html").read_text(),re.S)[1])
+          assert v["design"]["requirements"]==d["requirements"]["requirements"]
+          assert v["design"]["reconciliation"]==json.loads((p/"canon_sync_manifest.json").read_text())
+          assert v["game"]["status"]==d["status"]
+          assert v["proposal"]==json.loads((p.parent/"sponsorship/project_plan.json").read_text())
+          PY
       - name: Independently verify integrated candidate
         id: mobile
         run: |
@@ -192,7 +211,7 @@ jobs:
             gh workflow run ai-development-batch.yml --ref develop -f remaining="$remaining"
           fi
       - name: Record failed verification without advancing
-        if: failure() && steps.mobile.outcome == 'failure'
+        if: failure()
         env:
           CANDIDATE: ${{ needs.publish.outputs.candidate }}
         run: |
