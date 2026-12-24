@@ -342,6 +342,191 @@
       "verification": "partial",
       "implementation": "unverified",
       "tests": []
+    },
+    {
+      "id": "DEC-010",
+      "decision": "Porch-light narrative continuity",
+      "approval_evidence": {
+        "reference": "Story Lock v1.22 B32–B34; Dialogue v1.37 entries 9–12,70",
+        "original_source_verification": "library source excerpts inspected; later supersession audit pending"
+      },
+      "master_location": null,
+      "mission_scene_links": [
+        "M1 Opening",
+        "M7 scene 03",
+        "Epilogue"
+      ],
+      "requirement_ids": [],
+      "artifact_links": [
+        {
+          "component": "master",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "mission specifications",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "dialogue",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "gameplay tests",
+          "location": null,
+          "status": "pending"
+        }
+      ],
+      "contradictions": [],
+      "verification": "partial",
+      "implementation": "unverified",
+      "tests": []
+    },
+    {
+      "id": "DEC-011",
+      "decision": "Route 12 evidence chain without premature confirmation",
+      "approval_evidence": {
+        "reference": "Dialogue v1.37 entries 59–64,66–73,92–102; Story Lock B26",
+        "original_source_verification": "library source excerpts inspected; later supersession audit pending"
+      },
+      "master_location": null,
+      "mission_scene_links": [
+        "M6 scenes 02/04",
+        "M7 scenes 02–04",
+        "M8 scenes 04–06"
+      ],
+      "requirement_ids": [],
+      "artifact_links": [
+        {
+          "component": "master",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "mission specifications",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "dialogue",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "gameplay tests",
+          "location": null,
+          "status": "pending"
+        }
+      ],
+      "contradictions": [],
+      "verification": "partial",
+      "implementation": "unverified",
+      "tests": []
+    },
+    {
+      "id": "DEC-012",
+      "decision": "War-damaged overnight closure and maintenance access",
+      "approval_evidence": {
+        "reference": "Dialogue v1.37 entries 74–91",
+        "original_source_verification": "library source excerpts inspected; later supersession audit pending"
+      },
+      "master_location": null,
+      "mission_scene_links": [
+        "M7 scenes 05–06",
+        "M8 scenes 01–02"
+      ],
+      "requirement_ids": [],
+      "artifact_links": [
+        {
+          "component": "master",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "mission specifications",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "dialogue",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "gameplay tests",
+          "location": null,
+          "status": "pending"
+        }
+      ],
+      "contradictions": [],
+      "verification": "partial",
+      "implementation": "unverified",
+      "tests": []
+    },
+    {
+      "id": "DEC-013",
+      "decision": "Relief officer rescue and reciprocal relationship",
+      "approval_evidence": {
+        "reference": "Dialogue v1.37 entries 85–87; M9 working lines 120–123 (not locked dialogue)",
+        "original_source_verification": "library source excerpts inspected; later supersession audit pending"
+      },
+      "master_location": null,
+      "mission_scene_links": [
+        "M8 scene 01",
+        "M9 scene 06",
+        "M13 betrayal (identity cross-check pending)"
+      ],
+      "requirement_ids": [],
+      "artifact_links": [
+        {
+          "component": "master",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "mission specifications",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "dialogue",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "gameplay tests",
+          "location": null,
+          "status": "pending"
+        }
+      ],
+      "contradictions": [],
+      "verification": "partial",
+      "implementation": "unverified",
+      "tests": []
     }
-  ]
+  ],
+  "dialogue_audit": {
+    "source": "DEAD-SIGNAL-Dialogue-v1.37.csv",
+    "library_file_id": "libfile_9fde3e32f2bc81919cd3ea1c7116eece",
+    "mission_counts": [
+      13,
+      12,
+      13,
+      14,
+      5,
+      8,
+      17,
+      21
+    ],
+    "approved_or_locked": 103,
+    "mission9": "Working line",
+    "mission10": "Draft",
+    "flags": [
+      "Watcher speaker naming M3–5",
+      "M17 Walter water/banks line entry 131 may belong to M19; verify original approval before moving",
+      "M9/M10 dialogue status differs from later mission approval; recover exact final wording"
+    ]
+  }
 }
