@@ -1,0 +1,133 @@
+index,Mission,Cue,Speaker,Performance,Line,Approval
+0,1,Opening,Emma,,You said you were done.,Approved
+1,1,Opening,Jack,,I was.,Approved
+2,1,Opening,Emma,,Then make your own.,Approved
+3,1,Opening,Jack,,You're the reason he begs.,Approved
+4,1,Opening,Emma,,He's hungry.,Approved
+5,1,Opening,Jack,,He ate twenty minutes ago.,Approved
+6,1,Opening,Jack,,You riding with me?,Approved
+7,1,Opening,Emma,,No. You talk to dispatch the entire way.,Approved
+8,1,Opening,Claire,,She's got you there.,Approved
+9,1,Opening,Claire,,"Hey, if you get home before us, leave the porch light on.",Approved
+10,1,Opening,Jack,,Assuming it works.,Approved
+11,1,Opening,Jack,,Still works. You just have to ask twice.,Approved
+12,1,Opening,Claire,,How long have you been telling me you're going to fix that?,Approved
+13,2,Opening,Jack,,Elevator's over here.,Approved
+14,2,Opening,Emma,,"Come on, old man. It's four floors.",Approved
+15,2,Opening,Voss,,I hear you took the stairs.,Approved
+16,2,Opening,Emma,,All four flights.,Approved
+17,2,Opening,Voss,,I remember when four steps was a pretty good day.,Approved
+18,2,Opening,Emma,,I'm getting better.,Approved
+19,2,Opening,Voss,,I'd say you are.,Approved
+20,2,Opening,Jack,,Adrian.,Approved
+21,2,Opening,Voss,,Jack?,Approved
+22,2,Opening,Jack,,I don't think I've ever properly thanked you.,Approved
+23,2,Opening,Voss,,You have.,Approved
+24,2,Opening,Voss,,Every time I see that.,Approved
+25,3,Opening,Dispatch,,"Mercer, you available?",Approved
+26,3,Opening,Jack,,Just leaving the hospital. What've you got?,Approved
+27,3,Opening,Dispatch,,Crossing unit is acting up again. People are starting to get impatient.,Approved
+28,3,Opening,Jack,,Wouldn't want to ruin anybody's morning.,Approved
+29,3,Opening,Driver,,Any chance we're getting through here today?,Approved
+30,3,Opening,Jack,,Depends. You in a hurry?,Approved
+31,3,Opening,Driver,,I'm already late.,Approved
+32,3,Opening,Jack,,"Well, that takes some pressure off.",Approved
+33,3,Opening,Responder,,Maintenance complete. Object tracking verification required.,Approved
+34,3,Opening,Responder,,Visual contact established.,Approved
+35,3,Opening,Dispatch,,How's it looking?,Approved
+36,3,Opening,Jack,,It can see me again.,Approved
+37,3,Opening,Dispatch,,Good. Let's keep it that way.,Approved
+38,4,02  Last call,Dispatch,,"Mercer, where are you?",Approved
+39,4,02  Last call,Jack,,Just finishing up. What’s going on?,Approved
+40,4,02  Last call,Dispatch,,We’ve got multiple system failures across the valley. Stand by.,Approved
+41,4,02  Last call,Unknown operator,,We’re losing authorization at the northern relay.,Approved
+42,4,02  Last call,Jack,,Dispatch?,Approved
+43,4,03  18:48 | Still connected,Claire,,"Jack, it’s changed. We’re on the hospital bus. They’re taking us to—",Approved
+44,4,03  18:48 | Still connected,Jack,,Claire?,Approved
+45,4,03  18:48 | Still connected,Jack,,Claire!,Approved
+46,4,04  18:50–18:51 | The view north,Woman,,Hang on. I’ve almost got it.,Approved
+47,4,04  18:50–18:51 | The view north,Jack,,You pull. I’ll lift.,Approved
+48,4,05  Before 18:54 | Back in the truck,Civilian,,Get out of here!,Approved
+49,4,05  Before 18:54 | Back in the truck,Responder,,Visual contact established.,Approved
+50,4,05  Before 18:54 | Back in the truck,Responder,,Jack Mercer. Remain where you are.,Approved
+51,4,05  Before 18:54 | Back in the truck,Jack,,What the hell?,Approved
+52,5,Opening,Responder,,Identity confirmed. Crossing restricted.,Approved
+53,5,Opening,Jack,,Run the maintenance override.,Approved
+54,5,Opening,Responder,,Override denied.,Approved
+55,5,Opening,Jack,"(quietly, behind the truck) ",Still can’t see through a truck.,Approved
+56,5,Opening,Responder,(if detected) ,Step back. Enforcement will be dispatched.,Approved
+57,6,01 • The third set of footsteps,Jack,,Claire? Em?,Approved
+58,6,01 • The third set of footsteps,Jack,,"Yeah. I thought they might be here, too.",Approved
+59,6,02 • The notice,Neighbor,,Jack? I saw them get on.,Approved
+60,6,02 • The notice,Jack,,Which bus?,Approved
+61,6,02 • The notice,Neighbor,,I couldn’t see the number. West bay. Claire was helping a man onto the lift.,Approved
+62,6,02 • The notice,Jack,,"You saw Emma, too?",Approved
+63,6,02 • The notice,Neighbor,,She was holding his chair steady.,Approved
+64,6,04 • The empty rail,Jack,,Twelve.,Approved
+65,7,01 • 22:00 | Get inside dispatch,Dispatcher,,Under the arm. I can’t hold it much longer.,Locked
+66,7,02 • Restore local dispatch,Jack,,I need the run sheet for Twelve.,Locked
+67,7,02 • Restore local dispatch,Dispatcher,,It’s in there. We can still take calls. We can’t send anything out.,Locked
+68,7,03 • Before 02:00 | One radio,Jack,,Brookhaven dispatch. Anyone have eyes on Route Twelve?,Locked
+69,7,03 • Before 02:00 | One radio,Jack,,"Claire, I should’ve…",Locked
+70,7,03 • Before 02:00 | One radio,Claire,Stored at 20:12. Preserve dropout. No static in clip.,"Jack, it’s me. Emma’s here. We made it to the … [signal drops] … if you get home first, leave the porch light on.",Locked
+71,7,03 • Before 02:00 | One radio,Jack,Once on first depot playback. Live static after release.,Claire? I’m here. Say that last part again.,Locked
+72,7,04 • 02:00 | Follow the paper,Dispatcher,,Fairgrounds called in their count. Twelve never got there.,Locked
+73,7,04 • 02:00 | Follow the paper,Jack,,They changed the route before they told us to leave.,Locked
+74,7,05 • The road is gone,Recovery lead,Crew channel,We’ve got another one underneath it. Take the weight. Easy.,Locked
+75,7,05 • The road is gone,Jack,,Can I get through on foot?,Locked
+76,7,05 • The road is gone,Dispatcher,,They were fighting under the tracks. There’s a truck right across the walk.,Locked
+77,7,05 • The road is gone,Jack,,There’s a service door on the south wall.,Locked
+78,7,05 • The road is gone,Dispatcher,,That’s what they’re trying to get to.,Locked
+79,7,06 • 02:00–06:51 | Stay close to the crews,Jack,,"When you get that cab off the door, wake me.",Locked
+80,7,06 • 02:00–06:51 | Stay close to the crews,Dispatcher,,You’ll hear it.,Locked
+81,7,06 • 02:00–06:51 | Stay close to the crews,Recovery lead,Crew channel,South door’s clear. Who’s got the panel key?,Locked
+82,8,"01 • Day two, 06:51 | The south door",Jack,,I’ve got it.,Locked
+83,8,"01 • Day two, 06:51 | The south door",Recovery lead,Crew channel,We can move the cab. We can’t move that whole line.,Locked
+84,8,"01 • Day two, 06:51 | The south door",Jack,,I only need the walk.,Locked
+85,8,"01 • Day two, 06:51 | The south door",Relief officer,,Look at me. You hit?,Locked
+86,8,"01 • Day two, 06:51 | The south door",Jack,,No. You?,Locked
+87,8,"01 • Day two, 06:51 | The south door",Relief officer,,Ask me when we’re out of here.,Locked
+88,8,02 • Morning | Open the maintenance walk,Jack,,"When I take the weight, pull it toward you.",Locked
+89,8,02 • Morning | Open the maintenance walk,Relief officer,,Ready.,Locked
+90,8,02 • Morning | Open the maintenance walk,Jack,,Now.,Locked
+91,8,02 • Morning | Open the maintenance walk,Relief officer,,There’s a spare in the cab. Your call.,Locked
+92,8,04 • Late morning | Identify the stop,Relief officer,,Who are you looking for?,Locked
+93,8,04 • Late morning | Identify the stop,Jack,,My wife. My daughter. They were on Twelve.,Locked
+94,8,04 • Late morning | Identify the stop,Relief officer,,Then check who signed them in. Buses move. The books stay.,Locked
+95,8,"05 • Day two, 12:51–18:51 | The handoff",Jack,,That’s Claire. That’s her signature.,Locked
+96,8,"05 • Day two, 12:51–18:51 | The handoff",Intake clerk,,She stayed through the night. We had more people than beds.,Locked
+97,8,"05 • Day two, 12:51–18:51 | The handoff",Jack,,Was my daughter with her?,Locked
+98,8,"05 • Day two, 12:51–18:51 | The handoff",Intake clerk,,I took over at noon. The night sheets are still coming back.,Locked
+99,8,06 • Dusk into night | Find Twelve,Jack,,Where’d you take them?,Locked
+100,8,06 • Dusk into night | Find Twelve,Driver,Route 12 driver,I brought the bus back. I didn’t bring them back.,Locked
+101,8,06 • Dusk into night | Find Twelve,Jack,,Who did?,Locked
+102,8,06 • Dusk into night | Find Twelve,Driver,Route 12 driver,They split the load. Intake kept the changes.,Locked
+103,9,01 • 06:51 | The tray,Jack,,That’s my kid’s handwriting.,Working line
+104,9,01 • 06:51 | The tray,Emma · written,,We’re off 12. Ask at the loading bay.,Working line
+105,9,01 • 06:51 | The tray,Night clerk,,She made me promise I’d keep that copy.,Working line
+106,9,01 • 06:51 | The tray,Jack,,Did you see which way they went?,Working line
+107,9,01 • 06:51 | The tray,Night clerk,,I saw her get those two kids aboard. Then I had a room full of people looking for their kids.,Working line
+108,9,03 • 18:51 | The record,CPA colleague,,That’s our station. I was on relief when it came through.,Working line
+109,9,03 • 18:51 | The record,Jack,,Can you get the rest of it?,Working line
+110,9,03 • 18:51 | The record,CPA colleague,,"That’s all we got, Jack.",Working line
+111,9,03 • 18:51 | The record,CPA colleague,,The woman who loaded that van comes in with the morning empties. She counts every chair before she hands over the keys.,Working line
+112,9,03 • 18:51 | The record,Relief officer,,Still looking for Twelve?,Working line
+113,9,03 • 18:51 | The record,Jack,,Found the bus.,Working line
+114,9,04 • Night to 06:51 | The ride,Volunteer,,I put the brother and sister on. Ben Ortiz was driving.,Working line
+115,9,04 • Night to 06:51 | The ride,Jack,,A woman and a teenage girl. The girl helped with the chairs.,Working line
+116,9,04 • Night to 06:51 | The ride,Volunteer,,I saw her on the ground. I was inside strapping people in when we pulled out. Ask Ben who got off.,Working line
+117,9,04 • Night to 06:51 | The ride,Relief officer,,We’re going up there. You can ride with us.,Working line
+118,9,"05 • Day four, midday | A seat on the truck",Civilian,,My husband’s still out there. I’m waiting for him.,Working line
+119,9,"05 • Day four, midday | A seat on the truck",Relief officer,,She said she’s staying.,Working line
+120,9,06 • Afternoon | Get the officer out,Relief officer,,Get them inside!,Working line
+121,9,06 • Afternoon | Get the officer out,Jack,,Look at me. You hit?,Working line
+122,9,06 • Afternoon | Get the officer out,Relief officer,,Ask me when we’re out of here.,Working line
+123,9,06 • Afternoon | Get the officer out,Jack,Quiet. Wait for the laugh.,We’re out.,Working line
+124,9,07 • 18:51 | Seventy-two hours,Jack,,I’ve got the seats he left with. Who counted them at the other end?,Working line
+125,9,07 • 18:51 | Seventy-two hours,Relief officer,,The crew at the rail shelter. I’ll put your name on the next run.,Working line
+126,10,03 • Maya’s count,Maya,,These two stayed together. Whoever fixed that sheet got them here.,Draft
+127,10,03 • Maya’s count,Jack,Pride breaks through.,My daughter did.,Draft
+128,10,03 • Maya’s count,Maya,,Then she got them here.,Draft
+129,10,03 • Maya’s count,Jack,,So who picked her up?,Draft
+130,10,04 • The first wall,Jack,Remove the line. Leave her note.,I kept following the bus.,Draft
+131,19,Opening,Walter,,We kept the water moving. Never got the two banks talking again.,Approved
