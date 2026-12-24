@@ -4,6 +4,42 @@ import subprocess
 import sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
+def validate_revisions(decisions):
+    errors = []
+    by_id = {d["id"]: d for d in decisions if d.get("id")}
+    if len(by_id) != len(decisions):
+        errors.append("Missing or duplicate decision ID")
+    successors = {}
+    for d in decisions:
+        previous = d.get("supersedes")
+        if not previous:
+            continue
+        key = d["id"]
+        if previous not in by_id or previous == key:
+            errors.append("Invalid supersession: " + key)
+        if previous in successors:
+            errors.append("Competing revisions: " + previous)
+        successors[previous] = key
+        approval = d.get("revision_approval", {})
+        if approval.get("status") != "approved" or not approval.get("reference") or not approval.get("approved_by_user"):
+            errors.append("Missing revision approval: " + key)
+        if not d.get("impact_assessment") or not d.get("affected_artifacts"):
+            errors.append("Missing revision impact assessment: " + key)
+        if previous in by_id and by_id[previous].get("superseded_by") != key:
+            errors.append("Missing reciprocal supersession: " + key)
+    for key, d in by_id.items():
+        if d.get("superseded_by") and successors.get(key) != d["superseded_by"]:
+            errors.append("Orphan supersession: " + key)
+        seen = set()
+        cursor = key
+        while cursor in successors:
+            if cursor in seen:
+                errors.append("Supersession cycle: " + key)
+                break
+            seen.add(cursor)
+            cursor = successors[cursor]
+    return errors
+
 def report(root=ROOT):
     folder = root / "development"
     manifest = json.loads((folder / "canon_sync_manifest.json").read_text())
@@ -18,6 +54,7 @@ def report(root=ROOT):
     if len(ids) != len(set(ids)):
         errors.append("Duplicate requirement IDs")
     trace = json.loads((root / manifest["decision_registry"]).read_text())
+    errors.extend(validate_revisions(trace["decisions"]))
     for decision in trace["decisions"]:
         for key in decision.get("requirement_ids", []):
             if key not in ids:
