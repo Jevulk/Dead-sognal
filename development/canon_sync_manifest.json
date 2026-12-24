@@ -89,5 +89,17 @@
       ],
       "approval": "User explicitly reconfirmed 2026-12-23"
     }
-  ]
+  ],
+  "change_control": {
+    "policy": "Approved decisions are controlled baselines, not immutable. Authorized revisions are permitted through established checks and balances.",
+    "required": [
+      "Identify existing approval and proposed revision",
+      "Assess conflicts and downstream impacts",
+      "Obtain explicit user approval for substantive revision",
+      "Record supersession and retain historical evidence",
+      "Synchronize master and all affected artifacts",
+      "Validate and verify publication before closure"
+    ],
+    "prohibited": "Unauthorized or silent changes; never block a properly approved revision merely because it changes prior canon."
+  }
 }
