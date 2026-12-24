@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "adecbffd7bf452bb87e015d2b315831f4154beb3",
+  "source_blob": "45fa3015272887a44874ca2712f3df1b08ed0600",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -10740,6 +10740,153 @@
         "id": "TEST-TC-10",
         "method": "Scenario simulation and regression review",
         "expected": "Territorial control never prevents required story completion",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-PLAY-01",
+      "source": "DS-PLAY",
+      "source_clause": "Main objective remains visible during gameplay, advances automatically and cannot be untracked; hide HUD during cinematics.",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Detailed acceptance, original approval provenance and implementation verification pending",
+      "assignment": {
+        "id": "ENG-DS-PLAY-01",
+        "action": "Main objective remains visible during gameplay, advances automatically and cannot be untracked; hide HUD during cinematics.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-PLAY-01",
+        "method": "pending_review",
+        "expected": "Main objective remains visible during gameplay, advances automatically and cannot be untracked; hide HUD during cinematics.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-PLAY-02",
+      "source": "DS-PLAY",
+      "source_clause": "One selected side objective appears below the main objective; journal permits selection or untracking and updates known map markers.",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Detailed acceptance, original approval provenance and implementation verification pending",
+      "assignment": {
+        "id": "ENG-DS-PLAY-02",
+        "action": "One selected side objective appears below the main objective; journal permits selection or untracking and updates known map markers.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-PLAY-02",
+        "method": "pending_review",
+        "expected": "One selected side objective appears below the main objective; journal permits selection or untracking and updates known map markers.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-PLAY-03",
+      "source": "DS-PLAY",
+      "source_clause": "Field journal records active main and accepted side missions, priority, completed history, notes and clues; preserve tracking across saves and seasons without revealing puzzle solutions.",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Detailed acceptance, original approval provenance and implementation verification pending",
+      "assignment": {
+        "id": "ENG-DS-PLAY-03",
+        "action": "Field journal records active main and accepted side missions, priority, completed history, notes and clues; preserve tracking across saves and seasons without revealing puzzle solutions.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-PLAY-03",
+        "method": "pending_review",
+        "expected": "Field journal records active main and accepted side missions, priority, completed history, notes and clues; preserve tracking across saves and seasons without revealing puzzle solutions.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-PLAY-04",
+      "source": "DS-PLAY",
+      "source_clause": "Select Normal, Medium or Difficult at initial setup. Normal permits subtle hints and helper solutions; Medium reduces assistance; Difficult permits only subtle help. Scale enemy strength, numbers and mission requirements within approved finite encounter rules.",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Detailed acceptance, original approval provenance and implementation verification pending",
+      "assignment": {
+        "id": "ENG-DS-PLAY-04",
+        "action": "Select Normal, Medium or Difficult at initial setup. Normal permits subtle hints and helper solutions; Medium reduces assistance; Difficult permits only subtle help. Scale enemy strength, numbers and mission requirements within approved finite encounter rules.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-PLAY-04",
+        "method": "pending_review",
+        "expected": "Select Normal, Medium or Difficult at initial setup. Normal permits subtle hints and helper solutions; Medium reduces assistance; Difficult permits only subtle help. Scale enemy strength, numbers and mission requirements within approved finite encounter rules.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-PLAY-05",
+      "source": "DS-PLAY",
+      "source_clause": "Free exploration, ordinary travel and unplanned battles use safe local respawn; active encounters use encounter-specific checkpoints; critical traversal may restart at mission start. Tracking a main objective alone does not create a checkpoint.",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Detailed acceptance, original approval provenance and implementation verification pending",
+      "assignment": {
+        "id": "ENG-DS-PLAY-05",
+        "action": "Free exploration, ordinary travel and unplanned battles use safe local respawn; active encounters use encounter-specific checkpoints; critical traversal may restart at mission start. Tracking a main objective alone does not create a checkpoint.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-PLAY-05",
+        "method": "pending_review",
+        "expected": "Free exploration, ordinary travel and unplanned battles use safe local respawn; active encounters use encounter-specific checkpoints; critical traversal may restart at mission start. Tracking a main objective alone does not create a checkpoint.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-PLAY-06",
+      "source": "DS-PLAY",
+      "source_clause": "Retain equipment, ammunition, resources, independent secured clues, completed objectives and committed world progress. Mission-critical evidence commits on successful objective completion or extraction; unsecured evidence must be reacquired after death or capture.",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Detailed acceptance, original approval provenance and implementation verification pending",
+      "assignment": {
+        "id": "ENG-DS-PLAY-06",
+        "action": "Retain equipment, ammunition, resources, independent secured clues, completed objectives and committed world progress. Mission-critical evidence commits on successful objective completion or extraction; unsecured evidence must be reacquired after death or capture.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-PLAY-06",
+        "method": "pending_review",
+        "expected": "Retain equipment, ammunition, resources, independent secured clues, completed objectives and committed world progress. Mission-critical evidence commits on successful objective completion or extraction; unsecured evidence must be reacquired after death or capture.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-PLAY-07",
+      "source": "DS-PLAY",
+      "source_clause": "Previously viewed cinematics are skippable on retry; preserve approved Nexus transaction rules and never reverse committed faction losses.",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Detailed acceptance, original approval provenance and implementation verification pending",
+      "assignment": {
+        "id": "ENG-DS-PLAY-07",
+        "action": "Previously viewed cinematics are skippable on retry; preserve approved Nexus transaction rules and never reverse committed faction losses.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-PLAY-07",
+        "method": "pending_review",
+        "expected": "Previously viewed cinematics are skippable on retry; preserve approved Nexus transaction rules and never reverse committed faction losses.",
         "state": "draft"
       },
       "evidence": []
