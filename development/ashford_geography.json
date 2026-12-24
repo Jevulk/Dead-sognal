@@ -354,5 +354,106 @@
   ],
   "model": "schematic distance × sqrt(area/660000) × 1.3; 30 mph; not actual travel",
   "playerMapPolicy": "shared geographic source; discovered locations only; story access restrictions preserved",
-  "homeReturn": "cinematic transitions excluded from mandatory player travel; no new travel mode assumed"
+  "homeReturn": "cinematic transitions excluded from mandatory player travel; no new travel mode assumed",
+  "localCoordinates": {
+    "Home": {
+      "name": "Mercer house",
+      "coordinates": [
+        104,
+        240
+      ]
+    },
+    "Hospital": {
+      "name": "Hospital",
+      "coordinates": [
+        342,
+        136
+      ]
+    },
+    "Crossing": {
+      "name": "Crossing",
+      "coordinates": [
+        346,
+        333
+      ]
+    },
+    "Work": {
+      "name": "Service route",
+      "coordinates": [
+        136,
+        476
+      ]
+    },
+    "Bay": {
+      "name": "Loading bay",
+      "coordinates": [
+        547,
+        132
+      ]
+    },
+    "Depot": {
+      "name": "Dispatch depot",
+      "coordinates": [
+        577,
+        325
+      ]
+    },
+    "Shelter": {
+      "name": "Local shelter",
+      "coordinates": [
+        763,
+        447
+      ]
+    },
+    "Pass": {
+      "name": "Underpass",
+      "coordinates": [
+        940,
+        303
+      ]
+    },
+    "Annex": {
+      "name": "Ashford annex",
+      "coordinates": [
+        949,
+        107
+      ]
+    },
+    "Yard": {
+      "name": "Bus yard",
+      "coordinates": [
+        759,
+        95
+      ]
+    },
+    "Ridge": {
+      "name": "Ridge stop",
+      "coordinates": [
+        968,
+        508
+      ]
+    },
+    "Rail": {
+      "name": "Refuge",
+      "coordinates": [
+        516,
+        522
+      ]
+    }
+  },
+  "localCoordinateStatus": "Recovered original atlas schematic; not calibrated or equivalent to regional coordinates",
+  "unresolvedMissionPlacements": [
+    {
+      "mission": 11,
+      "location": "Receiving center"
+    },
+    {
+      "mission": 12,
+      "location": "Corridor and freight yard"
+    },
+    {
+      "mission": 15,
+      "location": "Civilian rescue maintenance gate"
+    }
+  ]
 }
