@@ -3,7 +3,7 @@ import subprocess
 import tempfile
 import unittest
 from pathlib import Path
-from validate_canon_sync import report
+from validate_canon_sync import report, REQUIRED_ARTIFACTS
 
 class CanonSyncTests(unittest.TestCase):
     def setUp(self):
@@ -16,7 +16,7 @@ class CanonSyncTests(unittest.TestCase):
         self.master.write_text("Hawthorne Dam")
         self.registry = {"source_blob": subprocess.check_output(["git","hash-object",str(self.master)],text=True).strip(),"requirements":[{"id":"R1"}]}
         self.trace = {"decisions":[{"id":"D1","requirement_ids":["R1"]}]}
-        self.manifest = {"canonical_master":"development/master.md","requirements":"development/requirements.json","decision_registry":"development/trace.json","gate_status":"closed","artifacts":[{"id":"atlas","status":"verified","evidence":"fixture"},{"id":"game_map","status":"verified","evidence":"fixture"}],"canonical_terms":[{"approved":"Hawthorne Dam","obsolete":["Mercer Dam"]}]}
+        self.manifest = {"canonical_master":"development/master.md","requirements":"development/requirements.json","decision_registry":"development/trace.json","gate_status":"closed","artifacts":[{"id": key, "status":"verified", "evidence":{"closure_review":"test fixture","remaining":[]}} for key in sorted(REQUIRED_ARTIFACTS)],"canonical_terms":[{"approved":"Hawthorne Dam","obsolete":["Mercer Dam"]}]}
     def check(self):
         for name,obj in [("requirements.json",self.registry),("trace.json",self.trace),("canon_sync_manifest.json",self.manifest)]:
             (self.d/name).write_text(json.dumps(obj))
