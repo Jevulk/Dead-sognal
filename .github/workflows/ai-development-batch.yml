@@ -88,6 +88,7 @@ jobs:
     outputs:
       candidate: ${{ steps.integrate.outputs.candidate }}
       changed: ${{ steps.integrate.outputs.changed }}
+      superseded: ${{ steps.integrate.outputs.superseded }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -104,9 +105,10 @@ jobs:
           BASE="$GITHUB_SHA"
           LATEST="$(git rev-parse origin/develop)"
           if [ "$LATEST" != "$BASE" ]; then
-            git merge-base --is-ancestor "$BASE" "$LATEST" || exit 0
+            git merge-base --is-ancestor "$BASE" "$LATEST" || exit 1
             if git diff --name-only "$BASE" "$LATEST" | grep -Ev '^development/(program_backlog[.]json|baseline_priority_audit[.]json|design_review_tracker[.]json|command_center[.]html)$' | grep -q .; then
               echo "::notice::Runtime or unclassified changes superseded candidate"
+              echo "superseded=true" >> "$GITHUB_OUTPUT"
               exit 0
             fi
             git merge --ff-only "$LATEST"
@@ -167,7 +169,11 @@ jobs:
         run: |
           git fetch origin develop
           if [ "$(git rev-parse origin/develop)" != "$CANDIDATE" ]; then
-            echo "Superseded candidate; no tracker write or continuation"
+            echo "Superseded candidate; no tracker write"
+            remaining=$(python -c 'import os; print(max(0,min(2,int(os.environ.get("REMAINING") or "2"))-1))')
+            if [ "$remaining" -gt 0 ]; then
+              gh workflow run ai-development-batch.yml --ref develop -f remaining="$remaining"
+            fi
             exit 0
           fi
           test "$(git rev-parse HEAD)" = "$CANDIDATE"
@@ -213,3 +219,26 @@ jobs:
           git add development/status.json
           git commit -m "Record failed integrated candidate verification"
           git push origin HEAD:refs/heads/develop
+
+  retry-superseded:
+    needs: publish
+    if: needs.publish.outputs.superseded == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: develop
+          persist-credentials: false
+      - name: Retry against current develop within remaining budget
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REMAINING: ${{ inputs.remaining }}
+        run: |
+          remaining=$(python -c 'import os; print(max(0,min(2,int(os.environ.get("REMAINING") or "2"))-1))')
+          if [ "$(python development/continuation.py "$remaining")" = continue ]; then
+            gh workflow run ai-development-batch.yml --ref develop -f remaining="$remaining"
+          fi
