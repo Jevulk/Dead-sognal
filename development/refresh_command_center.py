@@ -11,3 +11,27 @@ s,n=re.subn(r'(<script id="data" type="application/json">).*?(</script>)',lambda
 assert n==1
 p.write_text(s)
 print("Command center refreshed")
+
+# Refresh the four-tab dashboard from the same checkout.
+u=root/"unified_command_center.html"
+html=u.read_text()
+pattern=r'(<script type="application/json" id="data">)(.*?)(</script>)'
+match=re.search(pattern,html,re.S)
+assert match, "Unified dashboard data block missing"
+d=json.loads(match[2])
+d["game"]["status"]=data["status"]
+d["automation"]["execution"]=data["status"].get("execution",{})
+d["automation"]["runner"]=data["status"].get("runner",{})
+d["design"]["reviews"]=data["design_review_tracker"]["items"]
+d["design"]["requirements"]=data["requirements"]["requirements"]
+d["design"]["semantic_review"]=data["requirements"]["semantic_review"]
+d["design"]["reconciliation"]=json.loads((root/"canon_sync_manifest.json").read_text())
+d["proposal"]=json.loads((root.parent/"sponsorship/project_plan.json").read_text())
+d["game"]["milestones"]=data["release_registry"].get("milestones",d["game"]["milestones"])
+payload=json.dumps(d,ensure_ascii=False).replace("<",r"\u003c")
+html,n=re.subn(pattern,lambda m:m[1]+payload+m[3],html,flags=re.S)
+assert n==1
+html=re.sub(r'Production v[0-9.]+(?=</p>)',lambda m:"Production "+data["status"]["production"],html)
+u.write_text(html)
+assert json.loads(re.search(pattern,u.read_text(),re.S)[2])==d
+print("Unified dashboard refreshed")
