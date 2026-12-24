@@ -246,3 +246,109 @@ Existing atlas v1.28 regional schematic coordinates, canvas 1100 x 600. Scenario
 
 ## Recommendation
 Prototype 48 square miles first, compare 24 and 108; retain 192 and 1200 as stress scenarios. Do not approve final footprint until all mission routes, settlement footprints, road topology, elevation, sightlines, seasonal accessibility, convoy staging, exploration density, streaming performance and actual measured traversal are validated. Target average mandatory travel near 10 minutes per mission, regional vehicle travel 10–15 minutes, major expeditions 15–25 minutes; exceptions justified by meaningful gameplay. Preserve peaceful travel and avoid forced encounters. No arbitrary fast travel or teleportation introduced. Correct stale atlas M17 return and M18 start/route and Hawthorne Dam naming without moving pins. Atlas and player map must share underlying geography, with discovery gating. Remaining work: recover all mission routes and actual terrain/road data, validate local footprint budgets, simulate all missions, independently verify results, synchronize affected artifacts and published Command Center. Escalate genuine design conflicts immediately; routine corrections autonomous.
+
+## Additional user-approved evaluation scope
+Preserve the existing map appearance and geographic identity. Recommend terrain, elevation and topography only where justified by master requirements, mission movement, hydrology, sightlines, accessibility or exploration; document rationale and impacts before substantive changes. Explicitly evaluate 108 mi² alongside 24, 48, 192 and original 1200. After authoritative mission reconciliation, measure quarter/half/full map crossings separately for mandatory within-mission legs, between-mission transitions, cumulative mission route length, uninterrupted player-controlled travel and optional exploration. Separate cinematic transitions from actual player travel; distinguish distance traveled from geographic displacement. Use calibrated map span and road topology, not schematic canvas alone. Report counts and percentages, travel mode, seasonal effects, longest uninterrupted leg, and distribution across campaign sessions. A long optional crossing is not a pacing defect. No final scale approval inferred.
+
+Illustrative equivalent-square crossing times (minutes; walk 3 mph, run 7 mph, convoy/road average 30 mph, clear road 45 mph; no obstacles):
+[
+  {
+    "area": 48,
+    "span": 6.928203230275509,
+    "crossings": [
+      {
+        "fraction": 0.25,
+        "minutes": [
+          35,
+          15,
+          3,
+          2
+        ]
+      },
+      {
+        "fraction": 0.5,
+        "minutes": [
+          69,
+          30,
+          7,
+          5
+        ]
+      },
+      {
+        "fraction": 1,
+        "minutes": [
+          139,
+          59,
+          14,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "area": 108,
+    "span": 10.392304845413264,
+    "crossings": [
+      {
+        "fraction": 0.25,
+        "minutes": [
+          52,
+          22,
+          5,
+          3
+        ]
+      },
+      {
+        "fraction": 0.5,
+        "minutes": [
+          104,
+          45,
+          10,
+          7
+        ]
+      },
+      {
+        "fraction": 1,
+        "minutes": [
+          208,
+          89,
+          21,
+          14
+        ]
+      }
+    ]
+  },
+  {
+    "area": 192,
+    "span": 13.856406460551018,
+    "crossings": [
+      {
+        "fraction": 0.25,
+        "minutes": [
+          69,
+          30,
+          7,
+          5
+        ]
+      },
+      {
+        "fraction": 0.5,
+        "minutes": [
+          139,
+          59,
+          14,
+          9
+        ]
+      },
+      {
+        "fraction": 1,
+        "minutes": [
+          277,
+          119,
+          28,
+          18
+        ]
+      }
+    ]
+  }
+]
