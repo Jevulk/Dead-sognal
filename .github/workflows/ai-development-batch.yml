@@ -52,13 +52,11 @@ jobs:
               echo "Continuation: $decision"
               if [ "$decision" = roadmap_exhausted ]; then
                 rm -f development/ai-advisory.json development/semantic-advisory.json
-                if python development/ai_planner.py engineering_review && [ -f development/ai-advisory.json ]; then
-                  if python development/requirements_admission.py --validate-review; then
-                    python development/ai_planner.py semantic_review || echo "::warning::Semantic advisory unavailable"
-                  else
-                    echo "::warning::Engineering advisory rejected; no admission"
-                  fi
-                fi
+                python development/ai_planner.py engineering_review 2>&1 | tee development/review.log
+                test -s development/ai-advisory.json
+                python development/requirements_admission.py --validate-review 2>&1 | tee -a development/review.log
+                python development/ai_planner.py semantic_review 2>&1 | tee -a development/review.log
+                test -s development/semantic-advisory.json
               fi
               break
             fi
@@ -81,6 +79,7 @@ jobs:
             development/ai-advisory.json
             development/failure.log
             development/semantic-advisory.json
+            development/review.log
           if-no-files-found: ignore
       - uses: actions/upload-artifact@v4
         with:
