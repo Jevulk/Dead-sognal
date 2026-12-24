@@ -17,7 +17,8 @@
       "objectiveReview": {
         "status": "pending_scene_level_verification",
         "policy": "objectivePolicy",
-        "sceneCoverage": []
+        "sceneCoverage": [],
+        "coverageGap": "Scene inventory not recovered; empty list is not evidence of complete coverage."
       }
     },
     {
@@ -51,27 +52,32 @@
           {
             "scene": "Relief operations center",
             "objectiveText": null,
-            "status": "exact wording unverified"
+            "status": "exact wording unverified",
+            "sceneType": "unverified"
           },
           {
             "scene": "Receiving center",
             "objectiveText": null,
-            "status": "exact wording unverified"
+            "status": "exact wording unverified",
+            "sceneType": "unverified"
           },
           {
             "scene": "Receiving-center records station",
             "objectiveText": null,
-            "status": "exact wording unverified"
+            "status": "exact wording unverified",
+            "sceneType": "unverified"
           },
           {
             "scene": "Receiving-center administrative area",
             "objectiveText": null,
-            "status": "exact wording unverified"
+            "status": "exact wording unverified",
+            "sceneType": "unverified"
           },
           {
             "scene": "Outside receiving center",
             "objectiveText": null,
-            "status": "exact wording unverified"
+            "status": "exact wording unverified",
+            "sceneType": "unverified"
           }
         ]
       }
@@ -111,32 +117,38 @@
           {
             "scene": "Mercer residence / evidence wall",
             "objectiveText": null,
-            "status": "exact wording unverified"
+            "status": "exact wording unverified",
+            "sceneType": "unverified"
           },
           {
             "scene": "Corridor conflict",
             "objectiveText": null,
-            "status": "exact wording unverified"
+            "status": "exact wording unverified",
+            "sceneType": "unverified"
           },
           {
             "scene": "Freight yard investigation",
             "objectiveText": null,
-            "status": "exact wording unverified"
+            "status": "exact wording unverified",
+            "sceneType": "unverified"
           },
           {
             "scene": "Missing records",
             "objectiveText": null,
-            "status": "exact wording unverified"
+            "status": "exact wording unverified",
+            "sceneType": "unverified"
           },
           {
             "scene": "Departure",
             "objectiveText": null,
-            "status": "exact wording unverified"
+            "status": "exact wording unverified",
+            "sceneType": "unverified"
           },
           {
             "scene": "Cinematic home return",
             "objectiveText": null,
-            "status": "exact wording unverified"
+            "status": "HUD hidden per approved policy; entry/exit and next objective evidence pending",
+            "sceneType": "cinematic"
           }
         ]
       }
@@ -151,7 +163,8 @@
       "objectiveReview": {
         "status": "pending_scene_level_verification",
         "policy": "objectivePolicy",
-        "sceneCoverage": []
+        "sceneCoverage": [],
+        "coverageGap": "Scene inventory not recovered; empty list is not evidence of complete coverage."
       }
     },
     {
@@ -163,7 +176,8 @@
       "objectiveReview": {
         "status": "pending_scene_level_verification",
         "policy": "objectivePolicy",
-        "sceneCoverage": []
+        "sceneCoverage": [],
+        "coverageGap": "Scene inventory not recovered; empty list is not evidence of complete coverage."
       }
     },
     {
@@ -195,27 +209,32 @@
           {
             "scene": "Three-civilian rescue",
             "objectiveText": null,
-            "status": "exact wording unverified"
+            "status": "exact wording unverified",
+            "sceneType": "unverified"
           },
           {
             "scene": "Jammed maintenance gate repair",
             "objectiveText": null,
-            "status": "exact wording unverified"
+            "status": "exact wording unverified",
+            "sceneType": "unverified"
           },
           {
             "scene": "Evacuation",
             "objectiveText": null,
-            "status": "exact wording unverified"
+            "status": "exact wording unverified",
+            "sceneType": "unverified"
           },
           {
             "scene": "HAVEN intervention",
             "objectiveText": null,
-            "status": "exact wording unverified"
+            "status": "exact wording unverified",
+            "sceneType": "unverified"
           },
           {
             "scene": "Cinematic home return",
             "objectiveText": null,
-            "status": "exact wording unverified"
+            "status": "HUD hidden per approved policy; entry/exit and next objective evidence pending",
+            "sceneType": "cinematic"
           }
         ]
       }
@@ -231,7 +250,8 @@
       "objectiveReview": {
         "status": "pending_scene_level_verification",
         "policy": "objectivePolicy",
-        "sceneCoverage": []
+        "sceneCoverage": [],
+        "coverageGap": "Scene inventory not recovered; empty list is not evidence of complete coverage."
       }
     },
     {
@@ -253,7 +273,8 @@
       "objectiveReview": {
         "status": "pending_scene_level_verification",
         "policy": "objectivePolicy",
-        "sceneCoverage": []
+        "sceneCoverage": [],
+        "coverageGap": "Scene inventory not recovered; empty list is not evidence of complete coverage."
       }
     },
     {
@@ -274,7 +295,8 @@
       "objectiveReview": {
         "status": "pending_scene_level_verification",
         "policy": "objectivePolicy",
-        "sceneCoverage": []
+        "sceneCoverage": [],
+        "coverageGap": "Scene inventory not recovered; empty list is not evidence of complete coverage."
       }
     },
     {
@@ -392,6 +414,11 @@
       "knowledge_gate",
       "approval_reference"
     ],
-    "verification": "Exact existing scene wording not recovered for all missions; do not invent or mark approved."
+    "verification": "Exact existing scene wording not recovered for all missions; do not invent or mark approved.",
+    "sceneClassification": {
+      "playable": "Explicit objective, activation, success, next objective, failure/checkpoint and knowledge gate required.",
+      "cinematic": "No visible HUD objective; verify entry, exit, next playable objective and committed state.",
+      "unverified": "Do not assume playable or cinematic without scene evidence."
+    }
   }
 }
