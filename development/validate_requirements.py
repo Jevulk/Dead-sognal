@@ -9,6 +9,10 @@ def report():
     ids=set()
     blob=subprocess.check_output(["git","hash-object",str(ROOT/"development/MASTER_DESIGN_V4_SUPPLEMENT.md")],text=True).strip()
     if blob!=d["source_blob"]: errors.append("Design source changed; reconcile inventory")
+    # Canonical terminology must not regress in active design sources.
+    for name in ("MASTER_DESIGN_V4_SUPPLEMENT.md", "requirements.json", "CANON_RECOVERY_M14_M18.md", "CANON_RECONCILIATION.md"):
+        if "mercer dam" in (ROOT/"development"/name).read_text().lower():
+            errors.append("Obsolete dam name in "+name)
     for r in rows:
         if r["id"] in ids: errors.append("Duplicate "+r["id"])
         ids.add(r["id"])
