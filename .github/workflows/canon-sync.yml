@@ -16,7 +16,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Regression tests
-        run: python -m unittest discover -s development -p test_validate_canon_sync.py
+        run: |
+          python -m unittest discover -s development -p test_validate_canon_sync.py
+          python -m unittest discover -s development -p test_canon_artifact_coverage.py
       - name: Validate current synchronization state
         run: python development/validate_canon_sync.py
       - name: Validate requirements
