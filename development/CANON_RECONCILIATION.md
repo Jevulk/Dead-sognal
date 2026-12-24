@@ -16,7 +16,7 @@ Recover original approvals and compare every scene, dialogue line, mission objec
 - R005: recover M10–12 details; do not fabricate dialogue.
 - R006: reconcile original master design v3.0 and requirements registry.
 - R007: Ascended commander and Tracker naming conflicts: recover latest approvals.
-- R008: atlas and game map parity; verify Fort Resolute, Mercer Dam, Blackwood Service Bridge (approx 222,332), Pine Creek, County Route 6 Refuge–Interchange–Cedar Crossing–Brookhaven.
+- R008: atlas and game map parity; verify Fort Resolute, Hawthorne Dam, Blackwood Service Bridge (approx 222,332), Pine Creek, County Route 6 Refuge–Interchange–Cedar Crossing–Brookhaven.
 - R009: verify HUD, journal, checkpoint, difficulty and seasonal transition rules.
 - R010: verify Dominion sightings and Nexus deployment after Ascended enemy recognition.
 - R011: verify published Command Center artwork, links, versions and all tabs against authoritative records.
