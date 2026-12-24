@@ -351,3 +351,34 @@ M10 early fall 2042; M11 fall 2042 (supersedes winter reference); M12 late fall 
 
 ### Chronology-dependent supporting systems reconciliation
 Working climax year 2049; recovery interval remains content-driven. Preserve approved human arcs and character identities, but do not accelerate biological aging, vegetation succession or community growth to reproduce legacy 2050–2053 snapshots. Earlier age tables and illustrative child milestones are reference examples for those calendar years, not mandatory playable dates. If the epilogue occurs earlier, calculate ages from elapsed years and adapt staging without inventing dialogue or changing approved outcomes. Settlement population targets and late seasonal examples are provisional, not required date gates.
+
+## Approved gameplay controls and recovery baseline
+Recovered mission-review approvals; exact transcript provenance remains subject to verification. These supersede conflicting earlier HUD and difficulty proposals. Implementation and detailed acceptance remain pending.
+
+### DS-PLAY-01
+
+Main objective remains visible during gameplay, advances automatically and cannot be untracked; hide HUD during cinematics.
+
+### DS-PLAY-02
+
+One selected side objective appears below the main objective; journal permits selection or untracking and updates known map markers.
+
+### DS-PLAY-03
+
+Field journal records active main and accepted side missions, priority, completed history, notes and clues; preserve tracking across saves and seasons without revealing puzzle solutions.
+
+### DS-PLAY-04
+
+Select Normal, Medium or Difficult at initial setup. Normal permits subtle hints and helper solutions; Medium reduces assistance; Difficult permits only subtle help. Scale enemy strength, numbers and mission requirements within approved finite encounter rules.
+
+### DS-PLAY-05
+
+Free exploration, ordinary travel and unplanned battles use safe local respawn; active encounters use encounter-specific checkpoints; critical traversal may restart at mission start. Tracking a main objective alone does not create a checkpoint.
+
+### DS-PLAY-06
+
+Retain equipment, ammunition, resources, independent secured clues, completed objectives and committed world progress. Mission-critical evidence commits on successful objective completion or extraction; unsecured evidence must be reacquired after death or capture.
+
+### DS-PLAY-07
+
+Previously viewed cinematics are skippable on retry; preserve approved Nexus transaction rules and never reverse committed faction losses.
