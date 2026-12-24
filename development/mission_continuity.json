@@ -13,7 +13,12 @@
       "year": 2042,
       "season": "early fall",
       "homeReturnAfter": true,
-      "title": "Something Isn't Right"
+      "title": "Something Isn't Right",
+      "objectiveReview": {
+        "status": "pending_scene_level_verification",
+        "policy": "objectivePolicy",
+        "sceneCoverage": []
+      }
     },
     {
       "id": 11,
@@ -38,6 +43,37 @@
         "source": "Original conversation recovery, reviewed 2026-12-24",
         "excludeFromDistanceModel": true,
         "evidenceReview": "2026-12-24 targeted historical search: M11 setting approval recovered at 2026-12-22T02:04:55Z; no exact approved atlas pin for M11, M12 or M15 recovered. Absence of evidence is not proof no approval ever existed."
+      },
+      "objectiveReview": {
+        "status": "pending_scene_level_verification",
+        "policy": "objectivePolicy",
+        "sceneCoverage": [
+          {
+            "scene": "Relief operations center",
+            "objectiveText": null,
+            "status": "exact wording unverified"
+          },
+          {
+            "scene": "Receiving center",
+            "objectiveText": null,
+            "status": "exact wording unverified"
+          },
+          {
+            "scene": "Receiving-center records station",
+            "objectiveText": null,
+            "status": "exact wording unverified"
+          },
+          {
+            "scene": "Receiving-center administrative area",
+            "objectiveText": null,
+            "status": "exact wording unverified"
+          },
+          {
+            "scene": "Outside receiving center",
+            "objectiveText": null,
+            "status": "exact wording unverified"
+          }
+        ]
       }
     },
     {
@@ -67,6 +103,42 @@
         "source": "Original conversation recovery, reviewed 2026-12-24",
         "excludeFromDistanceModel": true,
         "evidenceReview": "2026-12-24 targeted historical search: M11 setting approval recovered at 2026-12-22T02:04:55Z; no exact approved atlas pin for M11, M12 or M15 recovered. Absence of evidence is not proof no approval ever existed."
+      },
+      "objectiveReview": {
+        "status": "pending_scene_level_verification",
+        "policy": "objectivePolicy",
+        "sceneCoverage": [
+          {
+            "scene": "Mercer residence / evidence wall",
+            "objectiveText": null,
+            "status": "exact wording unverified"
+          },
+          {
+            "scene": "Corridor conflict",
+            "objectiveText": null,
+            "status": "exact wording unverified"
+          },
+          {
+            "scene": "Freight yard investigation",
+            "objectiveText": null,
+            "status": "exact wording unverified"
+          },
+          {
+            "scene": "Missing records",
+            "objectiveText": null,
+            "status": "exact wording unverified"
+          },
+          {
+            "scene": "Departure",
+            "objectiveText": null,
+            "status": "exact wording unverified"
+          },
+          {
+            "scene": "Cinematic home return",
+            "objectiveText": null,
+            "status": "exact wording unverified"
+          }
+        ]
       }
     },
     {
@@ -75,14 +147,24 @@
       "year": 2043,
       "season": "winter",
       "event": "personal officer betrayal; Guardian protects civilians",
-      "homeReturnAfter": true
+      "homeReturnAfter": true,
+      "objectiveReview": {
+        "status": "pending_scene_level_verification",
+        "policy": "objectivePolicy",
+        "sceneCoverage": []
+      }
     },
     {
       "id": 14,
       "title": "A Trace of Home",
       "year": 2044,
       "season": "fall",
-      "homeReturnAfter": true
+      "homeReturnAfter": true,
+      "objectiveReview": {
+        "status": "pending_scene_level_verification",
+        "policy": "objectivePolicy",
+        "sceneCoverage": []
+      }
     },
     {
       "id": 15,
@@ -105,6 +187,37 @@
         "source": "Original conversation recovery, reviewed 2026-12-24",
         "excludeFromDistanceModel": true,
         "evidenceReview": "2026-12-24 targeted historical search: M11 setting approval recovered at 2026-12-22T02:04:55Z; no exact approved atlas pin for M11, M12 or M15 recovered. Absence of evidence is not proof no approval ever existed."
+      },
+      "objectiveReview": {
+        "status": "pending_scene_level_verification",
+        "policy": "objectivePolicy",
+        "sceneCoverage": [
+          {
+            "scene": "Three-civilian rescue",
+            "objectiveText": null,
+            "status": "exact wording unverified"
+          },
+          {
+            "scene": "Jammed maintenance gate repair",
+            "objectiveText": null,
+            "status": "exact wording unverified"
+          },
+          {
+            "scene": "Evacuation",
+            "objectiveText": null,
+            "status": "exact wording unverified"
+          },
+          {
+            "scene": "HAVEN intervention",
+            "objectiveText": null,
+            "status": "exact wording unverified"
+          },
+          {
+            "scene": "Cinematic home return",
+            "objectiveText": null,
+            "status": "exact wording unverified"
+          }
+        ]
       }
     },
     {
@@ -114,7 +227,12 @@
       "season": "same winter",
       "location": "Fort Resolute",
       "event": "Ascended recognition then Nexus deployment",
-      "homeReturnAfter": false
+      "homeReturnAfter": false,
+      "objectiveReview": {
+        "status": "pending_scene_level_verification",
+        "policy": "objectivePolicy",
+        "sceneCoverage": []
+      }
     },
     {
       "id": 17,
@@ -131,7 +249,12 @@
       ],
       "event": "permanent Blackwood Service Bridge repair",
       "homeReturnAfter": true,
-      "routeDetail": "Blackwood Service Bridge repair is required; approximate placement (222,332) remains uncalibrated."
+      "routeDetail": "Blackwood Service Bridge repair is required; approximate placement (222,332) remains uncalibrated.",
+      "objectiveReview": {
+        "status": "pending_scene_level_verification",
+        "policy": "objectivePolicy",
+        "sceneCoverage": []
+      }
     },
     {
       "id": 18,
@@ -147,7 +270,12 @@
       ],
       "event": "medical escort and explicit HAVEN alliance",
       "homeReturnAfter": true,
-      "destination": "Brookhaven hospital; regional Brookhaven pin is a proxy, not hospital coordinates."
+      "destination": "Brookhaven hospital; regional Brookhaven pin is a proxy, not hospital coordinates.",
+      "objectiveReview": {
+        "status": "pending_scene_level_verification",
+        "policy": "objectivePolicy",
+        "sceneCoverage": []
+      }
     },
     {
       "id": 19,
@@ -155,7 +283,12 @@
       "year": 2048,
       "location": "Hawthorne Dam",
       "verification": "detailed mission review pending",
-      "season": "summer"
+      "season": "summer",
+      "objectiveReview": {
+        "status": "pending_scene_level_verification",
+        "policy": "objectivePolicy",
+        "sceneCoverage": []
+      }
     }
   ],
   "mapPolicy": "Preserve approved geography; atlas and player map updated together; no inferred coordinates",
@@ -231,5 +364,34 @@
       }
     ],
     "companionPolicy": "Use DS-COMPANION-07-ADAPTIVE; only witnessed or credibly communicated knowledge; no premature combat or exposure; preserve independent responsibilities."
+  },
+  "objectivePolicy": {
+    "status": "recovered design constraint; exact scene wording and implementation pending",
+    "requirementIds": [
+      "DS-PLAY-01",
+      "DS-PLAY-02",
+      "DS-PLAY-03",
+      "DS-PLAY-05",
+      "DS-PLAY-06"
+    ],
+    "rules": [
+      "Every playable main mission scene must define an explicit current objective and success transition.",
+      "Advance main objective automatically after successful completion, including next mission guidance after cinematic transitions.",
+      "Main objective cannot be untracked; one selected side objective may appear below it.",
+      "Hide HUD during cinematics; restore current objective when control returns.",
+      "Tracking alone does not establish a checkpoint; objective and evidence persistence follow approved encounter rules.",
+      "Do not expose undiscovered destinations, puzzle solutions or premature character knowledge."
+    ],
+    "sceneContract": [
+      "scene_id",
+      "objective_text",
+      "activation_condition",
+      "success_condition",
+      "next_objective_id",
+      "failure_and_checkpoint_policy",
+      "knowledge_gate",
+      "approval_reference"
+    ],
+    "verification": "Exact existing scene wording not recovered for all missions; do not invent or mark approved."
   }
 }
