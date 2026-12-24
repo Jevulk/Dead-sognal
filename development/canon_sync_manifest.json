@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "canonical_master": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+  "decision_registry": "development/decision_traceability.json",
+  "requirements": "development/requirements.json",
+  "gate_status": "open",
+  "artifacts": [
+    {
+      "id": "master",
+      "status": "pending",
+      "evidence": null
+    },
+    {
+      "id": "requirements",
+      "status": "pending",
+      "evidence": null
+    },
+    {
+      "id": "storyline",
+      "status": "pending",
+      "evidence": null
+    },
+    {
+      "id": "missions",
+      "status": "pending",
+      "evidence": null
+    },
+    {
+      "id": "dialogue",
+      "status": "pending",
+      "evidence": null
+    },
+    {
+      "id": "characters",
+      "status": "pending",
+      "evidence": null
+    },
+    {
+      "id": "atlas",
+      "status": "pending",
+      "evidence": null
+    },
+    {
+      "id": "game_map",
+      "status": "pending",
+      "evidence": null
+    },
+    {
+      "id": "gameplay_controls",
+      "status": "pending",
+      "evidence": null
+    },
+    {
+      "id": "art_audio",
+      "status": "pending",
+      "evidence": null
+    },
+    {
+      "id": "marketing_pitch",
+      "status": "pending",
+      "evidence": null
+    },
+    {
+      "id": "sponsorship",
+      "status": "pending",
+      "evidence": null
+    },
+    {
+      "id": "engineering",
+      "status": "pending",
+      "evidence": null
+    },
+    {
+      "id": "tests",
+      "status": "pending",
+      "evidence": null
+    },
+    {
+      "id": "command_center",
+      "status": "pending",
+      "evidence": null
+    }
+  ],
+  "canonical_terms": [
+    {
+      "approved": "Hawthorne Dam",
+      "obsolete": [
+        "Mercer Dam"
+      ],
+      "approval": "User explicitly reconfirmed 2026-12-23"
+    }
+  ]
+}
