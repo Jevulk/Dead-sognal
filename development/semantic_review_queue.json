@@ -1,5 +1,5 @@
 {
-  "registryBlob": "99f2ba8530d4e8ec1f5ba8f1ec351a6b9ba7602b",
+  "registryBlob": "2a062d932fa3c48033d664922e7c2be126cab0ef",
   "scope": 478,
   "policy": "Triage only; no semantic approval or engineering readiness inferred. Existing approval contradictions and omissions block creative closure; future decomposition does not.",
   "items": [
@@ -3940,7 +3940,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "WP-02",
@@ -3949,7 +3949,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "WP-03",
@@ -3958,7 +3958,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "WP-04",
@@ -3967,7 +3967,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "WP-05",
@@ -3976,7 +3976,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "WP-06",
@@ -3985,7 +3985,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "WP-07",
@@ -3994,7 +3994,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "WP-08",
@@ -4003,7 +4003,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "WP-09",
@@ -4012,7 +4012,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "WP-10",
@@ -4021,7 +4021,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "WP-11",
@@ -4030,7 +4030,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "WP-12",
@@ -4039,7 +4039,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "CV-01",
@@ -4048,7 +4048,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "CV-02",
@@ -4057,7 +4057,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "CV-03",
@@ -4066,7 +4066,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "CV-04",
@@ -4075,7 +4075,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "CV-05",
@@ -4084,7 +4084,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "CV-06",
@@ -4093,7 +4093,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "CV-07",
@@ -4102,7 +4102,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "CV-08",
@@ -4111,7 +4111,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "CV-09",
@@ -4120,7 +4120,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "CV-10",
@@ -4129,7 +4129,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "CP-01",
@@ -4138,7 +4138,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "CP-02",
@@ -4147,7 +4147,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "CP-03",
@@ -4156,7 +4156,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "CP-04",
@@ -4165,7 +4165,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "CP-05",
@@ -4174,7 +4174,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "CP-06",
@@ -4183,7 +4183,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "TC-01",
@@ -4192,7 +4192,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "TC-02",
@@ -4201,7 +4201,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "TC-03",
@@ -4210,7 +4210,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "TC-04",
@@ -4219,7 +4219,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "TC-05",
@@ -4228,7 +4228,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "TC-06",
@@ -4237,7 +4237,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "TC-07",
@@ -4246,7 +4246,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "TC-08",
@@ -4255,7 +4255,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "TC-09",
@@ -4264,7 +4264,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "TC-10",
@@ -4273,7 +4273,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft deterministic scenario specified; simulation execution and closure evidence pending."
     },
     {
       "id": "DS-PLAY-01",
