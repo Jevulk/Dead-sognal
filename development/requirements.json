@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "5eb968a03342b357355daae04f6c3c984125355f",
+  "source_blob": "1ac8b960d3157a9474d914904bf917733d37d1a3",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -5449,20 +5449,20 @@
     {
       "id": "DS-CHARACTER-05-019",
       "source": "DS-CHARACTER-05",
-      "source_clause": "Distinguish civilians, residents, engineers, medical staff, guards, Ascended ivory/gray/copper subtle human enhancements and human technical personnel associated with HAVEN",
+      "source_clause": "Distinguish civilians, residents, engineers, medical staff, guards, Ascended with subtle human enhancements and darker military gunmetal, steel and graphite equipment, with context-appropriate medical attire and human technical personnel associated with HAVEN",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-CHARACTER-05-019",
-        "action": "Decompose and implement applicable behavior: Distinguish civilians, residents, engineers, medical staff, guards, Ascended ivory/gray/copper subtle human enhancements and human technical personnel associated with HAVEN",
+        "action": "Decompose and implement applicable behavior: Distinguish civilians, residents, engineers, medical staff, guards, Ascended with subtle human enhancements and darker military gunmetal, steel and graphite equipment, with context-appropriate medical attire and human technical personnel associated with HAVEN",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-CHARACTER-05-019",
         "method": "pending_review",
-        "expected": "Distinguish civilians, residents, engineers, medical staff, guards, Ascended ivory/gray/copper subtle human enhancements and human technical personnel associated with HAVEN",
+        "expected": "Distinguish civilians, residents, engineers, medical staff, guards, Ascended with subtle human enhancements and darker military gunmetal, steel and graphite equipment, with context-appropriate medical attire and human technical personnel associated with HAVEN",
         "state": "draft"
       },
       "evidence": []
