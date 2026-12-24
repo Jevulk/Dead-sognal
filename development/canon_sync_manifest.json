@@ -13,7 +13,16 @@
         "validationRun": 51535135111,
         "remaining": [
           "Historical baseline semantic comparison"
-        ]
+        ],
+        "criticalReview": {
+          "reviewed": 140,
+          "corrected": 23,
+          "queueCommit": "c1cf6e4eaaac97130185808e11c739a6570602bb",
+          "masterRegistryVersionMatch": true,
+          "canonRun": 51538187848,
+          "refreshRun": 51538187798,
+          "scope": "Initial clause review; not full semantic closure or private publication verification"
+        }
       }
     },
     {
@@ -26,7 +35,16 @@
         "remaining": [
           "Original baseline reconciliation",
           "Approved requirement coverage"
-        ]
+        ],
+        "criticalReview": {
+          "reviewed": 140,
+          "corrected": 23,
+          "queueCommit": "c1cf6e4eaaac97130185808e11c739a6570602bb",
+          "masterRegistryVersionMatch": true,
+          "canonRun": 51538187848,
+          "refreshRun": 51538187798,
+          "scope": "Initial clause review; not full semantic closure or private publication verification"
+        }
       }
     },
     {
@@ -192,7 +210,16 @@
         "remaining": [
           "Private publication verification",
           "Full tracker parity"
-        ]
+        ],
+        "criticalReview": {
+          "reviewed": 140,
+          "corrected": 23,
+          "queueCommit": "c1cf6e4eaaac97130185808e11c739a6570602bb",
+          "masterRegistryVersionMatch": true,
+          "canonRun": 51538187848,
+          "refreshRun": 51538187798,
+          "scope": "Initial clause review; not full semantic closure or private publication verification"
+        }
       }
     }
   ],
