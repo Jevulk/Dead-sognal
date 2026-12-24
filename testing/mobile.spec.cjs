@@ -81,6 +81,8 @@ test('campaign atlas loads shared regional pins and preserves mission sequence',
  const response=await page.request.get('/development/ashford_geography.json');const g=await response.json();
  await page.goto('/development/campaign_atlas_reconciliation.html');await page.evaluate(()=>{window.__testErrors=[];window.addEventListener('error',e=>window.__testErrors.push(e.message))});await expect(page.locator('#map .pin').first()).toBeVisible();await page.locator('#region').click();
  const pin=page.locator('#map .pin[data-key="Dam"]');await expect(pin).toHaveAttribute('aria-label','Hawthorne Dam');await expect(pin).toHaveAttribute('transform','translate('+g.coordinates['Hawthorne Dam'].join(' ')+')');
- await expect(page.locator('#mission option')).toHaveCount(26);await page.locator('#mission').selectOption('16');await expect(page.locator('#trail')).toContainText('Fort Resolute → Refuge → Interchange → Blackwood Forest → Refuge');
- await page.locator('#mission').selectOption('17');await expect(page.locator('#trail')).toContainText('Brookhaven → Refuge → Interchange → Cedar Crossing → Brookhaven');
+ expect(g.routes.find(r=>r.id===17).points).toEqual(['Fort Resolute','Refuge','Interchange','Blackwood Forest','Interchange','Refuge']);
+ expect(g.routes.find(r=>r.id===18).points).toEqual(['Brookhaven','Refuge','Interchange','Cedar Crossing','Brookhaven']);
+ await expect(page.locator('#mission option')).toHaveCount(26);await page.locator('#mission').selectOption('16');await expect(page.locator('#trail')).toHaveText(g.routes.find(r=>r.id===17).points.join(' → '));
+ await page.locator('#mission').selectOption('17');await expect(page.locator('#trail')).toHaveText(g.routes.find(r=>r.id===18).points.join(' → '));
 });
