@@ -572,8 +572,8 @@
       "requires": [],
       "requirement": "DS-HUNT-01",
       "test_id": "TEST-DS-HUNT-01",
-      "action": "Build danger with a single threat or a small, finite team with distinct roles. No hordes, swarm rushes, replenishing waves or kill quotas. Apply to every difficulty, siege, boss and campaign year.",
-      "acceptance": "Declare each roster before activation. Compare alert, retreat, repeat entry and checkpoint reload against the roster. Fail on an unlisted replacement, duplicate, mob rush or a hidden difficulty multiplier. Stress can increase through position or coordination.",
+      "action": "Use single threats or small finite teams for ordinary tactical encounters. Deliberately designed larger battles and the final ORIGIN defense may use finite, controlled forces and difficulty-adjusted rosters. No arbitrary spawns, endless hordes or kill quotas. Credible physical wartime replenishment follows WP-01–12 and mission precedence.",
+      "acceptance": "Declare finite encounter rosters and authorized difficulty variants before activation. Compare alert, retreat, repeat entry and checkpoint reload against roster and committed losses. Reject arbitrary replacements, duplicates and endless waves. Validate designed reinforcements and physical convoy replenishment against WP-01–12 and story precedence.",
       "code_target": "index.html · bot, updateBot, recover, reset",
       "media_tasks": [
         "E09",
