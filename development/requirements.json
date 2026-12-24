@@ -724,20 +724,20 @@
     {
       "id": "DS-CAMPAIGN-011",
       "source": "DS-CAMPAIGN",
-      "source_clause": "Preserve Dominion approved silhouette and 2045 first sighting, 2050 final fight.",
+      "source_clause": "Preserve Dominion approved silhouette, 2045 distant sighting and later post-reunion confrontation.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Latest user chronology direction supersedes fixed legacy finale dates. Preserve event sequence; exact dates pending detailed mission review. Do not implement fixed dates.",
       "assignment": {
         "id": "ENG-DS-CAMPAIGN-011",
-        "action": "Decompose and implement applicable behavior: Preserve Dominion approved silhouette and 2045 first sighting, 2050 final fight.",
+        "action": "Decompose and implement applicable behavior: Preserve Dominion approved silhouette, 2045 distant sighting and later post-reunion confrontation.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-CAMPAIGN-011",
         "method": "pending_review",
-        "expected": "Preserve Dominion approved silhouette and 2045 first sighting, 2050 final fight.",
+        "expected": "Preserve Dominion approved silhouette, 2045 distant sighting and later post-reunion confrontation.",
         "state": "draft"
       },
       "evidence": []
@@ -2614,20 +2614,20 @@
     {
       "id": "DS-HUMAN-02-006",
       "source": "DS-HUMAN-02",
-      "source_clause": "boy learns repairs with Walter at Refuge in 2045, contributes to infrastructure at sixteen in 2050, teaches children at nineteen in 2053.",
+      "source_clause": "Boy learns repairs with Walter at Refuge in 2045, later contributes to infrastructure and teaches children when age and elapsed time support it.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-HUMAN-02-006",
-        "action": "Decompose and implement applicable behavior: boy learns repairs with Walter at Refuge in 2045, contributes to infrastructure at sixteen in 2050, teaches children at nineteen in 2053.",
+        "action": "Decompose and implement applicable behavior: Boy learns repairs with Walter at Refuge in 2045, later contributes to infrastructure and teaches children when age and elapsed time support it.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-HUMAN-02-006",
         "method": "pending_review",
-        "expected": "boy learns repairs with Walter at Refuge in 2045, contributes to infrastructure at sixteen in 2050, teaches children at nineteen in 2053.",
+        "expected": "Boy learns repairs with Walter at Refuge in 2045, later contributes to infrastructure and teaches children when age and elapsed time support it.",
         "state": "draft"
       },
       "evidence": []
@@ -3559,20 +3559,20 @@
     {
       "id": "DS-EMOTION-03A-006",
       "source": "DS-EMOTION-03A",
-      "source_clause": "2050 determination/vulnerability",
+      "source_clause": "Post-reunion determination/vulnerability",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-EMOTION-03A-006",
-        "action": "Decompose and implement applicable behavior: 2050 determination/vulnerability",
+        "action": "Decompose and implement applicable behavior: Post-reunion determination/vulnerability",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-EMOTION-03A-006",
         "method": "pending_review",
-        "expected": "2050 determination/vulnerability",
+        "expected": "Post-reunion determination/vulnerability",
         "state": "draft"
       },
       "evidence": []
@@ -3580,20 +3580,20 @@
     {
       "id": "DS-EMOTION-03A-007",
       "source": "DS-EMOTION-03A",
-      "source_clause": "2052 resolve/compassion",
+      "source_clause": "Final defense resolve/compassion",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-EMOTION-03A-007",
-        "action": "Decompose and implement applicable behavior: 2052 resolve/compassion",
+        "action": "Decompose and implement applicable behavior: Final defense resolve/compassion",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-EMOTION-03A-007",
         "method": "pending_review",
-        "expected": "2052 resolve/compassion",
+        "expected": "Final defense resolve/compassion",
         "state": "draft"
       },
       "evidence": []
@@ -3601,20 +3601,20 @@
     {
       "id": "DS-EMOTION-03A-008",
       "source": "DS-EMOTION-03A",
-      "source_clause": "2053 peace.",
+      "source_clause": "Recovery peace.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-EMOTION-03A-008",
-        "action": "Decompose and implement applicable behavior: 2053 peace.",
+        "action": "Decompose and implement applicable behavior: Recovery peace.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-EMOTION-03A-008",
         "method": "pending_review",
-        "expected": "2053 peace.",
+        "expected": "Recovery peace.",
         "state": "draft"
       },
       "evidence": []
@@ -4756,20 +4756,20 @@
     {
       "id": "DS-HUMAN-04-020",
       "source": "DS-HUMAN-04",
-      "source_clause": "Illustrative stranded family arc: 2043 assistance, 2045 recognition at Refuge, 2047 community contribution, 2053 children thriving",
+      "source_clause": "Illustrative stranded family arc: 2043 assistance, 2045 recognition at Refuge, 2047 community contribution, children thriving during recovery as elapsed time permits.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-HUMAN-04-020",
-        "action": "Decompose and implement applicable behavior: Illustrative stranded family arc: 2043 assistance, 2045 recognition at Refuge, 2047 community contribution, 2053 children thriving",
+        "action": "Decompose and implement applicable behavior: Illustrative stranded family arc: 2043 assistance, 2045 recognition at Refuge, 2047 community contribution, children thriving during recovery as elapsed time permits.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-HUMAN-04-020",
         "method": "pending_review",
-        "expected": "Illustrative stranded family arc: 2043 assistance, 2045 recognition at Refuge, 2047 community contribution, 2053 children thriving",
+        "expected": "Illustrative stranded family arc: 2043 assistance, 2045 recognition at Refuge, 2047 community contribution, children thriving during recovery as elapsed time permits.",
         "state": "draft"
       },
       "evidence": []
@@ -5092,20 +5092,20 @@
     {
       "id": "DS-CHARACTER-05-002",
       "source": "DS-CHARACTER-05",
-      "source_clause": "Chronological ages in 2042/2045/2050/2052/2053: Jack 42/45/50/52/53",
+      "source_clause": "Calculate chronological ages from established 2042 ages and elapsed time; Jack is approximately 49 in 2049, subject to birthday.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-CHARACTER-05-002",
-        "action": "Decompose and implement applicable behavior: Chronological ages in 2042/2045/2050/2052/2053: Jack 42/45/50/52/53",
+        "action": "Decompose and implement applicable behavior: Calculate chronological ages from established 2042 ages and elapsed time; Jack is approximately 49 in 2049, subject to birthday.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-CHARACTER-05-002",
         "method": "pending_review",
-        "expected": "Chronological ages in 2042/2045/2050/2052/2053: Jack 42/45/50/52/53",
+        "expected": "Calculate chronological ages from established 2042 ages and elapsed time; Jack is approximately 49 in 2049, subject to birthday.",
         "state": "draft"
       },
       "evidence": []
@@ -5974,20 +5974,20 @@
     {
       "id": "DS-WORLD-16-SEASONAL-015",
       "source": "DS-WORLD-16-SEASONAL",
-      "source_clause": "2050 autumn",
+      "source_clause": "Post-reunion season follows mission continuity; autumn is illustrative only.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-WORLD-16-SEASONAL-015",
-        "action": "Decompose and implement applicable behavior: 2050 autumn",
+        "action": "Decompose and implement applicable behavior: Post-reunion season follows mission continuity; autumn is illustrative only.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-WORLD-16-SEASONAL-015",
         "method": "pending_review",
-        "expected": "2050 autumn",
+        "expected": "Post-reunion season follows mission continuity; autumn is illustrative only.",
         "state": "draft"
       },
       "evidence": []
@@ -5995,20 +5995,20 @@
     {
       "id": "DS-WORLD-16-SEASONAL-016",
       "source": "DS-WORLD-16-SEASONAL",
-      "source_clause": "2052 winter toward spring",
+      "source_clause": "Final defense season follows mission continuity; no fixed winter-to-spring transition.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-WORLD-16-SEASONAL-016",
-        "action": "Decompose and implement applicable behavior: 2052 winter toward spring",
+        "action": "Decompose and implement applicable behavior: Final defense season follows mission continuity; no fixed winter-to-spring transition.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-WORLD-16-SEASONAL-016",
         "method": "pending_review",
-        "expected": "2052 winter toward spring",
+        "expected": "Final defense season follows mission continuity; no fixed winter-to-spring transition.",
         "state": "draft"
       },
       "evidence": []
@@ -6016,20 +6016,20 @@
     {
       "id": "DS-WORLD-16-SEASONAL-017",
       "source": "DS-WORLD-16-SEASONAL",
-      "source_clause": "2053 summer.",
+      "source_clause": "Recovery season follows elapsed time; summer is illustrative only.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-WORLD-16-SEASONAL-017",
-        "action": "Decompose and implement applicable behavior: 2053 summer.",
+        "action": "Decompose and implement applicable behavior: Recovery season follows elapsed time; summer is illustrative only.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-WORLD-16-SEASONAL-017",
         "method": "pending_review",
-        "expected": "2053 summer.",
+        "expected": "Recovery season follows elapsed time; summer is illustrative only.",
         "state": "draft"
       },
       "evidence": []
@@ -8305,20 +8305,20 @@
     {
       "id": "DS-SETTLEMENT-08-013",
       "source": "DS-SETTLEMENT-08",
-      "source_clause": "Proposed active community counts 2042:2, 2043:5, 2045:9, 2047:14, 2050:18, 2053:18",
+      "source_clause": "Proposed active community counts 2042:2, 2043:5, 2045:9, 2047:14; mature target 18 when capacity and elapsed time support it.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-SETTLEMENT-08-013",
-        "action": "Decompose and implement applicable behavior: Proposed active community counts 2042:2, 2043:5, 2045:9, 2047:14, 2050:18, 2053:18",
+        "action": "Decompose and implement applicable behavior: Proposed active community counts 2042:2, 2043:5, 2045:9, 2047:14; mature target 18 when capacity and elapsed time support it.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-SETTLEMENT-08-013",
         "method": "pending_review",
-        "expected": "Proposed active community counts 2042:2, 2043:5, 2045:9, 2047:14, 2050:18, 2053:18",
+        "expected": "Proposed active community counts 2042:2, 2043:5, 2045:9, 2047:14; mature target 18 when capacity and elapsed time support it.",
         "state": "draft"
       },
       "evidence": []
@@ -8389,20 +8389,20 @@
     {
       "id": "DS-SETTLEMENT-08-017",
       "source": "DS-SETTLEMENT-08",
-      "source_clause": "Refuge evolves from emergency depot shelter 2043 to stability 2045, established community 2047, thriving 2052–53",
+      "source_clause": "Refuge evolves from emergency depot shelter 2043 to stability 2045, established community 2047, and gradual recovery thereafter.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-SETTLEMENT-08-017",
-        "action": "Decompose and implement applicable behavior: Refuge evolves from emergency depot shelter 2043 to stability 2045, established community 2047, thriving 2052–53",
+        "action": "Decompose and implement applicable behavior: Refuge evolves from emergency depot shelter 2043 to stability 2045, established community 2047, and gradual recovery thereafter.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-SETTLEMENT-08-017",
         "method": "pending_review",
-        "expected": "Refuge evolves from emergency depot shelter 2043 to stability 2045, established community 2047, thriving 2052–53",
+        "expected": "Refuge evolves from emergency depot shelter 2043 to stability 2045, established community 2047, and gradual recovery thereafter.",
         "state": "draft"
       },
       "evidence": []
@@ -9426,8 +9426,8 @@
         "BASE-NAR-02"
       ],
       "actor": "Player as Jack Mercer",
-      "trigger": "2050 · Give the fight a purpose",
-      "preconditions": "Campaign reaches 2050 with the appropriate discovery and aid history.",
+      "trigger": "Post-reunion · Give the fight a purpose",
+      "preconditions": "Family reunion completed; ORIGIN and Site Zero prerequisites revealed in approved order.",
       "behavior": "Reveal Claire’s ORIGIN work in chapter five. Explain that breaking the link can restore choice without losing medical benefits. Dominion blocks access to Site Zero.",
       "prohibited": "No future reveals, undiscovered locations or credit for skipped actions.",
       "edge_cases": "Repeat interaction, interrupted objective, skipped optional aid and checkpoint reload.",
@@ -9465,8 +9465,8 @@
         "DS-SETTLEMENT-08-017"
       ],
       "actor": "Player as Jack Mercer",
-      "trigger": "2052 · Defend freedom together",
-      "preconditions": "Campaign reaches 2052 with the appropriate discovery and aid history.",
+      "trigger": "Final defense · Defend freedom together",
+      "preconditions": "Dominion defeated and Site Zero accessed; Claire begins ORIGIN completion.",
       "behavior": "Show a thriving Refuge. Voss offers peace at the cost of choice. Defend ORIGIN alongside HAVEN and transmit the research to other communities.",
       "prohibited": "No future reveals, undiscovered locations or credit for skipped actions.",
       "edge_cases": "Repeat interaction, interrupted objective, skipped optional aid and checkpoint reload.",
@@ -9506,8 +9506,8 @@
         "DS-SETTLEMENT-08-018"
       ],
       "actor": "Player as Jack Mercer",
-      "trigger": "2053 · Make room at the table",
-      "preconditions": "Campaign reaches 2053 with the appropriate discovery and aid history.",
+      "trigger": "Recovery · Make room at the table",
+      "preconditions": "Final defense completed, local all-clear confirmed and recovery transition justified.",
       "behavior": "Return to the depot for the final radio message. An older resident now welcomes a displaced family. Echo Emma’s breakfast and show people still rebuilding.",
       "prohibited": "No future reveals, undiscovered locations or credit for skipped actions.",
       "edge_cases": "Repeat interaction, interrupted objective, skipped optional aid and checkpoint reload.",
