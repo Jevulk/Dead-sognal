@@ -46,14 +46,14 @@
   "designValidation": "Scoped 2042 civilian infrastructure puzzle; existing controls and canon preserved. Visual realism remains prototype quality.",
   "execution": {
     "state": "idle",
-    "startedAt": "2026-12-24T17:29:00.784053+00:00",
-    "heartbeatAt": "2026-12-24T17:29:00.784053+00:00",
+    "startedAt": "2026-12-24T18:41:32.103892+00:00",
+    "heartbeatAt": "2026-12-24T18:41:32.103892+00:00",
     "detail": "Integrated candidate verified; continuation evaluated"
   },
   "candidate": {
-    "sha": "45861213497e24550ff572e3c25bc775630cdb3e",
+    "sha": "24b6e609e226973915985fc488c5b379bec88a5a",
     "verification": "passed",
-    "runId": "51633027799",
+    "runId": "51645229230",
     "gate": "Independent integrated-candidate mobile regression"
   },
   "runner": {
