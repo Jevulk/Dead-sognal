@@ -64,3 +64,23 @@ test('TEST-DS-REFUGE-03 | local aid follows discovery and checkpoint',async({pag
   expect(goals[2]).toContain('safe for evacuees');
   expect(goals[3]).toBe(0);
 });
+
+
+test('regional map uses shared coordinates without revealing future locations',async({page})=>{
+ const response=await page.request.get('/development/ashford_geography.json');expect(response.ok()).toBeTruthy();const g=await response.json();
+ await page.evaluate(()=>{openPanel('map');window.__regionalLabels=[];const c=document.getElementById('regionalcanvas').getContext('2d');const original=c.fillText.bind(c);c.fillText=(label,x,y)=>{window.__regionalLabels.push([label,x,y]);original(label,x,y)}});
+ await page.locator('#regionalmap').click();await expect(page.locator('#regionalcanvas')).toBeVisible();await expect(page.locator('#mapcanvas')).toBeHidden();
+ expect(await page.evaluate(()=>window.__regionalLabels)).toEqual([['Brookhaven',g.coordinates.Brookhaven[0]/2+9,g.coordinates.Brookhaven[1]/2]]);
+ await page.locator('#regionalmap').click();await expect(page.locator('#mapcanvas')).toBeVisible();await expect(page.locator('#regionalcanvas')).toBeHidden();
+});
+test('regional map failure preserves local exploration',async({page})=>{
+ await page.route('**/development/ashford_geography.json',route=>route.abort());await page.evaluate(()=>openPanel('map'));await page.locator('#regionalmap').click();
+ await expect(page.locator('#regionalstatus')).toContainText('Regional map unavailable');await expect(page.locator('#mapcanvas')).toBeVisible();await expect(page.locator('#regionalcanvas')).toBeHidden();
+});
+test('campaign atlas loads shared regional pins and preserves mission sequence',async({page})=>{
+ const response=await page.request.get('/development/ashford_geography.json');const g=await response.json();
+ await page.goto('/development/campaign_atlas_reconciliation.html');await page.evaluate(()=>{window.__testErrors=[];window.addEventListener('error',e=>window.__testErrors.push(e.message))});await expect(page.locator('#map .pin').first()).toBeVisible();await page.locator('#region').click();
+ const pin=page.locator('#map .pin[data-key="Dam"]');await expect(pin).toHaveAttribute('aria-label','Hawthorne Dam');await expect(pin).toHaveAttribute('transform','translate('+g.coordinates['Hawthorne Dam'].join(' ')+')');
+ await expect(page.locator('#mission option')).toHaveCount(26);await page.locator('#mission').selectOption('16');await expect(page.locator('#trail')).toContainText('Fort Resolute → Refuge → Interchange → Blackwood Forest → Refuge');
+ await page.locator('#mission').selectOption('17');await expect(page.locator('#trail')).toContainText('Brookhaven → Refuge → Interchange → Cedar Crossing → Brookhaven');
+});
