@@ -23,3 +23,6 @@ Recover original approvals and compare every scene, dialogue line, mission objec
 
 ## Exit criteria
 All approved decisions traced to source and dependent artifacts; no unresolved contradictions silently accepted; published content checked; map parity verified; implementation/test gaps explicitly recorded. No claim of perfection or completion without evidence.
+
+## Mandatory per-approval reconciliation gate (2026-12-23)
+For every new approved requirement, before the next creative review: assess chronology, mission and dialogue, character, faction, geography, gameplay, persistence, controls, HUD, art/audio, marketing/pitch, sponsorship, requirements, engineering/test traceability and all Command Center tabs. Update the authoritative master and every affected artifact; record unaffected artifacts with rationale. Verify atlas and Jack map together. Run validators and relevant regression checks, verify published views, and record evidence and remaining implementation gaps separately. Never mark a gate passed with missing evidence. Automatically resolve clear discrepancies; request user input only for genuine conflicts. Reconcile the existing backlog now, including WP-01–12, CV-01–10, CP-01–06 and TC-01–10; do not reopen approvals. Do not advance creative review until gate passes.
