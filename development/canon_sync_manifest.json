@@ -8,12 +8,27 @@
     {
       "id": "master",
       "status": "pending",
-      "evidence": null
+      "evidence": {
+        "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+        "validationRun": 51534071873,
+        "remaining": [
+          "Full semantic review of historical clauses and source PDF"
+        ]
+      }
     },
     {
       "id": "requirements",
       "status": "pending",
-      "evidence": null
+      "evidence": {
+        "source": "development/requirements.json",
+        "count": 494,
+        "validationRun": 51534071873,
+        "remaining": [
+          "Baseline PDF reconciliation",
+          "Semantic decomposition",
+          "Engineering and test readiness"
+        ]
+      }
     },
     {
       "id": "storyline",
@@ -28,7 +43,14 @@
     {
       "id": "dialogue",
       "status": "pending",
-      "evidence": null
+      "evidence": {
+        "source": "development/dialogue_reconciled.csv",
+        "audit": "development/DIALOGUE_RECONCILIATION.md",
+        "remaining": [
+          "Exact M9–M10 approvals",
+          "Complete M11–M18 dialogue recovery"
+        ]
+      }
     },
     {
       "id": "characters",
@@ -43,10 +65,9 @@
         "sharedGeography": "development/ashford_geography.json",
         "integrationCommit": "d652a1123624f9f7ad05f4a899a1a1682dccbdd0",
         "browserRun": 51532276816,
-        "verification": "pending",
+        "verification": "automated browser passed for cited candidate",
         "remaining": [
           "Unresolved mission placements",
-          "Browser verification",
           "Published view verification"
         ]
       }
@@ -59,9 +80,8 @@
         "sharedGeography": "development/ashford_geography.json",
         "integrationCommit": "224057c70d5b252b25ff52d7a4210fd46922e80e",
         "browserRun": 51532276816,
-        "verification": "pending",
+        "verification": "automated browser passed for cited candidate",
         "remaining": [
-          "Browser verification",
           "Campaign-wide discovery progression",
           "Published view verification"
         ]
@@ -85,7 +105,13 @@
     {
       "id": "sponsorship",
       "status": "pending",
-      "evidence": null
+      "evidence": {
+        "source": "sponsorship/CREATIVE_LOCK.md",
+        "commit": "ed69cc19d2149814cbf636893c79ab37e35e4065",
+        "remaining": [
+          "Asset library and published view verification"
+        ]
+      }
     },
     {
       "id": "engineering",
@@ -100,7 +126,14 @@
     {
       "id": "command_center",
       "status": "pending",
-      "evidence": null
+      "evidence": {
+        "source": "development/unified_command_center.html",
+        "refreshRun": 51534071847,
+        "remaining": [
+          "Private site publication and automatic delivery",
+          "Full tracker source parity"
+        ]
+      }
     }
   ],
   "canonical_terms": [
