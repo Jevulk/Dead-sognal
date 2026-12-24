@@ -1,3 +1,6 @@
+# VALIDATION HOLD — master-to-atlas reconciliation required
+User directed that the atlas mission routes must first be reconciled against the current master and approved amendments. All numerical results below are exploratory only; withdraw the provisional 48 mi² recommendation as a decision basis until rerun. Preserve approved geographic locations. Recover every mission's start, intermediate stops, end, chronology, transport mode, story gates and transitions from authoritative approved sources; reconcile atlas and Jack's map together; verify route completeness and continuity independently; then rerun all scale scenarios and publish evidence. Do not treat old atlas mission rows as authoritative. Escalate genuine conflicts immediately. No spending.
+
 # Ashford Valley spatial design work package
 Status: provisional analytical recommendation; no approved geographic changes.
 Preserve approved geography, all locations, 18 communities, campaign chronology, discovery restrictions, persistent infrastructure and faction logistics. Reference games are benchmarks only, not templates. No spending. Independently validate before and after commits; CI is secondary assurance.
