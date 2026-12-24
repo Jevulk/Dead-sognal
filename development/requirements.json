@@ -5113,20 +5113,20 @@
     {
       "id": "DS-CHARACTER-05-003",
       "source": "DS-CHARACTER-05",
-      "source_clause": "Claire 40/43/48/50/51",
+      "source_clause": "Claire: 40 in 2042; approximately 47 in 2049, subject to birthday and survival; later ages follow elapsed time.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-CHARACTER-05-003",
-        "action": "Decompose and implement applicable behavior: Claire 40/43/48/50/51",
+        "action": "Decompose and implement applicable behavior: Claire: 40 in 2042; approximately 47 in 2049, subject to birthday and survival; later ages follow elapsed time.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-CHARACTER-05-003",
         "method": "pending_review",
-        "expected": "Claire 40/43/48/50/51",
+        "expected": "Claire: 40 in 2042; approximately 47 in 2049, subject to birthday and survival; later ages follow elapsed time.",
         "state": "draft"
       },
       "evidence": []
@@ -5134,20 +5134,20 @@
     {
       "id": "DS-CHARACTER-05-004",
       "source": "DS-CHARACTER-05",
-      "source_clause": "Emma 17/20/25/27/28",
+      "source_clause": "Emma: 17 in 2042; approximately 24 in 2049, subject to birthday and survival; later ages follow elapsed time.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-CHARACTER-05-004",
-        "action": "Decompose and implement applicable behavior: Emma 17/20/25/27/28",
+        "action": "Decompose and implement applicable behavior: Emma: 17 in 2042; approximately 24 in 2049, subject to birthday and survival; later ages follow elapsed time.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-CHARACTER-05-004",
         "method": "pending_review",
-        "expected": "Emma 17/20/25/27/28",
+        "expected": "Emma: 17 in 2042; approximately 24 in 2049, subject to birthday and survival; later ages follow elapsed time.",
         "state": "draft"
       },
       "evidence": []
@@ -5155,20 +5155,20 @@
     {
       "id": "DS-CHARACTER-05-005",
       "source": "DS-CHARACTER-05",
-      "source_clause": "Walter 61/64/69/71/72",
+      "source_clause": "Walter: 61 in 2042; approximately 68 in 2049, subject to birthday and survival; later ages follow elapsed time.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-CHARACTER-05-005",
-        "action": "Decompose and implement applicable behavior: Walter 61/64/69/71/72",
+        "action": "Decompose and implement applicable behavior: Walter: 61 in 2042; approximately 68 in 2049, subject to birthday and survival; later ages follow elapsed time.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-CHARACTER-05-005",
         "method": "pending_review",
-        "expected": "Walter 61/64/69/71/72",
+        "expected": "Walter: 61 in 2042; approximately 68 in 2049, subject to birthday and survival; later ages follow elapsed time.",
         "state": "draft"
       },
       "evidence": []
@@ -5176,20 +5176,20 @@
     {
       "id": "DS-CHARACTER-05-006",
       "source": "DS-CHARACTER-05",
-      "source_clause": "Maya 29/32/37/39/40",
+      "source_clause": "Maya: 29 in 2042; approximately 36 in 2049, subject to birthday and survival; later ages follow elapsed time.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-CHARACTER-05-006",
-        "action": "Decompose and implement applicable behavior: Maya 29/32/37/39/40",
+        "action": "Decompose and implement applicable behavior: Maya: 29 in 2042; approximately 36 in 2049, subject to birthday and survival; later ages follow elapsed time.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-CHARACTER-05-006",
         "method": "pending_review",
-        "expected": "Maya 29/32/37/39/40",
+        "expected": "Maya: 29 in 2042; approximately 36 in 2049, subject to birthday and survival; later ages follow elapsed time.",
         "state": "draft"
       },
       "evidence": []
@@ -5197,20 +5197,20 @@
     {
       "id": "DS-CHARACTER-05-007",
       "source": "DS-CHARACTER-05",
-      "source_clause": "Ethan 35/38/43/45/46",
+      "source_clause": "Ethan: 35 in 2042; approximately 42 in 2049, subject to birthday and survival; later ages follow elapsed time.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-CHARACTER-05-007",
-        "action": "Decompose and implement applicable behavior: Ethan 35/38/43/45/46",
+        "action": "Decompose and implement applicable behavior: Ethan: 35 in 2042; approximately 42 in 2049, subject to birthday and survival; later ages follow elapsed time.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-CHARACTER-05-007",
         "method": "pending_review",
-        "expected": "Ethan 35/38/43/45/46",
+        "expected": "Ethan: 35 in 2042; approximately 42 in 2049, subject to birthday and survival; later ages follow elapsed time.",
         "state": "draft"
       },
       "evidence": []
@@ -5218,20 +5218,20 @@
     {
       "id": "DS-CHARACTER-05-008",
       "source": "DS-CHARACTER-05",
-      "source_clause": "Rebecca 47/50/55/57/58",
+      "source_clause": "Rebecca: 47 in 2042; approximately 54 in 2049, subject to birthday and survival; later ages follow elapsed time.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-CHARACTER-05-008",
-        "action": "Decompose and implement applicable behavior: Rebecca 47/50/55/57/58",
+        "action": "Decompose and implement applicable behavior: Rebecca: 47 in 2042; approximately 54 in 2049, subject to birthday and survival; later ages follow elapsed time.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-CHARACTER-05-008",
         "method": "pending_review",
-        "expected": "Rebecca 47/50/55/57/58",
+        "expected": "Rebecca: 47 in 2042; approximately 54 in 2049, subject to birthday and survival; later ages follow elapsed time.",
         "state": "draft"
       },
       "evidence": []
@@ -5239,20 +5239,20 @@
     {
       "id": "DS-CHARACTER-05-009",
       "source": "DS-CHARACTER-05",
-      "source_clause": "Voss 55/58/63/65/not applicable.",
+      "source_clause": "Voss: 55 in 2042; approximately 62 in 2049, subject to birthday and survival; later ages follow elapsed time.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-CHARACTER-05-009",
-        "action": "Decompose and implement applicable behavior: Voss 55/58/63/65/not applicable.",
+        "action": "Decompose and implement applicable behavior: Voss: 55 in 2042; approximately 62 in 2049, subject to birthday and survival; later ages follow elapsed time.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-CHARACTER-05-009",
         "method": "pending_review",
-        "expected": "Voss 55/58/63/65/not applicable.",
+        "expected": "Voss: 55 in 2042; approximately 62 in 2049, subject to birthday and survival; later ages follow elapsed time.",
         "state": "draft"
       },
       "evidence": []
