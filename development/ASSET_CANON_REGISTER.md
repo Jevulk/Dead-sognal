@@ -21,3 +21,17 @@ Do not publish, replace approved images, or spend money. Apply emblem checks to 
 - Library DEAD-SIGNAL-Campaign-v1.35.pdf, printed page 12: official valley poster labeled reveal-stage reference; candidate only, not first-contact marketing. Historical Claire ridge wording must not supersede later Jack/Emma approval.
 - Library Dead Signal: The Quiet Extinction.png: historical pitch collage contains obsolete protagonist background, cast, HAVEN motivation and red faction marking. Exclude from active marketing; preserve archive.
 - Exact IMG_0214.jpeg and IMG_0218.jpeg not returned by targeted Library search. Do not infer deletion or substitute approximations.
+
+## Ascended concept artwork preparation (2026-12-24)
+User authorized provisional Sentinel artwork; image generation unavailable until December 26. No new art approved or produced. Historical Story Lock B39 corroborates aerial reconnaissance, light ground patrol, armored security vehicles, heavy assault and mobile command categories; it does not establish exact physical specifications. Preserve later dark military palette and current reveal chronology over historical wording.
+
+| Subject | Concept brief | Unverified / hold |
+|---|---|---|
+| Sentinel (working recovered name) | Light ground patrol; photorealistic dark graphite, gunmetal and steel; distinct from HAVEN rescue-derived silhouettes; recognizable in monochrome | Exact name approval, dimensions, locomotion, equipment and variant specifications |
+| Reconnaissance drone | Aerial reconnaissance; consistent faction materials; distinct silhouette | Name, scale, flight configuration and equipment |
+| Armored security vehicle | Mobile security; functional military construction | Name, chassis, crew and equipment |
+| Heavy assault machine | Heavy combat; distinct from light patrol and K-56 | Name, dimensions, locomotion and equipment |
+| Nexus | Regional mobile command; five under Ellis; post-M16 deployment; optional encounters and permanent disruption | Physical configuration, dimensions and exact artwork |
+| K-56 Dominion | Preserve existing approved artwork; no redesign | Original asset bytes and comparison |
+
+Personnel reference recovery: medical relief, security, Changed, Enforcer, Bulwark, Specter, Conductor, Apex and command roles; exact V1–V4 descriptions and equipment remain unverified. Do not conflate personnel classes with machine classes. Concept images are proposals, not approved engineering specifications; omit emblem until exact source is recovered. Review one subject at a time, check faction readability and existing canon, obtain approval before locking or synchronizing new visual decisions. No external publication or spending.
