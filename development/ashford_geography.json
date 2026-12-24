@@ -144,9 +144,10 @@
         "Refuge",
         "Interchange",
         "Blackwood Forest",
+        "Interchange",
         "Refuge"
       ],
-      "status": "approved stops; road geometry unverified",
+      "status": "Regional schematic via Interchange on return; bridge exact placement and road geometry unverified; excludes local bridge traversal.",
       "legs": [
         {
           "from": "Fort Resolute",
@@ -198,17 +199,33 @@
         },
         {
           "from": "Blackwood Forest",
+          "to": "Interchange",
+          "scenarios": [
+            {
+              "area": 24,
+              "miles": 1.32,
+              "driveMinutes": 2.6
+            },
+            {
+              "area": 48,
+              "miles": 1.86,
+              "driveMinutes": 3.7
+            }
+          ]
+        },
+        {
+          "from": "Interchange",
           "to": "Refuge",
           "scenarios": [
             {
               "area": 24,
-              "miles": 2.45,
-              "driveMinutes": 4.9
+              "miles": 1.14,
+              "driveMinutes": 2.3
             },
             {
               "area": 48,
-              "miles": 3.47,
-              "driveMinutes": 6.9
+              "miles": 1.61,
+              "driveMinutes": 3.2
             }
           ]
         }
