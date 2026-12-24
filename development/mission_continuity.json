@@ -1,0 +1,112 @@
+{
+  "status": "partial_evidence_recovery",
+  "sources": [
+    "CANON_RECOVERY_M10_M13.md",
+    "CANON_RECOVERY_M14_M18.md",
+    "MASTER_DESIGN_V4_SUPPLEMENT.md"
+  ],
+  "missions": [
+    {
+      "id": 10,
+      "homeReturn": "day five after four nights away",
+      "verification": "exact dialogue and Rosco care pending"
+    },
+    {
+      "id": 11,
+      "title": "Betrayal",
+      "season": "winter continuation",
+      "officer": "trustworthy",
+      "event": "institutional corruption",
+      "verification": "exact year and scene route pending"
+    },
+    {
+      "id": 12,
+      "title": "A Trail Gone Cold",
+      "year": 2042,
+      "season": "fall",
+      "route": [
+        "Mercer residence",
+        "corridor",
+        "freight yard"
+      ],
+      "verification": "M11 winter to M12 fall ordering requires source verification"
+    },
+    {
+      "id": 13,
+      "title": "The Extraction",
+      "year": 2043,
+      "season": "winter",
+      "event": "personal officer betrayal; Guardian protects civilians"
+    },
+    {
+      "id": 14,
+      "title": "A Trace of Home",
+      "year": 2044,
+      "season": "fall"
+    },
+    {
+      "id": 15,
+      "title": "The Choice",
+      "year": 2045,
+      "season": "late-year winter",
+      "event": "three civilian rescue; distant Dominion; home cinematic"
+    },
+    {
+      "id": 16,
+      "title": "Six Answers",
+      "year": 2045,
+      "season": "same winter",
+      "location": "Fort Resolute",
+      "event": "Ascended recognition then Nexus deployment"
+    },
+    {
+      "id": 17,
+      "title": "The Return Run",
+      "year": 2046,
+      "season": "same winter",
+      "route": [
+        "Fort Resolute",
+        "Refuge",
+        "Interchange",
+        "Blackwood Forest",
+        "Refuge"
+      ],
+      "event": "permanent Blackwood Service Bridge repair"
+    },
+    {
+      "id": 18,
+      "title": "Right of Way",
+      "year": 2047,
+      "season": "spring",
+      "route": [
+        "Mercer residence",
+        "Refuge",
+        "Interchange",
+        "Cedar Crossing",
+        "Brookhaven"
+      ],
+      "event": "medical escort and explicit HAVEN alliance"
+    },
+    {
+      "id": 19,
+      "title": "Both Banks",
+      "year": 2048,
+      "location": "Hawthorne Dam",
+      "verification": "detailed mission review pending"
+    }
+  ],
+  "mapPolicy": "Preserve approved geography; atlas and player map updated together; no inferred coordinates",
+  "finale": {
+    "year": 2049,
+    "sequence": [
+      "reunion",
+      "preparation",
+      "Dominion",
+      "Site Zero revelation",
+      "ORIGIN defense",
+      "HAVEN intervention",
+      "recovery"
+    ],
+    "dateBasis": "delegated chronology inference; exact scene dates pending"
+  }
+}
