@@ -1,3 +1,9 @@
+# CURRENT SCOPE — 24 and 48 square miles only
+User approved evaluation of these two candidate footprints, not final dimensions. Retain all prior gameplay, technical, terrain, originality and benchmark criteria. Older 108/192/1200 scenarios below are historical sensitivity references only.
+
+## Actual atlas v1.28 comparison
+Read complete atlas HTML from library file_0000000023e4822f8439b712c6db5352 and compared with repository master supplement and CANON_RECOVERY_M10_M13.md / CANON_RECOVERY_M14_M18.md. Atlas has 24 rows numbered by array index, local/regional switch hardcoded at index 11. M12 A Trail Gone Cold missing as distinct entry; M11 historical betrayal needs evidence recovery; atlas rows 11–17 correspond to later M13–19; M15 old flood scenario superseded by three-civilian rescue; M17 missing bridge and return; M18 wrong origin and route; dam obsolete label. M19 remains provisional. Do not mechanically renumber all rows or assume later mission approvals. Preserve existing pins and appearance; reconcile authoritative mission inventory before updating both atlas and player map. Master supplement itself has older chapter chronology requiring supersession audit. Full reconciliation remains open.
+
 # VALIDATION HOLD — master-to-atlas reconciliation required
 User directed that the atlas mission routes must first be reconciled against the current master and approved amendments. All numerical results below are exploratory only; withdraw the provisional 48 mi² recommendation as a decision basis until rerun. Preserve approved geographic locations. Recover every mission's start, intermediate stops, end, chronology, transport mode, story gates and transitions from authoritative approved sources; reconcile atlas and Jack's map together; verify route completeness and continuity independently; then rerun all scale scenarios and publish evidence. Do not treat old atlas mission rows as authoritative. Escalate genuine conflicts immediately. No spending.
 
