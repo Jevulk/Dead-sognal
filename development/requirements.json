@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "8666cd42154c484c9d724dde097dc6fdc36f3892",
+  "source_blob": "e0fa9706c72190de4d4c7d2b456bc3c03f8fe4f0",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -619,20 +619,20 @@
     {
       "id": "DS-CAMPAIGN-006",
       "source": "DS-CAMPAIGN",
-      "source_clause": "| Ch5 2050 | ORIGIN reveal, Simon Hale at Helix, Daniel Cole at Northern Relay, final Dominion battle near Site Zero | Intensified forces; emotional sacrifice and distinct Dominion score; permanent wreck |",
+      "source_clause": "| Ch5 after 2049 reunion (date open) | ORIGIN reveal, Simon Hale at Helix, Daniel Cole at Northern Relay, final Dominion battle near Site Zero | Intensified forces; emotional sacrifice and distinct Dominion score; permanent wreck |",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Latest user chronology direction supersedes fixed legacy finale dates. Preserve event sequence; exact dates pending detailed mission review. Do not implement fixed dates.",
       "assignment": {
         "id": "ENG-DS-CAMPAIGN-006",
-        "action": "Decompose and implement applicable behavior: | Ch5 2050 | ORIGIN reveal, Simon Hale at Helix, Daniel Cole at Northern Relay, final Dominion battle near Site Zero | Intensified forces; emotional sacrifice and distinct Dominion score; permanent wreck |",
+        "action": "Decompose and implement applicable behavior: | Ch5 after 2049 reunion (date open) | ORIGIN reveal, Simon Hale at Helix, Daniel Cole at Northern Relay, final Dominion battle near Site Zero | Intensified forces; emotional sacrifice and distinct Dominion score; permanent wreck |",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-CAMPAIGN-006",
         "method": "pending_review",
-        "expected": "| Ch5 2050 | ORIGIN reveal, Simon Hale at Helix, Daniel Cole at Northern Relay, final Dominion battle near Site Zero | Intensified forces; emotional sacrifice and distinct Dominion score; permanent wreck |",
+        "expected": "| Ch5 after 2049 reunion (date open) | ORIGIN reveal, Simon Hale at Helix, Daniel Cole at Northern Relay, final Dominion battle near Site Zero | Intensified forces; emotional sacrifice and distinct Dominion score; permanent wreck |",
         "state": "draft"
       },
       "evidence": []
@@ -640,20 +640,20 @@
     {
       "id": "DS-CAMPAIGN-007",
       "source": "DS-CAMPAIGN",
-      "source_clause": "| Ch6 2052 | Defense of ORIGIN, Voss final antagonist, reject forced transformation | Coordinated offensive; climactic orchestral/acoustic reprise |",
+      "source_clause": "| Ch6 after Dominion (date open) | Defense of ORIGIN, Voss final antagonist, reject forced transformation | Coordinated offensive; climactic orchestral/acoustic reprise |",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Latest user chronology direction supersedes fixed legacy finale dates. Preserve event sequence; exact dates pending detailed mission review. Do not implement fixed dates.",
       "assignment": {
         "id": "ENG-DS-CAMPAIGN-007",
-        "action": "Decompose and implement applicable behavior: | Ch6 2052 | Defense of ORIGIN, Voss final antagonist, reject forced transformation | Coordinated offensive; climactic orchestral/acoustic reprise |",
+        "action": "Decompose and implement applicable behavior: | Ch6 after Dominion (date open) | Defense of ORIGIN, Voss final antagonist, reject forced transformation | Coordinated offensive; climactic orchestral/acoustic reprise |",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-CAMPAIGN-007",
         "method": "pending_review",
-        "expected": "| Ch6 2052 | Defense of ORIGIN, Voss final antagonist, reject forced transformation | Coordinated offensive; climactic orchestral/acoustic reprise |",
+        "expected": "| Ch6 after Dominion (date open) | Defense of ORIGIN, Voss final antagonist, reject forced transformation | Coordinated offensive; climactic orchestral/acoustic reprise |",
         "state": "draft"
       },
       "evidence": []
@@ -661,20 +661,20 @@
     {
       "id": "DS-CAMPAIGN-008",
       "source": "DS-CAMPAIGN",
-      "source_clause": "| Epilogue 2053 | Refuge rebuilding, restored individuals, family and final radio message | Hopeful acoustic reprise, recovering natural and human soundscape |",
+      "source_clause": "| Epilogue after final defense (date open) | Refuge rebuilding, restored individuals, family and final radio message | Hopeful acoustic reprise, recovering natural and human soundscape |",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Latest user chronology direction supersedes fixed legacy finale dates. Preserve event sequence; exact dates pending detailed mission review. Do not implement fixed dates.",
       "assignment": {
         "id": "ENG-DS-CAMPAIGN-008",
-        "action": "Decompose and implement applicable behavior: | Epilogue 2053 | Refuge rebuilding, restored individuals, family and final radio message | Hopeful acoustic reprise, recovering natural and human soundscape |",
+        "action": "Decompose and implement applicable behavior: | Epilogue after final defense (date open) | Refuge rebuilding, restored individuals, family and final radio message | Hopeful acoustic reprise, recovering natural and human soundscape |",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-CAMPAIGN-008",
         "method": "pending_review",
-        "expected": "| Epilogue 2053 | Refuge rebuilding, restored individuals, family and final radio message | Hopeful acoustic reprise, recovering natural and human soundscape |",
+        "expected": "| Epilogue after final defense (date open) | Refuge rebuilding, restored individuals, family and final radio message | Hopeful acoustic reprise, recovering natural and human soundscape |",
         "state": "draft"
       },
       "evidence": []
@@ -1627,20 +1627,20 @@
     {
       "id": "DS-DOMINION-TERRAIN-001",
       "source": "DS-DOMINION-TERRAIN",
-      "source_clause": "Co-design the 2050 K-56 Dominion encounter and its believable Ashford Valley industrial/mountain terrain.",
+      "source_clause": "Co-design the post-reunion K-56 Dominion encounter and its believable Ashford Valley industrial/mountain terrain.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Latest user chronology direction supersedes fixed legacy finale dates. Preserve event sequence; exact dates pending detailed mission review. Do not implement fixed dates.",
       "assignment": {
         "id": "ENG-DS-DOMINION-TERRAIN-001",
-        "action": "Decompose and implement applicable behavior: Co-design the 2050 K-56 Dominion encounter and its believable Ashford Valley industrial/mountain terrain.",
+        "action": "Decompose and implement applicable behavior: Co-design the post-reunion K-56 Dominion encounter and its believable Ashford Valley industrial/mountain terrain.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-DOMINION-TERRAIN-001",
         "method": "pending_review",
-        "expected": "Co-design the 2050 K-56 Dominion encounter and its believable Ashford Valley industrial/mountain terrain.",
+        "expected": "Co-design the post-reunion K-56 Dominion encounter and its believable Ashford Valley industrial/mountain terrain.",
         "state": "draft"
       },
       "evidence": []
@@ -1858,20 +1858,20 @@
     {
       "id": "DS-DOMINION-TERRAIN-012",
       "source": "DS-DOMINION-TERRAIN",
-      "source_clause": "no change to approved 2045 first sighting or 2050 final confrontation.",
+      "source_clause": "preserve approved 2045 first sighting and later final confrontation; exact finale date open.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Latest user chronology direction supersedes fixed legacy finale dates. Preserve event sequence; exact dates pending detailed mission review. Do not implement fixed dates.",
       "assignment": {
         "id": "ENG-DS-DOMINION-TERRAIN-012",
-        "action": "Decompose and implement applicable behavior: no change to approved 2045 first sighting or 2050 final confrontation.",
+        "action": "Decompose and implement applicable behavior: preserve approved 2045 first sighting and later final confrontation; exact finale date open.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-DOMINION-TERRAIN-012",
         "method": "pending_review",
-        "expected": "no change to approved 2045 first sighting or 2050 final confrontation.",
+        "expected": "preserve approved 2045 first sighting and later final confrontation; exact finale date open.",
         "state": "draft"
       },
       "evidence": []
@@ -3790,20 +3790,20 @@
     {
       "id": "DS-EMOTION-03A-017",
       "source": "DS-EMOTION-03A",
-      "source_clause": "2050 private family conversation before Dominion",
+      "source_clause": "private family conversation before Dominion",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Latest user chronology direction supersedes fixed legacy finale dates. Preserve event sequence; exact dates pending detailed mission review. Do not implement fixed dates.",
       "assignment": {
         "id": "ENG-DS-EMOTION-03A-017",
-        "action": "Decompose and implement applicable behavior: 2050 private family conversation before Dominion",
+        "action": "Decompose and implement applicable behavior: private family conversation before Dominion",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-EMOTION-03A-017",
         "method": "pending_review",
-        "expected": "2050 private family conversation before Dominion",
+        "expected": "private family conversation before Dominion",
         "state": "draft"
       },
       "evidence": []
@@ -3811,20 +3811,20 @@
     {
       "id": "DS-EMOTION-03A-018",
       "source": "DS-EMOTION-03A",
-      "source_clause": "2052 reflection on freedom and humanity",
+      "source_clause": "final-defense reflection on freedom and humanity",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Latest user chronology direction supersedes fixed legacy finale dates. Preserve event sequence; exact dates pending detailed mission review. Do not implement fixed dates.",
       "assignment": {
         "id": "ENG-DS-EMOTION-03A-018",
-        "action": "Decompose and implement applicable behavior: 2052 reflection on freedom and humanity",
+        "action": "Decompose and implement applicable behavior: final-defense reflection on freedom and humanity",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-EMOTION-03A-018",
         "method": "pending_review",
-        "expected": "2052 reflection on freedom and humanity",
+        "expected": "final-defense reflection on freedom and humanity",
         "state": "draft"
       },
       "evidence": []
@@ -3832,20 +3832,20 @@
     {
       "id": "DS-EMOTION-03A-019",
       "source": "DS-EMOTION-03A",
-      "source_clause": "2053 family overlooking thriving community and established radio ending.",
+      "source_clause": "epilogue family overlooking thriving community and established radio ending.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Latest user chronology direction supersedes fixed legacy finale dates. Preserve event sequence; exact dates pending detailed mission review. Do not implement fixed dates.",
       "assignment": {
         "id": "ENG-DS-EMOTION-03A-019",
-        "action": "Decompose and implement applicable behavior: 2053 family overlooking thriving community and established radio ending.",
+        "action": "Decompose and implement applicable behavior: epilogue family overlooking thriving community and established radio ending.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-EMOTION-03A-019",
         "method": "pending_review",
-        "expected": "2053 family overlooking thriving community and established radio ending.",
+        "expected": "epilogue family overlooking thriving community and established radio ending.",
         "state": "draft"
       },
       "evidence": []
@@ -7717,20 +7717,20 @@
     {
       "id": "DS-COMPANION-07-015",
       "source": "DS-COMPANION-07",
-      "source_clause": "Relationship progression follows 2042 loss, 2043 survival/trust, 2045 continuing search, 2047 HAVEN cooperation, 2049 reunion, 2050 loyalty/vulnerability, 2052–53 hope/resolution without new mandatory plot events.",
+      "source_clause": "Relationship progression follows 2042 loss, 2043 survival/trust, 2045 continuing search, 2047 HAVEN cooperation, 2049 reunion, finale loyalty/vulnerability, recovery hope/resolution without new mandatory plot events.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-COMPANION-07-015",
-        "action": "Decompose and implement applicable behavior: Relationship progression follows 2042 loss, 2043 survival/trust, 2045 continuing search, 2047 HAVEN cooperation, 2049 reunion, 2050 loyalty/vulnerability, 2052–53 hope/resolution without new mandatory plot events.",
+        "action": "Decompose and implement applicable behavior: Relationship progression follows 2042 loss, 2043 survival/trust, 2045 continuing search, 2047 HAVEN cooperation, 2049 reunion, finale loyalty/vulnerability, recovery hope/resolution without new mandatory plot events.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-COMPANION-07-015",
         "method": "pending_review",
-        "expected": "Relationship progression follows 2042 loss, 2043 survival/trust, 2045 continuing search, 2047 HAVEN cooperation, 2049 reunion, 2050 loyalty/vulnerability, 2052–53 hope/resolution without new mandatory plot events.",
+        "expected": "Relationship progression follows 2042 loss, 2043 survival/trust, 2045 continuing search, 2047 HAVEN cooperation, 2049 reunion, finale loyalty/vulnerability, recovery hope/resolution without new mandatory plot events.",
         "state": "draft"
       },
       "evidence": []
