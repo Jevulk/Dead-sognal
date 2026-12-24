@@ -1,0 +1,358 @@
+{
+  "status": "recovered schematic baseline; not synchronized or calibrated",
+  "source": "Campaign Atlas v1.28 coordinates as recorded in ASHFORD_VALLEY_SPATIAL_REVIEW.md",
+  "canvas": [
+    1100,
+    600
+  ],
+  "coordinates": {
+    "Brookhaven": [
+      150,
+      486
+    ],
+    "Refuge": [
+      430,
+      437
+    ],
+    "Blackwood Forest": [
+      153,
+      292
+    ],
+    "Interchange": [
+      305,
+      363
+    ],
+    "Pine Creek": [
+      186,
+      142
+    ],
+    "Hawthorne Dam": [
+      551,
+      239
+    ],
+    "Spillway": [
+      442,
+      319
+    ],
+    "Fort Resolute": [
+      766,
+      298
+    ],
+    "Ashford City": [
+      802,
+      476
+    ],
+    "Helix Campus": [
+      927,
+      175
+    ],
+    "Northern Relay": [
+      743,
+      98
+    ],
+    "Old Quarry": [
+      394,
+      97
+    ],
+    "Site Zero": [
+      564,
+      49
+    ],
+    "Cedar Crossing": [
+      114,
+      399
+    ],
+    "Millstone": [
+      968,
+      272
+    ]
+  },
+  "unresolved": [
+    {
+      "name": "Blackwood Service Bridge",
+      "approximate": [
+        222,
+        332
+      ],
+      "status": "verify against original atlas and terrain"
+    },
+    {
+      "name": "Voss facility",
+      "status": "location unresolved; do not expose on player map"
+    }
+  ],
+  "roads": [
+    {
+      "name": "County Route 6",
+      "stops": [
+        "Refuge",
+        "Interchange",
+        "Cedar Crossing",
+        "Brookhaven"
+      ],
+      "status": "approved topology; geometry pending"
+    }
+  ],
+  "routes": [
+    {
+      "id": 16,
+      "points": [
+        "Brookhaven",
+        "Refuge",
+        "Fort Resolute"
+      ],
+      "status": "provisional route; old atlas via Refuge",
+      "legs": [
+        {
+          "from": "Brookhaven",
+          "to": "Refuge",
+          "scenarios": [
+            {
+              "area": 24,
+              "miles": 2.23,
+              "driveMinutes": 4.5
+            },
+            {
+              "area": 48,
+              "miles": 3.15,
+              "driveMinutes": 6.3
+            }
+          ]
+        },
+        {
+          "from": "Refuge",
+          "to": "Fort Resolute",
+          "scenarios": [
+            {
+              "area": 24,
+              "miles": 2.85,
+              "driveMinutes": 5.7
+            },
+            {
+              "area": 48,
+              "miles": 4.03,
+              "driveMinutes": 8.1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "points": [
+        "Fort Resolute",
+        "Refuge",
+        "Interchange",
+        "Blackwood Forest",
+        "Refuge"
+      ],
+      "status": "approved stops; road geometry unverified",
+      "legs": [
+        {
+          "from": "Fort Resolute",
+          "to": "Refuge",
+          "scenarios": [
+            {
+              "area": 24,
+              "miles": 2.85,
+              "driveMinutes": 5.7
+            },
+            {
+              "area": 48,
+              "miles": 4.03,
+              "driveMinutes": 8.1
+            }
+          ]
+        },
+        {
+          "from": "Refuge",
+          "to": "Interchange",
+          "scenarios": [
+            {
+              "area": 24,
+              "miles": 1.14,
+              "driveMinutes": 2.3
+            },
+            {
+              "area": 48,
+              "miles": 1.61,
+              "driveMinutes": 3.2
+            }
+          ]
+        },
+        {
+          "from": "Interchange",
+          "to": "Blackwood Forest",
+          "scenarios": [
+            {
+              "area": 24,
+              "miles": 1.32,
+              "driveMinutes": 2.6
+            },
+            {
+              "area": 48,
+              "miles": 1.86,
+              "driveMinutes": 3.7
+            }
+          ]
+        },
+        {
+          "from": "Blackwood Forest",
+          "to": "Refuge",
+          "scenarios": [
+            {
+              "area": 24,
+              "miles": 2.45,
+              "driveMinutes": 4.9
+            },
+            {
+              "area": 48,
+              "miles": 3.47,
+              "driveMinutes": 6.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "points": [
+        "Brookhaven",
+        "Refuge",
+        "Interchange",
+        "Cedar Crossing",
+        "Brookhaven"
+      ],
+      "status": "approved stops; Brookhaven pin proxies residence and hospital",
+      "legs": [
+        {
+          "from": "Brookhaven",
+          "to": "Refuge",
+          "scenarios": [
+            {
+              "area": 24,
+              "miles": 2.23,
+              "driveMinutes": 4.5
+            },
+            {
+              "area": 48,
+              "miles": 3.15,
+              "driveMinutes": 6.3
+            }
+          ]
+        },
+        {
+          "from": "Refuge",
+          "to": "Interchange",
+          "scenarios": [
+            {
+              "area": 24,
+              "miles": 1.14,
+              "driveMinutes": 2.3
+            },
+            {
+              "area": 48,
+              "miles": 1.61,
+              "driveMinutes": 3.2
+            }
+          ]
+        },
+        {
+          "from": "Interchange",
+          "to": "Cedar Crossing",
+          "scenarios": [
+            {
+              "area": 24,
+              "miles": 1.52,
+              "driveMinutes": 3
+            },
+            {
+              "area": 48,
+              "miles": 2.15,
+              "driveMinutes": 4.3
+            }
+          ]
+        },
+        {
+          "from": "Cedar Crossing",
+          "to": "Brookhaven",
+          "scenarios": [
+            {
+              "area": 24,
+              "miles": 0.74,
+              "driveMinutes": 1.5
+            },
+            {
+              "area": 48,
+              "miles": 1.04,
+              "driveMinutes": 2.1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "points": [
+        "Brookhaven",
+        "Refuge",
+        "Spillway",
+        "Hawthorne Dam"
+      ],
+      "status": "provisional pending detailed mission review",
+      "legs": [
+        {
+          "from": "Brookhaven",
+          "to": "Refuge",
+          "scenarios": [
+            {
+              "area": 24,
+              "miles": 2.23,
+              "driveMinutes": 4.5
+            },
+            {
+              "area": 48,
+              "miles": 3.15,
+              "driveMinutes": 6.3
+            }
+          ]
+        },
+        {
+          "from": "Refuge",
+          "to": "Spillway",
+          "scenarios": [
+            {
+              "area": 24,
+              "miles": 0.93,
+              "driveMinutes": 1.9
+            },
+            {
+              "area": 48,
+              "miles": 1.31,
+              "driveMinutes": 2.6
+            }
+          ]
+        },
+        {
+          "from": "Spillway",
+          "to": "Hawthorne Dam",
+          "scenarios": [
+            {
+              "area": 24,
+              "miles": 1.06,
+              "driveMinutes": 2.1
+            },
+            {
+              "area": 48,
+              "miles": 1.5,
+              "driveMinutes": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "model": "schematic distance × sqrt(area/660000) × 1.3; 30 mph; not actual travel",
+  "playerMapPolicy": "shared geographic source; discovered locations only; story access restrictions preserved",
+  "homeReturn": "cinematic transitions excluded from mandatory player travel; no new travel mode assumed"
+}
