@@ -4337,6 +4337,213 @@
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
       "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+    },
+    {
+      "id": "DS-REFUGE-01",
+      "source": "DS-REFUGE",
+      "priority": "P0",
+      "reviewLane": "previously_separate_specialist_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Previously outside 478-row queue; requires explicit semantic closure."
+    },
+    {
+      "id": "DS-REFUGE-02",
+      "source": "DS-REFUGE",
+      "priority": "P0",
+      "reviewLane": "previously_separate_specialist_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Previously outside 478-row queue; requires explicit semantic closure."
+    },
+    {
+      "id": "DS-REFUGE-03",
+      "source": "DS-REFUGE",
+      "priority": "P0",
+      "reviewLane": "previously_separate_specialist_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Previously outside 478-row queue; requires explicit semantic closure."
+    },
+    {
+      "id": "DS-REFUGE-04",
+      "source": "DS-REFUGE",
+      "priority": "P0",
+      "reviewLane": "previously_separate_specialist_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Previously outside 478-row queue; requires explicit semantic closure."
+    },
+    {
+      "id": "DS-REFUGE-05",
+      "source": "DS-REFUGE",
+      "priority": "P0",
+      "reviewLane": "previously_separate_specialist_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Previously outside 478-row queue; requires explicit semantic closure."
+    },
+    {
+      "id": "DS-REFUGE-06",
+      "source": "DS-REFUGE",
+      "priority": "P0",
+      "reviewLane": "previously_separate_specialist_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Previously outside 478-row queue; requires explicit semantic closure."
+    },
+    {
+      "id": "DS-REFUGE-07",
+      "source": "DS-REFUGE",
+      "priority": "P0",
+      "reviewLane": "previously_separate_specialist_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Previously outside 478-row queue; requires explicit semantic closure."
+    },
+    {
+      "id": "DS-REFUGE-08",
+      "source": "DS-REFUGE",
+      "priority": "P0",
+      "reviewLane": "previously_separate_specialist_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Previously outside 478-row queue; requires explicit semantic closure."
+    },
+    {
+      "id": "DS-REFUGE-09",
+      "source": "DS-REFUGE",
+      "priority": "P0",
+      "reviewLane": "previously_separate_specialist_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Previously outside 478-row queue; requires explicit semantic closure."
+    },
+    {
+      "id": "DS-REFUGE-10",
+      "source": "DS-REFUGE",
+      "priority": "P0",
+      "reviewLane": "previously_separate_specialist_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Previously outside 478-row queue; requires explicit semantic closure."
+    },
+    {
+      "id": "DS-REFUGE-11",
+      "source": "DS-REFUGE",
+      "priority": "P0",
+      "reviewLane": "previously_separate_specialist_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Previously outside 478-row queue; requires explicit semantic closure."
+    },
+    {
+      "id": "DS-AUDIO-01",
+      "source": "DS-AUDIO",
+      "priority": "P0",
+      "reviewLane": "previously_separate_specialist_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Previously outside 478-row queue; requires explicit semantic closure."
+    },
+    {
+      "id": "DS-AUDIO-02",
+      "source": "DS-AUDIO",
+      "priority": "P0",
+      "reviewLane": "previously_separate_specialist_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Previously outside 478-row queue; requires explicit semantic closure."
+    },
+    {
+      "id": "DS-AUDIO-03",
+      "source": "DS-AUDIO",
+      "priority": "P0",
+      "reviewLane": "previously_separate_specialist_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Previously outside 478-row queue; requires explicit semantic closure."
+    },
+    {
+      "id": "DS-AUDIO-04",
+      "source": "DS-AUDIO",
+      "priority": "P0",
+      "reviewLane": "previously_separate_specialist_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Previously outside 478-row queue; requires explicit semantic closure."
+    },
+    {
+      "id": "DS-AUDIO-05",
+      "source": "DS-AUDIO",
+      "priority": "P0",
+      "reviewLane": "previously_separate_specialist_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Previously outside 478-row queue; requires explicit semantic closure."
+    },
+    {
+      "id": "DS-AUDIO-06",
+      "source": "DS-AUDIO",
+      "priority": "P0",
+      "reviewLane": "previously_separate_specialist_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Previously outside 478-row queue; requires explicit semantic closure."
+    },
+    {
+      "id": "DS-HUNT-01",
+      "source": "DS-HUNT",
+      "priority": "P0",
+      "reviewLane": "previously_separate_specialist_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Previously outside 478-row queue; requires explicit semantic closure."
+    },
+    {
+      "id": "DS-HUNT-02",
+      "source": "DS-HUNT",
+      "priority": "P0",
+      "reviewLane": "previously_separate_specialist_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Previously outside 478-row queue; requires explicit semantic closure."
+    },
+    {
+      "id": "DS-HUNT-03",
+      "source": "DS-HUNT",
+      "priority": "P0",
+      "reviewLane": "previously_separate_specialist_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Previously outside 478-row queue; requires explicit semantic closure."
+    },
+    {
+      "id": "DS-HUNT-04",
+      "source": "DS-HUNT",
+      "priority": "P0",
+      "reviewLane": "previously_separate_specialist_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Previously outside 478-row queue; requires explicit semantic closure."
+    },
+    {
+      "id": "DS-HUNT-05",
+      "source": "DS-HUNT",
+      "priority": "P0",
+      "reviewLane": "previously_separate_specialist_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Previously outside 478-row queue; requires explicit semantic closure."
+    },
+    {
+      "id": "DS-HUNT-06",
+      "source": "DS-HUNT",
+      "priority": "P0",
+      "reviewLane": "previously_separate_specialist_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Previously outside 478-row queue; requires explicit semantic closure."
     }
   ],
   "initialCriticalReview": {
