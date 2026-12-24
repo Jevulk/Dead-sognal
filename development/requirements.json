@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "1ac8b960d3157a9474d914904bf917733d37d1a3",
+  "source_blob": "adecbffd7bf452bb87e015d2b315831f4154beb3",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -9755,7 +9755,7 @@
     {
       "id": "DS-HUNT-01",
       "source": "DS-HUNT",
-      "source_clause": "Build danger with a single threat or a small, finite team with distinct roles. No hordes, swarm rushes, replenishing waves or kill quotas. Apply to every difficulty, siege, boss and campaign year.",
+      "source_clause": "Use single threats or small finite teams for ordinary tactical encounters. Deliberately designed larger battles and the final ORIGIN defense may use finite, controlled forces and difficulty-adjusted rosters. No arbitrary spawns, endless hordes or kill quotas. Credible physical wartime replenishment follows WP-01–12 and mission precedence.",
       "classification": "cross-discipline",
       "parents": [
         "DS-ENEMY-003"
@@ -9764,14 +9764,14 @@
       "blocker": "Full scenario implementation and device review pending",
       "actor": "Player or viewer",
       "trigger": "Encounter roster and spawn budget",
-      "behavior": "Build danger with a single threat or a small, finite team with distinct roles. No hordes, swarm rushes, replenishing waves or kill quotas. Apply to every difficulty, siege, boss and campaign year.",
+      "behavior": "Use single threats or small finite teams for ordinary tactical encounters. Deliberately designed larger battles and the final ORIGIN defense may use finite, controlled forces and difficulty-adjusted rosters. No arbitrary spawns, endless hordes or kill quotas. Credible physical wartime replenishment follows WP-01–12 and mission precedence.",
       "feature": "No hordes",
       "epic": "Tactical survival",
       "milestone": "M2",
-      "acceptance": "Declare each roster before activation. Compare alert, retreat, repeat entry and checkpoint reload against the roster. Fail on an unlisted replacement, duplicate, mob rush or a hidden difficulty multiplier. Stress can increase through position or coordination.",
+      "acceptance": "Declare finite encounter rosters and authorized difficulty variants before activation. Compare alert, retreat, repeat entry and checkpoint reload against roster and committed losses. Reject arbitrary replacements, duplicates and endless waves. Validate designed reinforcements and physical convoy replenishment against WP-01–12 and story precedence.",
       "assignment": {
         "id": "ENG-DS-HUNT-01",
-        "action": "Build danger with a single threat or a small, finite team with distinct roles. No hordes, swarm rushes, replenishing waves or kill quotas. Apply to every difficulty, siege, boss and campaign year.",
+        "action": "Use single threats or small finite teams for ordinary tactical encounters. Deliberately designed larger battles and the final ORIGIN defense may use finite, controlled forces and difficulty-adjusted rosters. No arbitrary spawns, endless hordes or kill quotas. Credible physical wartime replenishment follows WP-01–12 and mission precedence.",
         "state": "draft",
         "dependencies": []
       },
@@ -9779,7 +9779,7 @@
         "id": "TEST-DS-HUNT-01",
         "state": "draft",
         "method": "Scenario review and device playtest",
-        "expected": "Declare each roster before activation. Compare alert, retreat, repeat entry and checkpoint reload against the roster. Fail on an unlisted replacement, duplicate, mob rush or a hidden difficulty multiplier. Stress can increase through position or coordination."
+        "expected": "Declare finite encounter rosters and authorized difficulty variants before activation. Compare alert, retreat, repeat entry and checkpoint reload against roster and committed losses. Reject arbitrary replacements, duplicates and endless waves. Validate designed reinforcements and physical convoy replenishment against WP-01–12 and story precedence."
       },
       "evidence": []
     },
