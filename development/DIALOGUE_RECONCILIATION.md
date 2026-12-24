@@ -11,3 +11,10 @@ Source: DEAD-SIGNAL-Dialogue-v1.37.csv, 2026-12-22T00:41:12Z. Original preserved
 M9 working lines and M10 draft lines require exact wording evidence; M11–18 full dialogue coverage not present in source CSV. M19 Walter line recovered; detailed mission review remains paused. Do not invent missing approvals or dialogue. Character knowledge gates: M9 van occupants/destination uncertain; M11 officer trustworthy and Voss responsibility undisclosed; M13 personal betrayal; M16 definitive Ascended recognition; M18 explicit HAVEN alliance; family reunion 2049. These are narrative constraints, not newly scripted lines.
 
 Status: partial reconciliation; no publication or implementation certification.
+
+## Additional historical recovery
+- 2026-12-22T01:54:34Z: user locked early neighbor/Rosco arrangement before hospital departure; exact proposed exchange remains unverified. Preserve scene without promoting wording.
+- 2026-12-24T00:42:36Z: prior assistant recovery records M11 excerpts: “Where are the arrivals?” / “Every one of them?” / relief officer: “We don't move people without telling their families.” Retain as recovered excerpts, not independently verified full script or exact cue assignments.
+- 2026-12-24T00:47:51Z: user agreed to M16 revelation progression; six recording scripts and staging not individually verified.
+- Historical Campaign Review 01 labels Right of Way and Both Banks as M16/M17 proposed staging; current approved numbering M18/M19 supersedes those labels. Earlier open alliance timing superseded by M18 explicit alliance.
+- M9 prior assistant described locked dialogue, but source CSV labels rows Working line. Retain source status until exact approval evidence is recovered.
