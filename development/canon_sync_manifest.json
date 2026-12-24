@@ -10,9 +10,9 @@
       "status": "pending",
       "evidence": {
         "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
-        "validationRun": 51534071873,
+        "validationRun": 51535135111,
         "remaining": [
-          "Full semantic review of historical clauses and source PDF"
+          "Historical baseline semantic comparison"
         ]
       }
     },
@@ -21,24 +21,33 @@
       "status": "pending",
       "evidence": {
         "source": "development/requirements.json",
-        "count": 494,
-        "validationRun": 51534071873,
+        "count": 501,
+        "validationRun": 51535135111,
         "remaining": [
-          "Baseline PDF reconciliation",
-          "Semantic decomposition",
-          "Engineering and test readiness"
+          "Original baseline reconciliation",
+          "Approved requirement coverage"
         ]
       }
     },
     {
       "id": "storyline",
       "status": "pending",
-      "evidence": null
+      "evidence": {
+        "source": "development/mission_continuity.json",
+        "remaining": [
+          "Original approval provenance and finale continuity review"
+        ]
+      }
     },
     {
       "id": "missions",
       "status": "pending",
-      "evidence": null
+      "evidence": {
+        "source": "development/mission_continuity.json",
+        "remaining": [
+          "Approved scene and route recovery"
+        ]
+      }
     },
     {
       "id": "dialogue",
@@ -55,7 +64,12 @@
     {
       "id": "characters",
       "status": "pending",
-      "evidence": null
+      "evidence": {
+        "source": "development/ASSET_CANON_REGISTER.md",
+        "remaining": [
+          "Exact approved reference inventory"
+        ]
+      }
     },
     {
       "id": "atlas",
@@ -90,17 +104,34 @@
     {
       "id": "gameplay_controls",
       "status": "pending",
-      "evidence": null
+      "evidence": {
+        "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+        "requirements": "DS-PLAY-01–07",
+        "validationRun": 51535135111,
+        "remaining": [
+          "Original approval provenance"
+        ]
+      }
     },
     {
       "id": "art_audio",
       "status": "pending",
-      "evidence": null
+      "evidence": {
+        "source": "development/ASSET_CANON_REGISTER.md",
+        "remaining": [
+          "Exact approved artwork and audio references"
+        ]
+      }
     },
     {
       "id": "marketing_pitch",
       "status": "pending",
-      "evidence": null
+      "evidence": {
+        "source": "sponsorship/CREATIVE_LOCK.md",
+        "remaining": [
+          "Existing pitch and marketing asset inventory"
+        ]
+      }
     },
     {
       "id": "sponsorship",
@@ -116,22 +147,33 @@
     {
       "id": "engineering",
       "status": "pending",
-      "evidence": null
+      "evidence": {
+        "source": "development/program_backlog.json",
+        "remaining": [
+          "Existing approval trace coverage"
+        ]
+      }
     },
     {
       "id": "tests",
       "status": "pending",
-      "evidence": null
+      "evidence": {
+        "source": "development/validate_canon_sync.py",
+        "validationRun": 51535135111,
+        "remaining": [
+          "Semantic reconciliation checks and current candidate verification"
+        ]
+      }
     },
     {
       "id": "command_center",
       "status": "pending",
       "evidence": {
         "source": "development/unified_command_center.html",
-        "refreshRun": 51534071847,
+        "refreshRun": 51535135118,
         "remaining": [
-          "Private site publication and automatic delivery",
-          "Full tracker source parity"
+          "Private publication verification",
+          "Full tracker parity"
         ]
       }
     }
@@ -156,5 +198,58 @@
       "Validate and verify publication before closure"
     ],
     "prohibited": "Unauthorized or silent changes; never block a properly approved revision merely because it changes prior canon."
-  }
+  },
+  "closure_backlog": [
+    {
+      "priority": "P0",
+      "scope": "Recover original approval evidence and baseline PDF; resolve actual contradictions",
+      "artifacts": [
+        "master",
+        "requirements",
+        "storyline",
+        "missions",
+        "dialogue",
+        "gameplay_controls"
+      ]
+    },
+    {
+      "priority": "P0",
+      "scope": "Verify existing approved geography and remove misleading unresolved route placeholders",
+      "artifacts": [
+        "atlas",
+        "game_map"
+      ]
+    },
+    {
+      "priority": "P0",
+      "scope": "Recover exact approved visual/audio assets and audit existing marketing",
+      "artifacts": [
+        "characters",
+        "art_audio",
+        "marketing_pitch",
+        "sponsorship"
+      ]
+    },
+    {
+      "priority": "P0",
+      "scope": "Verify approved requirement trace coverage and current validators",
+      "artifacts": [
+        "engineering",
+        "tests"
+      ]
+    },
+    {
+      "priority": "P0",
+      "scope": "Verify private Command Center publication and source parity",
+      "artifacts": [
+        "command_center"
+      ]
+    }
+  ],
+  "future_work_not_gate_blockers": [
+    "Unapproved future mission details and dialogue",
+    "Future asset production",
+    "Implementation and physical acceptance of not-yet-built features",
+    "Final map scale selection and detailed simulation design where not previously approved"
+  ]
 }
