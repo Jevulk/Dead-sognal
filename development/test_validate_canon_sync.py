@@ -1,0 +1,47 @@
+import json
+import subprocess
+import tempfile
+import unittest
+from pathlib import Path
+from validate_canon_sync import report
+
+class CanonSyncTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.root = Path(self.tmp.name)
+        self.d = self.root / "development"
+        self.d.mkdir()
+        self.master = self.d / "master.md"
+        self.master.write_text("Hawthorne Dam")
+        self.registry = {"source_blob": subprocess.check_output(["git","hash-object",str(self.master)],text=True).strip(),"requirements":[{"id":"R1"}]}
+        self.trace = {"decisions":[{"requirement_ids":["R1"]}]}
+        self.manifest = {"canonical_master":"development/master.md","requirements":"development/requirements.json","decision_registry":"development/trace.json","gate_status":"closed","artifacts":[{"id":"atlas","status":"verified","evidence":"fixture"},{"id":"game_map","status":"verified","evidence":"fixture"}],"canonical_terms":[{"approved":"Hawthorne Dam","obsolete":["Mercer Dam"]}]}
+    def check(self):
+        for name,obj in [("requirements.json",self.registry),("trace.json",self.trace),("canon_sync_manifest.json",self.manifest)]:
+            (self.d/name).write_text(json.dumps(obj))
+        return report(self.root)
+    def test_valid(self):
+        self.assertTrue(self.check()["ready"])
+    def test_stale_master(self):
+        self.master.write_text("changed")
+        self.assertIn("Master version mismatch",self.check()["errors"])
+    def test_duplicate(self):
+        self.registry["requirements"].append({"id":"R1"})
+        self.assertIn("Duplicate requirement IDs",self.check()["errors"])
+    def test_broken_trace(self):
+        self.trace["decisions"][0]["requirement_ids"]=["missing"]
+        self.assertFalse(self.check()["ready"])
+    def test_missing_evidence(self):
+        self.manifest["artifacts"][0]["evidence"]=None
+        self.assertIn("Invalid gate closure",self.check()["errors"])
+    def test_open_gate(self):
+        self.manifest["gate_status"]="open"
+        self.manifest["artifacts"][0]["status"]="pending"
+        self.assertFalse(self.check()["ready"])
+        self.assertFalse(self.check()["errors"])
+    def test_obsolete_name(self):
+        self.master.write_text("Mercer Dam")
+        self.assertTrue(any("Obsolete terminology" in e for e in self.check()["errors"]))
+if __name__ == "__main__":
+    unittest.main()
