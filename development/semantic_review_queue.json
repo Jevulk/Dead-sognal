@@ -1,5 +1,5 @@
 {
-  "registryBlob": "4a8d36395654c0dbc948650312f31585edb7e3a0",
+  "registryBlob": "90422a65f5af6f8ea360b88edd0d4216d7990243",
   "scope": 478,
   "policy": "Triage only; no semantic approval or engineering readiness inferred. Existing approval contradictions and omissions block creative closure; future decomposition does not.",
   "items": [
@@ -8,104 +8,117 @@
       "source": "DS-WORLD",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-WORLD-002",
       "source": "DS-WORLD",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-WORLD-003",
       "source": "DS-WORLD",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-WORLD-004",
       "source": "DS-WORLD",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-WORLD-005",
       "source": "DS-WORLD",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-WORLD-006",
       "source": "DS-WORLD",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-WORLD-007",
       "source": "DS-WORLD",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-WORLD-008",
       "source": "DS-WORLD",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-WORLD-009",
       "source": "DS-WORLD",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-WORLD-010",
       "source": "DS-WORLD",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-WORLD-011",
       "source": "DS-WORLD",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-WORLD-012",
       "source": "DS-WORLD",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-WORLD-013",
       "source": "DS-WORLD",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-ENEMY-001",
@@ -794,152 +807,171 @@
       "source": "DS-NPC-01",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-NPC-01-002",
       "source": "DS-NPC-01",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-NPC-01-003",
       "source": "DS-NPC-01",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-NPC-01-004",
       "source": "DS-NPC-01",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-NPC-01-005",
       "source": "DS-NPC-01",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-NPC-01-006",
       "source": "DS-NPC-01",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-NPC-01-007",
       "source": "DS-NPC-01",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-NPC-01-008",
       "source": "DS-NPC-01",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-NPC-01-009",
       "source": "DS-NPC-01",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-NPC-01-010",
       "source": "DS-NPC-01",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-NPC-01-011",
       "source": "DS-NPC-01",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-NPC-01-012",
       "source": "DS-NPC-01",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-NPC-01-013",
       "source": "DS-NPC-01",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-NPC-01-014",
       "source": "DS-NPC-01",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-NPC-01-015",
       "source": "DS-NPC-01",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-NPC-01-016",
       "source": "DS-NPC-01",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-NPC-01-017",
       "source": "DS-NPC-01",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-NPC-01-018",
       "source": "DS-NPC-01",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-NPC-01-019",
       "source": "DS-NPC-01",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-NPC-01-PETS-001",
@@ -1026,976 +1058,1098 @@
       "source": "DS-HUMAN-02",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-02-002",
       "source": "DS-HUMAN-02",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-02-003",
       "source": "DS-HUMAN-02",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-02-004",
       "source": "DS-HUMAN-02",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-02-005",
       "source": "DS-HUMAN-02",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-02-006",
       "source": "DS-HUMAN-02",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-02-007",
       "source": "DS-HUMAN-02",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-02-008",
       "source": "DS-HUMAN-02",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-02-009",
       "source": "DS-HUMAN-02",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-02-010",
       "source": "DS-HUMAN-02",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-02-011",
       "source": "DS-HUMAN-02",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-02-012",
       "source": "DS-HUMAN-02",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-02-013",
       "source": "DS-HUMAN-02",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-02-014",
       "source": "DS-HUMAN-02",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-02-015",
       "source": "DS-HUMAN-02",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-02-016",
       "source": "DS-HUMAN-02",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-02-017",
       "source": "DS-HUMAN-02",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-02-018",
       "source": "DS-HUMAN-02",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-02-019",
       "source": "DS-HUMAN-02",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-02-020",
       "source": "DS-HUMAN-02",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-EXPRESSION-001",
       "source": "DS-EMOTION-EXPRESSION",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-EXPRESSION-002",
       "source": "DS-EMOTION-EXPRESSION",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-EXPRESSION-003",
       "source": "DS-EMOTION-EXPRESSION",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-EXPRESSION-004",
       "source": "DS-EMOTION-EXPRESSION",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-EXPRESSION-005",
       "source": "DS-EMOTION-EXPRESSION",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-EXPRESSION-006",
       "source": "DS-EMOTION-EXPRESSION",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-EXPRESSION-007",
       "source": "DS-EMOTION-EXPRESSION",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-EXPRESSION-008",
       "source": "DS-EMOTION-EXPRESSION",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-EXPRESSION-009",
       "source": "DS-EMOTION-EXPRESSION",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-EXPRESSION-010",
       "source": "DS-EMOTION-EXPRESSION",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-CULTURE-03-001",
       "source": "DS-CULTURE-03",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-CULTURE-03-002",
       "source": "DS-CULTURE-03",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-CULTURE-03-003",
       "source": "DS-CULTURE-03",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-CULTURE-03-004",
       "source": "DS-CULTURE-03",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-CULTURE-03-005",
       "source": "DS-CULTURE-03",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-CULTURE-03-006",
       "source": "DS-CULTURE-03",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-CULTURE-03-007",
       "source": "DS-CULTURE-03",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-CULTURE-03-008",
       "source": "DS-CULTURE-03",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-CULTURE-03-009",
       "source": "DS-CULTURE-03",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-CULTURE-03-010",
       "source": "DS-CULTURE-03",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-CULTURE-03-011",
       "source": "DS-CULTURE-03",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-CULTURE-03-012",
       "source": "DS-CULTURE-03",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-CULTURE-03-013",
       "source": "DS-CULTURE-03",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-CULTURE-03-014",
       "source": "DS-CULTURE-03",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-CULTURE-03-015",
       "source": "DS-CULTURE-03",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-03A-001",
       "source": "DS-EMOTION-03A",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-03A-002",
       "source": "DS-EMOTION-03A",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-03A-003",
       "source": "DS-EMOTION-03A",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-03A-004",
       "source": "DS-EMOTION-03A",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-03A-005",
       "source": "DS-EMOTION-03A",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-03A-006",
       "source": "DS-EMOTION-03A",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-03A-007",
       "source": "DS-EMOTION-03A",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-03A-008",
       "source": "DS-EMOTION-03A",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-03A-009",
       "source": "DS-EMOTION-03A",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-03A-010",
       "source": "DS-EMOTION-03A",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-03A-011",
       "source": "DS-EMOTION-03A",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-03A-012",
       "source": "DS-EMOTION-03A",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-03A-013",
       "source": "DS-EMOTION-03A",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-03A-014",
       "source": "DS-EMOTION-03A",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-03A-015",
       "source": "DS-EMOTION-03A",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "correction_committed_pending_verification",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-03A-016",
       "source": "DS-EMOTION-03A",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-03A-017",
       "source": "DS-EMOTION-03A",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-03A-018",
       "source": "DS-EMOTION-03A",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-03A-019",
       "source": "DS-EMOTION-03A",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-03A-020",
       "source": "DS-EMOTION-03A",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-03A-021",
       "source": "DS-EMOTION-03A",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-03A-022",
       "source": "DS-EMOTION-03A",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-03A-023",
       "source": "DS-EMOTION-03A",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-03A-024",
       "source": "DS-EMOTION-03A",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-03A-025",
       "source": "DS-EMOTION-03A",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-03A-026",
       "source": "DS-EMOTION-03A",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-03A-027",
       "source": "DS-EMOTION-03A",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-EMOTION-03A-028",
       "source": "DS-EMOTION-03A",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-DISORIENTATION-001",
       "source": "DS-HUMAN-04-DISORIENTATION",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-DISORIENTATION-002",
       "source": "DS-HUMAN-04-DISORIENTATION",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-DISORIENTATION-003",
       "source": "DS-HUMAN-04-DISORIENTATION",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-DISORIENTATION-004",
       "source": "DS-HUMAN-04-DISORIENTATION",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-DISORIENTATION-005",
       "source": "DS-HUMAN-04-DISORIENTATION",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-DISORIENTATION-006",
       "source": "DS-HUMAN-04-DISORIENTATION",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-DISORIENTATION-007",
       "source": "DS-HUMAN-04-DISORIENTATION",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-DISORIENTATION-008",
       "source": "DS-HUMAN-04-DISORIENTATION",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-DISORIENTATION-009",
       "source": "DS-HUMAN-04-DISORIENTATION",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-DISORIENTATION-010",
       "source": "DS-HUMAN-04-DISORIENTATION",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-DISORIENTATION-011",
       "source": "DS-HUMAN-04-DISORIENTATION",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-DISORIENTATION-012",
       "source": "DS-HUMAN-04-DISORIENTATION",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-DISORIENTATION-013",
       "source": "DS-HUMAN-04-DISORIENTATION",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-DISORIENTATION-014",
       "source": "DS-HUMAN-04-DISORIENTATION",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-DISORIENTATION-015",
       "source": "DS-HUMAN-04-DISORIENTATION",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-001",
       "source": "DS-HUMAN-04",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-002",
       "source": "DS-HUMAN-04",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-003",
       "source": "DS-HUMAN-04",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-004",
       "source": "DS-HUMAN-04",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-005",
       "source": "DS-HUMAN-04",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-006",
       "source": "DS-HUMAN-04",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-007",
       "source": "DS-HUMAN-04",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-008",
       "source": "DS-HUMAN-04",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-009",
       "source": "DS-HUMAN-04",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-010",
       "source": "DS-HUMAN-04",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-011",
       "source": "DS-HUMAN-04",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-012",
       "source": "DS-HUMAN-04",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-013",
       "source": "DS-HUMAN-04",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-014",
       "source": "DS-HUMAN-04",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-015",
       "source": "DS-HUMAN-04",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-016",
       "source": "DS-HUMAN-04",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-017",
       "source": "DS-HUMAN-04",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-018",
       "source": "DS-HUMAN-04",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-019",
       "source": "DS-HUMAN-04",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-020",
       "source": "DS-HUMAN-04",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-021",
       "source": "DS-HUMAN-04",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-022",
       "source": "DS-HUMAN-04",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-023",
       "source": "DS-HUMAN-04",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-024",
       "source": "DS-HUMAN-04",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-025",
       "source": "DS-HUMAN-04",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-026",
       "source": "DS-HUMAN-04",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-027",
       "source": "DS-HUMAN-04",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-028",
       "source": "DS-HUMAN-04",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-029",
       "source": "DS-HUMAN-04",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-030",
       "source": "DS-HUMAN-04",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-031",
       "source": "DS-HUMAN-04",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-032",
       "source": "DS-HUMAN-04",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-033",
       "source": "DS-HUMAN-04",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-HUMAN-04-034",
       "source": "DS-HUMAN-04",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-CHARACTER-05-001",
@@ -3245,248 +3399,279 @@
       "source": "DS-SETTLEMENT-08",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-SETTLEMENT-08-002",
       "source": "DS-SETTLEMENT-08",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-SETTLEMENT-08-003",
       "source": "DS-SETTLEMENT-08",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-SETTLEMENT-08-004",
       "source": "DS-SETTLEMENT-08",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-SETTLEMENT-08-005",
       "source": "DS-SETTLEMENT-08",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-SETTLEMENT-08-006",
       "source": "DS-SETTLEMENT-08",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-SETTLEMENT-08-007",
       "source": "DS-SETTLEMENT-08",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-SETTLEMENT-08-008",
       "source": "DS-SETTLEMENT-08",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-SETTLEMENT-08-009",
       "source": "DS-SETTLEMENT-08",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-SETTLEMENT-08-010",
       "source": "DS-SETTLEMENT-08",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-SETTLEMENT-08-011",
       "source": "DS-SETTLEMENT-08",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-SETTLEMENT-08-012",
       "source": "DS-SETTLEMENT-08",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-SETTLEMENT-08-013",
       "source": "DS-SETTLEMENT-08",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "correction_committed_pending_verification",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-SETTLEMENT-08-014",
       "source": "DS-SETTLEMENT-08",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-SETTLEMENT-08-015",
       "source": "DS-SETTLEMENT-08",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-SETTLEMENT-08-016",
       "source": "DS-SETTLEMENT-08",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-SETTLEMENT-08-017",
       "source": "DS-SETTLEMENT-08",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "correction_committed_pending_verification",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-SETTLEMENT-08-018",
       "source": "DS-SETTLEMENT-08",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-SETTLEMENT-08-019",
       "source": "DS-SETTLEMENT-08",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-SETTLEMENT-08-020",
       "source": "DS-SETTLEMENT-08",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-SETTLEMENT-08-021",
       "source": "DS-SETTLEMENT-08",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-SETTLEMENT-08-022",
       "source": "DS-SETTLEMENT-08",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-SETTLEMENT-08-023",
       "source": "DS-SETTLEMENT-08",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-SETTLEMENT-08-024",
       "source": "DS-SETTLEMENT-08",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-SETTLEMENT-08-025",
       "source": "DS-SETTLEMENT-08",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-SETTLEMENT-08-026",
       "source": "DS-SETTLEMENT-08",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-SETTLEMENT-08-027",
       "source": "DS-SETTLEMENT-08",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-SETTLEMENT-08-028",
       "source": "DS-SETTLEMENT-08",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-SETTLEMENT-08-029",
       "source": "DS-SETTLEMENT-08",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-SETTLEMENT-08-030",
       "source": "DS-SETTLEMENT-08",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-SETTLEMENT-08-031",
       "source": "DS-SETTLEMENT-08",
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Initial clause review only; downstream verification and approval provenance remain open."
     },
     {
       "id": "DS-TRACE-61-EARLY-001",
