@@ -505,6 +505,49 @@
       "verification": "partial",
       "implementation": "unverified",
       "tests": []
+    },
+    {
+      "id": "DEC-014",
+      "decision": "Responder is canonical; Watcher is superseded in active artifacts",
+      "approval_evidence": {
+        "reference": "Current user RC-015 confirmation"
+      },
+      "master_location": "pending exact section reconciliation",
+      "mission_scene_links": [
+        "M3",
+        "M4",
+        "M5"
+      ],
+      "requirement_ids": [],
+      "artifact_links": [
+        {
+          "component": "dialogue",
+          "status": "pending"
+        },
+        {
+          "component": "master",
+          "status": "pending"
+        },
+        {
+          "component": "artwork",
+          "status": "pending"
+        },
+        {
+          "component": "game",
+          "status": "pending"
+        },
+        {
+          "component": "marketing",
+          "status": "pending"
+        },
+        {
+          "component": "Command Center",
+          "status": "pending"
+        }
+      ],
+      "verification": "partial",
+      "implementation": "unverified",
+      "tests": []
     }
   ],
   "dialogue_audit": {
@@ -528,5 +571,33 @@
       "M17 Walter water/banks line entry 131 may belong to M19; verify original approval before moving",
       "M9/M10 dialogue status differs from later mission approval; recover exact final wording"
     ]
-  }
+  },
+  "reconciliation_reviews": [
+    {
+      "id": "RC-016",
+      "scope": "M9 dialogue",
+      "criteria": [
+        "completeness",
+        "impact",
+        "gaps"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "RC-017",
+      "scope": "M10 dialogue",
+      "criteria": [
+        "completeness",
+        "impact",
+        "gaps"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "RC-018",
+      "scope": "Walter water and banks dialogue",
+      "recommendation": "M19 Both Banks, subject to exact scene context verification",
+      "status": "open"
+    }
+  ]
 }
