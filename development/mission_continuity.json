@@ -9,47 +9,57 @@
     {
       "id": 10,
       "homeReturn": "day five after four nights away",
-      "verification": "exact dialogue and Rosco care pending"
+      "verification": "exact dialogue and Rosco care pending",
+      "year": 2042,
+      "season": "early fall",
+      "homeReturnAfter": true,
+      "title": "Something Isn't Right"
     },
     {
       "id": 11,
       "title": "Betrayal",
-      "season": "winter continuation",
+      "season": "fall",
       "officer": "trustworthy",
       "event": "institutional corruption",
-      "verification": "exact year and scene route pending"
+      "verification": "season explicitly approved; exact scene route pending",
+      "year": 2042,
+      "homeReturnAfter": false
     },
     {
       "id": 12,
       "title": "A Trail Gone Cold",
       "year": 2042,
-      "season": "fall",
+      "season": "late fall",
       "route": [
         "Mercer residence",
         "corridor",
         "freight yard"
       ],
-      "verification": "M11 winter to M12 fall ordering requires source verification"
+      "verification": "season explicitly approved",
+      "homeReturnAfter": true
     },
     {
       "id": 13,
       "title": "The Extraction",
       "year": 2043,
       "season": "winter",
-      "event": "personal officer betrayal; Guardian protects civilians"
+      "event": "personal officer betrayal; Guardian protects civilians",
+      "homeReturnAfter": true
     },
     {
       "id": 14,
       "title": "A Trace of Home",
       "year": 2044,
-      "season": "fall"
+      "season": "fall",
+      "homeReturnAfter": true
     },
     {
       "id": 15,
       "title": "The Choice",
       "year": 2045,
-      "season": "late-year winter",
-      "event": "three civilian rescue; distant Dominion; home cinematic"
+      "season": "early winter",
+      "event": "three civilian rescue; distant Dominion; home cinematic",
+      "homeReturnAfter": true
     },
     {
       "id": 16,
@@ -57,13 +67,14 @@
       "year": 2045,
       "season": "same winter",
       "location": "Fort Resolute",
-      "event": "Ascended recognition then Nexus deployment"
+      "event": "Ascended recognition then Nexus deployment",
+      "homeReturnAfter": false
     },
     {
       "id": 17,
       "title": "The Return Run",
       "year": 2046,
-      "season": "same winter",
+      "season": "late winter",
       "route": [
         "Fort Resolute",
         "Refuge",
@@ -71,7 +82,8 @@
         "Blackwood Forest",
         "Refuge"
       ],
-      "event": "permanent Blackwood Service Bridge repair"
+      "event": "permanent Blackwood Service Bridge repair",
+      "homeReturnAfter": true
     },
     {
       "id": 18,
@@ -85,14 +97,16 @@
         "Cedar Crossing",
         "Brookhaven"
       ],
-      "event": "medical escort and explicit HAVEN alliance"
+      "event": "medical escort and explicit HAVEN alliance",
+      "homeReturnAfter": true
     },
     {
       "id": 19,
       "title": "Both Banks",
       "year": 2048,
       "location": "Hawthorne Dam",
-      "verification": "detailed mission review pending"
+      "verification": "detailed mission review pending",
+      "season": "summer"
     }
   ],
   "mapPolicy": "Preserve approved geography; atlas and player map updated together; no inferred coordinates",
@@ -108,5 +122,24 @@
       "recovery"
     ],
     "dateBasis": "delegated chronology inference; exact scene dates pending"
+  },
+  "transitionPolicy": {
+    "approval": "2026-12-24 explicit user approval",
+    "m12": "cinematic return home; winter transition; M13 starts travel from home to railway collection point",
+    "checks": [
+      "preceding mission endpoint",
+      "next mission start",
+      "avoid unnecessary backtracking",
+      "meaningful elapsed time",
+      "playable versus cinematic travel",
+      "persistent world and player progress"
+    ],
+    "cinematic": "closing reflection, environmental audio, fade to black, elapsed time when meaningful, wake at home with next objective; Rosco, evidence wall, appearance and house reflect elapsed time",
+    "calendar": "primarily internal continuity; player-facing dates only when meaningful",
+    "mapSizeCandidatesSqMi": [
+      24,
+      48
+    ],
+    "distanceStatus": "provisional; not approved physical scale or route lengths"
   }
 }
