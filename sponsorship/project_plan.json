@@ -417,7 +417,8 @@
       "dependencies": [],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
     {
       "id": "D02",
@@ -430,7 +431,8 @@
       "approval_required": false,
       "design_refs": [
         "DS-HUNT-06"
-      ]
+      ],
+      "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
     {
       "id": "D03",
@@ -440,7 +442,8 @@
       "dependencies": [],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
     {
       "id": "D04",
@@ -450,7 +453,8 @@
       "dependencies": [],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
     {
       "id": "D05",
@@ -460,7 +464,8 @@
       "dependencies": [],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
     {
       "id": "D06",
@@ -470,7 +475,8 @@
       "dependencies": [],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
     {
       "id": "D07",
@@ -483,7 +489,8 @@
       "approval_required": false,
       "design_refs": [
         "DS-HUNT-05"
-      ]
+      ],
+      "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
     {
       "id": "D08",
@@ -500,7 +507,8 @@
       "design_refs": [
         "DS-HUNT-01",
         "DS-HUNT-06"
-      ]
+      ],
+      "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
     {
       "id": "D09",
@@ -513,7 +521,8 @@
       "approval_required": false,
       "design_refs": [
         "DS-HUNT-06"
-      ]
+      ],
+      "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
     {
       "id": "D10",
@@ -523,7 +532,8 @@
       "dependencies": [],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
     {
       "id": "E01",
@@ -537,7 +547,8 @@
       "design_refs": [
         "DS-HUNT-04",
         "DS-HUNT-06"
-      ]
+      ],
+      "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
     {
       "id": "E02",
@@ -551,7 +562,8 @@
       "design_refs": [
         "DS-HUNT-04",
         "DS-HUNT-06"
-      ]
+      ],
+      "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
     {
       "id": "E03",
@@ -561,7 +573,8 @@
       "dependencies": [],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
     {
       "id": "E04",
@@ -575,7 +588,8 @@
       ],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
     {
       "id": "E05",
@@ -585,7 +599,8 @@
       "dependencies": [],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
     {
       "id": "E06",
@@ -598,7 +613,8 @@
       "approval_required": false,
       "design_refs": [
         "DS-HUNT-02"
-      ]
+      ],
+      "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
     {
       "id": "E07",
@@ -608,7 +624,8 @@
       "dependencies": [],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
     {
       "id": "E08",
@@ -622,7 +639,8 @@
       "design_refs": [
         "DS-HUNT-02",
         "DS-HUNT-03"
-      ]
+      ],
+      "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
     {
       "id": "E09",
@@ -636,7 +654,8 @@
       "design_refs": [
         "DS-HUNT-01",
         "DS-HUNT-03"
-      ]
+      ],
+      "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
     {
       "id": "E10",
@@ -649,7 +668,8 @@
       "approval_required": false,
       "design_refs": [
         "DS-HUNT-05"
-      ]
+      ],
+      "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
     {
       "id": "E11",
@@ -659,7 +679,8 @@
       "dependencies": [],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
     {
       "id": "E12",
@@ -672,7 +693,8 @@
       "approval_required": false,
       "design_refs": [
         "DS-HUNT-02"
-      ]
+      ],
+      "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
     {
       "id": "E13",
@@ -691,7 +713,8 @@
       ],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
     {
       "id": "E14",
@@ -706,7 +729,8 @@
       "approval_required": false,
       "design_refs": [
         "DS-HUNT-06"
-      ]
+      ],
+      "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
     {
       "id": "E15",
@@ -721,7 +745,8 @@
       "approval_required": false,
       "design_refs": [
         "DS-HUNT-06"
-      ]
+      ],
+      "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
     {
       "id": "E16",
@@ -738,7 +763,8 @@
       "approval_required": false,
       "design_refs": [
         "DS-HUNT-06"
-      ]
+      ],
+      "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
     {
       "id": "F01",
@@ -753,7 +779,8 @@
         "DS-HUNT-01",
         "DS-HUNT-04",
         "DS-HUNT-06"
-      ]
+      ],
+      "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
     {
       "id": "F02",
@@ -766,7 +793,8 @@
       "approval_required": false,
       "design_refs": [
         "DS-HUNT-06"
-      ]
+      ],
+      "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
     {
       "id": "F03",
@@ -783,7 +811,8 @@
       "approval_required": false,
       "design_refs": [
         "DS-HUNT-06"
-      ]
+      ],
+      "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
     {
       "id": "F04",
@@ -796,7 +825,8 @@
       "approval_required": false,
       "design_refs": [
         "DS-HUNT-06"
-      ]
+      ],
+      "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
     {
       "id": "F05",
@@ -809,7 +839,8 @@
       "approval_required": false,
       "design_refs": [
         "DS-HUNT-06"
-      ]
+      ],
+      "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
     {
       "id": "F06",
@@ -822,7 +853,8 @@
       "approval_required": true,
       "design_refs": [
         "DS-HUNT-06"
-      ]
+      ],
+      "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
     {
       "id": "F07",
@@ -835,7 +867,8 @@
       "approval_required": true,
       "design_refs": [
         "DS-HUNT-06"
-      ]
+      ],
+      "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
     {
       "id": "F08",
@@ -845,7 +878,8 @@
       "dependencies": [],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
     {
       "id": "F09",
@@ -855,7 +889,8 @@
       "dependencies": [],
       "status": "open",
       "evidence": [],
-      "approval_required": false
+      "approval_required": false,
+      "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
     {
       "id": "G01",
@@ -1108,5 +1143,25 @@
       "source-register.csv"
     ],
     "source": "sponsorship/CREATIVE_LOCK.md"
+  },
+  "asset_reconciliation": {
+    "register": "development/ASSET_CANON_REGISTER.md",
+    "creative_lock": "sponsorship/CREATIVE_LOCK.md",
+    "status": "partial; exact artwork and rights unverified",
+    "release_blockers": [
+      "Exact approved emblem source images",
+      "Character and machine reference verification",
+      "Music and footage rights",
+      "Spoiler and concept disclosure checks"
+    ],
+    "archive_candidates": [
+      "Master design PDF printed pages 13–14: Dominion rendering and damage reference",
+      "Campaign v1.35 PDF printed page 12: reveal-stage valley poster"
+    ],
+    "trailer_controls": [
+      "No fixed unverified medic time caption",
+      "Unidentified distant upper-chassis silhouette",
+      "Original acoustic guitar with piano, cello and strings; no Emma-specific guitar motif"
+    ]
   }
 }
