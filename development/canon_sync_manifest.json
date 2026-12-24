@@ -99,18 +99,20 @@
         "browserRun": 51532276816,
         "verification": "automated browser passed for cited candidate",
         "remaining": [
-          "Current browser regression",
-          "Published view verification"
+          "Published view verification",
+          "Approved baseline semantic closure"
         ],
         "latestAtlasCommit": "f3a73a2d11faf5af9dee3221cbd13ef09014fae2",
         "canonRun": 51536198251,
-        "currentBrowserRun": 51536198171,
-        "currentBrowserStatus": "in_progress at check",
+        "currentBrowserRun": 51541758768,
+        "currentBrowserStatus": "completed successfully",
         "independentSourceCheck": "Shared geography references verified; 15 regional and 12 local coordinates; M11/M12/M15 placeholder routes removed; atlas script syntax passed.",
         "futureDesign": [
           "Exact M11/M12/M15 geographic placements (approval not recovered)",
           "Campaign-wide discovery implementation where not yet built"
-        ]
+        ],
+        "latestRegressionCommit": "4af73d73f78074bf4d7c4b53b8e3d76c6ca7ea5a",
+        "routeReview": "M17 regional schematic matches continuity exactly; M18 Brookhaven start is regional proxy for Mercer residence, destination proxy for hospital; M16 and M19 provisional. No new route approval inferred."
       }
     },
     {
@@ -123,18 +125,20 @@
         "browserRun": 51532276816,
         "verification": "automated browser passed for cited candidate",
         "remaining": [
-          "Current browser regression",
-          "Published view verification"
+          "Published view verification",
+          "Approved baseline semantic closure"
         ],
         "latestAtlasCommit": "f3a73a2d11faf5af9dee3221cbd13ef09014fae2",
         "canonRun": 51536198251,
-        "currentBrowserRun": 51536198171,
-        "currentBrowserStatus": "in_progress at check",
+        "currentBrowserRun": 51541758768,
+        "currentBrowserStatus": "completed successfully",
         "independentSourceCheck": "Shared geography references verified; 15 regional and 12 local coordinates; M11/M12/M15 placeholder routes removed; atlas script syntax passed.",
         "futureDesign": [
           "Exact M11/M12/M15 geographic placements (approval not recovered)",
           "Campaign-wide discovery implementation where not yet built"
-        ]
+        ],
+        "latestRegressionCommit": "4af73d73f78074bf4d7c4b53b8e3d76c6ca7ea5a",
+        "routeReview": "M17 regional schematic matches continuity exactly; M18 Brookhaven start is regional proxy for Mercer residence, destination proxy for hospital; M16 and M19 provisional. No new route approval inferred."
       }
     },
     {
