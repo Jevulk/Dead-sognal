@@ -112,264 +112,330 @@
       "source": "DS-ENEMY",
       "priority": "P0",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
+      "reviewNote": "No direct contradiction identified in clause; full source and scene-level verification remains pending."
     },
     {
       "id": "DS-ENEMY-002",
       "source": "DS-ENEMY",
       "priority": "P0",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
+      "reviewNote": "No direct contradiction identified in clause; full source and scene-level verification remains pending."
     },
     {
       "id": "DS-ENEMY-003",
       "source": "DS-ENEMY",
       "priority": "P0",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "targeted_reconciliation_required",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
+      "reviewNote": "Recurring patrols must obey finite forces, physical replenishment and story precedence."
     },
     {
       "id": "DS-ENEMY-004",
       "source": "DS-ENEMY",
       "priority": "P0",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
+      "reviewNote": "No direct contradiction identified in clause; full source and scene-level verification remains pending."
     },
     {
       "id": "DS-ENEMY-005",
       "source": "DS-ENEMY",
       "priority": "P0",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "targeted_reconciliation_required",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
+      "reviewNote": "Regional response must preserve committed losses and permanent story outcomes."
     },
     {
       "id": "DS-ENEMY-006",
       "source": "DS-ENEMY",
       "priority": "P0",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
+      "reviewNote": "No direct contradiction identified in clause; full source and scene-level verification remains pending."
     },
     {
       "id": "DS-ENEMY-007",
       "source": "DS-ENEMY",
       "priority": "P0",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
+      "reviewNote": "No direct contradiction identified in clause; full source and scene-level verification remains pending."
     },
     {
       "id": "DS-ENEMY-008",
       "source": "DS-ENEMY",
       "priority": "P0",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
+      "reviewNote": "No direct contradiction identified in clause; full source and scene-level verification remains pending."
     },
     {
       "id": "DS-ENEMY-009",
       "source": "DS-ENEMY",
       "priority": "P0",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
+      "reviewNote": "No direct contradiction identified in clause; full source and scene-level verification remains pending."
     },
     {
       "id": "DS-ENEMY-010",
       "source": "DS-ENEMY",
       "priority": "P0",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
+      "reviewNote": "No direct contradiction identified in clause; full source and scene-level verification remains pending."
     },
     {
       "id": "DS-ENEMY-011",
       "source": "DS-ENEMY",
       "priority": "P0",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
+      "reviewNote": "No direct contradiction identified in clause; full source and scene-level verification remains pending."
     },
     {
       "id": "DS-CAMPAIGN-001",
       "source": "DS-CAMPAIGN",
       "priority": "P0",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
+      "reviewNote": "No direct contradiction identified in clause; full source and scene-level verification remains pending."
     },
     {
       "id": "DS-CAMPAIGN-002",
       "source": "DS-CAMPAIGN",
       "priority": "P0",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
+      "reviewNote": "No direct contradiction identified in clause; full source and scene-level verification remains pending."
     },
     {
       "id": "DS-CAMPAIGN-003",
       "source": "DS-CAMPAIGN",
       "priority": "P0",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "targeted_reconciliation_required",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
+      "reviewNote": "Clarify early public Ascended introduction versus definitive enemy recognition at M16; do not treat 2043 as definitive reveal."
     },
     {
       "id": "DS-CAMPAIGN-004",
       "source": "DS-CAMPAIGN",
       "priority": "P0",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
+      "reviewNote": "No direct contradiction identified in clause; full source and scene-level verification remains pending."
     },
     {
       "id": "DS-CAMPAIGN-005",
       "source": "DS-CAMPAIGN",
       "priority": "P0",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "targeted_reconciliation_required",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
+      "reviewNote": "Verify named antagonist assignments and Dominion recognition timing against mission baseline; no automatic approval."
     },
     {
       "id": "DS-CAMPAIGN-006",
       "source": "DS-CAMPAIGN",
       "priority": "P0",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
+      "reviewNote": "No direct contradiction identified in clause; full source and scene-level verification remains pending."
     },
     {
       "id": "DS-CAMPAIGN-007",
       "source": "DS-CAMPAIGN",
       "priority": "P0",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
+      "reviewNote": "No direct contradiction identified in clause; full source and scene-level verification remains pending."
     },
     {
       "id": "DS-CAMPAIGN-008",
       "source": "DS-CAMPAIGN",
       "priority": "P0",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
+      "reviewNote": "No direct contradiction identified in clause; full source and scene-level verification remains pending."
     },
     {
       "id": "DS-CAMPAIGN-009",
       "source": "DS-CAMPAIGN",
       "priority": "P0",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
+      "reviewNote": "No direct contradiction identified in clause; full source and scene-level verification remains pending."
     },
     {
       "id": "DS-CAMPAIGN-010",
       "source": "DS-CAMPAIGN",
       "priority": "P0",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
+      "reviewNote": "No direct contradiction identified in clause; full source and scene-level verification remains pending."
     },
     {
       "id": "DS-CAMPAIGN-011",
       "source": "DS-CAMPAIGN",
       "priority": "P0",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "targeted_reconciliation_required",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
+      "reviewNote": "Distant M15 silhouette optional and unidentified; later post-reunion confrontation preserved."
     },
     {
       "id": "DS-DIALOGUE-001",
       "source": "DS-DIALOGUE",
       "priority": "P0",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
+      "reviewNote": "No direct contradiction identified in clause; full source and scene-level verification remains pending."
     },
     {
       "id": "DS-DIALOGUE-002",
       "source": "DS-DIALOGUE",
       "priority": "P0",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
+      "reviewNote": "No direct contradiction identified in clause; full source and scene-level verification remains pending."
     },
     {
       "id": "DS-DIALOGUE-003",
       "source": "DS-DIALOGUE",
       "priority": "P0",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
+      "reviewNote": "No direct contradiction identified in clause; full source and scene-level verification remains pending."
     },
     {
       "id": "DS-DIALOGUE-004",
       "source": "DS-DIALOGUE",
       "priority": "P0",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
+      "reviewNote": "No direct contradiction identified in clause; full source and scene-level verification remains pending."
     },
     {
       "id": "DS-DIALOGUE-005",
       "source": "DS-DIALOGUE",
       "priority": "P0",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
+      "reviewNote": "No direct contradiction identified in clause; full source and scene-level verification remains pending."
     },
     {
       "id": "DS-DIALOGUE-006",
       "source": "DS-DIALOGUE",
       "priority": "P0",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
+      "reviewNote": "No direct contradiction identified in clause; full source and scene-level verification remains pending."
     },
     {
       "id": "DS-DIALOGUE-007",
       "source": "DS-DIALOGUE",
       "priority": "P0",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
+      "reviewNote": "No direct contradiction identified in clause; full source and scene-level verification remains pending."
     },
     {
       "id": "DS-DIALOGUE-008",
       "source": "DS-DIALOGUE",
       "priority": "P0",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
+      "reviewNote": "No direct contradiction identified in clause; full source and scene-level verification remains pending."
     },
     {
       "id": "DS-DIALOGUE-009",
       "source": "DS-DIALOGUE",
       "priority": "P0",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
+      "reviewNote": "No direct contradiction identified in clause; full source and scene-level verification remains pending."
     },
     {
       "id": "DS-DIALOGUE-010",
       "source": "DS-DIALOGUE",
       "priority": "P0",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
+      "reviewNote": "No direct contradiction identified in clause; full source and scene-level verification remains pending."
     },
     {
       "id": "DS-DIALOGUE-011",
       "source": "DS-DIALOGUE",
       "priority": "P0",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "not_yet_determined",
-      "engineeringDisposition": "blocked_pending_specification"
+      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
+      "reviewNote": "No direct contradiction identified in clause; full source and scene-level verification remains pending."
     },
     {
       "id": "DS-AUDIO-001",
