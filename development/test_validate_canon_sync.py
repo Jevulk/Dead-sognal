@@ -15,12 +15,30 @@ class CanonSyncTests(unittest.TestCase):
         self.master = self.d / "master.md"
         self.master.write_text("Hawthorne Dam")
         self.registry = {"source_blob": subprocess.check_output(["git","hash-object",str(self.master)],text=True).strip(),"requirements":[{"id":"R1"}]}
-        self.trace = {"decisions":[{"requirement_ids":["R1"]}]}
+        self.trace = {"decisions":[{"id":"D1","requirement_ids":["R1"]}]}
         self.manifest = {"canonical_master":"development/master.md","requirements":"development/requirements.json","decision_registry":"development/trace.json","gate_status":"closed","artifacts":[{"id":"atlas","status":"verified","evidence":"fixture"},{"id":"game_map","status":"verified","evidence":"fixture"}],"canonical_terms":[{"approved":"Hawthorne Dam","obsolete":["Mercer Dam"]}]}
     def check(self):
         for name,obj in [("requirements.json",self.registry),("trace.json",self.trace),("canon_sync_manifest.json",self.manifest)]:
             (self.d/name).write_text(json.dumps(obj))
         return report(self.root)
+    def revision(self):
+        self.trace["decisions"][0]["superseded_by"]="D2"
+        self.trace["decisions"].append({"id":"D2","supersedes":"D1","revision_approval":{"status":"approved","reference":"test fixture","approved_by_user":True},"impact_assessment":"fixture","affected_artifacts":["atlas","game_map"],"requirement_ids":["R1"]})
+    def test_authorized_revision(self):
+        self.revision()
+        self.assertTrue(self.check()["ready"])
+    def test_unauthorized_revision(self):
+        self.revision()
+        self.trace["decisions"][1]["revision_approval"]["approved_by_user"]=False
+        self.assertFalse(self.check()["ready"])
+    def test_missing_impact(self):
+        self.revision()
+        del self.trace["decisions"][1]["impact_assessment"]
+        self.assertFalse(self.check()["ready"])
+    def test_missing_reciprocal_link(self):
+        self.revision()
+        del self.trace["decisions"][0]["superseded_by"]
+        self.assertFalse(self.check()["ready"])
     def test_valid(self):
         self.assertTrue(self.check()["ready"])
     def test_stale_master(self):
