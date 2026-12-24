@@ -3748,20 +3748,20 @@
     {
       "id": "DS-EMOTION-03A-015",
       "source": "DS-EMOTION-03A",
-      "source_clause": "2049 family reunion",
+      "source_clause": "Family reunion in working year 2049; exact mission date remains subject to approved continuity.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-EMOTION-03A-015",
-        "action": "Decompose and implement applicable behavior: 2049 family reunion",
+        "action": "Decompose and implement applicable behavior: Family reunion in working year 2049; exact mission date remains subject to approved continuity.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-EMOTION-03A-015",
         "method": "pending_review",
-        "expected": "2049 family reunion",
+        "expected": "Family reunion in working year 2049; exact mission date remains subject to approved continuity.",
         "state": "draft"
       },
       "evidence": []
