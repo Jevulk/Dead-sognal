@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "45fa3015272887a44874ca2712f3df1b08ed0600",
+  "source_blob": "f12a76e0c96d8283422d36b685fdd7075f9b7fd0",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -325,20 +325,20 @@
     {
       "id": "DS-ENEMY-003",
       "source": "DS-ENEMY",
-      "source_clause": "Recurring patrols, scouts, outposts, checkpoints, surveillance, guards and escalating coordinated forces throughout the campaign, with early presence respecting the mystery reveal.",
+      "source_clause": "Recurring patrols, scouts, outposts, checkpoints, surveillance, guards and escalating coordinated forces throughout the campaign, with early presence respecting the mystery reveal and finite forces, physical replenishment and mission precedence under WP-01–12.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-ENEMY-003",
-        "action": "Decompose and implement applicable behavior: Recurring patrols, scouts, outposts, checkpoints, surveillance, guards and escalating coordinated forces throughout the campaign, with early presence respecting the mystery reveal.",
+        "action": "Decompose and implement applicable behavior: Recurring patrols, scouts, outposts, checkpoints, surveillance, guards and escalating coordinated forces throughout the campaign, with early presence respecting the mystery reveal and finite forces, physical replenishment and mission precedence under WP-01–12.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-ENEMY-003",
         "method": "pending_review",
-        "expected": "Recurring patrols, scouts, outposts, checkpoints, surveillance, guards and escalating coordinated forces throughout the campaign, with early presence respecting the mystery reveal.",
+        "expected": "Recurring patrols, scouts, outposts, checkpoints, surveillance, guards and escalating coordinated forces throughout the campaign, with early presence respecting the mystery reveal and finite forces, physical replenishment and mission precedence under WP-01–12.",
         "state": "draft"
       },
       "evidence": []
@@ -367,20 +367,20 @@
     {
       "id": "DS-ENEMY-005",
       "source": "DS-ENEMY",
-      "source_clause": "regional activity responds to events and player actions.",
+      "source_clause": "regional activity responds to events and player actions without reversing committed losses or permanent story outcomes.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-ENEMY-005",
-        "action": "Decompose and implement applicable behavior: regional activity responds to events and player actions.",
+        "action": "Decompose and implement applicable behavior: regional activity responds to events and player actions without reversing committed losses or permanent story outcomes.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-ENEMY-005",
         "method": "pending_review",
-        "expected": "regional activity responds to events and player actions.",
+        "expected": "regional activity responds to events and player actions without reversing committed losses or permanent story outcomes.",
         "state": "draft"
       },
       "evidence": []
@@ -556,20 +556,20 @@
     {
       "id": "DS-CAMPAIGN-003",
       "source": "DS-CAMPAIGN",
-      "source_clause": "| Ch2 2043 | Ascended reveal, Enforcer, HAVEN rescue, Refuge | Organized patrols and automated security; mystery motif |",
+      "source_clause": "| Ch2 2043 | Ascended public presence, Enforcer, HAVEN rescue, Refuge; definitive enemy recognition occurs in M16 (2045) | Organized patrols and automated security; mystery motif |",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-CAMPAIGN-003",
-        "action": "Decompose and implement applicable behavior: | Ch2 2043 | Ascended reveal, Enforcer, HAVEN rescue, Refuge | Organized patrols and automated security; mystery motif |",
+        "action": "Decompose and implement applicable behavior: | Ch2 2043 | Ascended public presence, Enforcer, HAVEN rescue, Refuge; definitive enemy recognition occurs in M16 (2045) | Organized patrols and automated security; mystery motif |",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-CAMPAIGN-003",
         "method": "pending_review",
-        "expected": "| Ch2 2043 | Ascended reveal, Enforcer, HAVEN rescue, Refuge | Organized patrols and automated security; mystery motif |",
+        "expected": "| Ch2 2043 | Ascended public presence, Enforcer, HAVEN rescue, Refuge; definitive enemy recognition occurs in M16 (2045) | Organized patrols and automated security; mystery motif |",
         "state": "draft"
       },
       "evidence": []
@@ -577,20 +577,20 @@
     {
       "id": "DS-CAMPAIGN-004",
       "source": "DS-CAMPAIGN",
-      "source_clause": "| Ch3 2045 | Growing doubts about HAVEN, family still missing, distant Dominion sighting (no battle) | Controlled territories and coordinated forces; reunion theme and ominous mechanical resonance |",
+      "source_clause": "| Ch3 2045 | Growing doubts about HAVEN, family still missing, optional unidentified distant Dominion silhouette (no battle) | Controlled territories and coordinated forces; reunion theme and ominous mechanical resonance |",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-CAMPAIGN-004",
-        "action": "Decompose and implement applicable behavior: | Ch3 2045 | Growing doubts about HAVEN, family still missing, distant Dominion sighting (no battle) | Controlled territories and coordinated forces; reunion theme and ominous mechanical resonance |",
+        "action": "Decompose and implement applicable behavior: | Ch3 2045 | Growing doubts about HAVEN, family still missing, optional unidentified distant Dominion silhouette (no battle) | Controlled territories and coordinated forces; reunion theme and ominous mechanical resonance |",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-CAMPAIGN-004",
         "method": "pending_review",
-        "expected": "| Ch3 2045 | Growing doubts about HAVEN, family still missing, distant Dominion sighting (no battle) | Controlled territories and coordinated forces; reunion theme and ominous mechanical resonance |",
+        "expected": "| Ch3 2045 | Growing doubts about HAVEN, family still missing, optional unidentified distant Dominion silhouette (no battle) | Controlled territories and coordinated forces; reunion theme and ominous mechanical resonance |",
         "state": "draft"
       },
       "evidence": []
@@ -598,20 +598,20 @@
     {
       "id": "DS-CAMPAIGN-005",
       "source": "DS-CAMPAIGN",
-      "source_clause": "| Ch4 2047 | Medical corridor restoration; Hawthorne Dam follows in 2048; Elena Cross at Blackwood, Marcus Kane at Fort Resolute, Helix exploration | Territorial conflict, heavy patrols; rebuilding acoustic theme; Dominion remains recognizable |",
+      "source_clause": "| Ch4 2047 | Medical corridor restoration; Hawthorne Dam follows in 2048; Elena Cross at Blackwood, Marcus Kane at Fort Resolute, Helix exploration | Territorial conflict, heavy patrols; rebuilding acoustic theme; Dominion sightings remain subject to discovery and knowledge gates |",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-CAMPAIGN-005",
-        "action": "Decompose and implement applicable behavior: | Ch4 2047 | Medical corridor restoration; Hawthorne Dam follows in 2048; Elena Cross at Blackwood, Marcus Kane at Fort Resolute, Helix exploration | Territorial conflict, heavy patrols; rebuilding acoustic theme; Dominion remains recognizable |",
+        "action": "Decompose and implement applicable behavior: | Ch4 2047 | Medical corridor restoration; Hawthorne Dam follows in 2048; Elena Cross at Blackwood, Marcus Kane at Fort Resolute, Helix exploration | Territorial conflict, heavy patrols; rebuilding acoustic theme; Dominion sightings remain subject to discovery and knowledge gates |",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-CAMPAIGN-005",
         "method": "pending_review",
-        "expected": "| Ch4 2047 | Medical corridor restoration; Hawthorne Dam follows in 2048; Elena Cross at Blackwood, Marcus Kane at Fort Resolute, Helix exploration | Territorial conflict, heavy patrols; rebuilding acoustic theme; Dominion remains recognizable |",
+        "expected": "| Ch4 2047 | Medical corridor restoration; Hawthorne Dam follows in 2048; Elena Cross at Blackwood, Marcus Kane at Fort Resolute, Helix exploration | Territorial conflict, heavy patrols; rebuilding acoustic theme; Dominion sightings remain subject to discovery and knowledge gates |",
         "state": "draft"
       },
       "evidence": []
@@ -724,20 +724,20 @@
     {
       "id": "DS-CAMPAIGN-011",
       "source": "DS-CAMPAIGN",
-      "source_clause": "Preserve Dominion approved silhouette, 2045 distant sighting and later post-reunion confrontation.",
+      "source_clause": "Preserve Dominion approved silhouette, optional unidentified 2045 distant sighting and later post-reunion confrontation.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Latest user chronology direction supersedes fixed legacy finale dates. Preserve event sequence; exact dates pending detailed mission review. Do not implement fixed dates.",
       "assignment": {
         "id": "ENG-DS-CAMPAIGN-011",
-        "action": "Decompose and implement applicable behavior: Preserve Dominion approved silhouette, 2045 distant sighting and later post-reunion confrontation.",
+        "action": "Decompose and implement applicable behavior: Preserve Dominion approved silhouette, optional unidentified 2045 distant sighting and later post-reunion confrontation.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-CAMPAIGN-011",
         "method": "pending_review",
-        "expected": "Preserve Dominion approved silhouette, 2045 distant sighting and later post-reunion confrontation.",
+        "expected": "Preserve Dominion approved silhouette, optional unidentified 2045 distant sighting and later post-reunion confrontation.",
         "state": "draft"
       },
       "evidence": []
