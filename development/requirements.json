@@ -1858,20 +1858,20 @@
     {
       "id": "DS-DOMINION-TERRAIN-012",
       "source": "DS-DOMINION-TERRAIN",
-      "source_clause": "preserve approved 2045 first sighting and later final confrontation; exact finale date open.",
+      "source_clause": "Preserve optional unidentified distant Dominion silhouette in M15 (2045), later post-reunion close observation with Emma and subsequent final confrontation; exact finale date open.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Latest user chronology direction supersedes fixed legacy finale dates. Preserve event sequence; exact dates pending detailed mission review. Do not implement fixed dates.",
       "assignment": {
         "id": "ENG-DS-DOMINION-TERRAIN-012",
-        "action": "Decompose and implement applicable behavior: preserve approved 2045 first sighting and later final confrontation; exact finale date open.",
+        "action": "Decompose and implement applicable behavior: Preserve optional unidentified distant Dominion silhouette in M15 (2045), later post-reunion close observation with Emma and subsequent final confrontation; exact finale date open.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-DOMINION-TERRAIN-012",
         "method": "pending_review",
-        "expected": "preserve approved 2045 first sighting and later final confrontation; exact finale date open.",
+        "expected": "Preserve optional unidentified distant Dominion silhouette in M15 (2045), later post-reunion close observation with Emma and subsequent final confrontation; exact finale date open.",
         "state": "draft"
       },
       "evidence": []
