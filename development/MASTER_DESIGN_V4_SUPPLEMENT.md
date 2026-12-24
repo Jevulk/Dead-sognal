@@ -341,3 +341,6 @@ Hawthorne Dam is the approved official name. Apply consistently across all curre
 
 ### Current finale chronology control — December 24
 Latest user direction supersedes fixed legacy finale dates: preserve approved narrative sequence, 2049 reunion, preparation, Dominion confrontation, Site Zero revelation of Voss's son, ORIGIN defense and HAVEN intervention, then recovery. Exact dates after reunion remain open until detailed mission design; no unexplained gaps. Earlier fixed 2050/2052/2053 dates are historical planning assumptions, not binding. No new mission design authorized during reconciliation.
+
+### Chronology reconciliation authority — December 24
+User authorizes filling missing dates autonomously after cross-checking story, mission detail, dialogue, travel, seasons, aging and dependencies. Preserve explicit approved dates; infer only missing dates, record rationale and distinguish inferred dates from explicit approvals. No artificial gaps. Working finale year: 2049 for reunion, preparation, Dominion and ORIGIN defense in that order, based on recovered Story Lock and narrative urgency. Exact months/days and recovery interval require scene-level evidence; do not fabricate precision. Recovery must allow credible treatment and rebuilding. Correct dependent artifacts together and escalate only genuine conflicts.
