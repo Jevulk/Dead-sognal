@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "929e7665b3fe2bc29bac7973584aee602e7c150b",
+  "source_blob": "5eb968a03342b357355daae04f6c3c984125355f",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -94,20 +94,20 @@
     {
       "id": "DS-WORLD-005",
       "source": "DS-WORLD",
-      "source_clause": "2050 mature overgrowth",
+      "source_clause": "late campaign: elapsed-time-appropriate overgrowth",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-WORLD-005",
-        "action": "Decompose and implement applicable behavior: 2050 mature overgrowth",
+        "action": "Decompose and implement applicable behavior: late campaign: elapsed-time-appropriate overgrowth",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-WORLD-005",
         "method": "pending_review",
-        "expected": "2050 mature overgrowth",
+        "expected": "late campaign: elapsed-time-appropriate overgrowth",
         "state": "draft"
       },
       "evidence": []
@@ -115,20 +115,20 @@
     {
       "id": "DS-WORLD-006",
       "source": "DS-WORLD",
-      "source_clause": "2052–53 urban wilderness and rebuilt communities.",
+      "source_clause": "recovery: elapsed-time-appropriate urban wilderness and rebuilt communities.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-WORLD-006",
-        "action": "Decompose and implement applicable behavior: 2052–53 urban wilderness and rebuilt communities.",
+        "action": "Decompose and implement applicable behavior: recovery: elapsed-time-appropriate urban wilderness and rebuilt communities.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-WORLD-006",
         "method": "pending_review",
-        "expected": "2052–53 urban wilderness and rebuilt communities.",
+        "expected": "recovery: elapsed-time-appropriate urban wilderness and rebuilt communities.",
         "state": "draft"
       },
       "evidence": []
@@ -2509,20 +2509,20 @@
     {
       "id": "DS-HUMAN-02-001",
       "source": "DS-HUMAN-02",
-      "source_clause": "Develop optional human arcs across 2042–2053 with recognizable faces, voices, personalities, age-appropriate changes, persistent memory of Jack's significant actions, believable geographic continuity, and later conversations/circumstances reflecting assistance.",
+      "source_clause": "Develop optional human arcs from 2042 through recovery with recognizable faces, voices, personalities, age-appropriate changes, persistent memory of Jack's significant actions, believable geographic continuity, and later conversations/circumstances reflecting assistance.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-HUMAN-02-001",
-        "action": "Decompose and implement applicable behavior: Develop optional human arcs across 2042–2053 with recognizable faces, voices, personalities, age-appropriate changes, persistent memory of Jack's significant actions, believable geographic continuity, and later conversations/circumstances reflecting assistance.",
+        "action": "Decompose and implement applicable behavior: Develop optional human arcs from 2042 through recovery with recognizable faces, voices, personalities, age-appropriate changes, persistent memory of Jack's significant actions, believable geographic continuity, and later conversations/circumstances reflecting assistance.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-HUMAN-02-001",
         "method": "pending_review",
-        "expected": "Develop optional human arcs across 2042–2053 with recognizable faces, voices, personalities, age-appropriate changes, persistent memory of Jack's significant actions, believable geographic continuity, and later conversations/circumstances reflecting assistance.",
+        "expected": "Develop optional human arcs from 2042 through recovery with recognizable faces, voices, personalities, age-appropriate changes, persistent memory of Jack's significant actions, believable geographic continuity, and later conversations/circumstances reflecting assistance.",
         "state": "draft"
       },
       "evidence": []
@@ -3349,20 +3349,20 @@
     {
       "id": "DS-CULTURE-03-011",
       "source": "DS-CULTURE-03",
-      "source_clause": "2050 protect established communities",
+      "source_clause": "late campaign: protect established communities",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-CULTURE-03-011",
-        "action": "Decompose and implement applicable behavior: 2050 protect established communities",
+        "action": "Decompose and implement applicable behavior: late campaign: protect established communities",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-CULTURE-03-011",
         "method": "pending_review",
-        "expected": "2050 protect established communities",
+        "expected": "late campaign: protect established communities",
         "state": "draft"
       },
       "evidence": []
@@ -3370,20 +3370,20 @@
     {
       "id": "DS-CULTURE-03-012",
       "source": "DS-CULTURE-03",
-      "source_clause": "2052–53 thriving families and culture.",
+      "source_clause": "recovery: thriving families and culture where elapsed time supports it.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-CULTURE-03-012",
-        "action": "Decompose and implement applicable behavior: 2052–53 thriving families and culture.",
+        "action": "Decompose and implement applicable behavior: recovery: thriving families and culture where elapsed time supports it.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-CULTURE-03-012",
         "method": "pending_review",
-        "expected": "2052–53 thriving families and culture.",
+        "expected": "recovery: thriving families and culture where elapsed time supports it.",
         "state": "draft"
       },
       "evidence": []
@@ -4168,20 +4168,20 @@
     {
       "id": "DS-HUMAN-04-DISORIENTATION-007",
       "source": "DS-HUMAN-04-DISORIENTATION",
-      "source_clause": "2050 What Makes Us Human renewed displacement only where existing events justify it",
+      "source_clause": "What Makes Us Human renewed displacement only where existing events justify it",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-HUMAN-04-DISORIENTATION-007",
-        "action": "Decompose and implement applicable behavior: 2050 What Makes Us Human renewed displacement only where existing events justify it",
+        "action": "Decompose and implement applicable behavior: What Makes Us Human renewed displacement only where existing events justify it",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-HUMAN-04-DISORIENTATION-007",
         "method": "pending_review",
-        "expected": "2050 What Makes Us Human renewed displacement only where existing events justify it",
+        "expected": "What Makes Us Human renewed displacement only where existing events justify it",
         "state": "draft"
       },
       "evidence": []
@@ -4189,20 +4189,20 @@
     {
       "id": "DS-HUMAN-04-DISORIENTATION-008",
       "source": "DS-HUMAN-04-DISORIENTATION",
-      "source_clause": "2052–53 predominantly purposeful activity with individual grief/trauma.",
+      "source_clause": "recovery: predominantly purposeful activity with individual grief/trauma.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-HUMAN-04-DISORIENTATION-008",
-        "action": "Decompose and implement applicable behavior: 2052–53 predominantly purposeful activity with individual grief/trauma.",
+        "action": "Decompose and implement applicable behavior: recovery: predominantly purposeful activity with individual grief/trauma.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-HUMAN-04-DISORIENTATION-008",
         "method": "pending_review",
-        "expected": "2052–53 predominantly purposeful activity with individual grief/trauma.",
+        "expected": "recovery: predominantly purposeful activity with individual grief/trauma.",
         "state": "draft"
       },
       "evidence": []
@@ -4861,20 +4861,20 @@
     {
       "id": "DS-HUMAN-04-025",
       "source": "DS-HUMAN-04",
-      "source_clause": "2050 established communities under existing threats",
+      "source_clause": "late campaign: established communities under existing threats",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-HUMAN-04-025",
-        "action": "Decompose and implement applicable behavior: 2050 established communities under existing threats",
+        "action": "Decompose and implement applicable behavior: late campaign: established communities under existing threats",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-HUMAN-04-025",
         "method": "pending_review",
-        "expected": "2050 established communities under existing threats",
+        "expected": "late campaign: established communities under existing threats",
         "state": "draft"
       },
       "evidence": []
@@ -4882,20 +4882,20 @@
     {
       "id": "DS-HUMAN-04-026",
       "source": "DS-HUMAN-04",
-      "source_clause": "2052–53 rebuilding and trade.",
+      "source_clause": "recovery: rebuilding and trade.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-HUMAN-04-026",
-        "action": "Decompose and implement applicable behavior: 2052–53 rebuilding and trade.",
+        "action": "Decompose and implement applicable behavior: recovery: rebuilding and trade.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-HUMAN-04-026",
         "method": "pending_review",
-        "expected": "2052–53 rebuilding and trade.",
+        "expected": "recovery: rebuilding and trade.",
         "state": "draft"
       },
       "evidence": []
@@ -5071,20 +5071,20 @@
     {
       "id": "DS-CHARACTER-05-001",
       "source": "DS-CHARACTER-05",
-      "source_clause": "Preserve recognizable facial identity, proportions, personality and established medical history across 2042–2053.",
+      "source_clause": "Preserve recognizable facial identity, proportions, personality and established medical history from 2042 through recovery.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-CHARACTER-05-001",
-        "action": "Decompose and implement applicable behavior: Preserve recognizable facial identity, proportions, personality and established medical history across 2042–2053.",
+        "action": "Decompose and implement applicable behavior: Preserve recognizable facial identity, proportions, personality and established medical history from 2042 through recovery.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-CHARACTER-05-001",
         "method": "pending_review",
-        "expected": "Preserve recognizable facial identity, proportions, personality and established medical history across 2042–2053.",
+        "expected": "Preserve recognizable facial identity, proportions, personality and established medical history from 2042 through recovery.",
         "state": "draft"
       },
       "evidence": []
@@ -9665,7 +9665,7 @@
       "milestone": "M5",
       "epic": "Audio realism",
       "feature": "Dominion and combat",
-      "acceptance": "Compare distant 2045 sighting with 2050 battle. Identify distance and machine motion by ear. Check repeated impacts, weapon reports and cover. Preserve dialogue and warning cues through the loudest passage.",
+      "acceptance": "Compare distant 2045 sighting with the later Dominion battle. Identify distance and machine motion by ear. Check repeated impacts, weapon reports and cover. Preserve dialogue and warning cues through the loudest passage.",
       "assignment": {
         "id": "ENG-DS-AUDIO-04",
         "action": "Build Dominion from weight transfer, actuators, stressed metal, ground movement and delayed reflections. Keep the first distant sighting quiet. Use performed low strings and real drums for urgent combat.",
@@ -9675,7 +9675,7 @@
       "test": {
         "id": "TEST-DS-AUDIO-04",
         "method": "Human listening review with scene and source records",
-        "expected": "Compare distant 2045 sighting with 2050 battle. Identify distance and machine motion by ear. Check repeated impacts, weapon reports and cover. Preserve dialogue and warning cues through the loudest passage.",
+        "expected": "Compare distant 2045 sighting with the later Dominion battle. Identify distance and machine motion by ear. Check repeated impacts, weapon reports and cover. Preserve dialogue and warning cues through the loudest passage.",
         "state": "draft"
       },
       "evidence": []
