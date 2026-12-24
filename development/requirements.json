@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "f12a76e0c96d8283422d36b685fdd7075f9b7fd0",
+  "source_blob": "7142e02d23a7caf46dabf0498b5a3a269393a3da",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -598,20 +598,20 @@
     {
       "id": "DS-CAMPAIGN-005",
       "source": "DS-CAMPAIGN",
-      "source_clause": "| Ch4 2047 | Medical corridor restoration; Hawthorne Dam follows in 2048; Elena Cross at Blackwood, Marcus Kane at Fort Resolute, Helix exploration | Territorial conflict, heavy patrols; rebuilding acoustic theme; Dominion sightings remain subject to discovery and knowledge gates |",
+      "source_clause": "| Ch4 2047 | Medical corridor restoration; Hawthorne Dam follows in 2048; General Robert Ellis commands Ascended military operations; Elena Cross encounter placement and Helix exploration timing remain subject to mission approval | Territorial conflict, heavy patrols; rebuilding acoustic theme; Dominion sightings remain subject to discovery and knowledge gates |",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-CAMPAIGN-005",
-        "action": "Decompose and implement applicable behavior: | Ch4 2047 | Medical corridor restoration; Hawthorne Dam follows in 2048; Elena Cross at Blackwood, Marcus Kane at Fort Resolute, Helix exploration | Territorial conflict, heavy patrols; rebuilding acoustic theme; Dominion sightings remain subject to discovery and knowledge gates |",
+        "action": "Decompose and implement applicable behavior: | Ch4 2047 | Medical corridor restoration; Hawthorne Dam follows in 2048; General Robert Ellis commands Ascended military operations; Elena Cross encounter placement and Helix exploration timing remain subject to mission approval | Territorial conflict, heavy patrols; rebuilding acoustic theme; Dominion sightings remain subject to discovery and knowledge gates |",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-CAMPAIGN-005",
         "method": "pending_review",
-        "expected": "| Ch4 2047 | Medical corridor restoration; Hawthorne Dam follows in 2048; Elena Cross at Blackwood, Marcus Kane at Fort Resolute, Helix exploration | Territorial conflict, heavy patrols; rebuilding acoustic theme; Dominion sightings remain subject to discovery and knowledge gates |",
+        "expected": "| Ch4 2047 | Medical corridor restoration; Hawthorne Dam follows in 2048; General Robert Ellis commands Ascended military operations; Elena Cross encounter placement and Helix exploration timing remain subject to mission approval | Territorial conflict, heavy patrols; rebuilding acoustic theme; Dominion sightings remain subject to discovery and knowledge gates |",
         "state": "draft"
       },
       "evidence": []
@@ -619,20 +619,20 @@
     {
       "id": "DS-CAMPAIGN-006",
       "source": "DS-CAMPAIGN",
-      "source_clause": "| Ch5 after 2049 reunion (date open) | ORIGIN reveal, Simon Hale at Helix, Daniel Cole at Northern Relay, final Dominion battle near Site Zero | Intensified forces; emotional sacrifice and distinct Dominion score; permanent wreck |",
+      "source_clause": "| Ch5 after 2049 reunion (date open) | ORIGIN reveal, Simon Hale and Daniel Cole encounter placements remain subject to mission approval; final Dominion battle near Site Zero | Intensified forces; emotional sacrifice and distinct Dominion score; permanent wreck |",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Latest user chronology direction supersedes fixed legacy finale dates. Preserve event sequence; exact dates pending detailed mission review. Do not implement fixed dates.",
       "assignment": {
         "id": "ENG-DS-CAMPAIGN-006",
-        "action": "Decompose and implement applicable behavior: | Ch5 after 2049 reunion (date open) | ORIGIN reveal, Simon Hale at Helix, Daniel Cole at Northern Relay, final Dominion battle near Site Zero | Intensified forces; emotional sacrifice and distinct Dominion score; permanent wreck |",
+        "action": "Decompose and implement applicable behavior: | Ch5 after 2049 reunion (date open) | ORIGIN reveal, Simon Hale and Daniel Cole encounter placements remain subject to mission approval; final Dominion battle near Site Zero | Intensified forces; emotional sacrifice and distinct Dominion score; permanent wreck |",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-CAMPAIGN-006",
         "method": "pending_review",
-        "expected": "| Ch5 after 2049 reunion (date open) | ORIGIN reveal, Simon Hale at Helix, Daniel Cole at Northern Relay, final Dominion battle near Site Zero | Intensified forces; emotional sacrifice and distinct Dominion score; permanent wreck |",
+        "expected": "| Ch5 after 2049 reunion (date open) | ORIGIN reveal, Simon Hale and Daniel Cole encounter placements remain subject to mission approval; final Dominion battle near Site Zero | Intensified forces; emotional sacrifice and distinct Dominion score; permanent wreck |",
         "state": "draft"
       },
       "evidence": []
