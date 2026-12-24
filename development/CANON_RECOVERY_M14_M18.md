@@ -22,5 +22,5 @@ Automatic home transition after M17, elapsed seasons montage, Rosco/evidence wal
 - Dominion distant sightings precede first close ridge observation with Emma and later direct boss engagement; verify sequence and Site Zero access.
 - Winter late 2045 to early 2046 is one winter; M17 to M18 elapsed seasons transition must be explicit. Verify exact dates.
 - Atlas and Jack map must update simultaneously for bridge, tributary, roads, gates, Site Zero and mission markers; preserve discovery gating. No map edits in this evidence-only batch.
-- M19 Both Banks (2048) remains unapproved next mission review. Validate Mercer Dam geography before review.
+- M19 Both Banks (2048) remains unapproved next mission review. Validate Hawthorne Dam geography before review.
 - Recover exact dialogue, scene IDs, source approvals, asset references, encounter counts and difficulty rules; reconcile all dependent artifacts under CANON_RECONCILIATION.md.
