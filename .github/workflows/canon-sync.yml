@@ -1,0 +1,23 @@
+name: Canon synchronization
+on:
+  push:
+    branches: [develop]
+    paths:
+      - 'development/**'
+      - '.github/workflows/canon-sync.yml'
+  pull_request:
+    branches: [develop]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  canon-sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Regression tests
+        run: python -m unittest discover -s development -p test_validate_canon_sync.py
+      - name: Validate current synchronization state
+        run: python development/validate_canon_sync.py
+      - name: Validate requirements
+        run: python development/validate_requirements.py
