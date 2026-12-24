@@ -86,3 +86,5 @@ test('campaign atlas loads shared regional pins and preserves mission sequence',
  await expect(page.locator('#mission option')).toHaveCount(26);await page.locator('#mission').selectOption('16');await expect(page.locator('#trail')).toHaveText(g.routes.find(r=>r.id===17).points.join(' → '));
  await page.locator('#mission').selectOption('17');await expect(page.locator('#trail')).toHaveText(g.routes.find(r=>r.id===18).points.join(' → '));
 });
+
+test('active machine cannot be salvaged',async({page})=>{const r=await page.evaluate(()=>{px=bot.x;pz=bot.z;py=floor=0;bot.active=true;bot.salvaged=false;reserve=10;salvage=0;use();return [reserve,salvage,bot.salvaged]});expect(r).toEqual([10,0,false])});

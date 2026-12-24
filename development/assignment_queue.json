@@ -106,5 +106,14 @@
     ],
     "requirement": "Restored shelter heals without extra component",
     "state": "passed"
+  },
+  {
+    "id": "salvage-active-guard",
+    "priority": 12,
+    "requires": [
+      "shelter-reuse"
+    ],
+    "requirement": "Active machine cannot grant salvage",
+    "state": "passed"
   }
 ]
