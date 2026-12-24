@@ -89,7 +89,7 @@
       "title": "The Choice",
       "year": 2045,
       "season": "early winter",
-      "event": "three civilian rescue; distant Dominion; home cinematic",
+      "event": "Three civilian rescue; optional unidentified distant Dominion silhouette; home cinematic",
       "homeReturnAfter": true,
       "sceneSequence": [
         "Three-civilian rescue",
@@ -126,10 +126,12 @@
         "Refuge",
         "Interchange",
         "Blackwood Forest",
+        "Interchange",
         "Refuge"
       ],
       "event": "permanent Blackwood Service Bridge repair",
-      "homeReturnAfter": true
+      "homeReturnAfter": true,
+      "routeDetail": "Blackwood Service Bridge repair is required; approximate placement (222,332) remains uncalibrated."
     },
     {
       "id": 18,
@@ -144,7 +146,8 @@
         "Brookhaven"
       ],
       "event": "medical escort and explicit HAVEN alliance",
-      "homeReturnAfter": true
+      "homeReturnAfter": true,
+      "destination": "Brookhaven hospital; regional Brookhaven pin is a proxy, not hospital coordinates."
     },
     {
       "id": 19,
