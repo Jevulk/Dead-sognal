@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "fc5544905b6bb748c7e0b5e5a461d9168aabc444",
+  "source_blob": "699ade4c7103761b652a4b83f7d1078d91f89216",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -598,20 +598,20 @@
     {
       "id": "DS-CAMPAIGN-005",
       "source": "DS-CAMPAIGN",
-      "source_clause": "| Ch4 2047 | Mercer Dam, Elena Cross at Blackwood, Marcus Kane at Fort Resolute, Helix exploration | Territorial conflict, heavy patrols; rebuilding acoustic theme; Dominion remains recognizable |",
+      "source_clause": "| Ch4 2047 | Hawthorne Dam, Elena Cross at Blackwood, Marcus Kane at Fort Resolute, Helix exploration | Territorial conflict, heavy patrols; rebuilding acoustic theme; Dominion remains recognizable |",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-CAMPAIGN-005",
-        "action": "Decompose and implement applicable behavior: | Ch4 2047 | Mercer Dam, Elena Cross at Blackwood, Marcus Kane at Fort Resolute, Helix exploration | Territorial conflict, heavy patrols; rebuilding acoustic theme; Dominion remains recognizable |",
+        "action": "Decompose and implement applicable behavior: | Ch4 2047 | Hawthorne Dam, Elena Cross at Blackwood, Marcus Kane at Fort Resolute, Helix exploration | Territorial conflict, heavy patrols; rebuilding acoustic theme; Dominion remains recognizable |",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-CAMPAIGN-005",
         "method": "pending_review",
-        "expected": "| Ch4 2047 | Mercer Dam, Elena Cross at Blackwood, Marcus Kane at Fort Resolute, Helix exploration | Territorial conflict, heavy patrols; rebuilding acoustic theme; Dominion remains recognizable |",
+        "expected": "| Ch4 2047 | Hawthorne Dam, Elena Cross at Blackwood, Marcus Kane at Fort Resolute, Helix exploration | Territorial conflict, heavy patrols; rebuilding acoustic theme; Dominion remains recognizable |",
         "state": "draft"
       },
       "evidence": []
@@ -9379,7 +9379,7 @@
     {
       "id": "DS-REFUGE-08",
       "source": "DS-REFUGE",
-      "source_clause": "After reunion offer a reason to return. Restore Mercer Dam and improve protection. Show residents operating a clinic, growing food and teaching repairs.",
+      "source_clause": "After reunion offer a reason to return. Restore Hawthorne Dam and improve protection. Show residents operating a clinic, growing food and teaching repairs.",
       "classification": "narrative",
       "parents": [
         "DS-CAMPAIGN-005",
@@ -9389,7 +9389,7 @@
       "actor": "Player as Jack Mercer",
       "trigger": "2047 · Rebuild the valley",
       "preconditions": "Campaign reaches 2047 with the appropriate discovery and aid history.",
-      "behavior": "After reunion offer a reason to return. Restore Mercer Dam and improve protection. Show residents operating a clinic, growing food and teaching repairs.",
+      "behavior": "After reunion offer a reason to return. Restore Hawthorne Dam and improve protection. Show residents operating a clinic, growing food and teaching repairs.",
       "prohibited": "No future reveals, undiscovered locations or credit for skipped actions.",
       "edge_cases": "Repeat interaction, interrupted objective, skipped optional aid and checkpoint reload.",
       "persistence": "Restore chapter, discovered places, family clues, assistance flags, repairs and earned dialogue without duplication.",
