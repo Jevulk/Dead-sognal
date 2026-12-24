@@ -14,23 +14,26 @@ For this first-contact marketing sequence, use one intelligent threat and a read
 | Time | Image and sound | Design |
 |---|---|---|
 | 00–06 | Under a car, one set of tracks stops. Lamp sweeps back toward Jack. Wet steel and breath. | HUNT 01–02 |
-| 06–15 | Earlier that day. Emma laughing, Claire and Jack. A rescue rig clears the street. Quiet acoustic strings. | REFUGE 01 |
+| 06–15 | Earlier that day. Emma laughing, Claire and Jack. A rescue rig clears the street. Quiet original acoustic guitar and strings. | REFUGE 01 |
 | 15–28 | Jack on a callout. Evacuation call breaks. Rolling blackout, traffic locks up, same arm closes the road. | HUNT 04 |
 | 28–38 | Empty stop, abandoned belongings and a silent house. Jack calls both names. | REFUGE 02 |
 | 38–48 | Follow the evacuation trail. Lose sight behind cover. Identify one vulnerable component. | HUNT 02–04 |
-| 48–57 | One year later, an Ascended medic treats a survivor and blames HAVEN. | REFUGE 04 |
+| 48–57 | At a later, canon-consistent point (exact trailer time caption pending verification), an Ascended medic treats a survivor and blames HAVEN. | REFUGE 04 |
 | 57–65 | Refuge. Jack and Walter restore a light. Cut across years as neighbors defend the platform. | HUNT 05 |
 | 65–78 | Tight encounters in distinct spaces. Optical unit goes dark. A close escape. Jack pulls a survivor clear. Fast low strings and drum skins. | HUNT 01–03 |
-| 78–85 | Silence. A single distant leg rises over the trees. Delayed impact. No combat against it. | REFUGE 07 |
+| 78–85 | Silence. A distant, unidentified K-56 upper-chassis silhouette beyond the trees; restrained environmental rumble. No combat against it. | REFUGE 07 |
 | 85–90 | Unidentified woman on a broken transmission. Static. Title and concept disclosure. | HUNT 06 |
 
 ## Sales and sponsorship
 Open with the same rescue-machine reversal. Demonstrate search, lost contact and component damage with separately labeled build footage. Request a donated or loaned workstation and insured shipping including return on loan to evaluate a playable Brookhaven sequence. No cash, additional spending, IP, equity, creative control, release promises or outreach. Keep exact hardware numbers out until reconciled.
 
 ## Release control
-Use the same key line and protagonist in pitch, poster, store, deck, sponsor note, captioned cuts and game opening. Jack is 42 in 2042, canvas coat and short beard. Claire is brunette, Emma 17 with freckles and green jacket. Track aging. HAVEN uses worn rescue equipment. The Ascended retain human identity; distinguish their approved emblem and darker military gunmetal, steel and graphite equipment from HAVEN. Medical attire remains context-specific. Use the official valley poster and approved K-56 proportions. One searchlight in wet blue dusk, warm family interiors, practical light at Refuge. No synth timbres. Keep old art, score tests, conflicting maps, earlier proposals and spoiler walkthroughs internal only.
+Use the same key line and protagonist in pitch, poster, store, deck, sponsor note, captioned cuts and game opening. Jack is 42 in 2042, canvas coat and short beard. Claire is brunette, Emma 17 with freckles and green jacket. Track aging. HAVEN uses worn rescue equipment. The Ascended retain human identity; distinguish their approved emblem and darker military gunmetal, steel and graphite equipment from HAVEN. Medical attire remains context-specific. Use the official valley poster and approved K-56 proportions. One searchlight in wet blue dusk, warm family interiors, practical light at Refuge. No synth timbres. Preserve the original acoustic guitar humanity/family motif with piano, cello and strings; do not associate guitar specifically with Emma. Keep old art, score tests, conflicting maps, earlier proposals and spoiler walkthroughs internal only.
 
 For each revision update the design clause, requirement, engineering task, test and affected C/D/E/F tracker rows together. Recheck current materials in project_plan.json, including muted phone playback, source rights and concept labels. Record exact build or asset revision and human verdict before distribution. Run python development/validate_requirements.py and node --test testing/pursuit.cjs. Passing validates links and isolated mechanics only.
 
 ## Current canon alignment
 Preserve seven years of family separation (2042–2049); do not market a fixed eleven-year playable campaign or disclose the reunion outcome. The approved finale sequence is content-driven, with recovery timing unresolved. Trailer footage must be labeled as concept or verified build footage, as applicable. No publication or outreach authorized by this reconciliation.
+
+## Asset release checks
+Exact approved HAVEN IMG_0214.jpeg and Ascended IMG_0218.jpeg source images must be recovered and verified before emblem-bearing artwork is certified. No regenerated substitutes. Apply the asset canon register to all proposal, poster, trailer and marketing outputs. Distant Dominion trailer imagery is concept staging, not a claim of a mandatory campaign sighting. Do not expose Voss facility, reunion outcome or ORIGIN resolution. Exact source rights, character reference images and rendered footage remain unverified.
