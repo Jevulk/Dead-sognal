@@ -18,7 +18,24 @@
         "status": "pending_scene_level_verification",
         "policy": "objectivePolicy",
         "sceneCoverage": [],
-        "coverageGap": "Scene inventory not recovered; empty list is not evidence of complete coverage."
+        "coverageGap": "Scene inventory not recovered; empty list is not evidence of complete coverage.",
+        "recoveredEventInventory": {
+          "status": "master corroborated event anchors only; not a complete scene inventory or exact objective approval",
+          "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+          "sourceBlob": "3b9b1e7662947a7977d62ec417da5df494358e6d",
+          "events": [
+            {
+              "event": "Transfer-index assistance from relief officer",
+              "sceneBoundary": "unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "Home return after four nights away",
+              "sceneBoundary": "unverified",
+              "objectiveText": null
+            }
+          ]
+        }
       }
     },
     {
@@ -164,7 +181,34 @@
         "status": "pending_scene_level_verification",
         "policy": "objectivePolicy",
         "sceneCoverage": [],
-        "coverageGap": "Scene inventory not recovered; empty list is not evidence of complete coverage."
+        "coverageGap": "Scene inventory not recovered; empty list is not evidence of complete coverage.",
+        "recoveredEventInventory": {
+          "status": "master corroborated event anchors only; not a complete scene inventory or exact objective approval",
+          "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+          "sourceBlob": "3b9b1e7662947a7977d62ec417da5df494358e6d",
+          "events": [
+            {
+              "event": "Travel from home to railway collection point",
+              "sceneBoundary": "unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "Personal officer betrayal",
+              "sceneBoundary": "unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "Guardian protects civilians",
+              "sceneBoundary": "unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "Home return",
+              "sceneBoundary": "unverified",
+              "objectiveText": null
+            }
+          ]
+        }
       }
     },
     {
@@ -251,7 +295,34 @@
         "status": "pending_scene_level_verification",
         "policy": "objectivePolicy",
         "sceneCoverage": [],
-        "coverageGap": "Scene inventory not recovered; empty list is not evidence of complete coverage."
+        "coverageGap": "Scene inventory not recovered; empty list is not evidence of complete coverage.",
+        "recoveredEventInventory": {
+          "status": "master corroborated event anchors only; not a complete scene inventory or exact objective approval",
+          "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+          "sourceBlob": "3b9b1e7662947a7977d62ec417da5df494358e6d",
+          "events": [
+            {
+              "event": "Fort Resolute research archive",
+              "sceneBoundary": "unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "Six recordings: distinct personalities, improved abilities, synchronized responses, identical answers/movements, resistance attempt, suppressed individuality",
+              "sceneBoundary": "unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "Definitive Ascended enemy recognition",
+              "sceneBoundary": "unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "Ellis orders Nexus deployment afterward",
+              "sceneBoundary": "unverified",
+              "objectiveText": null
+            }
+          ]
+        }
       }
     },
     {
@@ -274,7 +345,24 @@
         "status": "pending_scene_level_verification",
         "policy": "objectivePolicy",
         "sceneCoverage": [],
-        "coverageGap": "Scene inventory not recovered; empty list is not evidence of complete coverage."
+        "coverageGap": "Scene inventory not recovered; empty list is not evidence of complete coverage.",
+        "recoveredEventInventory": {
+          "status": "master corroborated event anchors only; not a complete scene inventory or exact objective approval",
+          "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+          "sourceBlob": "3b9b1e7662947a7977d62ec417da5df494358e6d",
+          "events": [
+            {
+              "event": "Ethan GENESIS context",
+              "sceneBoundary": "unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "Home cinematic and elapsed time to spring 2047",
+              "sceneBoundary": "unverified",
+              "objectiveText": null
+            }
+          ]
+        }
       }
     },
     {
@@ -296,7 +384,49 @@
         "status": "pending_scene_level_verification",
         "policy": "objectivePolicy",
         "sceneCoverage": [],
-        "coverageGap": "Scene inventory not recovered; empty list is not evidence of complete coverage."
+        "coverageGap": "Scene inventory not recovered; empty list is not evidence of complete coverage.",
+        "recoveredEventInventory": {
+          "status": "master corroborated event anchors only; not a complete scene inventory or exact objective approval",
+          "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+          "sourceBlob": "3b9b1e7662947a7977d62ec417da5df494358e6d",
+          "events": [
+            {
+              "event": "Mandatory Guardian repair",
+              "sceneBoundary": "unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "Medical escort",
+              "sceneBoundary": "unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "Hospital approach and sheltered transport holding position",
+              "sceneBoundary": "unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "Clear Ascended machines and protect medical personnel",
+              "sceneBoundary": "unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "Guardian shields Maya and medical personnel and sustains damage",
+              "sceneBoundary": "unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "Delivery completes; hospital and regular medical traffic persist",
+              "sceneBoundary": "unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "Defining alliance cinematic",
+              "sceneBoundary": "unverified",
+              "objectiveText": null
+            }
+          ]
+        }
       }
     },
     {
