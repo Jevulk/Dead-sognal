@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "cb88f25c9041c8143e26f17f9deedb1a3f254af7",
+  "source_blob": "8666cd42154c484c9d724dde097dc6fdc36f3892",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -622,7 +622,7 @@
       "source_clause": "| Ch5 2050 | ORIGIN reveal, Simon Hale at Helix, Daniel Cole at Northern Relay, final Dominion battle near Site Zero | Intensified forces; emotional sacrifice and distinct Dominion score; permanent wreck |",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
+      "blocker": "Latest user chronology direction supersedes fixed legacy finale dates. Preserve event sequence; exact dates pending detailed mission review. Do not implement fixed dates.",
       "assignment": {
         "id": "ENG-DS-CAMPAIGN-006",
         "action": "Decompose and implement applicable behavior: | Ch5 2050 | ORIGIN reveal, Simon Hale at Helix, Daniel Cole at Northern Relay, final Dominion battle near Site Zero | Intensified forces; emotional sacrifice and distinct Dominion score; permanent wreck |",
@@ -643,7 +643,7 @@
       "source_clause": "| Ch6 2052 | Defense of ORIGIN, Voss final antagonist, reject forced transformation | Coordinated offensive; climactic orchestral/acoustic reprise |",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
+      "blocker": "Latest user chronology direction supersedes fixed legacy finale dates. Preserve event sequence; exact dates pending detailed mission review. Do not implement fixed dates.",
       "assignment": {
         "id": "ENG-DS-CAMPAIGN-007",
         "action": "Decompose and implement applicable behavior: | Ch6 2052 | Defense of ORIGIN, Voss final antagonist, reject forced transformation | Coordinated offensive; climactic orchestral/acoustic reprise |",
@@ -664,7 +664,7 @@
       "source_clause": "| Epilogue 2053 | Refuge rebuilding, restored individuals, family and final radio message | Hopeful acoustic reprise, recovering natural and human soundscape |",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
+      "blocker": "Latest user chronology direction supersedes fixed legacy finale dates. Preserve event sequence; exact dates pending detailed mission review. Do not implement fixed dates.",
       "assignment": {
         "id": "ENG-DS-CAMPAIGN-008",
         "action": "Decompose and implement applicable behavior: | Epilogue 2053 | Refuge rebuilding, restored individuals, family and final radio message | Hopeful acoustic reprise, recovering natural and human soundscape |",
@@ -727,7 +727,7 @@
       "source_clause": "Preserve Dominion approved silhouette and 2045 first sighting, 2050 final fight.",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
+      "blocker": "Latest user chronology direction supersedes fixed legacy finale dates. Preserve event sequence; exact dates pending detailed mission review. Do not implement fixed dates.",
       "assignment": {
         "id": "ENG-DS-CAMPAIGN-011",
         "action": "Decompose and implement applicable behavior: Preserve Dominion approved silhouette and 2045 first sighting, 2050 final fight.",
@@ -1630,7 +1630,7 @@
       "source_clause": "Co-design the 2050 K-56 Dominion encounter and its believable Ashford Valley industrial/mountain terrain.",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
+      "blocker": "Latest user chronology direction supersedes fixed legacy finale dates. Preserve event sequence; exact dates pending detailed mission review. Do not implement fixed dates.",
       "assignment": {
         "id": "ENG-DS-DOMINION-TERRAIN-001",
         "action": "Decompose and implement applicable behavior: Co-design the 2050 K-56 Dominion encounter and its believable Ashford Valley industrial/mountain terrain.",
@@ -1861,7 +1861,7 @@
       "source_clause": "no change to approved 2045 first sighting or 2050 final confrontation.",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
+      "blocker": "Latest user chronology direction supersedes fixed legacy finale dates. Preserve event sequence; exact dates pending detailed mission review. Do not implement fixed dates.",
       "assignment": {
         "id": "ENG-DS-DOMINION-TERRAIN-012",
         "action": "Decompose and implement applicable behavior: no change to approved 2045 first sighting or 2050 final confrontation.",
@@ -3793,7 +3793,7 @@
       "source_clause": "2050 private family conversation before Dominion",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
+      "blocker": "Latest user chronology direction supersedes fixed legacy finale dates. Preserve event sequence; exact dates pending detailed mission review. Do not implement fixed dates.",
       "assignment": {
         "id": "ENG-DS-EMOTION-03A-017",
         "action": "Decompose and implement applicable behavior: 2050 private family conversation before Dominion",
@@ -3814,7 +3814,7 @@
       "source_clause": "2052 reflection on freedom and humanity",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
+      "blocker": "Latest user chronology direction supersedes fixed legacy finale dates. Preserve event sequence; exact dates pending detailed mission review. Do not implement fixed dates.",
       "assignment": {
         "id": "ENG-DS-EMOTION-03A-018",
         "action": "Decompose and implement applicable behavior: 2052 reflection on freedom and humanity",
@@ -3835,7 +3835,7 @@
       "source_clause": "2053 family overlooking thriving community and established radio ending.",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
+      "blocker": "Latest user chronology direction supersedes fixed legacy finale dates. Preserve event sequence; exact dates pending detailed mission review. Do not implement fixed dates.",
       "assignment": {
         "id": "ENG-DS-EMOTION-03A-019",
         "action": "Decompose and implement applicable behavior: 2053 family overlooking thriving community and established radio ending.",
