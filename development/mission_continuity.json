@@ -23,7 +23,15 @@
       "event": "institutional corruption",
       "verification": "season explicitly approved; exact scene route pending",
       "year": 2042,
-      "homeReturnAfter": false
+      "homeReturnAfter": false,
+      "sceneSequence": [
+        "Relief operations center",
+        "Receiving center",
+        "Receiving-center records station",
+        "Receiving-center administrative area",
+        "Outside receiving center"
+      ],
+      "routeEvidence": "Recovered historical assistant record adjacent to user approval 2026-12-22T02:04:55Z; precise geographic placement and start transition require verification. Latest approved fall season and no home return retained."
     },
     {
       "id": 12,
@@ -36,7 +44,16 @@
         "freight yard"
       ],
       "verification": "season explicitly approved",
-      "homeReturnAfter": true
+      "homeReturnAfter": true,
+      "sceneSequence": [
+        "Mercer residence / evidence wall",
+        "Corridor conflict",
+        "Freight yard investigation",
+        "Missing records",
+        "Departure",
+        "Cinematic home return"
+      ],
+      "routeEvidence": "Recovered continuity discussion 2026-12-23T21:48:23Z; exact coordinates unresolved."
     },
     {
       "id": 13,
@@ -59,7 +76,15 @@
       "year": 2045,
       "season": "early winter",
       "event": "three civilian rescue; distant Dominion; home cinematic",
-      "homeReturnAfter": true
+      "homeReturnAfter": true,
+      "sceneSequence": [
+        "Three-civilian rescue",
+        "Jammed maintenance gate repair",
+        "Evacuation",
+        "HAVEN intervention",
+        "Cinematic home return"
+      ],
+      "routeEvidence": "Approved rescue sequence; exact location and evacuation geometry unresolved. Do not reuse obsolete flood scenario."
     },
     {
       "id": 16,
