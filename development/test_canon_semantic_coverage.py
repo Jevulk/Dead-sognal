@@ -28,3 +28,7 @@ class SemanticCoverage(unittest.TestCase):
     def test_literal_gap_is_diagnostic(self):
         self.registry["requirements"][0]["source_clause"] = "decomposed"
         self.assertEqual(self.check()[2], ["A"])
+
+    def test_missing_queue_requirement(self):
+        self.queue["items"] = []
+        self.assertIn("Missing semantic queue requirement: A", self.check()[0])
