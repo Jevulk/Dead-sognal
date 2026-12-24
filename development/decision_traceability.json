@@ -548,6 +548,196 @@
       "verification": "partial",
       "implementation": "unverified",
       "tests": []
+    },
+    {
+      "id": "DEC-20261223-WP",
+      "decision": "World persistence and military logistics",
+      "approval_evidence": {
+        "reference": "December 23 design conversation; master commit eca6a92d326ee036f6c534114ea6c70b29f2aede",
+        "original_source_verification": "current conversation"
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+      "mission_scene_links": [],
+      "requirement_ids": [
+        "WP-01",
+        "WP-02",
+        "WP-03",
+        "WP-04",
+        "WP-05",
+        "WP-06",
+        "WP-07",
+        "WP-08",
+        "WP-09",
+        "WP-10",
+        "WP-11",
+        "WP-12"
+      ],
+      "artifact_links": [
+        {
+          "component": "requirements",
+          "location": "development/requirements.json",
+          "status": "registered"
+        },
+        {
+          "component": "mission and dialogue",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "atlas and game map",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "Command Center",
+          "location": "development/unified_command_center.html",
+          "status": "pending"
+        }
+      ],
+      "contradictions": [],
+      "verification": "partial",
+      "implementation": "unverified",
+      "tests": []
+    },
+    {
+      "id": "DEC-20261223-CV",
+      "decision": "Dynamic convoy encounters",
+      "approval_evidence": {
+        "reference": "December 23 design conversation; master commit eca6a92d326ee036f6c534114ea6c70b29f2aede",
+        "original_source_verification": "current conversation"
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+      "mission_scene_links": [],
+      "requirement_ids": [
+        "CV-01",
+        "CV-02",
+        "CV-03",
+        "CV-04",
+        "CV-05",
+        "CV-06",
+        "CV-07",
+        "CV-08",
+        "CV-09",
+        "CV-10"
+      ],
+      "artifact_links": [
+        {
+          "component": "requirements",
+          "location": "development/requirements.json",
+          "status": "registered"
+        },
+        {
+          "component": "mission and dialogue",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "atlas and game map",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "Command Center",
+          "location": "development/unified_command_center.html",
+          "status": "pending"
+        }
+      ],
+      "contradictions": [],
+      "verification": "partial",
+      "implementation": "unverified",
+      "tests": []
+    },
+    {
+      "id": "DEC-20261223-CP",
+      "decision": "Checkpoint persistence",
+      "approval_evidence": {
+        "reference": "December 23 design conversation; master commit eca6a92d326ee036f6c534114ea6c70b29f2aede",
+        "original_source_verification": "current conversation"
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+      "mission_scene_links": [],
+      "requirement_ids": [
+        "CP-01",
+        "CP-02",
+        "CP-03",
+        "CP-04",
+        "CP-05",
+        "CP-06"
+      ],
+      "artifact_links": [
+        {
+          "component": "requirements",
+          "location": "development/requirements.json",
+          "status": "registered"
+        },
+        {
+          "component": "mission and dialogue",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "atlas and game map",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "Command Center",
+          "location": "development/unified_command_center.html",
+          "status": "pending"
+        }
+      ],
+      "contradictions": [],
+      "verification": "partial",
+      "implementation": "unverified",
+      "tests": []
+    },
+    {
+      "id": "DEC-20261223-TC",
+      "decision": "Faction territorial control",
+      "approval_evidence": {
+        "reference": "December 23 design conversation; master commit eca6a92d326ee036f6c534114ea6c70b29f2aede",
+        "original_source_verification": "current conversation"
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+      "mission_scene_links": [],
+      "requirement_ids": [
+        "TC-01",
+        "TC-02",
+        "TC-03",
+        "TC-04",
+        "TC-05",
+        "TC-06",
+        "TC-07",
+        "TC-08",
+        "TC-09",
+        "TC-10"
+      ],
+      "artifact_links": [
+        {
+          "component": "requirements",
+          "location": "development/requirements.json",
+          "status": "registered"
+        },
+        {
+          "component": "mission and dialogue",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "atlas and game map",
+          "location": null,
+          "status": "pending"
+        },
+        {
+          "component": "Command Center",
+          "location": "development/unified_command_center.html",
+          "status": "pending"
+        }
+      ],
+      "contradictions": [],
+      "verification": "partial",
+      "implementation": "unverified",
+      "tests": []
     }
   ],
   "dialogue_audit": {
