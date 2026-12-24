@@ -1,5 +1,5 @@
 {
-  "registryBlob": "07868893910e2dcd4b69840f6447a363cd9d9de4",
+  "registryBlob": "99f2ba8530d4e8ec1f5ba8f1ec351a6b9ba7602b",
   "scope": 478,
   "policy": "Triage only; no semantic approval or engineering readiness inferred. Existing approval contradictions and omissions block creative closure; future decomposition does not.",
   "items": [
@@ -4282,7 +4282,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft scenario tests specified; not executed or approved as implementation evidence."
     },
     {
       "id": "DS-PLAY-02",
@@ -4291,7 +4291,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft scenario tests specified; not executed or approved as implementation evidence."
     },
     {
       "id": "DS-PLAY-03",
@@ -4300,7 +4300,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft scenario tests specified; not executed or approved as implementation evidence."
     },
     {
       "id": "DS-PLAY-04",
@@ -4309,7 +4309,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft scenario tests specified; not executed or approved as implementation evidence."
     },
     {
       "id": "DS-PLAY-05",
@@ -4318,7 +4318,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft scenario tests specified; not executed or approved as implementation evidence."
     },
     {
       "id": "DS-PLAY-06",
@@ -4327,7 +4327,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft scenario tests specified; not executed or approved as implementation evidence."
     },
     {
       "id": "DS-PLAY-07",
@@ -4336,7 +4336,7 @@
       "reviewLane": "recovered_decision_provenance_and_engineering_review",
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open. Draft scenario tests specified; not executed or approved as implementation evidence."
     },
     {
       "id": "DS-REFUGE-01",
