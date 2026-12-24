@@ -14,8 +14,8 @@ Ascended are enhanced humans, not aliens; distinguish their automated army from 
 | Ch1 2042 | Search Claire/Emma, HAVEN Guardian | Emerging threats without premature reveal; environmental silence and restrained tension |
 | Ch2 2043 | Ascended public presence, Enforcer, HAVEN rescue, Refuge; definitive enemy recognition occurs in M16 (2045) | Organized patrols and automated security; mystery motif |
 | Ch3 2045 | Growing doubts about HAVEN, family still missing, optional unidentified distant Dominion silhouette (no battle) | Controlled territories and coordinated forces; reunion theme and ominous mechanical resonance |
-| Ch4 2047 | Medical corridor restoration; Hawthorne Dam follows in 2048; Elena Cross at Blackwood, Marcus Kane at Fort Resolute, Helix exploration | Territorial conflict, heavy patrols; rebuilding acoustic theme; Dominion sightings remain subject to discovery and knowledge gates |
-| Ch5 after 2049 reunion (date open) | ORIGIN reveal, Simon Hale at Helix, Daniel Cole at Northern Relay, final Dominion battle near Site Zero | Intensified forces; emotional sacrifice and distinct Dominion score; permanent wreck |
+| Ch4 2047 | Medical corridor restoration; Hawthorne Dam follows in 2048; General Robert Ellis commands Ascended military operations; Elena Cross encounter placement and Helix exploration timing remain subject to mission approval | Territorial conflict, heavy patrols; rebuilding acoustic theme; Dominion sightings remain subject to discovery and knowledge gates |
+| Ch5 after 2049 reunion (date open) | ORIGIN reveal, Simon Hale and Daniel Cole encounter placements remain subject to mission approval; final Dominion battle near Site Zero | Intensified forces; emotional sacrifice and distinct Dominion score; permanent wreck |
 | Ch6 after Dominion (date open) | Defense of ORIGIN, Voss final antagonist, reject forced transformation | Coordinated offensive; climactic orchestral/acoustic reprise |
 | Epilogue after final defense (date open) | Refuge rebuilding, restored individuals, family and final radio message | Hopeful acoustic reprise, recovering natural and human soundscape |
 Exact scene ordering, reunion details, optional encounter placement and final track selections remain open where baseline leaves them open. Each encounter record must specify location, participants, narrative purpose, required/optional status, player choices, dialogue, environmental state, audio/music cue and persistent outcome. Preserve Dominion approved silhouette and 2045 first sighting; final fight follows the 2049 reunion and preparation, exact date pending detailed mission review.
@@ -382,3 +382,5 @@ Retain equipment, ammunition, resources, independent secured clues, completed ob
 ### DS-PLAY-07
 
 Previously viewed cinematics are skippable on retry; preserve approved Nexus transaction rules and never reverse committed faction losses.
+
+Antagonist placement clarification: earlier Blackwood Forest (Cross), Fort Resolute (military antagonist), Helix Campus (Hale) and Northern Relay (Daniel Cole) encounter assignments remain historical proposals, not mandatory encounters. The December 22 user naming correction supersedes the earlier military antagonist name; the subsequent design record identifies General Robert Ellis. Preserve approved M16 Fort Resolute events without adding a boss encounter.
