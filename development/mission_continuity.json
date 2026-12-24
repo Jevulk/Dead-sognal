@@ -31,7 +31,13 @@
         "Receiving-center administrative area",
         "Outside receiving center"
       ],
-      "routeEvidence": "Recovered historical assistant record adjacent to user approval 2026-12-22T02:04:55Z; precise geographic placement and start transition require verification. Latest approved fall season and no home return retained."
+      "routeEvidence": "Recovered historical assistant record adjacent to user approval 2026-12-22T02:04:55Z; precise geographic placement and start transition require verification. Latest approved fall season and no home return retained.",
+      "geographicReview": {
+        "location": "Regional transfer-records receiving center; exact atlas pin not established",
+        "status": "unresolved exact placement",
+        "source": "Original conversation recovery, reviewed 2026-12-24",
+        "excludeFromDistanceModel": true
+      }
     },
     {
       "id": 12,
@@ -53,7 +59,13 @@
         "Departure",
         "Cinematic home return"
       ],
-      "routeEvidence": "Recovered continuity discussion 2026-12-23T21:48:23Z; exact coordinates unresolved."
+      "routeEvidence": "Recovered continuity discussion 2026-12-23T21:48:23Z; exact coordinates unresolved.",
+      "geographicReview": {
+        "location": "Corridor and freight yard; no verified equivalence to earlier freight underpass or dispatch depot",
+        "status": "unresolved exact placement",
+        "source": "Original conversation recovery, reviewed 2026-12-24",
+        "excludeFromDistanceModel": true
+      }
     },
     {
       "id": 13,
@@ -84,7 +96,13 @@
         "HAVEN intervention",
         "Cinematic home return"
       ],
-      "routeEvidence": "Approved rescue sequence; exact location and evacuation geometry unresolved. Do not reuse obsolete flood scenario."
+      "routeEvidence": "Approved rescue sequence; exact location and evacuation geometry unresolved. Do not reuse obsolete flood scenario.",
+      "geographicReview": {
+        "location": "Civilian rescue and maintenance gate; no verified geographic placement",
+        "status": "unresolved exact placement",
+        "source": "Original conversation recovery, reviewed 2026-12-24",
+        "excludeFromDistanceModel": true
+      }
     },
     {
       "id": 16,
