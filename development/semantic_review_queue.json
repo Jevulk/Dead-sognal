@@ -1,0 +1,3831 @@
+{
+  "registryBlob": "2fd2a42b0bd0b77b9b989a6f71b5dae257769b5a",
+  "scope": 478,
+  "policy": "Triage only; no semantic approval or engineering readiness inferred. Existing approval contradictions and omissions block creative closure; future decomposition does not.",
+  "items": [
+    {
+      "id": "DS-WORLD-001",
+      "source": "DS-WORLD",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-002",
+      "source": "DS-WORLD",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-003",
+      "source": "DS-WORLD",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-004",
+      "source": "DS-WORLD",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-005",
+      "source": "DS-WORLD",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-006",
+      "source": "DS-WORLD",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-007",
+      "source": "DS-WORLD",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-008",
+      "source": "DS-WORLD",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-009",
+      "source": "DS-WORLD",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-010",
+      "source": "DS-WORLD",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-011",
+      "source": "DS-WORLD",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-012",
+      "source": "DS-WORLD",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-013",
+      "source": "DS-WORLD",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-ENEMY-001",
+      "source": "DS-ENEMY",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-ENEMY-002",
+      "source": "DS-ENEMY",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-ENEMY-003",
+      "source": "DS-ENEMY",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-ENEMY-004",
+      "source": "DS-ENEMY",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-ENEMY-005",
+      "source": "DS-ENEMY",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-ENEMY-006",
+      "source": "DS-ENEMY",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-ENEMY-007",
+      "source": "DS-ENEMY",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-ENEMY-008",
+      "source": "DS-ENEMY",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-ENEMY-009",
+      "source": "DS-ENEMY",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-ENEMY-010",
+      "source": "DS-ENEMY",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-ENEMY-011",
+      "source": "DS-ENEMY",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CAMPAIGN-001",
+      "source": "DS-CAMPAIGN",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CAMPAIGN-002",
+      "source": "DS-CAMPAIGN",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CAMPAIGN-003",
+      "source": "DS-CAMPAIGN",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CAMPAIGN-004",
+      "source": "DS-CAMPAIGN",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CAMPAIGN-005",
+      "source": "DS-CAMPAIGN",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CAMPAIGN-006",
+      "source": "DS-CAMPAIGN",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CAMPAIGN-007",
+      "source": "DS-CAMPAIGN",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CAMPAIGN-008",
+      "source": "DS-CAMPAIGN",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CAMPAIGN-009",
+      "source": "DS-CAMPAIGN",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CAMPAIGN-010",
+      "source": "DS-CAMPAIGN",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CAMPAIGN-011",
+      "source": "DS-CAMPAIGN",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-DIALOGUE-001",
+      "source": "DS-DIALOGUE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-DIALOGUE-002",
+      "source": "DS-DIALOGUE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-DIALOGUE-003",
+      "source": "DS-DIALOGUE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-DIALOGUE-004",
+      "source": "DS-DIALOGUE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-DIALOGUE-005",
+      "source": "DS-DIALOGUE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-DIALOGUE-006",
+      "source": "DS-DIALOGUE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-DIALOGUE-007",
+      "source": "DS-DIALOGUE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-DIALOGUE-008",
+      "source": "DS-DIALOGUE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-DIALOGUE-009",
+      "source": "DS-DIALOGUE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-DIALOGUE-010",
+      "source": "DS-DIALOGUE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-DIALOGUE-011",
+      "source": "DS-DIALOGUE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-AUDIO-001",
+      "source": "DS-AUDIO",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-AUDIO-002",
+      "source": "DS-AUDIO",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-AUDIO-003",
+      "source": "DS-AUDIO",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-AUDIO-004",
+      "source": "DS-AUDIO",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-MUSIC-001",
+      "source": "DS-MUSIC",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-MUSIC-002",
+      "source": "DS-MUSIC",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-MUSIC-003",
+      "source": "DS-MUSIC",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-MUSIC-004",
+      "source": "DS-MUSIC",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-MUSIC-005",
+      "source": "DS-MUSIC",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-MUSIC-006",
+      "source": "DS-MUSIC",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-MUSIC-007",
+      "source": "DS-MUSIC",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-MUSIC-008",
+      "source": "DS-MUSIC",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-MUSIC-009",
+      "source": "DS-MUSIC",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-MUSIC-010",
+      "source": "DS-MUSIC",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-MUSIC-011",
+      "source": "DS-MUSIC",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-TRACE-001",
+      "source": "DS-TRACE",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-TRACE-002",
+      "source": "DS-TRACE",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-TRACE-003",
+      "source": "DS-TRACE",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-TRACE-004",
+      "source": "DS-TRACE",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-TRACE-005",
+      "source": "DS-TRACE",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-TRACE-006",
+      "source": "DS-TRACE",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-TRACE-007",
+      "source": "DS-TRACE",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-TRACE-008",
+      "source": "DS-TRACE",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-FIREFLIES-001",
+      "source": "DS-WORLD-FIREFLIES",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-FIREFLIES-002",
+      "source": "DS-WORLD-FIREFLIES",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-FIREFLIES-003",
+      "source": "DS-WORLD-FIREFLIES",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-FIREFLIES-004",
+      "source": "DS-WORLD-FIREFLIES",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-FIREFLIES-005",
+      "source": "DS-WORLD-FIREFLIES",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-FIREFLIES-006",
+      "source": "DS-WORLD-FIREFLIES",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-FIREFLIES-007",
+      "source": "DS-WORLD-FIREFLIES",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-FIREFLIES-008",
+      "source": "DS-WORLD-FIREFLIES",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-DOMINION-TERRAIN-001",
+      "source": "DS-DOMINION-TERRAIN",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-DOMINION-TERRAIN-002",
+      "source": "DS-DOMINION-TERRAIN",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-DOMINION-TERRAIN-003",
+      "source": "DS-DOMINION-TERRAIN",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-DOMINION-TERRAIN-004",
+      "source": "DS-DOMINION-TERRAIN",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-DOMINION-TERRAIN-005",
+      "source": "DS-DOMINION-TERRAIN",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-DOMINION-TERRAIN-006",
+      "source": "DS-DOMINION-TERRAIN",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-DOMINION-TERRAIN-007",
+      "source": "DS-DOMINION-TERRAIN",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-DOMINION-TERRAIN-008",
+      "source": "DS-DOMINION-TERRAIN",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-DOMINION-TERRAIN-009",
+      "source": "DS-DOMINION-TERRAIN",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-DOMINION-TERRAIN-010",
+      "source": "DS-DOMINION-TERRAIN",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-DOMINION-TERRAIN-011",
+      "source": "DS-DOMINION-TERRAIN",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-DOMINION-TERRAIN-012",
+      "source": "DS-DOMINION-TERRAIN",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-DOMINION-TERRAIN-013",
+      "source": "DS-DOMINION-TERRAIN",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-NPC-01-001",
+      "source": "DS-NPC-01",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-NPC-01-002",
+      "source": "DS-NPC-01",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-NPC-01-003",
+      "source": "DS-NPC-01",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-NPC-01-004",
+      "source": "DS-NPC-01",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-NPC-01-005",
+      "source": "DS-NPC-01",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-NPC-01-006",
+      "source": "DS-NPC-01",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-NPC-01-007",
+      "source": "DS-NPC-01",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-NPC-01-008",
+      "source": "DS-NPC-01",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-NPC-01-009",
+      "source": "DS-NPC-01",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-NPC-01-010",
+      "source": "DS-NPC-01",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-NPC-01-011",
+      "source": "DS-NPC-01",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-NPC-01-012",
+      "source": "DS-NPC-01",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-NPC-01-013",
+      "source": "DS-NPC-01",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-NPC-01-014",
+      "source": "DS-NPC-01",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-NPC-01-015",
+      "source": "DS-NPC-01",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-NPC-01-016",
+      "source": "DS-NPC-01",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-NPC-01-017",
+      "source": "DS-NPC-01",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-NPC-01-018",
+      "source": "DS-NPC-01",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-NPC-01-019",
+      "source": "DS-NPC-01",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-NPC-01-PETS-001",
+      "source": "DS-NPC-01-PETS",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-NPC-01-PETS-002",
+      "source": "DS-NPC-01-PETS",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-NPC-01-PETS-003",
+      "source": "DS-NPC-01-PETS",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-NPC-01-PETS-004",
+      "source": "DS-NPC-01-PETS",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-NPC-01-PETS-005",
+      "source": "DS-NPC-01-PETS",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-NPC-01-PETS-006",
+      "source": "DS-NPC-01-PETS",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-NPC-01-PETS-007",
+      "source": "DS-NPC-01-PETS",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-NPC-01-PETS-008",
+      "source": "DS-NPC-01-PETS",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-NPC-01-PETS-009",
+      "source": "DS-NPC-01-PETS",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-NPC-01-PETS-010",
+      "source": "DS-NPC-01-PETS",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-02-001",
+      "source": "DS-HUMAN-02",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-02-002",
+      "source": "DS-HUMAN-02",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-02-003",
+      "source": "DS-HUMAN-02",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-02-004",
+      "source": "DS-HUMAN-02",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-02-005",
+      "source": "DS-HUMAN-02",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-02-006",
+      "source": "DS-HUMAN-02",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-02-007",
+      "source": "DS-HUMAN-02",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-02-008",
+      "source": "DS-HUMAN-02",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-02-009",
+      "source": "DS-HUMAN-02",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-02-010",
+      "source": "DS-HUMAN-02",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-02-011",
+      "source": "DS-HUMAN-02",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-02-012",
+      "source": "DS-HUMAN-02",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-02-013",
+      "source": "DS-HUMAN-02",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-02-014",
+      "source": "DS-HUMAN-02",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-02-015",
+      "source": "DS-HUMAN-02",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-02-016",
+      "source": "DS-HUMAN-02",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-02-017",
+      "source": "DS-HUMAN-02",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-02-018",
+      "source": "DS-HUMAN-02",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-02-019",
+      "source": "DS-HUMAN-02",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-02-020",
+      "source": "DS-HUMAN-02",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-EXPRESSION-001",
+      "source": "DS-EMOTION-EXPRESSION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-EXPRESSION-002",
+      "source": "DS-EMOTION-EXPRESSION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-EXPRESSION-003",
+      "source": "DS-EMOTION-EXPRESSION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-EXPRESSION-004",
+      "source": "DS-EMOTION-EXPRESSION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-EXPRESSION-005",
+      "source": "DS-EMOTION-EXPRESSION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-EXPRESSION-006",
+      "source": "DS-EMOTION-EXPRESSION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-EXPRESSION-007",
+      "source": "DS-EMOTION-EXPRESSION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-EXPRESSION-008",
+      "source": "DS-EMOTION-EXPRESSION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-EXPRESSION-009",
+      "source": "DS-EMOTION-EXPRESSION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-EXPRESSION-010",
+      "source": "DS-EMOTION-EXPRESSION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CULTURE-03-001",
+      "source": "DS-CULTURE-03",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CULTURE-03-002",
+      "source": "DS-CULTURE-03",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CULTURE-03-003",
+      "source": "DS-CULTURE-03",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CULTURE-03-004",
+      "source": "DS-CULTURE-03",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CULTURE-03-005",
+      "source": "DS-CULTURE-03",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CULTURE-03-006",
+      "source": "DS-CULTURE-03",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CULTURE-03-007",
+      "source": "DS-CULTURE-03",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CULTURE-03-008",
+      "source": "DS-CULTURE-03",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CULTURE-03-009",
+      "source": "DS-CULTURE-03",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CULTURE-03-010",
+      "source": "DS-CULTURE-03",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CULTURE-03-011",
+      "source": "DS-CULTURE-03",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CULTURE-03-012",
+      "source": "DS-CULTURE-03",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CULTURE-03-013",
+      "source": "DS-CULTURE-03",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CULTURE-03-014",
+      "source": "DS-CULTURE-03",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CULTURE-03-015",
+      "source": "DS-CULTURE-03",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-03A-001",
+      "source": "DS-EMOTION-03A",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-03A-002",
+      "source": "DS-EMOTION-03A",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-03A-003",
+      "source": "DS-EMOTION-03A",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-03A-004",
+      "source": "DS-EMOTION-03A",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-03A-005",
+      "source": "DS-EMOTION-03A",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-03A-006",
+      "source": "DS-EMOTION-03A",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-03A-007",
+      "source": "DS-EMOTION-03A",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-03A-008",
+      "source": "DS-EMOTION-03A",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-03A-009",
+      "source": "DS-EMOTION-03A",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-03A-010",
+      "source": "DS-EMOTION-03A",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-03A-011",
+      "source": "DS-EMOTION-03A",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-03A-012",
+      "source": "DS-EMOTION-03A",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-03A-013",
+      "source": "DS-EMOTION-03A",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-03A-014",
+      "source": "DS-EMOTION-03A",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-03A-015",
+      "source": "DS-EMOTION-03A",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-03A-016",
+      "source": "DS-EMOTION-03A",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-03A-017",
+      "source": "DS-EMOTION-03A",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-03A-018",
+      "source": "DS-EMOTION-03A",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-03A-019",
+      "source": "DS-EMOTION-03A",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-03A-020",
+      "source": "DS-EMOTION-03A",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-03A-021",
+      "source": "DS-EMOTION-03A",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-03A-022",
+      "source": "DS-EMOTION-03A",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-03A-023",
+      "source": "DS-EMOTION-03A",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-03A-024",
+      "source": "DS-EMOTION-03A",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-03A-025",
+      "source": "DS-EMOTION-03A",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-03A-026",
+      "source": "DS-EMOTION-03A",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-03A-027",
+      "source": "DS-EMOTION-03A",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-EMOTION-03A-028",
+      "source": "DS-EMOTION-03A",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-DISORIENTATION-001",
+      "source": "DS-HUMAN-04-DISORIENTATION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-DISORIENTATION-002",
+      "source": "DS-HUMAN-04-DISORIENTATION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-DISORIENTATION-003",
+      "source": "DS-HUMAN-04-DISORIENTATION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-DISORIENTATION-004",
+      "source": "DS-HUMAN-04-DISORIENTATION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-DISORIENTATION-005",
+      "source": "DS-HUMAN-04-DISORIENTATION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-DISORIENTATION-006",
+      "source": "DS-HUMAN-04-DISORIENTATION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-DISORIENTATION-007",
+      "source": "DS-HUMAN-04-DISORIENTATION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-DISORIENTATION-008",
+      "source": "DS-HUMAN-04-DISORIENTATION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-DISORIENTATION-009",
+      "source": "DS-HUMAN-04-DISORIENTATION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-DISORIENTATION-010",
+      "source": "DS-HUMAN-04-DISORIENTATION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-DISORIENTATION-011",
+      "source": "DS-HUMAN-04-DISORIENTATION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-DISORIENTATION-012",
+      "source": "DS-HUMAN-04-DISORIENTATION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-DISORIENTATION-013",
+      "source": "DS-HUMAN-04-DISORIENTATION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-DISORIENTATION-014",
+      "source": "DS-HUMAN-04-DISORIENTATION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-DISORIENTATION-015",
+      "source": "DS-HUMAN-04-DISORIENTATION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-001",
+      "source": "DS-HUMAN-04",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-002",
+      "source": "DS-HUMAN-04",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-003",
+      "source": "DS-HUMAN-04",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-004",
+      "source": "DS-HUMAN-04",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-005",
+      "source": "DS-HUMAN-04",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-006",
+      "source": "DS-HUMAN-04",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-007",
+      "source": "DS-HUMAN-04",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-008",
+      "source": "DS-HUMAN-04",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-009",
+      "source": "DS-HUMAN-04",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-010",
+      "source": "DS-HUMAN-04",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-011",
+      "source": "DS-HUMAN-04",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-012",
+      "source": "DS-HUMAN-04",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-013",
+      "source": "DS-HUMAN-04",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-014",
+      "source": "DS-HUMAN-04",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-015",
+      "source": "DS-HUMAN-04",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-016",
+      "source": "DS-HUMAN-04",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-017",
+      "source": "DS-HUMAN-04",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-018",
+      "source": "DS-HUMAN-04",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-019",
+      "source": "DS-HUMAN-04",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-020",
+      "source": "DS-HUMAN-04",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-021",
+      "source": "DS-HUMAN-04",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-022",
+      "source": "DS-HUMAN-04",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-023",
+      "source": "DS-HUMAN-04",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-024",
+      "source": "DS-HUMAN-04",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-025",
+      "source": "DS-HUMAN-04",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-026",
+      "source": "DS-HUMAN-04",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-027",
+      "source": "DS-HUMAN-04",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-028",
+      "source": "DS-HUMAN-04",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-029",
+      "source": "DS-HUMAN-04",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-030",
+      "source": "DS-HUMAN-04",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-031",
+      "source": "DS-HUMAN-04",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-032",
+      "source": "DS-HUMAN-04",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-033",
+      "source": "DS-HUMAN-04",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-HUMAN-04-034",
+      "source": "DS-HUMAN-04",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CHARACTER-05-001",
+      "source": "DS-CHARACTER-05",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CHARACTER-05-002",
+      "source": "DS-CHARACTER-05",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CHARACTER-05-003",
+      "source": "DS-CHARACTER-05",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CHARACTER-05-004",
+      "source": "DS-CHARACTER-05",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CHARACTER-05-005",
+      "source": "DS-CHARACTER-05",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CHARACTER-05-006",
+      "source": "DS-CHARACTER-05",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CHARACTER-05-007",
+      "source": "DS-CHARACTER-05",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CHARACTER-05-008",
+      "source": "DS-CHARACTER-05",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CHARACTER-05-009",
+      "source": "DS-CHARACTER-05",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CHARACTER-05-010",
+      "source": "DS-CHARACTER-05",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CHARACTER-05-011",
+      "source": "DS-CHARACTER-05",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CHARACTER-05-012",
+      "source": "DS-CHARACTER-05",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CHARACTER-05-013",
+      "source": "DS-CHARACTER-05",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CHARACTER-05-014",
+      "source": "DS-CHARACTER-05",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CHARACTER-05-015",
+      "source": "DS-CHARACTER-05",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CHARACTER-05-016",
+      "source": "DS-CHARACTER-05",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CHARACTER-05-017",
+      "source": "DS-CHARACTER-05",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CHARACTER-05-018",
+      "source": "DS-CHARACTER-05",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CHARACTER-05-019",
+      "source": "DS-CHARACTER-05",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CHARACTER-05-020",
+      "source": "DS-CHARACTER-05",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CHARACTER-05-021",
+      "source": "DS-CHARACTER-05",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CHARACTER-05-022",
+      "source": "DS-CHARACTER-05",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CHARACTER-05-023",
+      "source": "DS-CHARACTER-05",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CHARACTER-05-024",
+      "source": "DS-CHARACTER-05",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CHARACTER-05-025",
+      "source": "DS-CHARACTER-05",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CHARACTER-05-026",
+      "source": "DS-CHARACTER-05",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CHARACTER-05-027",
+      "source": "DS-CHARACTER-05",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CHARACTER-05-028",
+      "source": "DS-CHARACTER-05",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-CHARACTER-05-029",
+      "source": "DS-CHARACTER-05",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-16-SEASONAL-001",
+      "source": "DS-WORLD-16-SEASONAL",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-16-SEASONAL-002",
+      "source": "DS-WORLD-16-SEASONAL",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-16-SEASONAL-003",
+      "source": "DS-WORLD-16-SEASONAL",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-16-SEASONAL-004",
+      "source": "DS-WORLD-16-SEASONAL",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-16-SEASONAL-005",
+      "source": "DS-WORLD-16-SEASONAL",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-16-SEASONAL-006",
+      "source": "DS-WORLD-16-SEASONAL",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-16-SEASONAL-007",
+      "source": "DS-WORLD-16-SEASONAL",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-16-SEASONAL-008",
+      "source": "DS-WORLD-16-SEASONAL",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-16-SEASONAL-009",
+      "source": "DS-WORLD-16-SEASONAL",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-16-SEASONAL-010",
+      "source": "DS-WORLD-16-SEASONAL",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-16-SEASONAL-011",
+      "source": "DS-WORLD-16-SEASONAL",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-16-SEASONAL-012",
+      "source": "DS-WORLD-16-SEASONAL",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-16-SEASONAL-013",
+      "source": "DS-WORLD-16-SEASONAL",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-16-SEASONAL-014",
+      "source": "DS-WORLD-16-SEASONAL",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-16-SEASONAL-015",
+      "source": "DS-WORLD-16-SEASONAL",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-16-SEASONAL-016",
+      "source": "DS-WORLD-16-SEASONAL",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-16-SEASONAL-017",
+      "source": "DS-WORLD-16-SEASONAL",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-16-SEASONAL-018",
+      "source": "DS-WORLD-16-SEASONAL",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-16-SEASONAL-019",
+      "source": "DS-WORLD-16-SEASONAL",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-16-SEASONAL-020",
+      "source": "DS-WORLD-16-SEASONAL",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-16-SEASONAL-021",
+      "source": "DS-WORLD-16-SEASONAL",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-16-SEASONAL-022",
+      "source": "DS-WORLD-16-SEASONAL",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-16-ELEVATION-001",
+      "source": "DS-WORLD-16-ELEVATION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-16-ELEVATION-002",
+      "source": "DS-WORLD-16-ELEVATION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-16-ELEVATION-003",
+      "source": "DS-WORLD-16-ELEVATION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-16-ELEVATION-004",
+      "source": "DS-WORLD-16-ELEVATION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-16-ELEVATION-005",
+      "source": "DS-WORLD-16-ELEVATION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-16-ELEVATION-006",
+      "source": "DS-WORLD-16-ELEVATION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-16-ELEVATION-007",
+      "source": "DS-WORLD-16-ELEVATION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-16-ELEVATION-008",
+      "source": "DS-WORLD-16-ELEVATION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-16-ELEVATION-009",
+      "source": "DS-WORLD-16-ELEVATION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-16-ELEVATION-010",
+      "source": "DS-WORLD-16-ELEVATION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-16-ELEVATION-011",
+      "source": "DS-WORLD-16-ELEVATION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-16-ELEVATION-012",
+      "source": "DS-WORLD-16-ELEVATION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-16-ELEVATION-013",
+      "source": "DS-WORLD-16-ELEVATION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-WORLD-16-ELEVATION-014",
+      "source": "DS-WORLD-16-ELEVATION",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-ANIMATION-06-001",
+      "source": "DS-ANIMATION-06",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-ANIMATION-06-002",
+      "source": "DS-ANIMATION-06",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-ANIMATION-06-003",
+      "source": "DS-ANIMATION-06",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-ANIMATION-06-004",
+      "source": "DS-ANIMATION-06",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-ANIMATION-06-005",
+      "source": "DS-ANIMATION-06",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-ANIMATION-06-006",
+      "source": "DS-ANIMATION-06",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-ANIMATION-06-007",
+      "source": "DS-ANIMATION-06",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-ANIMATION-06-008",
+      "source": "DS-ANIMATION-06",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-ANIMATION-06-009",
+      "source": "DS-ANIMATION-06",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-ANIMATION-06-010",
+      "source": "DS-ANIMATION-06",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-ANIMATION-06-011",
+      "source": "DS-ANIMATION-06",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-ANIMATION-06-012",
+      "source": "DS-ANIMATION-06",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-ANIMATION-06-013",
+      "source": "DS-ANIMATION-06",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-ANIMATION-06-014",
+      "source": "DS-ANIMATION-06",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-ANIMATION-06-015",
+      "source": "DS-ANIMATION-06",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-ANIMATION-06-016",
+      "source": "DS-ANIMATION-06",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-ANIMATION-06-017",
+      "source": "DS-ANIMATION-06",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-ANIMATION-06-018",
+      "source": "DS-ANIMATION-06",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-ANIMATION-06-019",
+      "source": "DS-ANIMATION-06",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-ANIMATION-06-020",
+      "source": "DS-ANIMATION-06",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-ANIMATION-06-021",
+      "source": "DS-ANIMATION-06",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-ADAPTIVE-001",
+      "source": "DS-COMPANION-07-ADAPTIVE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-ADAPTIVE-002",
+      "source": "DS-COMPANION-07-ADAPTIVE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-ADAPTIVE-003",
+      "source": "DS-COMPANION-07-ADAPTIVE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-ADAPTIVE-004",
+      "source": "DS-COMPANION-07-ADAPTIVE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-ADAPTIVE-005",
+      "source": "DS-COMPANION-07-ADAPTIVE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-ADAPTIVE-006",
+      "source": "DS-COMPANION-07-ADAPTIVE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-ADAPTIVE-007",
+      "source": "DS-COMPANION-07-ADAPTIVE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-ADAPTIVE-008",
+      "source": "DS-COMPANION-07-ADAPTIVE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-ADAPTIVE-009",
+      "source": "DS-COMPANION-07-ADAPTIVE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-ADAPTIVE-010",
+      "source": "DS-COMPANION-07-ADAPTIVE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-ADAPTIVE-011",
+      "source": "DS-COMPANION-07-ADAPTIVE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-ADAPTIVE-012",
+      "source": "DS-COMPANION-07-ADAPTIVE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-ADAPTIVE-013",
+      "source": "DS-COMPANION-07-ADAPTIVE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-ADAPTIVE-014",
+      "source": "DS-COMPANION-07-ADAPTIVE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-ADAPTIVE-015",
+      "source": "DS-COMPANION-07-ADAPTIVE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-ADAPTIVE-016",
+      "source": "DS-COMPANION-07-ADAPTIVE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-ADAPTIVE-017",
+      "source": "DS-COMPANION-07-ADAPTIVE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-ADAPTIVE-018",
+      "source": "DS-COMPANION-07-ADAPTIVE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-ADAPTIVE-019",
+      "source": "DS-COMPANION-07-ADAPTIVE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-ADAPTIVE-020",
+      "source": "DS-COMPANION-07-ADAPTIVE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-ADAPTIVE-021",
+      "source": "DS-COMPANION-07-ADAPTIVE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-ADAPTIVE-022",
+      "source": "DS-COMPANION-07-ADAPTIVE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-ADAPTIVE-023",
+      "source": "DS-COMPANION-07-ADAPTIVE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-ADAPTIVE-024",
+      "source": "DS-COMPANION-07-ADAPTIVE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-ADAPTIVE-025",
+      "source": "DS-COMPANION-07-ADAPTIVE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-ADAPTIVE-026",
+      "source": "DS-COMPANION-07-ADAPTIVE",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-001",
+      "source": "DS-COMPANION-07",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-002",
+      "source": "DS-COMPANION-07",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-003",
+      "source": "DS-COMPANION-07",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-004",
+      "source": "DS-COMPANION-07",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-005",
+      "source": "DS-COMPANION-07",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-006",
+      "source": "DS-COMPANION-07",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-007",
+      "source": "DS-COMPANION-07",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-008",
+      "source": "DS-COMPANION-07",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-009",
+      "source": "DS-COMPANION-07",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-010",
+      "source": "DS-COMPANION-07",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-011",
+      "source": "DS-COMPANION-07",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-012",
+      "source": "DS-COMPANION-07",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-013",
+      "source": "DS-COMPANION-07",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-014",
+      "source": "DS-COMPANION-07",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-015",
+      "source": "DS-COMPANION-07",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-016",
+      "source": "DS-COMPANION-07",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-017",
+      "source": "DS-COMPANION-07",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-018",
+      "source": "DS-COMPANION-07",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-019",
+      "source": "DS-COMPANION-07",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-020",
+      "source": "DS-COMPANION-07",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-021",
+      "source": "DS-COMPANION-07",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-022",
+      "source": "DS-COMPANION-07",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-023",
+      "source": "DS-COMPANION-07",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-024",
+      "source": "DS-COMPANION-07",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-025",
+      "source": "DS-COMPANION-07",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-026",
+      "source": "DS-COMPANION-07",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-027",
+      "source": "DS-COMPANION-07",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-028",
+      "source": "DS-COMPANION-07",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-029",
+      "source": "DS-COMPANION-07",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-COMPANION-07-030",
+      "source": "DS-COMPANION-07",
+      "priority": "P0",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-SETTLEMENT-08-001",
+      "source": "DS-SETTLEMENT-08",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-SETTLEMENT-08-002",
+      "source": "DS-SETTLEMENT-08",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-SETTLEMENT-08-003",
+      "source": "DS-SETTLEMENT-08",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-SETTLEMENT-08-004",
+      "source": "DS-SETTLEMENT-08",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-SETTLEMENT-08-005",
+      "source": "DS-SETTLEMENT-08",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-SETTLEMENT-08-006",
+      "source": "DS-SETTLEMENT-08",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-SETTLEMENT-08-007",
+      "source": "DS-SETTLEMENT-08",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-SETTLEMENT-08-008",
+      "source": "DS-SETTLEMENT-08",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-SETTLEMENT-08-009",
+      "source": "DS-SETTLEMENT-08",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-SETTLEMENT-08-010",
+      "source": "DS-SETTLEMENT-08",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-SETTLEMENT-08-011",
+      "source": "DS-SETTLEMENT-08",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-SETTLEMENT-08-012",
+      "source": "DS-SETTLEMENT-08",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-SETTLEMENT-08-013",
+      "source": "DS-SETTLEMENT-08",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-SETTLEMENT-08-014",
+      "source": "DS-SETTLEMENT-08",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-SETTLEMENT-08-015",
+      "source": "DS-SETTLEMENT-08",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-SETTLEMENT-08-016",
+      "source": "DS-SETTLEMENT-08",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-SETTLEMENT-08-017",
+      "source": "DS-SETTLEMENT-08",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-SETTLEMENT-08-018",
+      "source": "DS-SETTLEMENT-08",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-SETTLEMENT-08-019",
+      "source": "DS-SETTLEMENT-08",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-SETTLEMENT-08-020",
+      "source": "DS-SETTLEMENT-08",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-SETTLEMENT-08-021",
+      "source": "DS-SETTLEMENT-08",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-SETTLEMENT-08-022",
+      "source": "DS-SETTLEMENT-08",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-SETTLEMENT-08-023",
+      "source": "DS-SETTLEMENT-08",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-SETTLEMENT-08-024",
+      "source": "DS-SETTLEMENT-08",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-SETTLEMENT-08-025",
+      "source": "DS-SETTLEMENT-08",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-SETTLEMENT-08-026",
+      "source": "DS-SETTLEMENT-08",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-SETTLEMENT-08-027",
+      "source": "DS-SETTLEMENT-08",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-SETTLEMENT-08-028",
+      "source": "DS-SETTLEMENT-08",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-SETTLEMENT-08-029",
+      "source": "DS-SETTLEMENT-08",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-SETTLEMENT-08-030",
+      "source": "DS-SETTLEMENT-08",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-SETTLEMENT-08-031",
+      "source": "DS-SETTLEMENT-08",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-TRACE-61-EARLY-001",
+      "source": "DS-TRACE-61-EARLY",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-TRACE-61-EARLY-002",
+      "source": "DS-TRACE-61-EARLY",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-TRACE-61-EARLY-003",
+      "source": "DS-TRACE-61-EARLY",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-TRACE-61-EARLY-004",
+      "source": "DS-TRACE-61-EARLY",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-TRACE-61-EARLY-005",
+      "source": "DS-TRACE-61-EARLY",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-TRACE-61-EARLY-006",
+      "source": "DS-TRACE-61-EARLY",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-TRACE-61-EARLY-007",
+      "source": "DS-TRACE-61-EARLY",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-TRACE-61-EARLY-008",
+      "source": "DS-TRACE-61-EARLY",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-TRACE-61-EARLY-009",
+      "source": "DS-TRACE-61-EARLY",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-TRACE-61-EARLY-010",
+      "source": "DS-TRACE-61-EARLY",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-TRACE-61-EARLY-011",
+      "source": "DS-TRACE-61-EARLY",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-TRACE-61-EARLY-012",
+      "source": "DS-TRACE-61-EARLY",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-TRACE-61-EARLY-013",
+      "source": "DS-TRACE-61-EARLY",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-TRACE-61-EARLY-014",
+      "source": "DS-TRACE-61-EARLY",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-TRACE-61-EARLY-015",
+      "source": "DS-TRACE-61-EARLY",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-TRACE-61-EARLY-016",
+      "source": "DS-TRACE-61-EARLY",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-TRACE-61-EARLY-017",
+      "source": "DS-TRACE-61-EARLY",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-TRACE-61-EARLY-018",
+      "source": "DS-TRACE-61-EARLY",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-TRACE-61-EARLY-019",
+      "source": "DS-TRACE-61-EARLY",
+      "priority": "P1",
+      "reviewLane": "legacy_clause_semantic_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "WP-01",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "WP-02",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "WP-03",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "WP-04",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "WP-05",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "WP-06",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "WP-07",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "WP-08",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "WP-09",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "WP-10",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "WP-11",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "WP-12",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "CV-01",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "CV-02",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "CV-03",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "CV-04",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "CV-05",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "CV-06",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "CV-07",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "CV-08",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "CV-09",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "CV-10",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "CP-01",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "CP-02",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "CP-03",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "CP-04",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "CP-05",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "CP-06",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "TC-01",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "TC-02",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "TC-03",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "TC-04",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "TC-05",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "TC-06",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "TC-07",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "TC-08",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "TC-09",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "TC-10",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-PLAY-01",
+      "source": "DS-PLAY",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-PLAY-02",
+      "source": "DS-PLAY",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-PLAY-03",
+      "source": "DS-PLAY",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-PLAY-04",
+      "source": "DS-PLAY",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-PLAY-05",
+      "source": "DS-PLAY",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-PLAY-06",
+      "source": "DS-PLAY",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    },
+    {
+      "id": "DS-PLAY-07",
+      "source": "DS-PLAY",
+      "priority": "P1",
+      "reviewLane": "recovered_decision_provenance_and_engineering_review",
+      "canonDisposition": "not_yet_determined",
+      "engineeringDisposition": "blocked_pending_specification"
+    }
+  ]
+}
