@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "7142e02d23a7caf46dabf0498b5a3a269393a3da",
+  "source_blob": "8c032e495b028e51fe30f69886790ff0426175f4",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -7717,20 +7717,20 @@
     {
       "id": "DS-COMPANION-07-015",
       "source": "DS-COMPANION-07",
-      "source_clause": "Relationship progression follows 2042 loss, 2043 survival/trust, 2045 continuing search, 2047 HAVEN cooperation, 2049 reunion, finale loyalty/vulnerability, recovery hope/resolution without new mandatory plot events.",
+      "source_clause": "Relationship progression follows 2042 loss, 2043 survival/trust, 2045 continuing search, 2047 HAVEN cooperation, working 2049 reunion, finale loyalty/vulnerability, recovery hope/resolution without new mandatory plot events.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-COMPANION-07-015",
-        "action": "Decompose and implement applicable behavior: Relationship progression follows 2042 loss, 2043 survival/trust, 2045 continuing search, 2047 HAVEN cooperation, 2049 reunion, finale loyalty/vulnerability, recovery hope/resolution without new mandatory plot events.",
+        "action": "Decompose and implement applicable behavior: Relationship progression follows 2042 loss, 2043 survival/trust, 2045 continuing search, 2047 HAVEN cooperation, working 2049 reunion, finale loyalty/vulnerability, recovery hope/resolution without new mandatory plot events.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-COMPANION-07-015",
         "method": "pending_review",
-        "expected": "Relationship progression follows 2042 loss, 2043 survival/trust, 2045 continuing search, 2047 HAVEN cooperation, 2049 reunion, finale loyalty/vulnerability, recovery hope/resolution without new mandatory plot events.",
+        "expected": "Relationship progression follows 2042 loss, 2043 survival/trust, 2045 continuing search, 2047 HAVEN cooperation, working 2049 reunion, finale loyalty/vulnerability, recovery hope/resolution without new mandatory plot events.",
         "state": "draft"
       },
       "evidence": []
@@ -7759,20 +7759,20 @@
     {
       "id": "DS-COMPANION-07-017",
       "source": "DS-COMPANION-07",
-      "source_clause": "Jack remains central playable character.",
+      "source_clause": "Jack remains the central playable character; approved Claire and Emma playable sequences preserve their independent agency and mission-specific knowledge.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-COMPANION-07-017",
-        "action": "Decompose and implement applicable behavior: Jack remains central playable character.",
+        "action": "Decompose and implement applicable behavior: Jack remains the central playable character; approved Claire and Emma playable sequences preserve their independent agency and mission-specific knowledge.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-COMPANION-07-017",
         "method": "pending_review",
-        "expected": "Jack remains central playable character.",
+        "expected": "Jack remains the central playable character; approved Claire and Emma playable sequences preserve their independent agency and mission-specific knowledge.",
         "state": "draft"
       },
       "evidence": []
@@ -7906,20 +7906,20 @@
     {
       "id": "DS-COMPANION-07-024",
       "source": "DS-COMPANION-07",
-      "source_clause": "permanent animal companion and repairable HAVEN mechanics remain open (review 30 and later design).",
+      "source_clause": "permanent animal companion and generalized HAVEN repair mechanics remain open (review 30 and later design); preserve approved mission-specific Guardian repairs in M15 and M18.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-COMPANION-07-024",
-        "action": "Decompose and implement applicable behavior: permanent animal companion and repairable HAVEN mechanics remain open (review 30 and later design).",
+        "action": "Decompose and implement applicable behavior: permanent animal companion and generalized HAVEN repair mechanics remain open (review 30 and later design); preserve approved mission-specific Guardian repairs in M15 and M18.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-COMPANION-07-024",
         "method": "pending_review",
-        "expected": "permanent animal companion and repairable HAVEN mechanics remain open (review 30 and later design).",
+        "expected": "permanent animal companion and generalized HAVEN repair mechanics remain open (review 30 and later design); preserve approved mission-specific Guardian repairs in M15 and M18.",
         "state": "draft"
       },
       "evidence": []
