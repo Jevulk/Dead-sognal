@@ -9379,7 +9379,7 @@
     {
       "id": "DS-REFUGE-08",
       "source": "DS-REFUGE",
-      "source_clause": "After reunion offer a reason to return. Restore Hawthorne Dam and improve protection. Show residents operating a clinic, growing food and teaching repairs.",
+      "source_clause": "Before reunion restore Hawthorne Dam in M19 (2048); exact mission details pending. After reunion offer a reason to return and improve protection. Show residents operating a clinic, growing food and teaching repairs.",
       "classification": "narrative",
       "parents": [
         "DS-CAMPAIGN-005",
@@ -9387,9 +9387,9 @@
         "DS-SETTLEMENT-08-018"
       ],
       "actor": "Player as Jack Mercer",
-      "trigger": "2047 · Rebuild the valley",
-      "preconditions": "Campaign reaches 2047 with the appropriate discovery and aid history.",
-      "behavior": "After reunion offer a reason to return. Restore Hawthorne Dam and improve protection. Show residents operating a clinic, growing food and teaching repairs.",
+      "trigger": "2047 community evolution; M19 dam restoration in 2048; post-reunion return",
+      "preconditions": "Appropriate discovery and aid history; dam restoration requires M19; post-reunion return requires reunion.",
+      "behavior": "Before reunion restore Hawthorne Dam in M19 (2048); exact mission details pending. After reunion offer a reason to return and improve protection. Show residents operating a clinic, growing food and teaching repairs.",
       "prohibited": "No future reveals, undiscovered locations or credit for skipped actions.",
       "edge_cases": "Repeat interaction, interrupted objective, skipped optional aid and checkpoint reload.",
       "persistence": "Restore chapter, discovered places, family clues, assistance flags, repairs and earned dialogue without duplication.",
