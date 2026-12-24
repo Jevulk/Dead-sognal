@@ -9945,6 +9945,804 @@
         "expected": "Review cut with sound and muted. Check era, face, coat, machine silhouette, faction, scale, natural sound, attribution and concept label. Inventory old versions as internal. Reject horde visuals, exposed twists and unsupported gameplay claims."
       },
       "evidence": []
+    },
+    {
+      "id": "WP-01",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Reinforcements originate at established faction facilities or staging areas",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-WP-01",
+        "action": "Reinforcements originate at established faction facilities or staging areas",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-WP-01",
+        "method": "Scenario simulation and regression review",
+        "expected": "Reinforcements originate at established faction facilities or staging areas",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "WP-02",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Reinforcements physically travel in convoys",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-WP-02",
+        "action": "Reinforcements physically travel in convoys",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-WP-02",
+        "method": "Scenario simulation and regression review",
+        "expected": "Reinforcements physically travel in convoys",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "WP-03",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Maintain designated strategic presence",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-WP-03",
+        "action": "Maintain designated strategic presence",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-WP-03",
+        "method": "Scenario simulation and regression review",
+        "expected": "Maintain designated strategic presence",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "WP-04",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Respect finite resources, travel time and territorial control",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-WP-04",
+        "action": "Respect finite resources, travel time and territorial control",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-WP-04",
+        "method": "Scenario simulation and regression review",
+        "expected": "Respect finite resources, travel time and territorial control",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "WP-05",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Never spawn arbitrarily",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-WP-05",
+        "action": "Never spawn arbitrarily",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-WP-05",
+        "method": "Scenario simulation and regression review",
+        "expected": "Never spawn arbitrarily",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "WP-06",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Yield to storyline and scripted variables",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-WP-06",
+        "action": "Yield to storyline and scripted variables",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-WP-06",
+        "method": "Scenario simulation and regression review",
+        "expected": "Yield to storyline and scripted variables",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "WP-07",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Predetermined battles have controlled forces, reinforcement behavior and outcomes aligned with storyline, campaign timeline and world state",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-WP-07",
+        "action": "Predetermined battles have controlled forces, reinforcement behavior and outcomes aligned with storyline, campaign timeline and world state",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-WP-07",
+        "method": "Scenario simulation and regression review",
+        "expected": "Predetermined battles have controlled forces, reinforcement behavior and outcomes aligned with storyline, campaign timeline and world state",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "WP-08",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Automated replenishment routes never interfere with active storyline missions",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-WP-08",
+        "action": "Automated replenishment routes never interfere with active storyline missions",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-WP-08",
+        "method": "Scenario simulation and regression review",
+        "expected": "Automated replenishment routes never interfere with active storyline missions",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "WP-09",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Automated reinforcements are prohibited during predetermined mission encounters unless deliberately designed to strengthen the storyline or mission",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-WP-09",
+        "action": "Automated reinforcements are prohibited during predetermined mission encounters unless deliberately designed to strengthen the storyline or mission",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-WP-09",
+        "method": "Scenario simulation and regression review",
+        "expected": "Automated reinforcements are prohibited during predetermined mission encounters unless deliberately designed to strengthen the storyline or mission",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "WP-10",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Destroyed Nexus platforms and other designated permanent strategic losses never regenerate",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-WP-10",
+        "action": "Destroyed Nexus platforms and other designated permanent strategic losses never regenerate",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-WP-10",
+        "method": "Scenario simulation and regression review",
+        "expected": "Destroyed Nexus platforms and other designated permanent strategic losses never regenerate",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "WP-11",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Military deployments, convoys and replenishment align with historical period and faction development; no wartime reinforcement activity during Golden Age",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-WP-11",
+        "action": "Military deployments, convoys and replenishment align with historical period and faction development; no wartime reinforcement activity during Golden Age",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-WP-11",
+        "method": "Scenario simulation and regression review",
+        "expected": "Military deployments, convoys and replenishment align with historical period and faction development; no wartime reinforcement activity during Golden Age",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "WP-12",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Mission-specific reinforcements deliberately designed, finite, difficulty-adjusted and simulation validated",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-WP-12",
+        "action": "Mission-specific reinforcements deliberately designed, finite, difficulty-adjusted and simulation validated",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-WP-12",
+        "method": "Scenario simulation and regression review",
+        "expected": "Mission-specific reinforcements deliberately designed, finite, difficulty-adjusted and simulation validated",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "CV-01",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Jack can observe, avoid, follow or engage Ascended convoys in unrestricted exploration",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-CV-01",
+        "action": "Jack can observe, avoid, follow or engage Ascended convoys in unrestricted exploration",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-CV-01",
+        "method": "Scenario simulation and regression review",
+        "expected": "Jack can observe, avoid, follow or engage Ascended convoys in unrestricted exploration",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "CV-02",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Convoys have real destinations and purposes",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-CV-02",
+        "action": "Convoys have real destinations and purposes",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-CV-02",
+        "method": "Scenario simulation and regression review",
+        "expected": "Convoys have real destinations and purposes",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "CV-03",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Destroyed supplies never arrive",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-CV-03",
+        "action": "Destroyed supplies never arrive",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-CV-03",
+        "method": "Scenario simulation and regression review",
+        "expected": "Destroyed supplies never arrive",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "CV-04",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Disruption temporarily reduces receiving strength",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-CV-04",
+        "action": "Disruption temporarily reduces receiving strength",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-CV-04",
+        "method": "Scenario simulation and regression review",
+        "expected": "Disruption temporarily reduces receiving strength",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "CV-05",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Survivors react, retreat or request assistance",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-CV-05",
+        "action": "Survivors react, retreat or request assistance",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-CV-05",
+        "method": "Scenario simulation and regression review",
+        "expected": "Survivors react, retreat or request assistance",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "CV-06",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Wrecks persist until realistically cleared",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-CV-06",
+        "action": "Wrecks persist until realistically cleared",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-CV-06",
+        "method": "Scenario simulation and regression review",
+        "expected": "Wrecks persist until realistically cleared",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "CV-07",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "HAVEN convoys respect their own objectives and relationship with Jack",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-CV-07",
+        "action": "HAVEN convoys respect their own objectives and relationship with Jack",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-CV-07",
+        "method": "Scenario simulation and regression review",
+        "expected": "HAVEN convoys respect their own objectives and relationship with Jack",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "CV-08",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Frequency and composition reflect resources, progression and difficulty",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-CV-08",
+        "action": "Frequency and composition reflect resources, progression and difficulty",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-CV-08",
+        "method": "Scenario simulation and regression review",
+        "expected": "Frequency and composition reflect resources, progression and difficulty",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "CV-09",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Civilian transport offers rescue opportunities prioritizing civilian survival",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-CV-09",
+        "action": "Civilian transport offers rescue opportunities prioritizing civilian survival",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-CV-09",
+        "method": "Scenario simulation and regression review",
+        "expected": "Civilian transport offers rescue opportunities prioritizing civilian survival",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "CV-10",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Story-critical convoys are mission controlled",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-CV-10",
+        "action": "Story-critical convoys are mission controlled",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-CV-10",
+        "method": "Scenario simulation and regression review",
+        "expected": "Story-critical convoys are mission controlled",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "CP-01",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Encounter-specific Nexus checkpoints",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-CP-01",
+        "action": "Encounter-specific Nexus checkpoints",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-CP-01",
+        "method": "Scenario simulation and regression review",
+        "expected": "Encounter-specific Nexus checkpoints",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "CP-02",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Destruction commits on successful encounter completion",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-CP-02",
+        "action": "Destruction commits on successful encounter completion",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-CP-02",
+        "method": "Scenario simulation and regression review",
+        "expected": "Destruction commits on successful encounter completion",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "CP-03",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Unfinished encounters reset on death",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-CP-03",
+        "action": "Unfinished encounters reset on death",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-CP-03",
+        "method": "Scenario simulation and regression review",
+        "expected": "Unfinished encounters reset on death",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "CP-04",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Ordinary exploration faction losses persist",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-CP-04",
+        "action": "Ordinary exploration faction losses persist",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-CP-04",
+        "method": "Scenario simulation and regression review",
+        "expected": "Ordinary exploration faction losses persist",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "CP-05",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Secured discoveries and completed objectives persist",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-CP-05",
+        "action": "Secured discoveries and completed objectives persist",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-CP-05",
+        "method": "Scenario simulation and regression review",
+        "expected": "Secured discoveries and completed objectives persist",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "CP-06",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Committed faction losses never reverse on checkpoint restoration",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-CP-06",
+        "action": "Committed faction losses never reverse on checkpoint restoration",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-CP-06",
+        "method": "Scenario simulation and regression review",
+        "expected": "Committed faction losses never reverse on checkpoint restoration",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "TC-01",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Territorial control evolves with story, military presence and strategic infrastructure",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-TC-01",
+        "action": "Territorial control evolves with story, military presence and strategic infrastructure",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-TC-01",
+        "method": "Scenario simulation and regression review",
+        "expected": "Territorial control evolves with story, military presence and strategic infrastructure",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "TC-02",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Control of roads, checkpoints, facilities and crossings does not imply control of entire regions",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-TC-02",
+        "action": "Control of roads, checkpoints, facilities and crossings does not imply control of entire regions",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-TC-02",
+        "method": "Scenario simulation and regression review",
+        "expected": "Control of roads, checkpoints, facilities and crossings does not imply control of entire regions",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "TC-03",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Jack can weaken local control without automatically liberating regions",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-TC-03",
+        "action": "Jack can weaken local control without automatically liberating regions",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-TC-03",
+        "method": "Scenario simulation and regression review",
+        "expected": "Jack can weaken local control without automatically liberating regions",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "TC-04",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Nexus destruction disrupts coordination without eliminating all Ascended presence",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-TC-04",
+        "action": "Nexus destruction disrupts coordination without eliminating all Ascended presence",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-TC-04",
+        "method": "Scenario simulation and regression review",
+        "expected": "Nexus destruction disrupts coordination without eliminating all Ascended presence",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "TC-05",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Settlement security, supplies and faction pressure evolve",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-TC-05",
+        "action": "Settlement security, supplies and faction pressure evolve",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-TC-05",
+        "method": "Scenario simulation and regression review",
+        "expected": "Settlement security, supplies and faction pressure evolve",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "TC-06",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Factions may reclaim strategic positions through credible movements subject to story restrictions",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-TC-06",
+        "action": "Factions may reclaim strategic positions through credible movements subject to story restrictions",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-TC-06",
+        "method": "Scenario simulation and regression review",
+        "expected": "Factions may reclaim strategic positions through credible movements subject to story restrictions",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "TC-07",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Permanently liberated or destroyed story locations cannot be reversed by automation",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-TC-07",
+        "action": "Permanently liberated or destroyed story locations cannot be reversed by automation",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-TC-07",
+        "method": "Scenario simulation and regression review",
+        "expected": "Permanently liberated or destroyed story locations cannot be reversed by automation",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "TC-08",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Jack's map reflects discovered changes, not omniscient intelligence; atlas parity mandatory",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-TC-08",
+        "action": "Jack's map reflects discovered changes, not omniscient intelligence; atlas parity mandatory",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-TC-08",
+        "method": "Scenario simulation and regression review",
+        "expected": "Jack's map reflects discovered changes, not omniscient intelligence; atlas parity mandatory",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "TC-09",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Communicate changes through environment, dialogue, radio and visible military activity",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-TC-09",
+        "action": "Communicate changes through environment, dialogue, radio and visible military activity",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-TC-09",
+        "method": "Scenario simulation and regression review",
+        "expected": "Communicate changes through environment, dialogue, radio and visible military activity",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "TC-10",
+      "source": "Approved persistence, logistics and checkpoint clarification — 2026-12-23",
+      "source_clause": "Territorial control never prevents required story completion",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Approved design; downstream semantic reconciliation and acceptance validation pending",
+      "assignment": {
+        "id": "ENG-TC-10",
+        "action": "Territorial control never prevents required story completion",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-TC-10",
+        "method": "Scenario simulation and regression review",
+        "expected": "Territorial control never prevents required story completion",
+        "state": "draft"
+      },
+      "evidence": []
     }
   ]
 }
