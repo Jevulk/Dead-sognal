@@ -20,6 +20,9 @@ class CanonSyncTests(unittest.TestCase):
     def check(self):
         for name,obj in [("requirements.json",self.registry),("trace.json",self.trace),("canon_sync_manifest.json",self.manifest)]:
             (self.d/name).write_text(json.dumps(obj))
+        blob = subprocess.check_output(["git", "hash-object", str(self.d / "requirements.json")], text=True).strip()
+        queue = {"registryBlob": blob, "items": [{"id": "R1", "canonDisposition": "verified", "closureEvidence": {"source_reference": "fixture", "approval_reference": "fixture", "reviewer": "fixture", "downstream_review": "fixture", "registry_blob": blob}}]}
+        (self.d / "semantic_review_queue.json").write_text(json.dumps(queue))
         return report(self.root)
     def revision(self):
         self.trace["decisions"][0]["superseded_by"]="D2"
