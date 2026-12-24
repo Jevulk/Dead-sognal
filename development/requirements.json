@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "699ade4c7103761b652a4b83f7d1078d91f89216",
+  "source_blob": "cb88f25c9041c8143e26f17f9deedb1a3f254af7",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -577,20 +577,20 @@
     {
       "id": "DS-CAMPAIGN-004",
       "source": "DS-CAMPAIGN",
-      "source_clause": "| Ch3 2045 | HAVEN truth, family reunion by this stage, distant Dominion sighting (no battle) | Controlled territories and coordinated forces; reunion theme and ominous mechanical resonance |",
+      "source_clause": "| Ch3 2045 | Growing doubts about HAVEN, family still missing, distant Dominion sighting (no battle) | Controlled territories and coordinated forces; reunion theme and ominous mechanical resonance |",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-CAMPAIGN-004",
-        "action": "Decompose and implement applicable behavior: | Ch3 2045 | HAVEN truth, family reunion by this stage, distant Dominion sighting (no battle) | Controlled territories and coordinated forces; reunion theme and ominous mechanical resonance |",
+        "action": "Decompose and implement applicable behavior: | Ch3 2045 | Growing doubts about HAVEN, family still missing, distant Dominion sighting (no battle) | Controlled territories and coordinated forces; reunion theme and ominous mechanical resonance |",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-CAMPAIGN-004",
         "method": "pending_review",
-        "expected": "| Ch3 2045 | HAVEN truth, family reunion by this stage, distant Dominion sighting (no battle) | Controlled territories and coordinated forces; reunion theme and ominous mechanical resonance |",
+        "expected": "| Ch3 2045 | Growing doubts about HAVEN, family still missing, distant Dominion sighting (no battle) | Controlled territories and coordinated forces; reunion theme and ominous mechanical resonance |",
         "state": "draft"
       },
       "evidence": []
@@ -598,20 +598,20 @@
     {
       "id": "DS-CAMPAIGN-005",
       "source": "DS-CAMPAIGN",
-      "source_clause": "| Ch4 2047 | Hawthorne Dam, Elena Cross at Blackwood, Marcus Kane at Fort Resolute, Helix exploration | Territorial conflict, heavy patrols; rebuilding acoustic theme; Dominion remains recognizable |",
+      "source_clause": "| Ch4 2047 | Medical corridor restoration; Hawthorne Dam follows in 2048; Elena Cross at Blackwood, Marcus Kane at Fort Resolute, Helix exploration | Territorial conflict, heavy patrols; rebuilding acoustic theme; Dominion remains recognizable |",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-CAMPAIGN-005",
-        "action": "Decompose and implement applicable behavior: | Ch4 2047 | Hawthorne Dam, Elena Cross at Blackwood, Marcus Kane at Fort Resolute, Helix exploration | Territorial conflict, heavy patrols; rebuilding acoustic theme; Dominion remains recognizable |",
+        "action": "Decompose and implement applicable behavior: | Ch4 2047 | Medical corridor restoration; Hawthorne Dam follows in 2048; Elena Cross at Blackwood, Marcus Kane at Fort Resolute, Helix exploration | Territorial conflict, heavy patrols; rebuilding acoustic theme; Dominion remains recognizable |",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-CAMPAIGN-005",
         "method": "pending_review",
-        "expected": "| Ch4 2047 | Hawthorne Dam, Elena Cross at Blackwood, Marcus Kane at Fort Resolute, Helix exploration | Territorial conflict, heavy patrols; rebuilding acoustic theme; Dominion remains recognizable |",
+        "expected": "| Ch4 2047 | Medical corridor restoration; Hawthorne Dam follows in 2048; Elena Cross at Blackwood, Marcus Kane at Fort Resolute, Helix exploration | Territorial conflict, heavy patrols; rebuilding acoustic theme; Dominion remains recognizable |",
         "state": "draft"
       },
       "evidence": []
@@ -3517,20 +3517,20 @@
     {
       "id": "DS-EMOTION-03A-004",
       "source": "DS-EMOTION-03A",
-      "source_clause": "2045 relief/reunion and understanding HAVEN",
+      "source_clause": "2045 growing doubt and continuing search",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-EMOTION-03A-004",
-        "action": "Decompose and implement applicable behavior: 2045 relief/reunion and understanding HAVEN",
+        "action": "Decompose and implement applicable behavior: 2045 growing doubt and continuing search",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-EMOTION-03A-004",
         "method": "pending_review",
-        "expected": "2045 relief/reunion and understanding HAVEN",
+        "expected": "2045 growing doubt and continuing search",
         "state": "draft"
       },
       "evidence": []
@@ -3748,20 +3748,20 @@
     {
       "id": "DS-EMOTION-03A-015",
       "source": "DS-EMOTION-03A",
-      "source_clause": "2045 family reunion",
+      "source_clause": "2049 family reunion",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-EMOTION-03A-015",
-        "action": "Decompose and implement applicable behavior: 2045 family reunion",
+        "action": "Decompose and implement applicable behavior: 2049 family reunion",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-EMOTION-03A-015",
         "method": "pending_review",
-        "expected": "2045 family reunion",
+        "expected": "2049 family reunion",
         "state": "draft"
       },
       "evidence": []
@@ -3769,20 +3769,20 @@
     {
       "id": "DS-EMOTION-03A-016",
       "source": "DS-EMOTION-03A",
-      "source_clause": "2047 overlook with Claire",
+      "source_clause": "overlook with Claire after reunion (date unresolved)",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-EMOTION-03A-016",
-        "action": "Decompose and implement applicable behavior: 2047 overlook with Claire",
+        "action": "Decompose and implement applicable behavior: overlook with Claire after reunion (date unresolved)",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-EMOTION-03A-016",
         "method": "pending_review",
-        "expected": "2047 overlook with Claire",
+        "expected": "overlook with Claire after reunion (date unresolved)",
         "state": "draft"
       },
       "evidence": []
@@ -7717,20 +7717,20 @@
     {
       "id": "DS-COMPANION-07-015",
       "source": "DS-COMPANION-07",
-      "source_clause": "Relationship progression follows 2042 loss, 2043 survival/trust, 2045 reunion/understanding, 2047 cooperation, 2050 loyalty/vulnerability, 2052–53 hope/resolution without new mandatory plot events.",
+      "source_clause": "Relationship progression follows 2042 loss, 2043 survival/trust, 2045 continuing search, 2047 HAVEN cooperation, 2049 reunion, 2050 loyalty/vulnerability, 2052–53 hope/resolution without new mandatory plot events.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-COMPANION-07-015",
-        "action": "Decompose and implement applicable behavior: Relationship progression follows 2042 loss, 2043 survival/trust, 2045 reunion/understanding, 2047 cooperation, 2050 loyalty/vulnerability, 2052–53 hope/resolution without new mandatory plot events.",
+        "action": "Decompose and implement applicable behavior: Relationship progression follows 2042 loss, 2043 survival/trust, 2045 continuing search, 2047 HAVEN cooperation, 2049 reunion, 2050 loyalty/vulnerability, 2052–53 hope/resolution without new mandatory plot events.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-COMPANION-07-015",
         "method": "pending_review",
-        "expected": "Relationship progression follows 2042 loss, 2043 survival/trust, 2045 reunion/understanding, 2047 cooperation, 2050 loyalty/vulnerability, 2052–53 hope/resolution without new mandatory plot events.",
+        "expected": "Relationship progression follows 2042 loss, 2043 survival/trust, 2045 continuing search, 2047 HAVEN cooperation, 2049 reunion, 2050 loyalty/vulnerability, 2052–53 hope/resolution without new mandatory plot events.",
         "state": "draft"
       },
       "evidence": []
