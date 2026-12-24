@@ -40,6 +40,30 @@ def validate_revisions(decisions):
             cursor = successors[cursor]
     return errors
 
+REQUIRED_ARTIFACTS = frozenset("master requirements storyline missions dialogue characters atlas game_map gameplay_controls art_audio marketing_pitch sponsorship engineering tests command_center".split())
+
+def validate_artifacts(artifacts):
+    errors, pending = [], []
+    ids = [a.get("id") for a in artifacts]
+    if len(ids) != len(set(ids)):
+        errors.append("Duplicate artifact IDs")
+    for key in sorted(REQUIRED_ARTIFACTS - set(ids)):
+        errors.append("Missing required artifact: " + key)
+    for artifact in artifacts:
+        key = artifact.get("id")
+        status = artifact.get("status")
+        evidence = artifact.get("evidence")
+        if not key or status not in ("pending", "verified", "unaffected"):
+            errors.append("Invalid artifact identity or status: " + str(key))
+        if status in ("verified", "unaffected"):
+            if not isinstance(evidence, dict) or not evidence or evidence.get("remaining"):
+                errors.append("Incomplete closure evidence: " + str(key))
+            elif not evidence.get("closure_review"):
+                errors.append("Missing explicit closure review: " + str(key))
+        else:
+            pending.append(key)
+    return errors, pending
+
 def report(root=ROOT):
     folder = root / "development"
     manifest = json.loads((folder / "canon_sync_manifest.json").read_text())
@@ -59,9 +83,8 @@ def report(root=ROOT):
         for key in decision.get("requirement_ids", []):
             if key not in ids:
                 errors.append("Unresolved decision requirement: " + key)
-    for artifact in manifest["artifacts"]:
-        if artifact["status"] not in ("verified", "unaffected") or not artifact.get("evidence"):
-            pending.append(artifact["id"])
+    artifact_errors, pending = validate_artifacts(manifest["artifacts"])
+    errors.extend(artifact_errors)
     for term in manifest["canonical_terms"]:
         for path in (master, root / manifest["requirements"]):
             for obsolete in term["obsolete"]:
