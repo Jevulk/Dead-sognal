@@ -2,7 +2,7 @@ name: Bounded AI development batch
 on:
   push:
     branches: [develop]
-    paths: ['.github/workflows/ai-development-batch.yml', 'development/assignment_queue.json', 'development/approved_roadmap.json']
+    paths: ['.github/workflows/ai-development-batch.yml', 'development/assignment_queue.json', 'development/approved_roadmap.json', 'development/ai_planner.py', 'development/requirements_admission.py']
   workflow_dispatch:
     inputs:
       remaining:
