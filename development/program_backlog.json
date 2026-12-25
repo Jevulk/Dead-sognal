@@ -6,35 +6,60 @@
       "title": "Reconcile original v3.0 PDF and approved discussions against supplement",
       "status": "open",
       "priority": "P0",
-      "track": "B"
+      "track": "B",
+      "issue3_reconciliation": {
+        "source": "https://github.com/Jevulk/Dead-sognal/issues/3",
+        "scope": "Recover Issue #3 mission/dialogue and historical approvals; validate marketing inventory",
+        "status": "open"
+      }
     },
     {
       "id": "REQ-02",
       "title": "Semantically review current requirements registry (501 recorded at reconciliation checkpoint); identify omissions and duplicates",
       "status": "open",
       "priority": "P0",
-      "track": "B"
+      "track": "B",
+      "issue3_reconciliation": {
+        "source": "https://github.com/Jevulk/Dead-sognal/issues/3",
+        "scope": "Reconcile Nexus clauses and existing WP-10 CP-01 TC-04 DS-PLAY-07; identify missing atomic coverage",
+        "status": "open"
+      }
     },
     {
       "id": "REQ-03",
       "title": "Map atomic requirements to milestones, assignments, dependencies and acceptance tests",
       "status": "open",
       "priority": "P0",
-      "track": "B"
+      "track": "B",
+      "issue3_reconciliation": {
+        "source": "https://github.com/Jevulk/Dead-sognal/issues/3",
+        "scope": "Trace Issue #3 to requirements, assignments and acceptance scenarios",
+        "status": "open"
+      }
     },
     {
       "id": "REQ-04",
       "title": "Execution-test validator and runner integration; verify coverage",
       "status": "open",
       "priority": "P0",
-      "track": "B"
+      "track": "B",
+      "issue3_reconciliation": {
+        "source": "https://github.com/Jevulk/Dead-sognal/issues/3",
+        "scope": "Validate Nexus deployment/discovery/persistence and all-five destruction mission viability",
+        "status": "open"
+      }
     },
     {
       "id": "DES-09",
       "title": "Resume creative geographic review only after approved baseline reconciliation and verification; future implementation readiness tracked separately",
       "status": "blocked",
       "priority": "P1",
-      "track": "C"
+      "track": "C",
+      "issue3_reconciliation": {
+        "source": "https://github.com/Jevulk/Dead-sognal/issues/3",
+        "scope": "Validate five provisional anchors, exclusions, regional overlap and shared atlas/player map; preserve layout",
+        "status": "open"
+      }
     },
     {
       "id": "DES-REST",
@@ -48,7 +73,12 @@
       "title": "Resolve cross-system dependencies and conflicting requirements",
       "status": "planned",
       "priority": "P1",
-      "track": "D"
+      "track": "D",
+      "issue3_reconciliation": {
+        "source": "https://github.com/Jevulk/Dead-sognal/issues/3",
+        "scope": "Independently verify Nexus downstream closure; keep Issue #3 open until evidence complete",
+        "status": "open"
+      }
     },
     {
       "id": "INF-01",
@@ -90,7 +120,12 @@
       "title": "Verify command center refresh workflow and browser rendering",
       "status": "open",
       "priority": "P0",
-      "track": "E"
+      "track": "E",
+      "issue3_reconciliation": {
+        "source": "https://github.com/Jevulk/Dead-sognal/issues/3",
+        "scope": "Compare generated Command Center with authoritative status and verify published view",
+        "status": "open"
+      }
     },
     {
       "id": "DASH-02",
