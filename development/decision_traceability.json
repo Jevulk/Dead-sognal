@@ -738,6 +738,77 @@
       "verification": "partial",
       "implementation": "unverified",
       "tests": []
+    },
+    {
+      "id": "DEC-NEXUS-ISSUE-3",
+      "decision": "Five Nexus mobile commands under Ellis; post-M16 deployment, intelligence discovery, optional finite encounters and permanent disruption",
+      "approval_evidence": {
+        "reference": "https://github.com/Jevulk/Dead-sognal/issues/3",
+        "original_source_verification": "issue verified; historical discussion pending"
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#issue-3-nexus-reconciliation--2026-12-25",
+      "mission_scene_links": [
+        "M16 recognition and deployment trigger; later intelligence scene placement pending"
+      ],
+      "requirement_ids": [
+        "WP-10",
+        "CP-01",
+        "TC-04",
+        "DS-PLAY-07"
+      ],
+      "artifact_links": [
+        {
+          "component": "mission_continuity.json",
+          "location": "development/mission_continuity.json",
+          "status": "pending"
+        },
+        {
+          "component": "ashford_geography.json",
+          "location": "development/ashford_geography.json",
+          "status": "pending"
+        },
+        {
+          "component": "campaign_atlas_reconciliation.html",
+          "location": "development/campaign_atlas_reconciliation.html",
+          "status": "pending"
+        },
+        {
+          "component": "requirements.json",
+          "location": "development/requirements.json",
+          "status": "pending"
+        },
+        {
+          "component": "ASSET_CANON_REGISTER.md",
+          "location": "development/ASSET_CANON_REGISTER.md",
+          "status": "pending"
+        },
+        {
+          "component": "program_backlog.json",
+          "location": "development/program_backlog.json",
+          "status": "pending"
+        },
+        {
+          "component": "unified_command_center.html",
+          "location": "development/unified_command_center.html",
+          "status": "pending"
+        },
+        {
+          "component": "../sponsorship/CREATIVE_LOCK.md",
+          "location": "development/../sponsorship/CREATIVE_LOCK.md",
+          "status": "pending"
+        }
+      ],
+      "contradictions": [
+        "Command Center freshness discrepancy; no core narrative contradiction identified"
+      ],
+      "verification": "partial",
+      "implementation": "unverified",
+      "tests": [
+        "TEST-WP-10",
+        "TEST-CP-01",
+        "TEST-TC-04",
+        "TEST-DS-PLAY-07"
+      ]
     }
   ],
   "dialogue_audit": {
