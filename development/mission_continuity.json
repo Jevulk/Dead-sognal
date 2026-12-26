@@ -334,6 +334,37 @@
             "sceneType": "cinematic"
           }
         ]
+      },
+      "recoveredApprovalEvidence": {
+        "status": "partial recovery from existing M14–18 recovery register; original exact dialogue and scene approval pending",
+        "sources": [
+          "development/CANON_RECOVERY_M14_M18.md",
+          "development/mission_continuity.json"
+        ],
+        "approved": [
+          "Early winter 2045; three civilians including one injured",
+          "Jammed maintenance gate engineering required; Guardian mobility repair optional",
+          "All civilians survive and avoid capture; checkpoint before evacuation",
+          "Finite Ascended pursuit; HAVEN intervention after safe evacuation",
+          "Cinematic adapts to surviving enemies and Guardian repair state",
+          "Optional distant unidentified Dominion upper chassis; no engagement",
+          "Automatic cinematic home return before M16"
+        ],
+        "unresolved": [
+          "Exact rescue location, evacuation geometry and start location",
+          "Exact objective wording, dialogue and scene boundaries",
+          "Enemy composition by difficulty and checkpoint state",
+          "Art and audio inventory; home cinematic details"
+        ],
+        "draftEngineeringChecks": [
+          "Gate repair enables evacuation; optional Guardian repair does not block success",
+          "Death or capture of any civilian fails rescue",
+          "Checkpoint restores coherent civilian and encounter state",
+          "HAVEN intervention cannot precede safe evacuation",
+          "Dominion remains unidentified and cannot be engaged",
+          "Home return preserves committed world state"
+        ],
+        "supersession": "Do not reuse obsolete flood scenario or infer exact map coordinates."
       }
     },
     {
