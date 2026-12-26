@@ -209,6 +209,30 @@
             }
           ]
         }
+      },
+      "recoveredApprovalEvidence": {
+        "status": "partial historical recovery; not full scene or dialogue approval",
+        "sources": [
+          "User mission approval 2026-12-22T05:10:04Z",
+          "User failure policy 2026-12-22T05:21:45Z",
+          "Campaign review and story lock historical records"
+        ],
+        "anchors": [
+          "Mercer residence start via seasonal transition",
+          "Railway collection point",
+          "Involuntary transfers and trusted relief officer capture order",
+          "Guardian HG-4168 protects civilians",
+          "Refuge safe destination",
+          "Home return per approved continuity"
+        ],
+        "failure": "Critical encounter inactivity, unintended capture or death fails; replay from checkpoint before betrayal cinematic",
+        "knowledge": "Doubt about HAVEN hostility only; no formal alliance",
+        "unresolved": [
+          "Exact scene boundaries and objective wording",
+          "Complete dialogue",
+          "Railway collection point coordinates and evacuation route",
+          "Officer identity and fate"
+        ]
       }
     },
     {
