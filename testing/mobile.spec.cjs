@@ -79,7 +79,7 @@ test('regional map failure preserves local exploration',async({page})=>{
 });
 test('existing private atlas is the sole atlas and recovered coordinates are shared',async({page})=>{
  const response=await page.request.get('/development/ashford_geography.json');const g=await response.json();
- await page.goto('/development/campaign_atlas_reconciliation.html');await expect(page.locator('#atlas')).toHaveAttribute('href','https://dead-signal-command-center.sure-plum-5908.chatgpt.site/Atlas-137.html');
+ await page.goto('/development/campaign_atlas_reconciliation.html');await page.evaluate(()=>{window.__testErrors=[];window.addEventListener('error',e=>window.__testErrors.push(e.message))});await expect(page.locator('#atlas')).toHaveAttribute('href','https://dead-signal-command-center.sure-plum-5908.chatgpt.site/Atlas-137.html');
  expect(g.canvas).toEqual([780,520]);expect(g.coordinates.Brookhaven).toEqual(g.atlas.pins.Brook.slice(0,2));
  expect(g.coordinates['Hawthorne Dam']).toEqual(g.atlas.pins.Dam.slice(0,2));
  expect(Object.keys(g.atlas.pins)).toHaveLength(33);
