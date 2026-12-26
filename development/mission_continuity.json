@@ -246,6 +246,35 @@
         "policy": "objectivePolicy",
         "sceneCoverage": [],
         "coverageGap": "Scene inventory not recovered; empty list is not evidence of complete coverage."
+      },
+      "recoveredApprovalEvidence": {
+        "status": "partial historical recovery; exact scenes and dialogue not verified",
+        "sources": [
+          "2026-12-22T05:24:37Z assistant mission proposal",
+          "2026-12-22T05:40:39Z user mission lock and respawn clarification",
+          "2026-12-24T06:50:32Z user chronology and home return approval"
+        ],
+        "approved": [
+          "Fall 2044",
+          "Mercer residence start; travel to Refuge",
+          "Local safe respawn outside active mission; critical traversal may restart mission",
+          "Retain ammo/resources/secured clues; reacquire unsecured mission-critical clues",
+          "Home return after mission"
+        ],
+        "proposalContext": [
+          "Former transportation dispatch facility",
+          "Dated Claire/Emma survival records",
+          "No general timer",
+          "Dialogue: You're alive. / I'm coming. I promise."
+        ],
+        "supersession": "Later explicit home return overrides earlier optional return proposal. Earlier working campaign route via Interchange/Brookhaven and legacy mission numbering are not authoritative.",
+        "unresolved": [
+          "Exact dispatch facility location and route",
+          "Scene inventory and HUD objectives",
+          "Exact dialogue approval",
+          "Encounter composition",
+          "Home cinematic details"
+        ]
       }
     },
     {
