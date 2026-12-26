@@ -358,3 +358,5 @@ Illustrative equivalent-square crossing times (minutes; walk 3 mph, run 7 mph, c
     ]
   }
 ]
+## Latest user approval — 2026-12-26
+Retain 24, 48 and 108 square miles as active candidates, superseding earlier two-candidate scope restriction; no final scale approved. Preserve regional appearance and relationships; develop realistic local dimensions in parallel, without fixing unvalidated regional transforms. Build coordinate-based Brookhaven aerial map with buildings, streets, parcels, parks, hospital and parking, continuous zoom, shared player geography and separate discovery visibility. Reconcile campaign routes before final scale decision. Verdansk benchmark approximately 9 km² (3.47 mi²), Activision 2021 filing describes more than 9 km²; https://s3.amazonaws.com/data.warlight.net/other/ActivisionVsWarzoneLawsuit.pdf . Benchmark only, not target. Existing validation hold remains. No geometry or implementation changed.
