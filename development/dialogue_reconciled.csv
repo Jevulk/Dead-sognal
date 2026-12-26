@@ -12,6 +12,22 @@ index,Mission,Cue,Speaker,Performance,Line,Approval
 10,1,Opening,Jack,,Assuming it works.,Approved
 11,1,Opening,Jack,,Still works. You just have to ask twice.,Approved
 12,1,Opening,Claire,,How long have you been telling me you're going to fix that?,Approved
+132,1,02 Preparation,Claire,,"We should probably get going.",Approved
+133,1,02 Preparation,Jack,,"Just need to grab my stuff.",Approved
+134,1,02 Preparation optional Rosco,Jack,,"You stay out of trouble today.",Approved
+135,1,02 After knock,Claire,,"Can you get that?",Approved
+136,1,03 Porch,Neighbor,,"Heading out?",Approved
+137,1,03 Porch,Jack,,"Yeah, taking Emma to the hospital.",Approved
+138,1,03 Porch,Neighbor,,"I'll keep an eye on Rosco. Same as always.",Approved
+139,1,03 Porch,Jack,,"Appreciate it.",Approved
+140,1,03 Porch transition,Claire,,"Morning.",Approved
+141,1,03 Porch transition,Neighbor,,"Morning. Hope everything goes well today.",Approved
+142,1,03 Porch transition,Emma,,"Thanks.",Approved
+143,1,04 Departure,Claire,,"We'll meet you there.",Approved
+144,1,04 Departure,Jack,,"Sounds good.",Approved
+145,1,04 Departure,Emma,,"Try not to get called into work before we get there.",Approved
+146,1,04 Departure,Jack,,"I'll turn the radio down.",Approved
+147,1,04 Departure,Emma,,"That's not the same thing.",Approved
 13,2,Opening,Jack,,Elevator's over here.,Approved
 14,2,Opening,Emma,,"Come on, old man. It's four floors.",Approved
 15,2,Opening,Voss,,I hear you took the stairs.,Approved
