@@ -1,5 +1,5 @@
 """Refresh the command center snapshot from local checked-out repository data."""
-import json,re
+import json,re,csv,hashlib
 from pathlib import Path
 root=Path(__file__).resolve().parent
 names=["design_review_tracker","requirements","program_backlog","assignment_queue","status","approved_roadmap","baseline_priority_audit","release_registry"]
@@ -26,6 +26,13 @@ d["design"]["reviews"]=data["design_review_tracker"]["items"]
 d["design"]["requirements"]=data["requirements"]["requirements"]
 d["design"]["semantic_review"]=data["requirements"]["semantic_review"]
 d["design"]["reconciliation"]=json.loads((root/"canon_sync_manifest.json").read_text())
+# Derived storyboard; no independent creative baseline.
+sources=["mission_continuity.json","dialogue_reconciled.csv","MASTER_DESIGN_V4_SUPPLEMENT.md","ashford_geography.json","decision_traceability.json","requirements.json","ASSET_CANON_REGISTER.md","canon_sync_manifest.json","../sponsorship/project_plan.json","../sponsorship/CREATIVE_LOCK.md"]
+continuity=json.loads((root/sources[0]).read_text())
+with (root/sources[1]).open(newline="",encoding="utf-8") as f:
+    dialogue=list(csv.DictReader(f))
+ids=sorted(set(int(x["Mission"]) for x in dialogue)|set(x["id"] for x in continuity["missions"]))
+d["design"]["storyboard"]={"missions":[{"id":i,"continuity":next((x for x in continuity["missions"] if x["id"]==i),None),"dialogue":[x for x in dialogue if int(x["Mission"])==i]} for i in ids],"finale":continuity.get("finale"),"knowledgeGates":continuity.get("knowledgeGates"),"sourceHashes":{s:hashlib.sha256((root/s).read_bytes()).hexdigest() for s in sources},"status":"Partial source coverage; not approved complete design or release clearance"}
 d["proposal"]=json.loads((root.parent/"sponsorship/project_plan.json").read_text())
 d["game"]["milestones"]=data["release_registry"].get("milestones",d["game"]["milestones"])
 payload=json.dumps(d,ensure_ascii=False).replace("<",r"\u003c")
