@@ -5,3 +5,18 @@ Scene 3: HUD Answer the front door. Player opens door, stays on property, neighb
 Scene 4: Claire: "We'll meet you there." Jack: "Sounds good." Emma: "Try not to get called into work before we get there." Jack: "I'll turn the radio down." Emma: "That's not the same thing." Claire and Emma depart in family car slightly ahead of Jack. HUD Head to your truck then Enter your truck. Driver door interaction starts cinematic, HUD hidden; no playable driving here. Hospital arrival transitions to M02; preserve distinctive family car parking canopy for M06. No combat, loot or timer.
 Object anchors: M01-I01 work keys existing mudroom hooks above bench; M01-I02 work jacket proposed adjacent coat hook, clear garage route; M01-I03 family car keys same existing hooks, Claire collects; M01-I04 photo kitchen-facing mudroom partition (future evidence wall); M01-I05 dog bed beneath hooks; M01-I06 porch switch latch side of front door; M01-I07 front door foyer; M01-I08 truck driver door. Source Mercer-Residence.pdf A1. No invented coordinates. Exact asset transforms and vehicle parking positions require validation against approved drawings/atlas.
 Affected artifacts: master supplement, continuity, dialogue registry, decision traceability, requirements/tests, asset register, atlas/player map (verify unchanged geometry), storyboard/Command Center, marketing/sponsorship if affected. Do not mark synchronized until verified. Preserve original breakfast dialogue. No mission closure until remaining original approvals and spatial references verified.
+
+### Subsequent user lock — 2026-12-26
+Adjacent mudroom jacket hook and the twelve acceptance criteria are approved. This supersedes earlier proposed jacket status. Exact transforms, parking positions, atlas comparison, executable tests and cross-artifact verification remain pending.
+- M01-AC01: Keys at approved mudroom hooks
+- M01-AC02: Jacket at adjacent mudroom coat hook; clear garage path
+- M01-AC03: Both pickups required before knock
+- M01-AC04: Knock occurs once
+- M01-AC05: Optional exploration does not advance mission
+- M01-AC06: Neighbor conversation stays on property
+- M01-AC07: Claire and Emma emerge after neighbor exchange
+- M01-AC08: Rosco remains safely home; neighbor care, no upkeep
+- M01-AC09: Separate family car and work truck departures
+- M01-AC10: Truck door interaction initiates cinematic; HUD hidden
+- M01-AC11: Hospital arrival activates M02
+- M01-AC12: Save reload preserves completed interactions
