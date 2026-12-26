@@ -3,9 +3,113 @@
   "sources": [
     "CANON_RECOVERY_M10_M13.md",
     "CANON_RECOVERY_M14_M18.md",
-    "MASTER_DESIGN_V4_SUPPLEMENT.md"
+    "MASTER_DESIGN_V4_SUPPLEMENT.md",
+    "CANON_DECISION_M01.md"
   ],
   "missions": [
+    {
+      "id": 1,
+      "year": 2042,
+      "season": "unverified",
+      "title": "A Better Tomorrow",
+      "start": "Mercer residence",
+      "end": "Hospital entrance",
+      "homeReturnAfter": false,
+      "verification": "Approved scene additions recorded; original scene recovery, atlas geometry and exact object transforms pending",
+      "source": "development/CANON_DECISION_M01.md",
+      "sceneSequence": [
+        {
+          "id": "M01-S01",
+          "type": "cinematic",
+          "event": "Approved breakfast dialogue",
+          "hud": null
+        },
+        {
+          "id": "M01-S02",
+          "type": "playable",
+          "objective": "Get ready to leave",
+          "required": [
+            "M01-I01",
+            "M01-I02"
+          ],
+          "success": "Both pickups; knock once"
+        },
+        {
+          "id": "M01-S03",
+          "type": "playable",
+          "objective": "Answer the front door",
+          "success": "Porch conversation; Claire and Emma emerge"
+        },
+        {
+          "id": "M01-S04",
+          "type": "playable",
+          "objectives": [
+            "Head to your truck",
+            "Enter your truck"
+          ],
+          "success": "Driver door interaction"
+        },
+        {
+          "id": "M01-S05",
+          "type": "cinematic",
+          "hud": null,
+          "event": "Separate vehicle departure and hospital arrival; transition M02"
+        }
+      ],
+      "objects": [
+        {
+          "id": "M01-I01",
+          "name": "Work keys",
+          "anchor": "A1 mudroom hooks",
+          "status": "approved"
+        },
+        {
+          "id": "M01-I02",
+          "name": "Work jacket",
+          "anchor": "Adjacent mudroom hook",
+          "status": "proposed placement"
+        },
+        {
+          "id": "M01-I03",
+          "name": "Family keys",
+          "anchor": "A1 mudroom hooks",
+          "status": "approved"
+        },
+        {
+          "id": "M01-I04",
+          "name": "Photo",
+          "anchor": "A1 kitchen face of mudroom partition",
+          "status": "approved"
+        },
+        {
+          "id": "M01-I05",
+          "name": "Dog bed",
+          "anchor": "A1 beneath hooks",
+          "status": "approved"
+        },
+        {
+          "id": "M01-I06",
+          "name": "Porch switch",
+          "anchor": "A1 latch side",
+          "status": "approved"
+        },
+        {
+          "id": "M01-I07",
+          "name": "Front door",
+          "anchor": "A1 foyer",
+          "status": "approved"
+        },
+        {
+          "id": "M01-I08",
+          "name": "Truck door",
+          "anchor": "Driver side; parking position unverified",
+          "status": "approved interaction"
+        }
+      ],
+      "roscoCare": "Neighbor care approved; no upkeep objectives; later scene reconciliation deferred",
+      "combat": "none",
+      "route": "Existing Home to Hospital; no geometry change authorized"
+    },
     {
       "id": 10,
       "homeReturn": "day five after four nights away",
