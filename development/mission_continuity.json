@@ -67,7 +67,7 @@
           "id": "M01-I02",
           "name": "Work jacket",
           "anchor": "Adjacent mudroom hook",
-          "status": "proposed placement"
+          "status": "approved"
         },
         {
           "id": "M01-I03",
@@ -108,7 +108,69 @@
       ],
       "roscoCare": "Neighbor care approved; no upkeep objectives; later scene reconciliation deferred",
       "combat": "none",
-      "route": "Existing Home to Hospital; no geometry change authorized"
+      "route": "Existing Home to Hospital; no geometry change authorized",
+      "acceptanceCriteria": [
+        {
+          "id": "M01-AC01",
+          "expected": "Keys at approved mudroom hooks",
+          "status": "approved design; test execution pending"
+        },
+        {
+          "id": "M01-AC02",
+          "expected": "Jacket at adjacent mudroom coat hook; clear garage path",
+          "status": "approved design; test execution pending"
+        },
+        {
+          "id": "M01-AC03",
+          "expected": "Both pickups required before knock",
+          "status": "approved design; test execution pending"
+        },
+        {
+          "id": "M01-AC04",
+          "expected": "Knock occurs once",
+          "status": "approved design; test execution pending"
+        },
+        {
+          "id": "M01-AC05",
+          "expected": "Optional exploration does not advance mission",
+          "status": "approved design; test execution pending"
+        },
+        {
+          "id": "M01-AC06",
+          "expected": "Neighbor conversation stays on property",
+          "status": "approved design; test execution pending"
+        },
+        {
+          "id": "M01-AC07",
+          "expected": "Claire and Emma emerge after neighbor exchange",
+          "status": "approved design; test execution pending"
+        },
+        {
+          "id": "M01-AC08",
+          "expected": "Rosco remains safely home; neighbor care, no upkeep",
+          "status": "approved design; test execution pending"
+        },
+        {
+          "id": "M01-AC09",
+          "expected": "Separate family car and work truck departures",
+          "status": "approved design; test execution pending"
+        },
+        {
+          "id": "M01-AC10",
+          "expected": "Truck door interaction initiates cinematic; HUD hidden",
+          "status": "approved design; test execution pending"
+        },
+        {
+          "id": "M01-AC11",
+          "expected": "Hospital arrival activates M02",
+          "status": "approved design; test execution pending"
+        },
+        {
+          "id": "M01-AC12",
+          "expected": "Save reload preserves completed interactions",
+          "status": "approved design; test execution pending"
+        }
+      ]
     },
     {
       "id": 10,
