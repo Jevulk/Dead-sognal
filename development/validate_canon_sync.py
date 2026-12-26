@@ -62,6 +62,19 @@ def validate_artifacts(artifacts):
                 errors.append("Missing explicit closure review: " + str(key))
         else:
             pending.append(key)
+    spatial = {a.get("id"): a for a in artifacts if a.get("id") in ("atlas", "game_map", "command_center")}
+    # Closure requires a common geography revision and actual rendered/publication evidence.
+    for key, artifact in spatial.items():
+        if artifact.get("status") == "verified":
+            evidence = artifact.get("evidence") or {}
+            for field in ("geography_revision", "semantic_geography_review", "rendered_view_verification", "publication_verification"):
+                if not evidence.get(field):
+                    errors.append("Missing spatial closure evidence: " + key + ":" + field)
+    verified = [a for a in spatial.values() if a.get("status") == "verified"]
+    if len(verified) > 1 and len({(a.get("evidence") or {}).get("geography_revision") for a in verified}) != 1:
+        errors.append("Spatial geography revision mismatch")
+    if verified and any(a.get("status") == "pending" for a in spatial.values()):
+        errors.append("Spatial closure requires atlas, game map and Command Center parity")
     return errors, pending
 
 def validate_semantic_queue(registry, queue, registry_blob, master_text):
