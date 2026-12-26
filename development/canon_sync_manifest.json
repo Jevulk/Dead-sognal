@@ -100,7 +100,9 @@
         "verification": "automated browser passed for cited candidate",
         "remaining": [
           "Published view verification",
-          "Approved baseline semantic closure"
+          "Approved baseline semantic closure",
+          "Recover current realistic Command Center atlas source and compare with repository schematic",
+          "Verify shared geographic revisions and published atlas/player-map parity after every applicable design change"
         ],
         "latestAtlasCommit": "f3a73a2d11faf5af9dee3221cbd13ef09014fae2",
         "canonRun": 51536198251,
@@ -112,7 +114,8 @@
           "Campaign-wide discovery implementation where not yet built"
         ],
         "latestRegressionCommit": "4af73d73f78074bf4d7c4b53b8e3d76c6ca7ea5a",
-        "routeReview": "M17 regional schematic matches continuity exactly; M18 Brookhaven start is regional proxy for Mercer residence, destination proxy for hospital; M16 and M19 provisional. No new route approval inferred."
+        "routeReview": "M17 regional schematic matches continuity exactly; M18 Brookhaven start is regional proxy for Mercer residence, destination proxy for hospital; M16 and M19 provisional. No new route approval inferred.",
+        "currentDiscrepancy": "User screenshot current realistic atlas differs from recovered schematic; exact published source not accessible in current session."
       }
     },
     {
@@ -126,7 +129,9 @@
         "verification": "automated browser passed for cited candidate",
         "remaining": [
           "Published view verification",
-          "Approved baseline semantic closure"
+          "Approved baseline semantic closure",
+          "Recover current realistic Command Center atlas source and compare with repository schematic",
+          "Verify shared geographic revisions and published atlas/player-map parity after every applicable design change"
         ],
         "latestAtlasCommit": "f3a73a2d11faf5af9dee3221cbd13ef09014fae2",
         "canonRun": 51536198251,
@@ -138,7 +143,8 @@
           "Campaign-wide discovery implementation where not yet built"
         ],
         "latestRegressionCommit": "4af73d73f78074bf4d7c4b53b8e3d76c6ca7ea5a",
-        "routeReview": "M17 regional schematic matches continuity exactly; M18 Brookhaven start is regional proxy for Mercer residence, destination proxy for hospital; M16 and M19 provisional. No new route approval inferred."
+        "routeReview": "M17 regional schematic matches continuity exactly; M18 Brookhaven start is regional proxy for Mercer residence, destination proxy for hospital; M16 and M19 provisional. No new route approval inferred.",
+        "currentDiscrepancy": "User screenshot current realistic atlas differs from recovered schematic; exact published source not accessible in current session."
       }
     },
     {
@@ -213,7 +219,9 @@
         "refreshRun": 51535135118,
         "remaining": [
           "Private publication verification",
-          "Full tracker parity"
+          "Full tracker parity",
+          "Recover current realistic Command Center atlas source and compare with repository schematic",
+          "Verify shared geographic revisions and published atlas/player-map parity after every applicable design change"
         ],
         "criticalReview": {
           "reviewed": 140,
@@ -223,7 +231,8 @@
           "canonRun": 51538187848,
           "refreshRun": 51538187798,
           "scope": "Initial clause review; not full semantic closure or private publication verification"
-        }
+        },
+        "currentDiscrepancy": "User screenshot current realistic atlas differs from recovered schematic; exact published source not accessible in current session."
       }
     }
   ],
