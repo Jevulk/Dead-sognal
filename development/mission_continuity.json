@@ -1,10 +1,15 @@
 {
-  "status": "partial_evidence_recovery",
+  "status": "approved_mission_inventory_complete_scene_evidence_partial",
   "sources": [
     "CANON_RECOVERY_M10_M13.md",
     "CANON_RECOVERY_M14_M18.md",
     "MASTER_DESIGN_V4_SUPPLEMENT.md",
-    "CANON_DECISION_M01.md"
+    "CANON_DECISION_M01.md",
+    "development/CANON_DECISION_M02.md",
+    "Library DEAD_SIGNAL_Master_Game_Design.pdf",
+    "Library DEAD-SIGNAL-Story-Lock-v1.37.md",
+    "Library DEAD-SIGNAL-Dialogue-v1.37.csv",
+    "development/P0_RECONCILIATION_BATCH_01.md"
   ],
   "missions": [
     {
@@ -173,9 +178,418 @@
       ]
     },
     {
+      "id": 2,
+      "title": "Four Flights",
+      "year": 2042,
+      "season": "late summer",
+      "source": "development/CANON_DECISION_M02.md",
+      "verification": "Current approved hospital circulation and movement restrictions; older campaign dialogue is reference.",
+      "historicalAtlasReference": {
+        "atlasScene": 2,
+        "pins": [
+          "Home",
+          "Hospital"
+        ],
+        "status": "reference only; not independently verified route or local geometry"
+      },
+      "objectiveReview": {
+        "status": "pending_scene_level_verification",
+        "policy": "objectivePolicy",
+        "sceneCoverage": [],
+        "recoveredEventInventory": {
+          "status": "historical source headings and event anchors only; not a full scene approval or exact objective wording",
+          "source": "development/CANON_DECISION_M02.md",
+          "events": [
+            {
+              "event": "Arrival and exterior traversal",
+              "sceneBoundary": "unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "Stair exchange and memory of carrying Emma",
+              "sceneBoundary": "unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "Fourth-floor approach and Voss exam",
+              "sceneBoundary": "unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "Hospital departure",
+              "sceneBoundary": "unverified",
+              "objectiveText": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 3,
+      "title": "Routine Maintenance",
+      "year": 2042,
+      "season": "late summer",
+      "source": "Library DEAD_SIGNAL_Master_Game_Design.pdf; DEAD-SIGNAL-Dialogue-v1.37.csv",
+      "verification": "Morning CPA crossing repair and tracking tutorial corroborated by historical master and dialogue. Exact scene boundaries and canonical machine ID nomenclature pending.",
+      "historicalAtlasReference": {
+        "atlasScene": 3,
+        "pins": [
+          "Hospital",
+          "Crossing",
+          "Work"
+        ],
+        "status": "reference only; not independently verified route or local geometry"
+      },
+      "objectiveReview": {
+        "status": "pending_scene_level_verification",
+        "policy": "objectivePolicy",
+        "sceneCoverage": [],
+        "recoveredEventInventory": {
+          "status": "historical source headings and event anchors only; not a full scene approval or exact objective wording",
+          "source": "Library DEAD_SIGNAL_Master_Game_Design.pdf; DEAD-SIGNAL-Dialogue-v1.37.csv",
+          "events": [
+            {
+              "event": "Hospital departure and dispatch request",
+              "sceneBoundary": "unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "Crossing repair and object-tracking check",
+              "sceneBoundary": "unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "Return to work route",
+              "sceneBoundary": "unverified",
+              "objectiveText": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 4,
+      "title": "System Failure",
+      "year": 2042,
+      "season": "late summer",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B139",
+      "verification": "Recovered story-lock headings; exact objective, scene type and final staging pending.",
+      "historicalAtlasReference": {
+        "atlasScene": 4,
+        "pins": [
+          "Work",
+          "Stop",
+          "Crossing"
+        ],
+        "status": "reference only; not independently verified route or local geometry"
+      },
+      "objectiveReview": {
+        "status": "pending_scene_level_verification",
+        "policy": "objectivePolicy",
+        "sceneCoverage": [],
+        "recoveredEventInventory": {
+          "status": "historical source headings and event anchors only; not a full scene approval or exact objective wording",
+          "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B139",
+          "events": [
+            {
+              "event": "Leaving the crossing",
+              "sceneBoundary": "source heading; exact boundary unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "Last call",
+              "sceneBoundary": "source heading; exact boundary unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "Still connected",
+              "sceneBoundary": "source heading; exact boundary unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "The view north",
+              "sceneBoundary": "source heading; exact boundary unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "Back in the truck",
+              "sceneBoundary": "source heading; exact boundary unverified",
+              "objectiveText": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 5,
+      "title": "The Road Home",
+      "year": 2042,
+      "season": "late summer",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B141",
+      "verification": "Approved direction; recovered event anchors, not exact scene boundaries.",
+      "historicalAtlasReference": {
+        "atlasScene": 5,
+        "pins": [
+          "Crossing",
+          "Home"
+        ],
+        "status": "reference only; not independently verified route or local geometry"
+      },
+      "objectiveReview": {
+        "status": "pending_scene_level_verification",
+        "policy": "objectivePolicy",
+        "sceneCoverage": [],
+        "recoveredEventInventory": {
+          "status": "historical source headings and event anchors only; not a full scene approval or exact objective wording",
+          "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B141",
+          "events": [
+            {
+              "event": "Crossing containment and denied override",
+              "sceneBoundary": "unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "Diagnostic, dispatch attempt and release check",
+              "sceneBoundary": "unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "Credible no-shot route via maintenance access",
+              "sceneBoundary": "unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "Return to empty driveway; Rosco safe inside",
+              "sceneBoundary": "unverified",
+              "objectiveText": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 6,
+      "title": "Where Are They?",
+      "year": 2042,
+      "season": "late summer",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B146",
+      "verification": "Recovered story-lock headings; exact objective and scene types pending.",
+      "historicalAtlasReference": {
+        "atlasScene": 6,
+        "pins": [
+          "Home",
+          "Hospital",
+          "Bay"
+        ],
+        "status": "reference only; not independently verified route or local geometry"
+      },
+      "objectiveReview": {
+        "status": "pending_scene_level_verification",
+        "policy": "objectivePolicy",
+        "sceneCoverage": [],
+        "recoveredEventInventory": {
+          "status": "historical source headings and event anchors only; not a full scene approval or exact objective wording",
+          "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B146",
+          "events": [
+            {
+              "event": "The third set of footsteps",
+              "sceneBoundary": "source heading; exact boundary unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "The notice",
+              "sceneBoundary": "source heading; exact boundary unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "Hospital approach",
+              "sceneBoundary": "source heading; exact boundary unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "The empty rail",
+              "sceneBoundary": "source heading; exact boundary unverified",
+              "objectiveText": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 7,
+      "title": "The Wrong Destination",
+      "year": 2042,
+      "season": "late summer",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B151",
+      "verification": "Recovered story-lock headings; exact objective, scene type and approval provenance pending.",
+      "historicalAtlasReference": {
+        "atlasScene": 7,
+        "pins": [
+          "Bay",
+          "Depot",
+          "Shelter"
+        ],
+        "status": "reference only; not independently verified route or local geometry"
+      },
+      "objectiveReview": {
+        "status": "pending_scene_level_verification",
+        "policy": "objectivePolicy",
+        "sceneCoverage": [],
+        "recoveredEventInventory": {
+          "status": "historical source headings and event anchors only; not a full scene approval or exact objective wording",
+          "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B151",
+          "events": [
+            {
+              "event": "Get inside dispatch",
+              "sceneBoundary": "source heading; exact boundary unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "Restore local dispatch",
+              "sceneBoundary": "source heading; exact boundary unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "One radio",
+              "sceneBoundary": "source heading; exact boundary unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "Follow the paper",
+              "sceneBoundary": "source heading; exact boundary unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "The road is gone",
+              "sceneBoundary": "source heading; exact boundary unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "Stay close to the crews",
+              "sceneBoundary": "source heading; exact boundary unverified",
+              "objectiveText": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 8,
+      "title": "A Helping Hand",
+      "year": 2042,
+      "season": "late summer",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B152",
+      "verification": "Recovered story-lock headings; keep genuine relief officer rescue and finite encounter; exact objective and scene types pending.",
+      "historicalAtlasReference": {
+        "atlasScene": 8,
+        "pins": [
+          "Shelter",
+          "Pass",
+          "Annex",
+          "Yard"
+        ],
+        "status": "reference only; not independently verified route or local geometry"
+      },
+      "objectiveReview": {
+        "status": "pending_scene_level_verification",
+        "policy": "objectivePolicy",
+        "sceneCoverage": [],
+        "recoveredEventInventory": {
+          "status": "historical source headings and event anchors only; not a full scene approval or exact objective wording",
+          "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B152",
+          "events": [
+            {
+              "event": "The south door",
+              "sceneBoundary": "source heading; exact boundary unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "Open the maintenance walk",
+              "sceneBoundary": "source heading; exact boundary unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "The fight below",
+              "sceneBoundary": "source heading; exact boundary unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "Identify the stop",
+              "sceneBoundary": "source heading; exact boundary unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "The handoff",
+              "sceneBoundary": "source heading; exact boundary unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "Find Twelve",
+              "sceneBoundary": "source heading; exact boundary unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "Handoff to Mission 09",
+              "sceneBoundary": "source heading; exact boundary unverified",
+              "objectiveText": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 9,
+      "title": "Common Enemies",
+      "year": 2042,
+      "season": "late summer",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B154–155; Master Game Design p28; dialogue v1.37",
+      "verification": "Reciprocal rescue and respect for civilian refusal approved; detailed working sequence and lines not individually approved by these sources. Personal betrayal belongs in M13, not M11.",
+      "historicalAtlasReference": {
+        "atlasScene": 9,
+        "pins": [
+          "Yard",
+          "Annex",
+          "Desk",
+          "Ridge"
+        ],
+        "status": "reference only; not independently verified route or local geometry"
+      },
+      "objectiveReview": {
+        "status": "pending_scene_level_verification",
+        "policy": "objectivePolicy",
+        "sceneCoverage": [],
+        "recoveredEventInventory": {
+          "status": "historical source headings and event anchors only; not a full scene approval or exact objective wording",
+          "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B154–155; Master Game Design p28; dialogue v1.37",
+          "events": [
+            {
+              "event": "Emma handwriting and uncertain transport evidence",
+              "sceneBoundary": "unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "Ridge supply run; officer respects civilian refusal",
+              "sceneBoundary": "unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "Jack protects the officer",
+              "sceneBoundary": "unverified",
+              "objectiveText": null
+            },
+            {
+              "event": "Outbound record and M10 investigative handoff",
+              "sceneBoundary": "unverified",
+              "objectiveText": null
+            }
+          ]
+        }
+      }
+    },
+    {
       "id": 10,
       "homeReturn": "day five after four nights away",
-      "verification": "exact dialogue and Rosco care pending",
+      "verification": "Home-return direction and ongoing neighbor care approved (issue #1; M01 locked porch scene); exact M10 dialogue, elapsed-time staging and scene inventory pending.",
       "year": 2042,
       "season": "early fall",
       "homeReturnAfter": true,
@@ -202,7 +616,8 @@
             }
           ]
         }
-      }
+      },
+      "roscoCare": "Existing prologue neighbor-care arrangement remains in force; no recurring pet upkeep objectives; exact M10 dialogue not recovered."
     },
     {
       "id": 11,
@@ -210,7 +625,7 @@
       "season": "fall",
       "officer": "trustworthy",
       "event": "institutional corruption",
-      "verification": "season explicitly approved; exact scene route pending",
+      "verification": "Fall 2042 explicitly approved 2026-12-24; supersedes older winter reference. M11 institutional corruption, officer trustworthy. Exact route and scene wording pending.",
       "year": 2042,
       "homeReturnAfter": false,
       "sceneSequence": [

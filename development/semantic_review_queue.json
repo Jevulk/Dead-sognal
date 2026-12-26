@@ -1,5 +1,5 @@
 {
-  "registryBlob": "e94afd36eca1ce21124541b35a4f5ec537615355",
+  "registryBlob": "fc8be7627f4ea019bbe9dc9b88675b1c23f8544d",
   "scope": "523 inventory rows; newly captured delta pending semantic review",
   "policy": "Triage only; no semantic approval or engineering readiness inferred. Existing approval contradictions and omissions block creative closure; future decomposition does not.",
   "items": [

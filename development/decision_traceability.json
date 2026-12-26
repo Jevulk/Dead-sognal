@@ -754,7 +754,8 @@
         "WP-10",
         "CP-01",
         "TC-04",
-        "DS-PLAY-07"
+        "DS-PLAY-07",
+        "DS-CANON-DELTA-01"
       ],
       "artifact_links": [
         {
@@ -823,7 +824,26 @@
         "M01-S04",
         "M01-S05"
       ],
-      "requirement_ids": [],
+      "requirement_ids": [
+        "DS-CANON-DELTA-02",
+        "DS-CANON-DELTA-03",
+        "DS-CANON-DELTA-04",
+        "DS-CANON-DELTA-05",
+        "DS-CANON-DELTA-06",
+        "DS-CANON-DELTA-07",
+        "DS-CANON-DELTA-08",
+        "DS-CANON-DELTA-09",
+        "DS-CANON-DELTA-10",
+        "DS-CANON-DELTA-11",
+        "DS-CANON-DELTA-12",
+        "DS-CANON-DELTA-13",
+        "DS-CANON-DELTA-14",
+        "DS-CANON-DELTA-15",
+        "DS-CANON-DELTA-16",
+        "DS-CANON-DELTA-17",
+        "DS-CANON-DELTA-18",
+        "DS-CANON-DELTA-19"
+      ],
       "artifact_links": [
         {
           "component": "mission_continuity.json",
@@ -839,10 +859,15 @@
           "component": "ASSET_CANON_REGISTER.md",
           "location": "development/ASSET_CANON_REGISTER.md",
           "status": "recorded; semantic verification pending"
+        },
+        {
+          "component": "CANON_RECOVERY_M10_M13.md",
+          "location": "development/CANON_RECOVERY_M10_M13.md",
+          "status": "approved care status reconciled; exact later dialogue pending"
         }
       ],
       "contradictions": [
-        "Older no-neighbor-care instructions superseded; later mission reconciliation deferred"
+        "Older no-neighbor-care instructions superseded; M10 continuity now records approved care; exact later staging pending"
       ],
       "verification": "partial",
       "implementation": "unverified",
@@ -908,6 +933,30 @@
           "status": "approved criteria; executable test pending"
         }
       ]
+    },
+    {
+      "id": "DEC-CHRONOLOGY-20261224",
+      "decision": "Approved M10–19 seasonal chronology and home return policy; M11 fall, not winter",
+      "approval_evidence": {
+        "reference": "development/DIALOGUE_RECONCILIATION.md direct decision recovery 2026-12-24T06:50:32Z; master chronology amendment; mission_continuity.json",
+        "original_source_verification": "prior direct user decision recovery; full transcript not revalidated"
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+      "mission_scene_links": [],
+      "requirement_ids": [],
+      "artifact_links": [
+        {
+          "component": "mission_continuity.json",
+          "location": "development/mission_continuity.json",
+          "status": "recorded; precise scene route pending"
+        }
+      ],
+      "contradictions": [
+        "Earlier winter continuation superseded by fall 2042; no M11 home return"
+      ],
+      "verification": "partial",
+      "implementation": "unverified",
+      "tests": []
     }
   ],
   "dialogue_audit": {

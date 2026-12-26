@@ -22,6 +22,10 @@
           "canonRun": 51538187848,
           "refreshRun": 51538187798,
           "scope": "Initial clause review; not full semantic closure or private publication verification"
+        },
+        "p0Batch01": {
+          "record": "development/P0_RECONCILIATION_BATCH_01.md",
+          "status": "source correction and mission inventory; full artifact closure not claimed"
         }
       }
     },
@@ -44,6 +48,10 @@
           "canonRun": 51538187848,
           "refreshRun": 51538187798,
           "scope": "Initial clause review; not full semantic closure or private publication verification"
+        },
+        "p0Batch01": {
+          "record": "development/P0_RECONCILIATION_BATCH_01.md",
+          "status": "source correction and mission inventory; full artifact closure not claimed"
         }
       }
     },
@@ -80,6 +88,10 @@
               "bytes": 897140
             }
           }
+        },
+        "p0Batch01": {
+          "record": "development/P0_RECONCILIATION_BATCH_01.md",
+          "status": "source correction and mission inventory; full artifact closure not claimed"
         }
       }
     },
@@ -90,7 +102,11 @@
         "source": "development/mission_continuity.json",
         "remaining": [
           "Approved scene and route recovery"
-        ]
+        ],
+        "p0Batch01": {
+          "record": "development/P0_RECONCILIATION_BATCH_01.md",
+          "status": "source correction and mission inventory; full artifact closure not claimed"
+        }
       }
     },
     {
@@ -102,7 +118,11 @@
         "remaining": [
           "Exact M9–M10 approvals",
           "Complete M11–M18 dialogue recovery"
-        ]
+        ],
+        "p0Batch01": {
+          "record": "development/P0_RECONCILIATION_BATCH_01.md",
+          "status": "source correction and mission inventory; full artifact closure not claimed"
+        }
       }
     },
     {
@@ -267,7 +287,11 @@
         "source": "development/program_backlog.json",
         "remaining": [
           "Existing approval trace coverage"
-        ]
+        ],
+        "p0Batch01": {
+          "record": "development/P0_RECONCILIATION_BATCH_01.md",
+          "status": "source correction and mission inventory; full artifact closure not claimed"
+        }
       }
     },
     {
@@ -278,7 +302,11 @@
         "validationRun": 51535135111,
         "remaining": [
           "Semantic reconciliation checks and current candidate verification"
-        ]
+        ],
+        "p0Batch01": {
+          "record": "development/P0_RECONCILIATION_BATCH_01.md",
+          "status": "source correction and mission inventory; full artifact closure not claimed"
+        }
       }
     },
     {
@@ -324,6 +352,10 @@
               "bytes": 897140
             }
           }
+        },
+        "p0Batch01": {
+          "record": "development/P0_RECONCILIATION_BATCH_01.md",
+          "status": "source correction and mission inventory; full artifact closure not claimed"
         }
       }
     }

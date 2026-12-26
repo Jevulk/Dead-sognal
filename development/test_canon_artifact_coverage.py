@@ -42,3 +42,27 @@ class ArtifactCoverageTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+class MissionInventoryTests(unittest.TestCase):
+    def test_approved_inventory_is_complete_without_claiming_scene_closure(self):
+        import json
+        from pathlib import Path
+        root = Path(__file__).resolve().parent
+        continuity = json.loads((root / "mission_continuity.json").read_text())
+        geography = json.loads((root / "ashford_geography.json").read_text())
+        by_id = {m["id"]: m for m in continuity["missions"]}
+        self.assertEqual(len(by_id), len(continuity["missions"]))
+        self.assertTrue(set(range(1, 19)) <= by_id.keys())
+        self.assertEqual(continuity["geography"]["revision"], geography["atlas"]["geographyRevision"])
+        historical = {r["atlasScene"]: r for r in geography["atlas"]["sceneRoutes"]}
+        for mid in range(2, 10):
+            record = by_id[mid]
+            evidence = record["historicalAtlasReference"]
+            self.assertEqual(evidence["pins"], historical[evidence["atlasScene"]]["pins"])
+            self.assertIn("reference only", evidence["status"])
+            self.assertEqual(record["objectiveReview"]["status"], "pending_scene_level_verification")
+            for event in record["objectiveReview"]["recoveredEventInventory"]["events"]:
+                self.assertIsNone(event["objectiveText"])
+        self.assertEqual(by_id[11]["season"], "fall")
+        self.assertFalse(by_id[11]["homeReturnAfter"])
+        self.assertIn("neighbor care approved", by_id[10]["verification"])
