@@ -35,3 +35,6 @@ User authorized provisional Sentinel artwork; image generation unavailable until
 | K-56 Dominion | Preserve existing approved artwork; no redesign | Original asset bytes and comparison |
 
 Personnel reference recovery: medical relief, security, Changed, Enforcer, Bulwark, Specter, Conductor, Apex and command roles; exact V1–V4 descriptions and equipment remain unverified. Do not conflate personnel classes with machine classes. Concept images are proposals, not approved engineering specifications; omit emblem until exact source is recovered. Review one subject at a time, check faction readability and existing canon, obtain approval before locking or synchronizing new visual decisions. No external publication or spending.
+
+## M01 object anchors — approved 2026-12-26
+Preserve Mercer-Residence.pdf A1/A2/A3. Work keys and family keys above mudroom bench, jacket adjacent coat hook clear of garage path, dog bed beneath hooks, photo kitchen-facing partition, porch switch latch side, front door foyer, truck driver door. Exact transforms and parking positions pending validation; no new artwork or geometry approved.
