@@ -70,21 +70,22 @@ test('regional map uses shared coordinates without revealing future locations',a
  const response=await page.request.get('/development/ashford_geography.json');expect(response.ok()).toBeTruthy();const g=await response.json();
  await page.evaluate(()=>{openPanel('map');window.__regionalLabels=[];const c=document.getElementById('regionalcanvas').getContext('2d');const original=c.fillText.bind(c);c.fillText=(label,x,y)=>{window.__regionalLabels.push([label,x,y]);original(label,x,y)}});
  await page.locator('#regionalmap').click();await expect(page.locator('#regionalcanvas')).toBeVisible();await expect(page.locator('#mapcanvas')).toBeHidden();
- expect(await page.evaluate(()=>window.__regionalLabels)).toEqual([['Brookhaven',g.coordinates.Brookhaven[0]/2+9,g.coordinates.Brookhaven[1]/2]]);
+ const sf=Math.min(550/g.canvas[0],300/g.canvas[1]);expect(await page.evaluate(()=>window.__regionalLabels)).toEqual([['Brookhaven',(550-g.canvas[0]*sf)/2+g.coordinates.Brookhaven[0]*sf+9,(300-g.canvas[1]*sf)/2+g.coordinates.Brookhaven[1]*sf]]);
  await page.locator('#regionalmap').click();await expect(page.locator('#mapcanvas')).toBeVisible();await expect(page.locator('#regionalcanvas')).toBeHidden();
 });
 test('regional map failure preserves local exploration',async({page})=>{
  await page.route('**/development/ashford_geography.json',route=>route.abort());await page.evaluate(()=>openPanel('map'));await page.locator('#regionalmap').click();
  await expect(page.locator('#regionalstatus')).toContainText('Regional map unavailable');await expect(page.locator('#mapcanvas')).toBeVisible();await expect(page.locator('#regionalcanvas')).toBeHidden();
 });
-test('campaign atlas loads shared regional pins and preserves mission sequence',async({page})=>{
+test('existing private atlas is the sole atlas and recovered coordinates are shared',async({page})=>{
  const response=await page.request.get('/development/ashford_geography.json');const g=await response.json();
- await page.goto('/development/campaign_atlas_reconciliation.html');await page.evaluate(()=>{window.__testErrors=[];window.addEventListener('error',e=>window.__testErrors.push(e.message))});await expect(page.locator('#map .pin').first()).toBeVisible();await page.locator('#region').click();
- const pin=page.locator('#map .pin[data-key="Dam"]');await expect(pin).toHaveAttribute('aria-label','Hawthorne Dam');await expect(pin).toHaveAttribute('transform','translate('+g.coordinates['Hawthorne Dam'].join(' ')+')');
- expect(g.routes.find(r=>r.id===17).points).toEqual(['Fort Resolute','Refuge','Interchange','Blackwood Forest','Interchange','Refuge']);
- expect(g.routes.find(r=>r.id===18).points).toEqual(['Brookhaven','Refuge','Interchange','Cedar Crossing','Brookhaven']);
- await expect(page.locator('#mission option')).toHaveCount(26);await page.locator('#mission').selectOption('16');await expect(page.locator('#trail')).toHaveText(g.routes.find(r=>r.id===17).points.join(' → '));
- await page.locator('#mission').selectOption('17');await expect(page.locator('#trail')).toHaveText(g.routes.find(r=>r.id===18).points.join(' → '));
+ await page.goto('/development/campaign_atlas_reconciliation.html');await expect(page.locator('#atlas')).toHaveAttribute('href','https://dead-signal-command-center.sure-plum-5908.chatgpt.site/Atlas-137.html');
+ expect(g.canvas).toEqual([780,520]);expect(g.coordinates.Brookhaven).toEqual(g.atlas.pins.Brook.slice(0,2));
+ expect(g.coordinates['Hawthorne Dam']).toEqual(g.atlas.pins.Dam.slice(0,2));
+ expect(Object.keys(g.atlas.pins)).toHaveLength(33);
+ expect(g.approvedRouteTopology.find(r=>r.mission===17).pins).toEqual(['Fort','Rail','Interchange','Forest','Interchange','Rail']);
+ expect(g.approvedRouteTopology.find(r=>r.mission===18).pins).toEqual(['Home','Rail','Interchange','Cedar','Brook']);
+ const image=await page.request.get('/development/atlas-art/valley.webp');expect(image.ok()).toBeTruthy();
 });
 
 test('active machine cannot be salvaged',async({page})=>{const r=await page.evaluate(()=>{px=bot.x;pz=bot.z;py=floor=0;bot.active=true;bot.salvaged=false;reserve=10;salvage=0;use();return [reserve,salvage,bot.salvaged]});expect(r).toEqual([10,0,false])});

@@ -1,80 +1,88 @@
 {
-  "status": "recovered schematic baseline; not synchronized or calibrated",
-  "source": "Campaign Atlas v1.28 coordinates as recorded in ASHFORD_VALLEY_SPATIAL_REVIEW.md",
+  "status": "Recovered exact Command Center Atlas 1.37 spatial baseline; pixel coordinates, not calibrated world geometry",
+  "source": "Owner-private Command Center version 26, Atlas-137.html, Site source commit 8ffec0acf6e0091a3ef3d9f7d8ba3defdbf4a1ff",
   "canvas": [
-    1100,
-    600
+    780,
+    520
   ],
   "coordinates": {
     "Brookhaven": [
-      150,
-      486
+      70,
+      450
     ],
     "Refuge": [
-      430,
-      437
+      334,
+      337
     ],
     "Blackwood Forest": [
-      153,
-      292
+      176,
+      220
     ],
     "Interchange": [
-      305,
-      363
+      269,
+      313
     ],
     "Pine Creek": [
-      186,
-      142
+      94,
+      277
     ],
     "Hawthorne Dam": [
-      551,
-      239
+      448,
+      192
     ],
     "Spillway": [
-      442,
-      319
+      386,
+      281
     ],
     "Fort Resolute": [
-      766,
-      298
+      574,
+      247
     ],
     "Ashford City": [
-      802,
-      476
+      628,
+      368
     ],
     "Helix Campus": [
-      927,
-      175
+      706,
+      131
     ],
     "Northern Relay": [
-      743,
-      98
+      574,
+      107
     ],
     "Old Quarry": [
-      394,
-      97
+      124,
+      107
     ],
     "Site Zero": [
-      564,
-      49
+      432,
+      45
     ],
     "Cedar Crossing": [
-      114,
-      399
+      85,
+      351
     ],
     "Millstone": [
-      968,
-      272
+      689,
+      289
+    ],
+    "Mercer residence": [
+      224,
+      412
+    ],
+    "Mercer house": [
+      224,
+      412
+    ],
+    "Hospital": [
+      159,
+      446
     ]
   },
   "unresolved": [
     {
       "name": "Blackwood Service Bridge",
-      "approximate": [
-        222,
-        332
-      ],
-      "status": "verify against original atlas and terrain"
+      "status": "Older schematic approximation retired; placement on actual artwork needs verification"
     },
     {
       "name": "Voss facility",
@@ -101,41 +109,8 @@
         "Refuge",
         "Fort Resolute"
       ],
-      "status": "provisional route; old atlas via Refuge",
-      "legs": [
-        {
-          "from": "Brookhaven",
-          "to": "Refuge",
-          "scenarios": [
-            {
-              "area": 24,
-              "miles": 2.23,
-              "driveMinutes": 4.5
-            },
-            {
-              "area": 48,
-              "miles": 3.15,
-              "driveMinutes": 6.3
-            }
-          ]
-        },
-        {
-          "from": "Refuge",
-          "to": "Fort Resolute",
-          "scenarios": [
-            {
-              "area": 24,
-              "miles": 2.85,
-              "driveMinutes": 5.7
-            },
-            {
-              "area": 48,
-              "miles": 4.03,
-              "driveMinutes": 8.1
-            }
-          ]
-        }
-      ]
+      "status": "provisional route; old atlas via Refuge; prior distances invalidated, route geometry remains provisional where not recovered",
+      "legs": []
     },
     {
       "id": 17,
@@ -147,89 +122,8 @@
         "Interchange",
         "Refuge"
       ],
-      "status": "Regional schematic via Interchange on return; bridge exact placement and road geometry unverified; excludes local bridge traversal.",
-      "legs": [
-        {
-          "from": "Fort Resolute",
-          "to": "Refuge",
-          "scenarios": [
-            {
-              "area": 24,
-              "miles": 2.85,
-              "driveMinutes": 5.7
-            },
-            {
-              "area": 48,
-              "miles": 4.03,
-              "driveMinutes": 8.1
-            }
-          ]
-        },
-        {
-          "from": "Refuge",
-          "to": "Interchange",
-          "scenarios": [
-            {
-              "area": 24,
-              "miles": 1.14,
-              "driveMinutes": 2.3
-            },
-            {
-              "area": 48,
-              "miles": 1.61,
-              "driveMinutes": 3.2
-            }
-          ]
-        },
-        {
-          "from": "Interchange",
-          "to": "Blackwood Forest",
-          "scenarios": [
-            {
-              "area": 24,
-              "miles": 1.32,
-              "driveMinutes": 2.6
-            },
-            {
-              "area": 48,
-              "miles": 1.86,
-              "driveMinutes": 3.7
-            }
-          ]
-        },
-        {
-          "from": "Blackwood Forest",
-          "to": "Interchange",
-          "scenarios": [
-            {
-              "area": 24,
-              "miles": 1.32,
-              "driveMinutes": 2.6
-            },
-            {
-              "area": 48,
-              "miles": 1.86,
-              "driveMinutes": 3.7
-            }
-          ]
-        },
-        {
-          "from": "Interchange",
-          "to": "Refuge",
-          "scenarios": [
-            {
-              "area": 24,
-              "miles": 1.14,
-              "driveMinutes": 2.3
-            },
-            {
-              "area": 48,
-              "miles": 1.61,
-              "driveMinutes": 3.2
-            }
-          ]
-        }
-      ]
+      "status": "Regional schematic via Interchange on return; bridge exact placement and road geometry unverified; excludes local bridge traversal.; prior distances invalidated, route geometry remains provisional where not recovered",
+      "legs": []
     },
     {
       "id": 18,
@@ -240,73 +134,8 @@
         "Cedar Crossing",
         "Brookhaven"
       ],
-      "status": "approved stops; Brookhaven pin proxies residence and hospital",
-      "legs": [
-        {
-          "from": "Brookhaven",
-          "to": "Refuge",
-          "scenarios": [
-            {
-              "area": 24,
-              "miles": 2.23,
-              "driveMinutes": 4.5
-            },
-            {
-              "area": 48,
-              "miles": 3.15,
-              "driveMinutes": 6.3
-            }
-          ]
-        },
-        {
-          "from": "Refuge",
-          "to": "Interchange",
-          "scenarios": [
-            {
-              "area": 24,
-              "miles": 1.14,
-              "driveMinutes": 2.3
-            },
-            {
-              "area": 48,
-              "miles": 1.61,
-              "driveMinutes": 3.2
-            }
-          ]
-        },
-        {
-          "from": "Interchange",
-          "to": "Cedar Crossing",
-          "scenarios": [
-            {
-              "area": 24,
-              "miles": 1.52,
-              "driveMinutes": 3
-            },
-            {
-              "area": 48,
-              "miles": 2.15,
-              "driveMinutes": 4.3
-            }
-          ]
-        },
-        {
-          "from": "Cedar Crossing",
-          "to": "Brookhaven",
-          "scenarios": [
-            {
-              "area": 24,
-              "miles": 0.74,
-              "driveMinutes": 1.5
-            },
-            {
-              "area": 48,
-              "miles": 1.04,
-              "driveMinutes": 2.1
-            }
-          ]
-        }
-      ]
+      "status": "approved stops; Brookhaven pin proxies residence and hospital; prior distances invalidated, route geometry remains provisional where not recovered",
+      "legs": []
     },
     {
       "id": 19,
@@ -316,149 +145,247 @@
         "Spillway",
         "Hawthorne Dam"
       ],
-      "status": "provisional pending detailed mission review",
-      "legs": [
-        {
-          "from": "Brookhaven",
-          "to": "Refuge",
-          "scenarios": [
-            {
-              "area": 24,
-              "miles": 2.23,
-              "driveMinutes": 4.5
-            },
-            {
-              "area": 48,
-              "miles": 3.15,
-              "driveMinutes": 6.3
-            }
-          ]
-        },
-        {
-          "from": "Refuge",
-          "to": "Spillway",
-          "scenarios": [
-            {
-              "area": 24,
-              "miles": 0.93,
-              "driveMinutes": 1.9
-            },
-            {
-              "area": 48,
-              "miles": 1.31,
-              "driveMinutes": 2.6
-            }
-          ]
-        },
-        {
-          "from": "Spillway",
-          "to": "Hawthorne Dam",
-          "scenarios": [
-            {
-              "area": 24,
-              "miles": 1.06,
-              "driveMinutes": 2.1
-            },
-            {
-              "area": 48,
-              "miles": 1.5,
-              "driveMinutes": 3
-            }
-          ]
-        }
-      ]
+      "status": "provisional pending detailed mission review; prior distances invalidated, route geometry remains provisional where not recovered",
+      "legs": []
     }
   ],
-  "model": "schematic distance × sqrt(area/660000) × 1.3; 30 mph; not actual travel",
+  "model": "Legacy distance estimates invalidated: the recovered artwork uses a different coordinate frame; physical travel calibration requires separate approved review",
   "playerMapPolicy": "shared geographic source; discovered locations only; story access restrictions preserved",
   "homeReturn": "cinematic transitions excluded from mandatory player travel; no new travel mode assumed",
   "localCoordinates": {
+    "Stop": {
+      "name": "Brookhaven stop",
+      "coordinates": [
+        80,
+        449
+      ]
+    },
+    "Impact": {
+      "name": "Dam equipment",
+      "coordinates": [
+        389,
+        178
+      ]
+    },
     "Home": {
       "name": "Mercer house",
       "coordinates": [
-        104,
-        240
+        224,
+        412
+      ]
+    },
+    "Brook": {
+      "name": "Brookhaven",
+      "coordinates": [
+        70,
+        450
       ]
     },
     "Hospital": {
       "name": "Hospital",
       "coordinates": [
-        342,
-        136
+        159,
+        446
       ]
     },
     "Crossing": {
-      "name": "Crossing",
+      "name": "CPA crossing",
       "coordinates": [
-        346,
-        333
+        132,
+        456
       ]
     },
     "Work": {
-      "name": "Service route",
+      "name": "Last service stop",
       "coordinates": [
-        136,
-        476
+        40,
+        387
+      ]
+    },
+    "Tower": {
+      "name": "Distant tower",
+      "coordinates": [
+        86,
+        340
       ]
     },
     "Bay": {
       "name": "Loading bay",
       "coordinates": [
-        547,
-        132
+        182,
+        451
       ]
     },
     "Depot": {
       "name": "Dispatch depot",
       "coordinates": [
-        577,
-        325
+        244,
+        456
       ]
     },
     "Shelter": {
       "name": "Local shelter",
       "coordinates": [
-        763,
-        447
+        276,
+        448
       ]
     },
     "Pass": {
-      "name": "Underpass",
+      "name": "Freight underpass",
       "coordinates": [
-        940,
-        303
+        447,
+        381
       ]
     },
     "Annex": {
       "name": "Ashford annex",
       "coordinates": [
-        949,
-        107
+        556,
+        360
       ]
     },
     "Yard": {
       "name": "Bus yard",
       "coordinates": [
-        759,
-        95
+        531,
+        396
+      ]
+    },
+    "Ash": {
+      "name": "Ashford City",
+      "coordinates": [
+        628,
+        368
+      ]
+    },
+    "Desk": {
+      "name": "Annex CPA desk",
+      "coordinates": [
+        587,
+        351
       ]
     },
     "Ridge": {
       "name": "Ridge stop",
       "coordinates": [
-        968,
-        508
+        711,
+        327
       ]
     },
     "Rail": {
       "name": "Refuge",
       "coordinates": [
-        516,
-        522
+        334,
+        337
+      ]
+    },
+    "Camp": {
+      "name": "Tent camp",
+      "coordinates": [
+        399,
+        394
+      ]
+    },
+    "Interchange": {
+      "name": "Interchange",
+      "coordinates": [
+        269,
+        313
+      ]
+    },
+    "Cedar": {
+      "name": "Cedar Crossing",
+      "coordinates": [
+        85,
+        351
+      ]
+    },
+    "Spill": {
+      "name": "Spillway",
+      "coordinates": [
+        386,
+        281
+      ]
+    },
+    "Fort": {
+      "name": "Fort Resolute",
+      "coordinates": [
+        574,
+        247
+      ]
+    },
+    "Mill": {
+      "name": "Millstone",
+      "coordinates": [
+        689,
+        289
+      ]
+    },
+    "Bridge": {
+      "name": "North bridge · proposed",
+      "coordinates": [
+        465,
+        286
+      ]
+    },
+    "Forest": {
+      "name": "Blackwood",
+      "coordinates": [
+        176,
+        220
+      ]
+    },
+    "Pine": {
+      "name": "Pine Creek",
+      "coordinates": [
+        94,
+        277
+      ]
+    },
+    "Quarry": {
+      "name": "Old Quarry",
+      "coordinates": [
+        124,
+        107
+      ]
+    },
+    "Dam": {
+      "name": "Hawthorne Dam",
+      "coordinates": [
+        448,
+        192
+      ]
+    },
+    "Lab": {
+      "name": "Lab • provisional",
+      "coordinates": [
+        658,
+        177
+      ]
+    },
+    "Helix": {
+      "name": "Helix Campus",
+      "coordinates": [
+        706,
+        131
+      ]
+    },
+    "Relay": {
+      "name": "Northern Relay",
+      "coordinates": [
+        574,
+        107
+      ]
+    },
+    "Zero": {
+      "name": "Site Zero",
+      "coordinates": [
+        432,
+        45
       ]
     }
   },
-  "localCoordinateStatus": "Recovered original atlas schematic; not calibrated or equivalent to regional coordinates",
+  "localCoordinateStatus": "Same 780×520 artwork frame; no physical meters, local game transforms, or terrain calibration inferred",
   "unresolvedMissionPlacements": [
     {
       "mission": 11,
@@ -471,6 +398,608 @@
     {
       "mission": 15,
       "location": "Civilian rescue maintenance gate"
+    }
+  ],
+  "atlas": {
+    "format": 1,
+    "sourceVersion": 26,
+    "sourceSha256": "b5a1c0f091c51a7ecd1bd8077e2ec70525a57a8797ccd465900a3eff935c6a83",
+    "geographyRevision": "3dfc341494e0df8481ef11e4710fb144278f71b4e0d4eb5d45c7754cce997140",
+    "pins": {
+      "Stop": [
+        80,
+        449,
+        4,
+        "Brookhaven stop"
+      ],
+      "Impact": [
+        389,
+        178,
+        17,
+        "Dam equipment"
+      ],
+      "Home": [
+        224,
+        412,
+        1,
+        "Mercer house"
+      ],
+      "Brook": [
+        70,
+        450,
+        1,
+        "Brookhaven"
+      ],
+      "Hospital": [
+        159,
+        446,
+        2,
+        "Hospital"
+      ],
+      "Crossing": [
+        132,
+        456,
+        3,
+        "CPA crossing"
+      ],
+      "Work": [
+        40,
+        387,
+        3,
+        "Last service stop"
+      ],
+      "Tower": [
+        86,
+        340,
+        4,
+        "Distant tower"
+      ],
+      "Bay": [
+        182,
+        451,
+        6,
+        "Loading bay"
+      ],
+      "Depot": [
+        244,
+        456,
+        7,
+        "Dispatch depot"
+      ],
+      "Shelter": [
+        276,
+        448,
+        7,
+        "Local shelter",
+        1
+      ],
+      "Pass": [
+        447,
+        381,
+        8,
+        "Freight underpass"
+      ],
+      "Annex": [
+        556,
+        360,
+        8,
+        "Ashford annex"
+      ],
+      "Yard": [
+        531,
+        396,
+        8,
+        "Bus yard"
+      ],
+      "Ash": [
+        628,
+        368,
+        8,
+        "Ashford City"
+      ],
+      "Desk": [
+        587,
+        351,
+        9,
+        "Annex CPA desk"
+      ],
+      "Ridge": [
+        711,
+        327,
+        9,
+        "Ridge stop"
+      ],
+      "Rail": [
+        334,
+        337,
+        10,
+        "Refuge",
+        1
+      ],
+      "Camp": [
+        399,
+        394,
+        11,
+        "Tent camp",
+        1
+      ],
+      "Interchange": [
+        269,
+        313,
+        12,
+        "Interchange"
+      ],
+      "Cedar": [
+        85,
+        351,
+        13,
+        "Cedar Crossing",
+        1
+      ],
+      "Spill": [
+        386,
+        281,
+        13,
+        "Spillway"
+      ],
+      "Fort": [
+        574,
+        247,
+        14,
+        "Fort Resolute"
+      ],
+      "Mill": [
+        689,
+        289,
+        14,
+        "Millstone",
+        1
+      ],
+      "Bridge": [
+        465,
+        286,
+        10,
+        "North bridge · proposed"
+      ],
+      "Forest": [
+        176,
+        220,
+        15,
+        "Blackwood"
+      ],
+      "Pine": [
+        94,
+        277,
+        15,
+        "Pine Creek",
+        1
+      ],
+      "Quarry": [
+        124,
+        107,
+        15,
+        "Old Quarry"
+      ],
+      "Dam": [
+        448,
+        192,
+        17,
+        "Hawthorne Dam"
+      ],
+      "Lab": [
+        658,
+        177,
+        18,
+        "Lab • provisional"
+      ],
+      "Helix": [
+        706,
+        131,
+        19,
+        "Helix Campus"
+      ],
+      "Relay": [
+        574,
+        107,
+        21,
+        "Northern Relay"
+      ],
+      "Zero": [
+        432,
+        45,
+        21,
+        "Site Zero"
+      ]
+    },
+    "roadWaypoints": {
+      "Desk Ridge": "617,360 657,353 694,332",
+      "Ridge Bridge": "694,332 649,309 597,296 507,279",
+      "Bridge Rail": "430,294 422,312 388,344",
+      "Work Stop": "28,404 42,438 75,449",
+      "Stop Crossing": "109,451",
+      "Crossing Home": "155,456 178,439 193,416",
+      "Home Hospital": "193,416 179,435",
+      "Rail Fort": "388,344 422,312 430,294 466,286 507,279 528,251",
+      "Rail Interchange": "291,346 278,338",
+      "Interchange Forest": "289,304 280,282 221,264 206,232",
+      "Rail Spill": "383,329 419,305 411,285",
+      "Spill Dam": "420,287 413,262 389,247 374,192",
+      "Home Rail": "184,401 213,362 265,352",
+      "Home Ash": "184,401 220,361 291,347 355,355 413,373 460,382 515,374",
+      "Lab Relay": "684,164 627,166 601,137",
+      "Relay Zero": "542,102 497,85 434,63"
+    },
+    "sceneRoutes": [
+      {
+        "atlasScene": 1,
+        "year": "2042",
+        "title": "An ordinary morning",
+        "pins": [
+          "Home"
+        ],
+        "season": "Late summer"
+      },
+      {
+        "atlasScene": 2,
+        "year": "2042",
+        "title": "Four flights",
+        "pins": [
+          "Home",
+          "Hospital"
+        ],
+        "season": "Late summer"
+      },
+      {
+        "atlasScene": 3,
+        "year": "2042",
+        "title": "Routine maintenance",
+        "pins": [
+          "Hospital",
+          "Crossing",
+          "Work"
+        ],
+        "season": "Late summer"
+      },
+      {
+        "atlasScene": 4,
+        "year": "2042",
+        "title": "System failure",
+        "pins": [
+          "Work",
+          "Stop",
+          "Crossing"
+        ],
+        "season": "Late summer"
+      },
+      {
+        "atlasScene": 5,
+        "year": "2042",
+        "title": "The road home",
+        "pins": [
+          "Crossing",
+          "Home"
+        ],
+        "season": "Late summer"
+      },
+      {
+        "atlasScene": 6,
+        "year": "2042",
+        "title": "Where are they?",
+        "pins": [
+          "Home",
+          "Hospital",
+          "Bay"
+        ],
+        "season": "Late summer"
+      },
+      {
+        "atlasScene": 7,
+        "year": "2042",
+        "title": "The wrong destination",
+        "pins": [
+          "Bay",
+          "Depot",
+          "Shelter"
+        ],
+        "season": "Late summer"
+      },
+      {
+        "atlasScene": 8,
+        "year": "2042",
+        "title": "A helping hand",
+        "pins": [
+          "Shelter",
+          "Pass",
+          "Annex",
+          "Yard"
+        ],
+        "season": "Late summer"
+      },
+      {
+        "atlasScene": 9,
+        "year": "2042",
+        "title": "Common Enemies",
+        "pins": [
+          "Yard",
+          "Annex",
+          "Desk",
+          "Ridge"
+        ],
+        "season": "Late summer"
+      },
+      {
+        "atlasScene": 10,
+        "year": "2042",
+        "title": "Something isn’t right",
+        "pins": [
+          "Ridge",
+          "Bridge",
+          "Rail",
+          "Home"
+        ],
+        "season": "Late summer → autumn"
+      },
+      {
+        "atlasScene": 11,
+        "year": "2043",
+        "title": "The Extraction",
+        "pins": [
+          "Home",
+          "Rail"
+        ],
+        "season": "Spring → autumn"
+      },
+      {
+        "atlasScene": 12,
+        "year": "2044",
+        "title": "A trace of home",
+        "pins": [
+          "Rail",
+          "Interchange",
+          "Home"
+        ],
+        "season": "Summer"
+      },
+      {
+        "atlasScene": 13,
+        "year": "2045",
+        "title": "The choice",
+        "pins": [
+          "Home",
+          "Cedar",
+          "Spill",
+          "Home"
+        ],
+        "season": "Autumn"
+      },
+      {
+        "atlasScene": 14,
+        "year": "2045",
+        "title": "Six answers",
+        "pins": [
+          "Home",
+          "Rail",
+          "Fort"
+        ],
+        "season": "Autumn"
+      },
+      {
+        "atlasScene": 15,
+        "year": "2046",
+        "title": "The return run",
+        "pins": [
+          "Fort",
+          "Rail",
+          "Interchange",
+          "Forest"
+        ],
+        "season": "Winter → thaw"
+      },
+      {
+        "atlasScene": 16,
+        "year": "2047",
+        "title": "Right of Way",
+        "pins": [
+          "Forest",
+          "Cedar",
+          "Crossing",
+          "Home"
+        ],
+        "season": "Spring"
+      },
+      {
+        "atlasScene": 17,
+        "year": "2048",
+        "title": "Both banks",
+        "pins": [
+          "Home",
+          "Rail",
+          "Spill",
+          "Dam"
+        ],
+        "season": "Autumn"
+      },
+      {
+        "atlasScene": 18,
+        "year": "2049",
+        "title": "Against All Odds",
+        "pins": [
+          "Dam",
+          "Rail",
+          "Home"
+        ],
+        "season": "Late summer"
+      },
+      {
+        "atlasScene": 19,
+        "year": "2049",
+        "title": "Bring them home",
+        "pins": [
+          "Home",
+          "Ash",
+          "Lab"
+        ],
+        "season": "Late summer"
+      },
+      {
+        "atlasScene": 20,
+        "year": "2049",
+        "title": "Prepare for care",
+        "pins": [
+          "Lab"
+        ],
+        "season": "Late summer"
+      },
+      {
+        "atlasScene": 21,
+        "year": "2049",
+        "title": "Survey the approach",
+        "pins": [
+          "Lab",
+          "Relay"
+        ],
+        "season": "Late summer"
+      },
+      {
+        "atlasScene": 22,
+        "year": "2049",
+        "title": "Dominion",
+        "pins": [
+          "Relay",
+          "Zero"
+        ],
+        "season": "Late summer"
+      },
+      {
+        "atlasScene": 23,
+        "year": "2049",
+        "title": "Hold the line",
+        "pins": [
+          "Zero"
+        ],
+        "season": "Late summer"
+      },
+      {
+        "atlasScene": 24,
+        "year": "2050",
+        "title": "Leave the light on",
+        "pins": [
+          "Zero",
+          "Spill",
+          "Rail",
+          "Home"
+        ],
+        "season": "Spring 2053 close"
+      }
+    ],
+    "assetHashes": {
+      "valley.webp": {
+        "sha256": "3a122083dcecb9cff7722e39fb1370d5e0476fc9e1b7fe200e82b17db3ea5809",
+        "bytes": 897164
+      },
+      "plowed.webp": {
+        "sha256": "cd42116add54e61cc4810715c1769b9ea6aa3ca253eb90087271a182268ad206",
+        "bytes": 1074138
+      },
+      "winter.webp": {
+        "sha256": "4ddcdf81fcfc25be25e16541f0262c8be24062e202b0adbc950990d21f107cf9",
+        "bytes": 1050612
+      },
+      "aged.webp": {
+        "sha256": "b0873e80fa83cec8ba86634c359b33db7f769e5dacdec69544778493dc358f87",
+        "bytes": 897140
+      }
+    },
+    "canvas": [
+      780,
+      520
+    ],
+    "aliases": {
+      "Brookhaven": "Brook",
+      "Refuge": "Rail",
+      "Blackwood Forest": "Forest",
+      "Interchange": "Interchange",
+      "Pine Creek": "Pine",
+      "Hawthorne Dam": "Dam",
+      "Spillway": "Spill",
+      "Fort Resolute": "Fort",
+      "Ashford City": "Ash",
+      "Helix Campus": "Helix",
+      "Northern Relay": "Relay",
+      "Old Quarry": "Quarry",
+      "Site Zero": "Zero",
+      "Cedar Crossing": "Cedar",
+      "Millstone": "Mill",
+      "Mercer residence": "Home",
+      "Mercer house": "Home",
+      "Hospital": "Hospital"
+    },
+    "legacySceneToMission": {
+      "1": 1,
+      "2": 2,
+      "3": 3,
+      "4": 4,
+      "5": 5,
+      "6": 6,
+      "7": 7,
+      "8": 8,
+      "9": 9,
+      "10": 10,
+      "11": 13,
+      "12": 14,
+      "13": 15,
+      "14": 16,
+      "15": 17,
+      "16": 18,
+      "17": 19,
+      "18": 20,
+      "19": 21,
+      "20": 22,
+      "21": 23,
+      "22": 24,
+      "23": 25,
+      "24": 26
+    },
+    "continuityStatus": "Original scene slots 11 onward preceded the two later inserted missions. Current approved mission IDs and dates come from mission_continuity.json. Unreviewed post-M19 numbering is not locked."
+  },
+  "approvedRouteTopology": [
+    {
+      "mission": 17,
+      "route": [
+        "Fort Resolute",
+        "Refuge",
+        "Interchange",
+        "Blackwood Forest",
+        "Interchange",
+        "Refuge"
+      ],
+      "pins": [
+        "Fort",
+        "Rail",
+        "Interchange",
+        "Forest",
+        "Interchange",
+        "Rail"
+      ],
+      "status": "Approved stop sequence; route bends/physical distances unverified where absent from recovered artwork"
+    },
+    {
+      "mission": 18,
+      "route": [
+        "Mercer residence",
+        "Refuge",
+        "Interchange",
+        "Cedar Crossing",
+        "Brookhaven"
+      ],
+      "pins": [
+        "Home",
+        "Rail",
+        "Interchange",
+        "Cedar",
+        "Brook"
+      ],
+      "status": "Approved stop sequence; route bends/physical distances unverified where absent from recovered artwork"
     }
   ]
 }

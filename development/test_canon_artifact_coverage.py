@@ -36,6 +36,8 @@ class ArtifactCoverageTests(unittest.TestCase):
         rows = self.baseline()
         for row in rows:
             row.update(status="verified", evidence={"closure_review": "test fixture", "remaining": []})
+            if row["id"] in ("atlas","game_map","command_center"):
+                row["evidence"].update(geography_revision="fixture-revision", semantic_geography_review="fixture", rendered_view_verification="fixture", publication_verification="fixture")
         self.assertEqual(validate_artifacts(rows), ([], []))
 
 if __name__ == "__main__":

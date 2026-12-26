@@ -18,6 +18,9 @@ class CanonSyncTests(unittest.TestCase):
         self.trace = {"decisions":[{"id":"D1","requirement_ids":["R1"]}]}
         self.manifest = {"canonical_master":"development/master.md","requirements":"development/requirements.json","decision_registry":"development/trace.json","gate_status":"closed","artifacts":[{"id": key, "status":"verified", "evidence":{"closure_review":"test fixture","remaining":[]}} for key in sorted(REQUIRED_ARTIFACTS)],"canonical_terms":[{"approved":"Hawthorne Dam","obsolete":["Mercer Dam"]}]}
     def check(self):
+        for asset in self.manifest["artifacts"]:
+            if asset["id"] in ("atlas","game_map","command_center") and asset.get("evidence"):
+                asset["evidence"].update({"geography_revision":"fixture-revision","semantic_geography_review":"fixture","rendered_view_verification":"fixture","publication_verification":"fixture"})
         for name,obj in [("requirements.json",self.registry),("trace.json",self.trace),("canon_sync_manifest.json",self.manifest)]:
             (self.d/name).write_text(json.dumps(obj))
         blob = subprocess.check_output(["git", "hash-object", str(self.d / "requirements.json")], text=True).strip()

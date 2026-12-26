@@ -800,5 +800,16 @@
       "cinematic": "No visible HUD objective; verify entry, exit, next playable objective and committed state.",
       "unverified": "Do not assume playable or cinematic without scene evidence."
     }
+  },
+  "geography": {
+    "source": "development/ashford_geography.json",
+    "revision": "3dfc341494e0df8481ef11e4710fb144278f71b4e0d4eb5d45c7754cce997140",
+    "policy": "Exact recovered spatial frame; approved mission register controls dates and titles; legacy atlas slots are historical",
+    "unplaced": [
+      "Mission 11 receiving center",
+      "Mission 12 corridor/freight yard",
+      "Mission 15 maintenance gate",
+      "Blackwood Service Bridge"
+    ]
   }
 }

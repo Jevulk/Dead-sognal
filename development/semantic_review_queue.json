@@ -1,6 +1,6 @@
 {
-  "registryBlob": "2a062d932fa3c48033d664922e7c2be126cab0ef",
-  "scope": 478,
+  "registryBlob": "e94afd36eca1ce21124541b35a4f5ec537615355",
+  "scope": "523 inventory rows; newly captured delta pending semantic review",
   "policy": "Triage only; no semantic approval or engineering readiness inferred. Existing approval contradictions and omissions block creative closure; future decomposition does not.",
   "items": [
     {
@@ -4544,6 +4544,204 @@
       "canonDisposition": "no_conflict_identified_in_initial_clause_review",
       "engineeringDisposition": "blocked_pending_specification",
       "reviewNote": "Exact master clause and behavior match checked; proposal qualifiers preserved. DS-REFUGE reveal timing and DS-AUDIO-04 optional sighting require downstream scene verification; no semantic closure claimed."
+    },
+    {
+      "id": "DS-CANON-DELTA-01",
+      "source": "master supplement delta",
+      "priority": "P0",
+      "reviewLane": "source_delta",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Newly captured source clause; not semantically closed or implemented."
+    },
+    {
+      "id": "DS-CANON-DELTA-02",
+      "source": "master supplement delta",
+      "priority": "P0",
+      "reviewLane": "source_delta",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Newly captured source clause; not semantically closed or implemented."
+    },
+    {
+      "id": "DS-CANON-DELTA-03",
+      "source": "master supplement delta",
+      "priority": "P0",
+      "reviewLane": "source_delta",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Newly captured source clause; not semantically closed or implemented."
+    },
+    {
+      "id": "DS-CANON-DELTA-04",
+      "source": "master supplement delta",
+      "priority": "P0",
+      "reviewLane": "source_delta",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Newly captured source clause; not semantically closed or implemented."
+    },
+    {
+      "id": "DS-CANON-DELTA-05",
+      "source": "master supplement delta",
+      "priority": "P0",
+      "reviewLane": "source_delta",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Newly captured source clause; not semantically closed or implemented."
+    },
+    {
+      "id": "DS-CANON-DELTA-06",
+      "source": "master supplement delta",
+      "priority": "P0",
+      "reviewLane": "source_delta",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Newly captured source clause; not semantically closed or implemented."
+    },
+    {
+      "id": "DS-CANON-DELTA-07",
+      "source": "master supplement delta",
+      "priority": "P0",
+      "reviewLane": "source_delta",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Newly captured source clause; not semantically closed or implemented."
+    },
+    {
+      "id": "DS-CANON-DELTA-08",
+      "source": "master supplement delta",
+      "priority": "P0",
+      "reviewLane": "source_delta",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Newly captured source clause; not semantically closed or implemented."
+    },
+    {
+      "id": "DS-CANON-DELTA-09",
+      "source": "master supplement delta",
+      "priority": "P0",
+      "reviewLane": "source_delta",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Newly captured source clause; not semantically closed or implemented."
+    },
+    {
+      "id": "DS-CANON-DELTA-10",
+      "source": "master supplement delta",
+      "priority": "P0",
+      "reviewLane": "source_delta",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Newly captured source clause; not semantically closed or implemented."
+    },
+    {
+      "id": "DS-CANON-DELTA-11",
+      "source": "master supplement delta",
+      "priority": "P0",
+      "reviewLane": "source_delta",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Newly captured source clause; not semantically closed or implemented."
+    },
+    {
+      "id": "DS-CANON-DELTA-12",
+      "source": "master supplement delta",
+      "priority": "P0",
+      "reviewLane": "source_delta",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Newly captured source clause; not semantically closed or implemented."
+    },
+    {
+      "id": "DS-CANON-DELTA-13",
+      "source": "master supplement delta",
+      "priority": "P0",
+      "reviewLane": "source_delta",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Newly captured source clause; not semantically closed or implemented."
+    },
+    {
+      "id": "DS-CANON-DELTA-14",
+      "source": "master supplement delta",
+      "priority": "P0",
+      "reviewLane": "source_delta",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Newly captured source clause; not semantically closed or implemented."
+    },
+    {
+      "id": "DS-CANON-DELTA-15",
+      "source": "master supplement delta",
+      "priority": "P0",
+      "reviewLane": "source_delta",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Newly captured source clause; not semantically closed or implemented."
+    },
+    {
+      "id": "DS-CANON-DELTA-16",
+      "source": "master supplement delta",
+      "priority": "P0",
+      "reviewLane": "source_delta",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Newly captured source clause; not semantically closed or implemented."
+    },
+    {
+      "id": "DS-CANON-DELTA-17",
+      "source": "master supplement delta",
+      "priority": "P0",
+      "reviewLane": "source_delta",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Newly captured source clause; not semantically closed or implemented."
+    },
+    {
+      "id": "DS-CANON-DELTA-18",
+      "source": "master supplement delta",
+      "priority": "P0",
+      "reviewLane": "source_delta",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Newly captured source clause; not semantically closed or implemented."
+    },
+    {
+      "id": "DS-CANON-DELTA-19",
+      "source": "master supplement delta",
+      "priority": "P0",
+      "reviewLane": "source_delta",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Newly captured source clause; not semantically closed or implemented."
+    },
+    {
+      "id": "DS-ATLAS-01",
+      "source": "DS-ATLAS",
+      "priority": "P0",
+      "reviewLane": "source_delta",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Newly captured source clause; not semantically closed or implemented."
+    },
+    {
+      "id": "DS-ATLAS-02",
+      "source": "DS-ATLAS",
+      "priority": "P0",
+      "reviewLane": "source_delta",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Newly captured source clause; not semantically closed or implemented."
+    },
+    {
+      "id": "DS-ATLAS-03",
+      "source": "DS-ATLAS",
+      "priority": "P0",
+      "reviewLane": "source_delta",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Newly captured source clause; not semantically closed or implemented."
     }
   ],
   "initialCriticalReview": {

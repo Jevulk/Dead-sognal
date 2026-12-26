@@ -22,5 +22,7 @@ jobs:
           python -m unittest discover -s development -p test_canon_semantic_coverage.py
       - name: Validate current synchronization state
         run: python development/validate_canon_sync.py
+      - name: Validate original atlas geography and artwork
+        run: python development/validate_atlas_sync.py
       - name: Validate requirements
         run: python development/validate_requirements.py

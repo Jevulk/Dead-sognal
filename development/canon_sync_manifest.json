@@ -53,8 +53,34 @@
       "evidence": {
         "source": "development/mission_continuity.json",
         "remaining": [
-          "Original approval provenance and finale continuity review"
-        ]
+          "Live private publication and player rendered-view verification",
+          "Mission and geographic semantic reconciliation; missing local placements and calibrated distances"
+        ],
+        "geography_revision": "3dfc341494e0df8481ef11e4710fb144278f71b4e0d4eb5d45c7754cce997140",
+        "recoveryEvidence": {
+          "siteVersion": 26,
+          "sourceSha256": "b5a1c0f091c51a7ecd1bd8077e2ec70525a57a8797ccd465900a3eff935c6a83",
+          "pins": 33,
+          "roadSegments": 16,
+          "artworkHashes": {
+            "valley.webp": {
+              "sha256": "3a122083dcecb9cff7722e39fb1370d5e0476fc9e1b7fe200e82b17db3ea5809",
+              "bytes": 897164
+            },
+            "plowed.webp": {
+              "sha256": "cd42116add54e61cc4810715c1769b9ea6aa3ca253eb90087271a182268ad206",
+              "bytes": 1074138
+            },
+            "winter.webp": {
+              "sha256": "4ddcdf81fcfc25be25e16541f0262c8be24062e202b0adbc950990d21f107cf9",
+              "bytes": 1050612
+            },
+            "aged.webp": {
+              "sha256": "b0873e80fa83cec8ba86634c359b33db7f769e5dacdec69544778493dc358f87",
+              "bytes": 897140
+            }
+          }
+        }
       }
     },
     {
@@ -99,10 +125,8 @@
         "browserRun": 51532276816,
         "verification": "automated browser passed for cited candidate",
         "remaining": [
-          "Published view verification",
-          "Approved baseline semantic closure",
-          "Recover current realistic Command Center atlas source and compare with repository schematic",
-          "Verify shared geographic revisions and published atlas/player-map parity after every applicable design change"
+          "Live private publication and player rendered-view verification",
+          "Mission and geographic semantic reconciliation; missing local placements and calibrated distances"
         ],
         "latestAtlasCommit": "f3a73a2d11faf5af9dee3221cbd13ef09014fae2",
         "canonRun": 51536198251,
@@ -115,7 +139,31 @@
         ],
         "latestRegressionCommit": "4af73d73f78074bf4d7c4b53b8e3d76c6ca7ea5a",
         "routeReview": "M17 regional schematic matches continuity exactly; M18 Brookhaven start is regional proxy for Mercer residence, destination proxy for hospital; M16 and M19 provisional. No new route approval inferred.",
-        "currentDiscrepancy": "User screenshot current realistic atlas differs from recovered schematic; exact published source not accessible in current session."
+        "geography_revision": "3dfc341494e0df8481ef11e4710fb144278f71b4e0d4eb5d45c7754cce997140",
+        "recoveryEvidence": {
+          "siteVersion": 26,
+          "sourceSha256": "b5a1c0f091c51a7ecd1bd8077e2ec70525a57a8797ccd465900a3eff935c6a83",
+          "pins": 33,
+          "roadSegments": 16,
+          "artworkHashes": {
+            "valley.webp": {
+              "sha256": "3a122083dcecb9cff7722e39fb1370d5e0476fc9e1b7fe200e82b17db3ea5809",
+              "bytes": 897164
+            },
+            "plowed.webp": {
+              "sha256": "cd42116add54e61cc4810715c1769b9ea6aa3ca253eb90087271a182268ad206",
+              "bytes": 1074138
+            },
+            "winter.webp": {
+              "sha256": "4ddcdf81fcfc25be25e16541f0262c8be24062e202b0adbc950990d21f107cf9",
+              "bytes": 1050612
+            },
+            "aged.webp": {
+              "sha256": "b0873e80fa83cec8ba86634c359b33db7f769e5dacdec69544778493dc358f87",
+              "bytes": 897140
+            }
+          }
+        }
       }
     },
     {
@@ -128,10 +176,8 @@
         "browserRun": 51532276816,
         "verification": "automated browser passed for cited candidate",
         "remaining": [
-          "Published view verification",
-          "Approved baseline semantic closure",
-          "Recover current realistic Command Center atlas source and compare with repository schematic",
-          "Verify shared geographic revisions and published atlas/player-map parity after every applicable design change"
+          "Live private publication and player rendered-view verification",
+          "Mission and geographic semantic reconciliation; missing local placements and calibrated distances"
         ],
         "latestAtlasCommit": "f3a73a2d11faf5af9dee3221cbd13ef09014fae2",
         "canonRun": 51536198251,
@@ -144,7 +190,31 @@
         ],
         "latestRegressionCommit": "4af73d73f78074bf4d7c4b53b8e3d76c6ca7ea5a",
         "routeReview": "M17 regional schematic matches continuity exactly; M18 Brookhaven start is regional proxy for Mercer residence, destination proxy for hospital; M16 and M19 provisional. No new route approval inferred.",
-        "currentDiscrepancy": "User screenshot current realistic atlas differs from recovered schematic; exact published source not accessible in current session."
+        "geography_revision": "3dfc341494e0df8481ef11e4710fb144278f71b4e0d4eb5d45c7754cce997140",
+        "recoveryEvidence": {
+          "siteVersion": 26,
+          "sourceSha256": "b5a1c0f091c51a7ecd1bd8077e2ec70525a57a8797ccd465900a3eff935c6a83",
+          "pins": 33,
+          "roadSegments": 16,
+          "artworkHashes": {
+            "valley.webp": {
+              "sha256": "3a122083dcecb9cff7722e39fb1370d5e0476fc9e1b7fe200e82b17db3ea5809",
+              "bytes": 897164
+            },
+            "plowed.webp": {
+              "sha256": "cd42116add54e61cc4810715c1769b9ea6aa3ca253eb90087271a182268ad206",
+              "bytes": 1074138
+            },
+            "winter.webp": {
+              "sha256": "4ddcdf81fcfc25be25e16541f0262c8be24062e202b0adbc950990d21f107cf9",
+              "bytes": 1050612
+            },
+            "aged.webp": {
+              "sha256": "b0873e80fa83cec8ba86634c359b33db7f769e5dacdec69544778493dc358f87",
+              "bytes": 897140
+            }
+          }
+        }
       }
     },
     {
@@ -218,10 +288,8 @@
         "source": "development/unified_command_center.html",
         "refreshRun": 51535135118,
         "remaining": [
-          "Private publication verification",
-          "Full tracker parity",
-          "Recover current realistic Command Center atlas source and compare with repository schematic",
-          "Verify shared geographic revisions and published atlas/player-map parity after every applicable design change"
+          "Live private publication and player rendered-view verification",
+          "Mission and geographic semantic reconciliation; missing local placements and calibrated distances"
         ],
         "criticalReview": {
           "reviewed": 140,
@@ -232,7 +300,31 @@
           "refreshRun": 51538187798,
           "scope": "Initial clause review; not full semantic closure or private publication verification"
         },
-        "currentDiscrepancy": "User screenshot current realistic atlas differs from recovered schematic; exact published source not accessible in current session."
+        "geography_revision": "3dfc341494e0df8481ef11e4710fb144278f71b4e0d4eb5d45c7754cce997140",
+        "recoveryEvidence": {
+          "siteVersion": 26,
+          "sourceSha256": "b5a1c0f091c51a7ecd1bd8077e2ec70525a57a8797ccd465900a3eff935c6a83",
+          "pins": 33,
+          "roadSegments": 16,
+          "artworkHashes": {
+            "valley.webp": {
+              "sha256": "3a122083dcecb9cff7722e39fb1370d5e0476fc9e1b7fe200e82b17db3ea5809",
+              "bytes": 897164
+            },
+            "plowed.webp": {
+              "sha256": "cd42116add54e61cc4810715c1769b9ea6aa3ca253eb90087271a182268ad206",
+              "bytes": 1074138
+            },
+            "winter.webp": {
+              "sha256": "4ddcdf81fcfc25be25e16541f0262c8be24062e202b0adbc950990d21f107cf9",
+              "bytes": 1050612
+            },
+            "aged.webp": {
+              "sha256": "b0873e80fa83cec8ba86634c359b33db7f769e5dacdec69544778493dc358f87",
+              "bytes": 897140
+            }
+          }
+        }
       }
     }
   ],

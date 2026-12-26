@@ -411,3 +411,9 @@ Adjacent mudroom jacket hook and the twelve acceptance criteria are approved. Th
 - M01-AC10: Truck door interaction initiates cinematic; HUD hidden
 - M01-AC11: Hospital arrival activates M02
 - M01-AC12: Save reload preserves completed interactions
+
+
+## DS-ATLAS — Existing artwork recovery and synchronization (2026-12-26)
+Preserve the recovered Command Center Atlas 1.37 artwork and 33 landmark positions; development/ashford_geography.json is the canonical 780 by 520 artwork-coordinate source for both the existing private atlas and Jack’s regional map.
+Artwork pixels and route waypoints are not physical world coordinates; do not invent missing mission placements, travel distances, route bends, or Nexus coordinates. Keep future player discoveries gated.
+Every geography update must update both map consumers from the same geographic revision and compare mission continuity, route topology, and terrain artwork before claiming synchronization. The recovered atlas scene numbering is historical; the current mission continuity register controls approved mission dates and IDs.
