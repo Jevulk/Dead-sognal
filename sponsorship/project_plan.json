@@ -86,15 +86,15 @@
   "tools": [
     {
       "name": "Unreal Engine",
-      "status": "license and free access verification pending"
+      "status": "Official license baseline reviewed; specific versions, third-party assets and distribution terms not fully validated; see WORKSTATION_READINESS.md"
     },
     {
       "name": "Godot",
-      "status": "license and free access verification pending"
+      "status": "Official license baseline reviewed; specific versions, third-party assets and distribution terms not fully validated; see WORKSTATION_READINESS.md"
     },
     {
       "name": "Blender",
-      "status": "license and free access verification pending"
+      "status": "Official license baseline reviewed; specific versions, third-party assets and distribution terms not fully validated; see WORKSTATION_READINESS.md"
     },
     {
       "name": "MetaHuman",
@@ -154,7 +154,7 @@
     },
     {
       "name": "FFmpeg",
-      "status": "license and free access verification pending"
+      "status": "Official license baseline reviewed; specific versions, third-party assets and distribution terms not fully validated; see WORKSTATION_READINESS.md"
     },
     {
       "name": "GitHub",
@@ -266,7 +266,13 @@
       "priority": "P0",
       "dependencies": [],
       "status": "open",
-      "evidence": [],
+      "evidence": [
+        {
+          "source": "sponsorship/WORKSTATION_READINESS.md",
+          "finding": "Cross-checked unchanged screening floor against official Unreal and Blender requirements; no accepted offer or workload qualification",
+          "stage": "partial evidence; task remains open"
+        }
+      ],
       "approval_required": false
     },
     {
@@ -288,7 +294,13 @@
       "priority": "P0",
       "dependencies": [],
       "status": "open",
-      "evidence": [],
+      "evidence": [
+        {
+          "source": "sponsorship/WORKSTATION_READINESS.md",
+          "finding": "Unofficial assumptions replaced by official sources for Unreal, Blender, Godot and FFmpeg; distribution-specific terms and remaining tools still open",
+          "stage": "partial evidence; task remains open"
+        }
+      ],
       "approval_required": false
     },
     {
@@ -311,7 +323,13 @@
       "priority": "P1",
       "dependencies": [],
       "status": "open",
-      "evidence": [],
+      "evidence": [
+        {
+          "source": "sponsorship/WORKSTATION_READINESS.md",
+          "finding": "Measured private V2 proxy frame 75; existing CPU only, from 0.638s median at 480x270/6 samples to 9.806s at 960x540/32 samples; no workstation performance claim",
+          "stage": "partial evidence; task remains open"
+        }
+      ],
       "approval_required": false
     },
     {

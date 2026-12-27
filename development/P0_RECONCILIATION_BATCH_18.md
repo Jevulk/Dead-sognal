@@ -1,0 +1,8 @@
+# Batch 18 — scoped evidence and hardware qualification
+Exact previous develop 02aa62a5af69c7c2a605726b45cab9f012465058: mobile 52042781450, preflight 52042781496, canon 52042781454, refresh 52042781453 passed. Existing index blob 610a957de4670c48c9ca93fbf21a215a278ca849 unchanged. Prior shelter proxy fix verified only in browser, physical device and campaign remain open.
+
+Ground collision audit uses real prototype functions via Node VM. Half-unit cardinal grid BFS from spawn: cabinet and gate front accessible; radio inaccessible locked, accessible powered (165 half-unit steps to sampled reachable radio cell, not calibrated map length), inaccessible relocked. 40 active open-state solid walls match objects. Negative control removing actual gate unlock wall removal fails the expected assertion. Four sampled hard limits (-45,10), (45,10), (0,22), (0,-120) have no corresponding blocking geometry. They are genuine prototype gaps, not approval to reposition/invent terrain. Contextual vault, ladder and ledge excluded. Added independent gate render/collision/persistence and precollected salvage browser cases; exact new CI pending.
+
+No storyline, mission, dialogue, atlas, player map, art or release changed. Master approval/requirements gates unchanged; no broad acceptance, no mission 19 advancement. The existing prototype is not authoritative geography.
+
+Separate sponsorship records: official hardware/software screening, unchanged floor, local V2 render benchmark, source-specific licensing follow-up (sponsorship/WORKSTATION_READINESS.md). No spending or outreach, no engine change, no target hardware qualification. Trackers updated, private site live synchronization still requires post-commit verification.

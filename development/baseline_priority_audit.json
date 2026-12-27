@@ -227,7 +227,74 @@
           "acceptance": "Inspect each blocked route for visible physical cause and verify eligible alternate route",
           "blocker": "Split compound behavior where necessary; confirm source, fixtures and executable test before admission"
         }
-      ]
+      ],
+      "prototypeEvidence": {
+        "scope": "Existing prototype ground collision and depot access, BASE-TRV-02 and scoped BASE-REST-01 test addition; no production geographic change",
+        "baseline_commit": "02aa62a5af69c7c2a605726b45cab9f012465058",
+        "index_blob": "610a957de4670c48c9ca93fbf21a215a278ca849",
+        "state": "local_geometry_verified_browser_pending",
+        "test": "testing/check_depot_route.cjs",
+        "results": {
+          "cabinet": true,
+          "gateFront": true,
+          "lockedRadio": false,
+          "radio": true,
+          "restoredRadio": false,
+          "openWalls": 40,
+          "geometricWalls": 40,
+          "routeSteps": 166,
+          "radioCell": [
+            11,
+            -63.5
+          ],
+          "invisibleEdges": [
+            {
+              "edge": [
+                -45,
+                10
+              ],
+              "blocked": true,
+              "physical": false
+            },
+            {
+              "edge": [
+                45,
+                10
+              ],
+              "blocked": true,
+              "physical": false
+            },
+            {
+              "edge": [
+                0,
+                22
+              ],
+              "blocked": true,
+              "physical": false
+            },
+            {
+              "edge": [
+                0,
+                -120
+              ],
+              "blocked": true,
+              "physical": false
+            }
+          ],
+          "contextualRoutes": [
+            "vault",
+            "ladder",
+            "ledge"
+          ]
+        },
+        "negative_control": "Removing actual power-unlock collision operation in temporary mutant fails powered-ground-route assertion",
+        "remaining": [
+          "Four sampled invisible hard world edges lack corresponding physical obstruction; resolve against authoritative atlas and terrain before edit",
+          "Contextual traversal, physical iPhone and campaign acceptance not established",
+          "New browser gate/restoration and precollected part cases pending exact CI"
+        ],
+        "record": "development/P0_RECONCILIATION_BATCH_18.md"
+      }
     },
     {
       "id": "BASE-SAVE-01",
@@ -402,7 +469,13 @@
           "acceptance": "Collect required part before accepting repair quest; verify no duplicate collection required",
           "blocker": "Split compound behavior where necessary; confirm source, fixtures and executable test before admission"
         }
-      ]
+      ],
+      "prototypeEvidence": {
+        "scope": "Prototype salvage before shelter discovery; not quest acceptance or full mission semantics",
+        "state": "browser regression added; exact CI pending",
+        "test": "BASE-REST-01 precollected machine component repairs newly discovered shelter",
+        "record": "development/P0_RECONCILIATION_BATCH_18.md"
+      }
     },
     {
       "id": "BASE-REST-02",
@@ -499,10 +572,12 @@
       ],
       "prototypeEvidence": {
         "scope": "visible shelter component in existing prototype only",
-        "state": "implemented local logic tested; exact browser verification pending",
+        "state": "scoped browser verified",
         "test": "TEST-BASE-REST-03-PROTOTYPE",
         "candidate_index_blob": "610a957de4670c48c9ca93fbf21a215a278ca849",
-        "record": "development/MILESTONE_EXECUTION_PLAN.md"
+        "record": "development/MILESTONE_EXECUTION_PLAN.md",
+        "verified_commit": "02aa62a5af69c7c2a605726b45cab9f012465058",
+        "mobile_run_id": 52042781450
       }
     },
     {

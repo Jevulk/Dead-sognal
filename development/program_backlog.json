@@ -2982,7 +2982,7 @@
       "title": "Render visible installed prototype shelter component after repair",
       "track": "A",
       "priority": "P0",
-      "status": "ongoing",
+      "status": "verified",
       "requires": [
         "FIX-PROTOTYPE-PAUSED-INPUT"
       ],
@@ -2998,13 +2998,98 @@
         "implementation": "Existing shelterReady checkpoint state determines visibility of one mounted proxy component; no new save field or economy rule.",
         "local_test": "testing/check_shelter_visual.cjs",
         "browser_test": "BASE-REST-03 prototype shelter visibly installs component and persists on recovery",
-        "evidence": "Exact prior source failed visible-object count after repair. Four isolated actual render-filter/use/recovery scenarios pass; new browser test checks pixel difference, unchanged failed interaction, repeat and recovery. Browser and physical iPhone pending.",
-        "state": "implemented_local_logic_tested_pending_ci",
+        "evidence": "Exact candidate mobile CI passed 52042781450; prior baseline negative and local logic tests passed. Physical iPhone, final art and campaign acceptance remain unverified.",
+        "state": "implemented_browser_tested",
         "requirements_draft": 589,
         "release": "not published",
-        "runner_admission": "not enqueued; approved scoped milestone defect repair"
+        "runner_admission": "not enqueued; approved scoped milestone defect repair",
+        "verified_commit": "02aa62a5af69c7c2a605726b45cab9f012465058",
+        "mobile_run_id": 52042781450
       },
-      "verification": "pending exact candidate GitHub mobile tests",
+      "verification": "Exact mobile gate 52042781450 passed; physical device and campaign acceptance pending",
+      "release": "not published"
+    },
+    {
+      "id": "VERIFY-PROTOTYPE-DEPOT-ROUTE",
+      "title": "Verify existing powered depot obstruction and precollected repair component; record invisible world limits",
+      "track": "A",
+      "priority": "P0",
+      "status": "ongoing",
+      "requires": [
+        "FIX-PROTOTYPE-SHELTER-VISUAL"
+      ],
+      "source": "development/baseline_priority_audit.json BASE-TRV-02, BASE-REST-01",
+      "test_id": "TEST-BASE-TRV-02-PROTOTYPE",
+      "code_target": "testing/check_depot_route.cjs; testing/mobile.spec.cjs; existing index.html unchanged",
+      "acceptance": "Reach cabinet and gate on foot, no access while locked, rendered and solid gate removed after power, persistent on recovery; prior salvage counts; separate unknown world edges remain open",
+      "coverage": {
+        "scope": "Existing prototype ground collision and depot access, BASE-TRV-02 and scoped BASE-REST-01 test addition; no production geographic change",
+        "baseline_commit": "02aa62a5af69c7c2a605726b45cab9f012465058",
+        "index_blob": "610a957de4670c48c9ca93fbf21a215a278ca849",
+        "state": "local_geometry_verified_browser_pending",
+        "test": "testing/check_depot_route.cjs",
+        "results": {
+          "cabinet": true,
+          "gateFront": true,
+          "lockedRadio": false,
+          "radio": true,
+          "restoredRadio": false,
+          "openWalls": 40,
+          "geometricWalls": 40,
+          "routeSteps": 166,
+          "radioCell": [
+            11,
+            -63.5
+          ],
+          "invisibleEdges": [
+            {
+              "edge": [
+                -45,
+                10
+              ],
+              "blocked": true,
+              "physical": false
+            },
+            {
+              "edge": [
+                45,
+                10
+              ],
+              "blocked": true,
+              "physical": false
+            },
+            {
+              "edge": [
+                0,
+                22
+              ],
+              "blocked": true,
+              "physical": false
+            },
+            {
+              "edge": [
+                0,
+                -120
+              ],
+              "blocked": true,
+              "physical": false
+            }
+          ],
+          "contextualRoutes": [
+            "vault",
+            "ladder",
+            "ledge"
+          ]
+        },
+        "negative_control": "Removing actual power-unlock collision operation in temporary mutant fails powered-ground-route assertion",
+        "remaining": [
+          "Four sampled invisible hard world edges lack corresponding physical obstruction; resolve against authoritative atlas and terrain before edit",
+          "Contextual traversal, physical iPhone and campaign acceptance not established",
+          "New browser gate/restoration and precollected part cases pending exact CI"
+        ],
+        "record": "development/P0_RECONCILIATION_BATCH_18.md"
+      },
+      "verification": "Local geometry pass, exact browser tests pending",
       "release": "not published"
     }
   ],

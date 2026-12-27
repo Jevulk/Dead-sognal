@@ -22,6 +22,7 @@ jobs:
           node testing/check_recovery_panel.cjs
           node testing/check_paused_input.cjs
           node testing/check_shelter_visual.cjs
+          node testing/check_depot_route.cjs
       - run: npm install --no-save --no-package-lock @playwright/test@1.56.1
       - run: npx playwright install --with-deps webkit chromium
       - run: npx playwright test --config=testing/playwright.config.cjs

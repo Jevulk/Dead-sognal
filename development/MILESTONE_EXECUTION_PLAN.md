@@ -26,3 +26,8 @@ Sponsorship runs independently: see sponsorship/MILESTONE_ACCEPTANCE.md. Mission
 
 ## Batch 17 scoped implementation evidence
 BASE-REST-03: the existing prototype shelter body and coordinates are unchanged; a single installed component is rendered only from the existing shelterReady checkpoint field. Exact baseline failed the visible-object regression. Candidate passes independent isolated actual render-filter/repair/recovery cases; mobile browser test asserts actual render pixel difference and repeat/recovery equality. This is a provisional proxy visual, not final approved shelter artwork, campaign restoration acceptance, or a new geographic decision. Exact candidate mobile gate is pending.
+
+## Batch 18 bounded verification
+- BASE-REST-03: exact develop 02aa62a5af69c7c2a605726b45cab9f012465058 passed mobile gate 52042781450, including render pixel and recovery evidence. Physical iPhone, production art and campaign requirements still open.
+- BASE-TRV-02: actual source ground-grid search reaches cabinet and gate before power, cannot reach radio while locked, can reach radio after unlock, and cannot after restoring locked state. All 40 open-state solid walls match rendered geometry. Four world-edge hard limits have no matching physical obstacle in sampled locations; do not invent atlas geometry to close them. Contextual routes are outside this ground search.
+- BASE-REST-01: added scoped browser case for salvage before shelter discovery; does not establish full quest acceptance. New browser tests awaiting exact candidate CI. Game source and atlas unchanged, 589 draft requirements remain blocked from broad admission.

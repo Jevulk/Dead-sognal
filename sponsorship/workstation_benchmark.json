@@ -1,0 +1,63 @@
+{
+  "blender": "4.3.2",
+  "device": "CPU",
+  "threads": 6,
+  "frame": 75,
+  "denoise": false,
+  "rows": [
+    {
+      "label": "warmup",
+      "width": 480,
+      "height": 270,
+      "samples": 6,
+      "wall_seconds": 1.117,
+      "bytes": 232957
+    },
+    {
+      "label": "baseline_a",
+      "width": 480,
+      "height": 270,
+      "samples": 6,
+      "wall_seconds": 0.619,
+      "bytes": 232957
+    },
+    {
+      "label": "baseline_b",
+      "width": 480,
+      "height": 270,
+      "samples": 6,
+      "wall_seconds": 0.656,
+      "bytes": 232957
+    },
+    {
+      "label": "quality_a",
+      "width": 480,
+      "height": 270,
+      "samples": 32,
+      "wall_seconds": 2.645,
+      "bytes": 195285
+    },
+    {
+      "label": "quality_b",
+      "width": 480,
+      "height": 270,
+      "samples": 32,
+      "wall_seconds": 2.922,
+      "bytes": 195285
+    },
+    {
+      "label": "detail",
+      "width": 960,
+      "height": 540,
+      "samples": 32,
+      "wall_seconds": 9.806,
+      "bytes": 751630
+    }
+  ],
+  "scope": "Private V2 proxy, local CPU workload only; not target hardware or release quality",
+  "source_sha256": "862e599f5fcbf55081adc186915cded2879a39875176a0b7217089356a640eb2",
+  "baseline_median_seconds": 0.6375,
+  "quality_median_seconds": 2.7835,
+  "detail_seconds": 9.806,
+  "detail_vs_baseline_ratio": 15.38
+}

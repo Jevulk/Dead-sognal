@@ -224,3 +224,43 @@ test('BASE-REST-03 prototype shelter visibly installs component and persists on 
  expect(r.repeat).toEqual(r.repaired);expect(r.recovered).toEqual(r.repaired);
  await info.attach('shelter-visual-evidence',{body:JSON.stringify(r),contentType:'application/json'});
 });
+
+// Scope: actual existing prototype gate geometry and committed power; no world-boundary or campaign claim.
+test('BASE-TRV-02 depot restoration removes rendered obstruction and persists',async({page},info)=>{
+ const r=await page.evaluate(()=>{
+  resetInputs();armed=false;bot.active=false;bot.salvaged=true;clue=true;parts=1;power=false;syncDepotGate();
+  stance=gait=landing=0;crouched=false;climb=null;py=floor=0;yaw=bodyYaw=0;pitch=.12;
+  const atGate=()=>{px=11;pz=-57.9;py=floor=0;yaw=bodyYaw=0;pitch=.12};
+  const check=()=>{
+   let drawn=0;const original=mesh;mesh=(o,polys)=>{if(o===depotGate.model)drawn++;return original(o,polys)};
+   try{render()}finally{mesh=original}
+   return {drawn,solid:walls.includes(depotGate.wall),power,blocked:blocked(12,-60)};
+  };
+  atGate();saveCheckpoint();const locked=check();
+  px=2;pz=-28;py=floor=0;use();const committed={power,parts,checkpoint:checkpoint.power};
+  atGate();const opened=check();power=false;syncDepotGate();recover();
+  atGate();const recovered=check();
+  return {locked,committed,opened,recovered};
+ });
+ expect(r.locked).toEqual({drawn:1,solid:true,power:false,blocked:true});
+ expect(r.committed).toEqual({power:true,parts:0,checkpoint:true});
+ expect(r.opened).toEqual({drawn:0,solid:false,power:true,blocked:false});
+ expect(r.recovered).toEqual(r.opened);
+ await info.attach('depot-route-render-evidence',{body:JSON.stringify(r),contentType:'application/json'});
+});
+
+// BASE-REST-01 prototype only: component collected before shelter discovery is usable without repeated salvage.
+test('BASE-REST-01 precollected machine component repairs newly discovered shelter',async({page})=>{
+ const r=await page.evaluate(()=>{
+  shelterFound=false;shelterReady=false;salvage=0;bot.active=false;bot.salvaged=false;
+  px=bot.x;pz=bot.z;py=floor=0;nearby=null;use();
+  const prior={salvage,found:shelterFound,botSalvaged:bot.salvaged};
+  px=shelter.x;pz=shelter.z;py=floor=0;use();
+  const restored={salvage,found:shelterFound,ready:shelterReady};
+  use();const repeat=salvage;recover();
+  return {prior,restored,repeat,recovered:{salvage,found:shelterFound,ready:shelterReady}};
+ });
+ expect(r.prior).toEqual({salvage:1,found:false,botSalvaged:true});
+ expect(r.restored).toEqual({salvage:0,found:true,ready:true});
+ expect(r.repeat).toBe(0);expect(r.recovered).toEqual(r.restored);
+});
