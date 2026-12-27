@@ -62,6 +62,10 @@
           "decision": "DEC-HAVEN-FLEET-20261226",
           "source": "development/decision_traceability.json",
           "status": "approved naming and source reconciliation; applicable downstream verification pending"
+        },
+        "p0Batch03": {
+          "record": "development/P0_RECONCILIATION_BATCH_03.md",
+          "status": "26 source sections/direction anchors recovered for M04–08; exact approvals, geography, implementation and publication remain open"
         }
       }
     },
@@ -107,6 +111,10 @@
           "decision": "DEC-HAVEN-FLEET-20261226",
           "source": "development/decision_traceability.json",
           "status": "approved naming and source reconciliation; applicable downstream verification pending"
+        },
+        "p0Batch03": {
+          "record": "development/P0_RECONCILIATION_BATCH_03.md",
+          "status": "26 source sections/direction anchors recovered for M04–08; exact approvals, geography, implementation and publication remain open"
         }
       }
     },
@@ -126,6 +134,10 @@
           "decision": "DEC-HAVEN-FLEET-20261226",
           "source": "development/decision_traceability.json",
           "status": "approved naming and source reconciliation; applicable downstream verification pending"
+        },
+        "p0Batch03": {
+          "record": "development/P0_RECONCILIATION_BATCH_03.md",
+          "status": "26 source sections/direction anchors recovered for M04–08; exact approvals, geography, implementation and publication remain open"
         }
       }
     },
@@ -147,6 +159,10 @@
           "decision": "DEC-HAVEN-FLEET-20261226",
           "source": "development/decision_traceability.json",
           "status": "approved naming and source reconciliation; applicable downstream verification pending"
+        },
+        "p0Batch03": {
+          "record": "development/P0_RECONCILIATION_BATCH_03.md",
+          "status": "26 source sections/direction anchors recovered for M04–08; exact approvals, geography, implementation and publication remain open"
         }
       }
     },
@@ -208,6 +224,10 @@
               "bytes": 897140
             }
           }
+        },
+        "p0Batch03": {
+          "record": "development/P0_RECONCILIATION_BATCH_03.md",
+          "status": "26 source sections/direction anchors recovered for M04–08; exact approvals, geography, implementation and publication remain open"
         }
       }
     },
@@ -259,6 +279,10 @@
               "bytes": 897140
             }
           }
+        },
+        "p0Batch03": {
+          "record": "development/P0_RECONCILIATION_BATCH_03.md",
+          "status": "26 source sections/direction anchors recovered for M04–08; exact approvals, geography, implementation and publication remain open"
         }
       }
     },
@@ -276,6 +300,10 @@
           "decision": "DEC-HAVEN-FLEET-20261226",
           "source": "development/decision_traceability.json",
           "status": "approved naming and source reconciliation; applicable downstream verification pending"
+        },
+        "p0Batch03": {
+          "record": "development/P0_RECONCILIATION_BATCH_03.md",
+          "status": "26 source sections/direction anchors recovered for M04–08; exact approvals, geography, implementation and publication remain open"
         }
       }
     },
@@ -361,6 +389,10 @@
           "decision": "DEC-HAVEN-FLEET-20261226",
           "source": "development/decision_traceability.json",
           "status": "approved naming and source reconciliation; applicable downstream verification pending"
+        },
+        "p0Batch03": {
+          "record": "development/P0_RECONCILIATION_BATCH_03.md",
+          "status": "26 source sections/direction anchors recovered for M04–08; exact approvals, geography, implementation and publication remain open"
         }
       }
     },
@@ -416,6 +448,10 @@
           "decision": "DEC-HAVEN-FLEET-20261226",
           "source": "development/decision_traceability.json",
           "status": "approved naming and source reconciliation; applicable downstream verification pending"
+        },
+        "p0Batch03": {
+          "record": "development/P0_RECONCILIATION_BATCH_03.md",
+          "status": "26 source sections/direction anchors recovered for M04–08; exact approvals, geography, implementation and publication remain open"
         }
       }
     }

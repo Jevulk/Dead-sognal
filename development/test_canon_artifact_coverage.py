@@ -89,3 +89,35 @@ class HavenFleetNamingTests(unittest.TestCase):
         self.assertEqual(decisions["DEC-014"]["superseded_by"], fleet["decision"])
         self.assertEqual(decisions[fleet["decision"]]["supersedes"], "DEC-014")
         self.assertEqual(set(decisions[fleet["decision"]]["requirement_ids"]), {"DS-HAVEN-FLEET-01","DS-HAVEN-FLEET-02","DS-HAVEN-FLEET-03"})
+
+class OpeningSceneEvidenceTests(unittest.TestCase):
+    def test_source_recovery_is_not_scene_approval_or_runtime_verification(self):
+        import json
+        from pathlib import Path
+        root = Path(__file__).resolve().parent
+        missions = {m["id"]:m for m in json.loads((root/"mission_continuity.json").read_text())["missions"]}
+        expected = {4:5,5:4,6:4,7:6,8:7}
+        literals = []
+        handoffs = []
+        for mid,n in expected.items():
+            review = missions[mid]["objectiveReview"]
+            self.assertEqual(review["status"],"pending_scene_level_verification")
+            rows = review["sceneCoverage"]
+            self.assertEqual(len(rows),n)
+            self.assertEqual(len({r["evidenceId"] for r in rows}),n)
+            for row in rows:
+                self.assertEqual(row["source"],missions[mid]["source"])
+                self.assertIn("pending",row["approvalStatus"])
+                self.assertEqual(row["implementationStatus"],"not verified")
+                self.assertEqual(row["testStatus"],"not executed")
+                self.assertTrue(row["sourceAction"])
+                if mid == 5:
+                    self.assertIn("direction anchor only",row["boundaryStatus"])
+                if row["objectiveText"] is not None:
+                    literals.append(row["objectiveText"])
+            handoffs.extend(review["sourceHandoffs"])
+        self.assertEqual(literals,["Finish the service route"])
+        self.assertEqual(handoffs,[
+            {"to":5,"objectiveText":"Reach the Mercer residence"},
+            {"to":7,"objectiveText":"Find the Route 12 dispatch record"},
+            {"to":9,"objectiveText":"Compare the corrected intake list with Claire’s handoff"}])

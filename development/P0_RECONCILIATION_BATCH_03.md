@@ -1,0 +1,12 @@
+# P0 reconciliation batch 03 — opening mission scene evidence
+
+Source: Library DEAD-SIGNAL-Story-Lock-v1.37.md (B139, B141, B146, B151–155), current master supplement, and current mission continuity register. This batch recovers 26 section/direction anchors: M04 five; M05 four (not numbered scenes); M06 four; M07 six; M08 seven. Source actions, outcomes, limited literal objectives and handoffs are separated from final authored scene boundaries, approvals, implementation and tests. Do not read source headings as HUD objective text. The older source is not a substitute for explicit approvals.
+
+## Reconciliation
+- M04–05: retain Watcher HW-1047, truck at CPA crossing, no-shot route; preserve initial damage, dam integrity and visibility. B142's older M17 reference is superseded by M19 Both Banks (2048), Hawthorne Dam official name.
+- M06: retain witness lead and unique Route 12 stub; older exclusion of neighbor care superseded by M01 approved care, without new upkeep objectives.
+- M07–08: preserve evidence chain, optional recording, finite fight and alternate routes, pedestrian-only clearance, dated progression, separate driver identities and genuine rescue. Preserve later M13 personal betrayal, not the old M11 placement. No early Voss revelation or alliance.
+- Exact source objective literals: Finish the service route (M04), Reach the Mercer residence (M05 handoff), Find the Route 12 dispatch record (M07 handoff), Compare the corrected intake list with Claire’s handoff (M09 handoff). No other exact HUD strings inferred.
+- Map dependencies: restaurant/tower/dam sightline, CPA bay, home-side hospital walk, canopy and west bay, depot/freight hall, underpass, relief corridor, Annex and yard; local placements and distances require validation. No artwork, coordinates, road geometry, atlas size or route changes.
+- Requirements and tests: existing objective/knowledge gate, persistent world/evidence, assistance, encounter and checkpoint policy applies; do not assert runtime coverage or create new approved requirements from historical prose. Structural coverage test verifies evidence count, provenance and non-promotion. Dialogue source unchanged; exact completeness still open.
+- All affected artifact gate statuses remain pending. Command Center source snapshots regenerated; private publication and rendered/player verification not performed. Next: M02–03 and M09–18 scene source recovery, exact dialogue and objective reconciliation, calibrated geographic dependencies and acceptance tests.

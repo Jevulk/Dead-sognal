@@ -9,7 +9,8 @@
     "Library DEAD_SIGNAL_Master_Game_Design.pdf",
     "Library DEAD-SIGNAL-Story-Lock-v1.37.md",
     "Library DEAD-SIGNAL-Dialogue-v1.37.csv",
-    "development/P0_RECONCILIATION_BATCH_01.md"
+    "development/P0_RECONCILIATION_BATCH_01.md",
+    "development/P0_RECONCILIATION_BATCH_03.md"
   ],
   "missions": [
     {
@@ -294,7 +295,68 @@
       "objectiveReview": {
         "status": "pending_scene_level_verification",
         "policy": "objectivePolicy",
-        "sceneCoverage": [],
+        "sceneCoverage": [
+          {
+            "evidenceId": "M04-E01",
+            "heading": "Leaving the crossing",
+            "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B139",
+            "boundaryStatus": "original numbered source section; final authored boundary unverified",
+            "sourceAction": "Successful override/sign-off; stow tools and drive service route; elapsed day via work orders.",
+            "objectiveText": "Finish the service route",
+            "sourceOutcome": null,
+            "approvalStatus": "source-recovered; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M04-E02",
+            "heading": "Last call",
+            "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B139",
+            "boundaryStatus": "original numbered source section; final authored boundary unverified",
+            "sourceAction": "Last cabinet; truck departure; dispatch reports systems failures; Claire call follows.",
+            "objectiveText": null,
+            "sourceOutcome": null,
+            "approvalStatus": "source-recovered; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M04-E03",
+            "heading": "18:48 | Still connected",
+            "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B139",
+            "boundaryStatus": "original numbered source section; final authored boundary unverified",
+            "sourceAction": "Claire reports changed destination from hospital bus; one failed redial; Route 12 already across; hide diversion/containment.",
+            "objectiveText": null,
+            "sourceOutcome": null,
+            "approvalStatus": "source-recovered; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M04-E04",
+            "heading": "18:50–18:51 | The view north",
+            "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B139",
+            "boundaryStatus": "original numbered source section; final authored boundary unverified",
+            "sourceAction": "Player frees grocery cart wheel; no timer; tower collapse and dam equipment blast from Jack's viewpoint; dam structure and flow intact.",
+            "objectiveText": null,
+            "sourceOutcome": "Woman reaches safety; return control on foot.",
+            "approvalStatus": "source-recovered; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M04-E05",
+            "heading": "Before 18:54 | Back in the truck",
+            "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B139",
+            "boundaryStatus": "original numbered source section; final authored boundary unverified",
+            "sourceAction": "Return to truck; drive to existing CPA bay; park; closure and HW-1047 Watcher recognition.",
+            "objectiveText": null,
+            "sourceOutcome": "Direct transfer to M05; truck remains for cover.",
+            "approvalStatus": "source-recovered; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          }
+        ],
         "recoveredEventInventory": {
           "status": "historical source headings and event anchors only; not a full scene approval or exact objective wording",
           "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B139",
@@ -325,7 +387,17 @@
               "objectiveText": null
             }
           ]
-        }
+        },
+        "sourceHandoffs": [
+          {
+            "to": 5,
+            "objectiveText": "Reach the Mercer residence"
+          }
+        ],
+        "reconciliationNotes": [
+          "B142 historical M17 dam repair superseded by M19 Both Banks 2048; Hawthorne Dam official name. No map edit.",
+          "Exact restaurant curb, view cone and service bay not calibrated."
+        ]
       },
       "machineIdentity": {
         "id": "HW-1047",
@@ -354,7 +426,56 @@
       "objectiveReview": {
         "status": "pending_scene_level_verification",
         "policy": "objectivePolicy",
-        "sceneCoverage": [],
+        "sceneCoverage": [
+          {
+            "evidenceId": "M05-E01",
+            "heading": "Crossing containment and denied override",
+            "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B141",
+            "boundaryStatus": "direction anchor only",
+            "sourceAction": "Watcher recognizes Jack; maintenance override denied; barrier remains closed.",
+            "objectiveText": null,
+            "sourceOutcome": null,
+            "approvalStatus": "source-recovered; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M05-E02",
+            "heading": "Diagnostic, dispatch attempt and release check",
+            "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B141",
+            "boundaryStatus": "direction anchor only",
+            "sourceAction": "Compress forty story minutes through checks; traffic retreats and exposes entry.",
+            "objectiveText": null,
+            "sourceOutcome": null,
+            "approvalStatus": "source-recovered; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M05-E03",
+            "heading": "Credible no-shot route via maintenance access",
+            "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B141",
+            "boundaryStatus": "direction anchor only",
+            "sourceAction": "Repeat morning blind spot; warning and possible Guardian response; no mandatory fire.",
+            "objectiveText": null,
+            "sourceOutcome": null,
+            "approvalStatus": "source-recovered; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M05-E04",
+            "heading": "Return to empty driveway; Rosco safe inside",
+            "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B141",
+            "boundaryStatus": "direction anchor only",
+            "sourceAction": "Reach driveway after 19:34; truck remains at crossing.",
+            "objectiveText": null,
+            "sourceOutcome": "Handoff M06; Rosco safe inside; approved neighbor care remains in force.",
+            "approvalStatus": "source-recovered; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          }
+        ],
         "recoveredEventInventory": {
           "status": "historical source headings and event anchors only; not a full scene approval or exact objective wording",
           "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B141",
@@ -380,7 +501,11 @@
               "objectiveText": null
             }
           ]
-        }
+        },
+        "sourceHandoffs": [],
+        "reconciliationNotes": [
+          "B141 is approved direction, not numbered scenes; exact choreography and checkpoint coverage open."
+        ]
       },
       "machineIdentity": {
         "id": "HW-1047",
@@ -410,7 +535,56 @@
       "objectiveReview": {
         "status": "pending_scene_level_verification",
         "policy": "objectivePolicy",
-        "sceneCoverage": [],
+        "sceneCoverage": [
+          {
+            "evidenceId": "M06-E01",
+            "heading": "The third set of footsteps",
+            "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B146",
+            "boundaryStatus": "original numbered source section; final authored boundary unverified",
+            "sourceAction": "Dark house; optional petting and upstairs check; no mandatory sweep; empty key hook; Rosco remains safe.",
+            "objectiveText": null,
+            "sourceOutcome": null,
+            "approvalStatus": "source-recovered; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M06-E02",
+            "heading": "The notice",
+            "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B146",
+            "boundaryStatus": "original numbered source section; final authored boundary unverified",
+            "sourceAction": "17:30 evacuation circular; neighbor confirms west bay, lift and Emma; preserve early inspection and replayable witness entry.",
+            "objectiveText": null,
+            "sourceOutcome": "Bay lead cannot be erased by dialogue choice.",
+            "approvalStatus": "source-recovered; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M06-E03",
+            "heading": "Hospital approach",
+            "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B146",
+            "boundaryStatus": "original numbered source section; final authored boundary unverified",
+            "sourceAction": "Walk from driveway; avoid unit by ambulance cover or covered walk; warning and safe retreat; find family car; no duplicate trip if rail found first.",
+            "objectiveText": null,
+            "sourceOutcome": null,
+            "approvalStatus": "source-recovered; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M06-E04",
+            "heading": "The empty rail",
+            "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B146",
+            "boundaryStatus": "original numbered source section; final authored boundary unverified",
+            "sourceAction": "Match west bay, lift and time to unique Route 12 stub; pocket copy; wrong matches inspectable; solved evidence retained.",
+            "objectiveText": null,
+            "sourceOutcome": "Handoff to M07; exact next objective: Find the Route 12 dispatch record.",
+            "approvalStatus": "source-recovered; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          }
+        ],
         "recoveredEventInventory": {
           "status": "historical source headings and event anchors only; not a full scene approval or exact objective wording",
           "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B146",
@@ -436,7 +610,17 @@
               "objectiveText": null
             }
           ]
-        }
+        },
+        "sourceHandoffs": [
+          {
+            "to": 7,
+            "objectiveText": "Find the Route 12 dispatch record"
+          }
+        ],
+        "reconciliationNotes": [
+          "B146 legacy no-neighbor-care sentence superseded by M01 approved care; keep witness scene separate from care obligations.",
+          "Exact parking canopy, bay, lift sightline and pedestrian geometry pending."
+        ]
       }
     },
     {
@@ -458,7 +642,80 @@
       "objectiveReview": {
         "status": "pending_scene_level_verification",
         "policy": "objectivePolicy",
-        "sceneCoverage": [],
+        "sceneCoverage": [
+          {
+            "evidenceId": "M07-E01",
+            "heading": "22:00 | Get inside dispatch",
+            "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B151",
+            "boundaryStatus": "original numbered source section; final authored boundary unverified",
+            "sourceAction": "Match depot stamp; break sight or divert patrol using cages; shutter can reopen after retreat.",
+            "objectiveText": null,
+            "sourceOutcome": "Save inside.",
+            "approvalStatus": "source-recovered; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M07-E02",
+            "heading": "Restore local dispatch",
+            "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B151",
+            "boundaryStatus": "original numbered source section; final authored boundary unverified",
+            "sourceAction": "Trace feed, isolate branch, route to standby, test lamp; wrong selection resets without losing protected power.",
+            "objectiveText": null,
+            "sourceOutcome": "Local relay and printer restored; regional link remains dark.",
+            "approvalStatus": "source-recovered; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M07-E03",
+            "heading": "Before 02:00 | One radio",
+            "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B151",
+            "boundaryStatus": "original numbered source section; final authored boundary unverified",
+            "sourceAction": "Optional 20:12 recording first heard at depot; reply once; interruptions resume; replay retains transcript without repeat reply; lost destination unrecoverable.",
+            "objectiveText": null,
+            "sourceOutcome": null,
+            "approvalStatus": "source-recovered; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M07-E04",
+            "heading": "02:00 | Follow the paper",
+            "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B151",
+            "boundaryStatus": "original numbered source section; final authored boundary unverified",
+            "sourceAction": "Match route ID and service date; 16:10 amendment before 17:30 circular; fairgrounds count excludes Twelve; obtain Ashford prefix and receiving code.",
+            "objectiveText": null,
+            "sourceOutcome": "Keep paper/reprint/journal; no required audio.",
+            "approvalStatus": "source-recovered; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M07-E05",
+            "heading": "The road is gone",
+            "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B151",
+            "boundaryStatus": "original numbered source section; final authored boundary unverified",
+            "sourceAction": "Wrecks block both lanes and pedestrian access; crew exposes south service door; no invisible wall.",
+            "objectiveText": null,
+            "sourceOutcome": null,
+            "approvalStatus": "source-recovered; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M07-E06",
+            "heading": "02:00–06:51 | Stay close to the crews",
+            "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B151",
+            "boundaryStatus": "original numbered source section; final authored boundary unverified",
+            "sourceAction": "Shelter beside dispatch; optional exploration before commitment; night recovery montage; door exposed at dawn, vehicle lanes still blocked.",
+            "objectiveText": null,
+            "sourceOutcome": "Distinct pre-rest and dawn saves; M08 begins without replay.",
+            "approvalStatus": "source-recovered; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          }
+        ],
         "recoveredEventInventory": {
           "status": "historical source headings and event anchors only; not a full scene approval or exact objective wording",
           "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B151",
@@ -494,7 +751,12 @@
               "objectiveText": null
             }
           ]
-        }
+        },
+        "sourceHandoffs": [],
+        "reconciliationNotes": [
+          "B151 detailed source, individual approval and final HUD strings pending.",
+          "Route endpoint sequence retained; no calibrated route or distance claimed."
+        ]
       }
     },
     {
@@ -517,7 +779,92 @@
       "objectiveReview": {
         "status": "pending_scene_level_verification",
         "policy": "objectivePolicy",
-        "sceneCoverage": [],
+        "sceneCoverage": [
+          {
+            "evidenceId": "M08-E01",
+            "heading": "Day two, 06:51 | The south door",
+            "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B152",
+            "boundaryStatus": "original numbered source section; final authored boundary unverified",
+            "sourceAction": "CPA key; stabilized truck; officer genuinely saves Jack before combat choice; preserve same identity.",
+            "objectiveText": null,
+            "sourceOutcome": null,
+            "approvalStatus": "source-recovered; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M08-E02",
+            "heading": "Morning | Open the maintenance walk",
+            "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B152",
+            "boundaryStatus": "original numbered source section; final authored boundary unverified",
+            "sourceAction": "Unload jam, reseat guide and coordinate pull; wrong alignment catches safely; persistent pedestrian gate open; carbine optional.",
+            "objectiveText": null,
+            "sourceOutcome": null,
+            "approvalStatus": "source-recovered; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M08-E03",
+            "heading": "Morning | The fight below",
+            "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B152",
+            "boundaryStatus": "original numbered source section; final authored boundary unverified",
+            "sourceAction": "Finite source encounter: Guardian, damaged military unit, two patrol personnel; fight, evade, observe or optional driver help; no automatic alliance.",
+            "objectiveText": null,
+            "sourceOutcome": "If killed restart at open door with pre-fight inventory; persist outcome and salvage on completion.",
+            "approvalStatus": "source-recovered; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M08-E04",
+            "heading": "Late morning | Identify the stop",
+            "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B152",
+            "boundaryStatus": "original numbered source section; final authored boundary unverified",
+            "sourceAction": "Compare receiving code and district prefix with directory; sole Annex match; duplicate available; destination marked only after match.",
+            "objectiveText": null,
+            "sourceOutcome": null,
+            "approvalStatus": "source-recovered; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M08-E05",
+            "heading": "Day two, 12:51–18:51 | The handoff",
+            "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B152",
+            "boundaryStatus": "original numbered source section; final authored boundary unverified",
+            "sourceAction": "Claire signature proves overnight presence, not current whereabouts; request night papers; yard sheet points to driver; keep forced removal hidden.",
+            "objectiveText": null,
+            "sourceOutcome": null,
+            "approvalStatus": "source-recovered; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M08-E06",
+            "heading": "Dusk into night | Find Twelve",
+            "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B152",
+            "boundaryStatus": "original numbered source section; final authored boundary unverified",
+            "sourceAction": "Find bus via return lane; finite patrol or cover; early yard allowed, scheduled bus return; inspect lift and empty seats; driver lead and corrected papers.",
+            "objectiveText": null,
+            "sourceOutcome": null,
+            "approvalStatus": "source-recovered; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M08-E07",
+            "heading": "Day three, 06:51 | Handoff to Mission 09",
+            "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B152",
+            "boundaryStatus": "original numbered source section; final authored boundary unverified",
+            "sourceAction": "Save at yard exit; playable return belongs to M09; Emma correction first readable there.",
+            "objectiveText": null,
+            "sourceOutcome": "Exact return objective: Compare the corrected intake list with Claire’s handoff.",
+            "approvalStatus": "source-recovered; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          }
+        ],
         "recoveredEventInventory": {
           "status": "historical source headings and event anchors only; not a full scene approval or exact objective wording",
           "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B152",
@@ -558,7 +905,18 @@
               "objectiveText": null
             }
           ]
-        }
+        },
+        "sourceHandoffs": [
+          {
+            "to": 9,
+            "objectiveText": "Compare the corrected intake list with Claire’s handoff"
+          }
+        ],
+        "reconciliationNotes": [
+          "B152 detailed source, individual approval and final HUD strings pending.",
+          "B153 and B154: genuine rescue, sibling van separate, later officer betrayal M13 not historical M11.",
+          "No new atlas pins or locations; Annex, yard and ramp local staging pending."
+        ]
       }
     },
     {
