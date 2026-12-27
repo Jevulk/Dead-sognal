@@ -1,0 +1,143 @@
+{
+  "actions": 26,
+  "body_actions": 16,
+  "face_actions": 10,
+  "segment_bones": 16,
+  "max_evaluated_bone_length_error_m": 2e-07,
+  "body_audit": {
+    "Idle": {
+      "frames": 49,
+      "duration_s": 2.0,
+      "max_target_residual_m": 0,
+      "max_stance_slide_sample_m": 0,
+      "status": "keyframed proxy; visual/engine review required"
+    },
+    "Walk": {
+      "frames": 27,
+      "duration_s": 1.1,
+      "max_target_residual_m": 0,
+      "max_stance_slide_sample_m": 0.0,
+      "status": "keyframed proxy; visual/engine review required"
+    },
+    "Run": {
+      "frames": 21,
+      "duration_s": 0.82,
+      "max_target_residual_m": 0,
+      "max_stance_slide_sample_m": 0.0,
+      "status": "keyframed proxy; visual/engine review required"
+    },
+    "Sprint": {
+      "frames": 18,
+      "duration_s": 0.7,
+      "max_target_residual_m": 0,
+      "max_stance_slide_sample_m": 0.0,
+      "status": "keyframed proxy; visual/engine review required"
+    },
+    "Crouch_Enter": {
+      "frames": 21,
+      "duration_s": 0.85,
+      "max_target_residual_m": 0,
+      "max_stance_slide_sample_m": 0,
+      "status": "keyframed proxy; visual/engine review required"
+    },
+    "Crouch_Idle": {
+      "frames": 49,
+      "duration_s": 2,
+      "max_target_residual_m": 0,
+      "max_stance_slide_sample_m": 0,
+      "status": "keyframed proxy; visual/engine review required"
+    },
+    "Crouch_Exit": {
+      "frames": 21,
+      "duration_s": 0.85,
+      "max_target_residual_m": 0,
+      "max_stance_slide_sample_m": 0,
+      "status": "keyframed proxy; visual/engine review required"
+    },
+    "Cover_Lean": {
+      "frames": 39,
+      "duration_s": 1.6,
+      "max_target_residual_m": 0,
+      "max_stance_slide_sample_m": 0,
+      "status": "keyframed proxy; visual/engine review required"
+    },
+    "Turn_In_Place": {
+      "frames": 30,
+      "duration_s": 1.2,
+      "max_target_residual_m": 0,
+      "max_stance_slide_sample_m": 0,
+      "status": "keyframed proxy; visual/engine review required"
+    },
+    "Step_Up": {
+      "frames": 39,
+      "duration_s": 1.6,
+      "max_target_residual_m": 0,
+      "max_stance_slide_sample_m": 0,
+      "status": "keyframed proxy; visual/engine review required"
+    },
+    "Mantle_Up": {
+      "frames": 54,
+      "duration_s": 2.2,
+      "max_target_residual_m": 0.0213,
+      "max_stance_slide_sample_m": 0,
+      "status": "keyframed proxy; visual/engine review required"
+    },
+    "Jump_Land": {
+      "frames": 25,
+      "duration_s": 1.0,
+      "max_target_residual_m": 0,
+      "max_stance_slide_sample_m": 0,
+      "status": "keyframed proxy; visual/engine review required"
+    },
+    "Rifle_Raise": {
+      "frames": 21,
+      "duration_s": 0.85,
+      "max_target_residual_m": 0,
+      "max_stance_slide_sample_m": 0,
+      "status": "keyframed proxy; visual/engine review required"
+    },
+    "Rifle_Lower": {
+      "frames": 21,
+      "duration_s": 0.85,
+      "max_target_residual_m": 0,
+      "max_stance_slide_sample_m": 0,
+      "status": "keyframed proxy; visual/engine review required"
+    },
+    "Pistol_Raise": {
+      "frames": 18,
+      "duration_s": 0.7,
+      "max_target_residual_m": 0,
+      "max_stance_slide_sample_m": 0,
+      "status": "keyframed proxy; visual/engine review required"
+    },
+    "Pistol_Lower": {
+      "frames": 18,
+      "duration_s": 0.7,
+      "max_target_residual_m": 0,
+      "max_stance_slide_sample_m": 0,
+      "status": "keyframed proxy; visual/engine review required"
+    }
+  },
+  "status": "technical proxy; no human visual approval or final game integration",
+  "face_controls": [
+    "brow_raise",
+    "brow_knit",
+    "eye_squint",
+    "blink",
+    "gaze_x",
+    "gaze_z",
+    "smile",
+    "frown",
+    "jaw_open",
+    "lip_press",
+    "cheek_raise",
+    "breath"
+  ],
+  "missing": [
+    "approved likeness mesh and skin deformation",
+    "full hand/finger contact and collision",
+    "terrain and physics integration",
+    "lip sync, tears, swallowing and facial muscle deformation",
+    "engine retargeting, performance and user acceptance"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "test": "PASS",
+  "saved_actions": 26,
+  "dense_pose_samples_per_clip": 101,
+  "max_target_residual_m": 0.02138,
+  "max_analytic_stance_slide_m": 2e-07,
+  "evaluated_face_driver_change_m": 0.016,
+  "limitations": "Transform/contact diagnostics only; no collision, mesh or engine test."
+}
