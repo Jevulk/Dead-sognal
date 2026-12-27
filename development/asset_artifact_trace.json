@@ -97,6 +97,20 @@
       "bytes": 222571,
       "status": "candidate/reference only; exact approval bytes not independently verified",
       "notes": "Family concept candidate; precise likeness provenance pending."
+    },
+    {
+      "file": "Family-Breakfast.png",
+      "sha256": "5f0f3ba399a0ff490354fab67e4084063a651e989712b39b355bc30f10621930",
+      "bytes": 2421433,
+      "status": "owner-approved Jack visual reference; man on right; bytes hash verified",
+      "notes": "JACK-ANIM-01; private source; production likeness/release not verified"
+    },
+    {
+      "file": "IMG_0304.jpeg",
+      "sha256": "a49502db717ea57d7eee8b276f82dd841a099c573075b74b3f3dff089f2c3e23",
+      "bytes": 90678,
+      "status": "owner-approved outdoor Jack visual reference; bytes hash verified",
+      "notes": "JACK-ANIM-01; private source; production mesh/release not verified"
     }
   ],
   "materials": [
@@ -154,7 +168,7 @@
   ],
   "open": [
     "Apply exact emblems to actual production patches, robots, vehicles, facilities, docs and marketing without redesigning approved geometry.",
-    "Recover exact approved family, machine scale, Guardian B configuration, Ascended personnel/art and Dominion source provenance.",
+    "Recover remaining approved family/character references beyond the two confirmed Jack sources, machine scale, Guardian B configuration, Ascended personnel/art and Dominion source provenance.",
     "Review final artwork/character likeness, soundtrack provenance and source credits, frame-level footage and concept/verified-capture labels.",
     "Reconcile 90-second shot variants with approval history; retain existing private drafts.",
     "Validate free 10–15 second genuine cinematic motion proof; existing still edit is not that validation.",

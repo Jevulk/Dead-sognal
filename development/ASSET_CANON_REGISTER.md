@@ -10,7 +10,7 @@ Scope: existing approvals only. Preserve original assets and historical versions
 | Ascended military appearance | Dark gunmetal, steel, graphite; context-specific medical attire | Master, requirements and sponsorship aligned; actual artwork pending audit |
 | HAVEN machines | Approved distinct silhouettes; HW-1047 Watcher reconnaissance, HR-3121 Responder rescue/interception (replaces Tracker), HB-7780 Breaker larger, HG-4168 Guardian slightly taller with shield | Four private six-view sheets visually inspected; former chevrons superseded; final emblem application and exact variants pending |
 | Dominion | K-56 approved proportions; distant unnamed first-contact marketing | Exact approved image pending recovery |
-| Character references | Preserve approved identities, age progression from 2042, Jack’s approved era-specific attire and outdoor cap/technical shell direction | Exact image inventory pending |
+| Character references | JACK-ANIM-01: owner approved Family-Breakfast.png (man on right) and IMG_0304.jpeg (field appearance); preserve B144/B149 identity, age progression and cap/technical shell | Two Jack private original reference hashes verified; production retargeted likeness, age variants and remaining character image inventory pending |
 | Music | Original acoustic guitar family/humanity motif; piano, cello, strings; deeper faster battle cues; no Emma-specific guitar association | Direction recovered; exact recordings, rights and approvals pending |
 | Trailer | Concept footage explicitly labeled; no spoilers or unsupported gameplay claims | Creative lock aligned; actual cut and asset verification pending |
 
@@ -41,3 +41,6 @@ Preserve Mercer-Residence.pdf A1/A2/A3. Work keys and family keys above mudroom 
 
 ## P0 batch 07 — source recovery and release hold
 Both exact original emblems recovered from saved files, visually matched to locked descriptions, SHA-256 recorded in asset_artifact_trace.json. Private site only; no artwork uploaded to public GitHub. Existing HW-1047, HR-3121, HB-7780 and HG-4168 sheets visibly use older chevrons; preserve approved form and scale direction, not prior insignia. The Fleet.pdf instruction to preserve downward chevron is superseded. No generated replacement or asset repaint. Archive candidate family, poster and K-56 images without certifying exact bytes as final. Historical pitch PDFs, trailer and soundtrack remain draft/reference until downstream art, rights, frame and release review.
+
+## JACK-ANIM-01 (2026-12-27)
+Two owner-approved Jack source reference images recovered and fingerprinted in `development/asset_artifact_trace.json` and `sponsorship/cinematic/asset-register.json`. Retain private originals. Generated motion studies are separate derivatives and not approval of actual skinning, production visuals, rights or release. See `development/decisions/JACK-ANIM-01.md`.

@@ -1,0 +1,22 @@
+{
+  "id": "JACK-PHOTO-05",
+  "decision": "JACK-ANIM-01",
+  "status": "private generated photorealistic visual motion concept; not owner-approved final visuals or gameplay",
+  "source_reference_fingerprints": [
+    "a49502db717ea57d7eee8b276f82dd841a099c573075b74b3f3dff089f2c3e23",
+    "5f0f3ba399a0ff490354fab67e4084063a651e989712b39b355bc30f10621930"
+  ],
+  "source_gif_sha256": "0b2db955c33d717a476797044e6415ecaf97b895f8a23455e084df915037d7f6",
+  "mobile_mp4_sha256": "d755b6c08ab8bdefaca0e1f2054cd03ad7879068627624655bce8eadbad448f5",
+  "source_frames": 12,
+  "source_frame_duration_ms": 180,
+  "source_resolution": [
+    352,
+    352
+  ],
+  "export_duration_seconds": 2.166667,
+  "export_frames": 52,
+  "export_note": "24fps presentation from twelve generated frames; repeated frames, not native 24fps motion. Silent.",
+  "visual_review": "Five sampled frames show seated resting posture, rise of hands, bowed head and return; broadly consistent face/wardrobe and stage. Exact per-frame hand and skin contact and identity fidelity not independently validated.",
+  "remaining": "production rig retarget, pose/physics/contact, consistent identity through all angles, skin and facial motion, engine performance and owner review. No new expense or 4K; no sponsor outreach."
+}

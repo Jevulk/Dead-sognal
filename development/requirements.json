@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "4b821f779b87015be28be4ac5cd06bef78fd9304",
+  "source_blob": "313a9339b44c77a0cd8e308feb2da38271a4de85",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -2978,7 +2978,10 @@
         "expected": "Mandatory user-directed requirement for Jack and significant characters: communicate emotion through readable close-up facial performance, eyes, gaze, blinking, brows, cheeks, lips, jaw, natural tears where appropriate, breathing, posture, shoulders, hands, gestures and believable physical interactions.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "design_decision_refs": [
+        "JACK-ANIM-01"
+      ]
     },
     {
       "id": "DS-EMOTION-EXPRESSION-002",
@@ -2999,7 +3002,10 @@
         "expected": "Express grief, joy, fear, affection, anger, relief, guilt and mixed or concealed emotions with subtle context-appropriate transitions, not exaggerated repetitive animations.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "design_decision_refs": [
+        "JACK-ANIM-01"
+      ]
     },
     {
       "id": "DS-EMOTION-EXPRESSION-003",
@@ -3020,7 +3026,10 @@
         "expected": "Synchronize face, body, voice and scene context",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "design_decision_refs": [
+        "JACK-ANIM-01"
+      ]
     },
     {
       "id": "DS-EMOTION-EXPRESSION-004",
@@ -3041,7 +3050,10 @@
         "expected": "preserve character identity and age.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "design_decision_refs": [
+        "JACK-ANIM-01"
+      ]
     },
     {
       "id": "DS-EMOTION-EXPRESSION-005",
@@ -3986,7 +3998,10 @@
         "expected": "Apply DS-EMOTION-EXPRESSION to all significant characters, including Jack, in close-ups and gameplay.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "design_decision_refs": [
+        "JACK-ANIM-01"
+      ]
     },
     {
       "id": "DS-EMOTION-03A-025",
@@ -5120,7 +5135,10 @@
         "expected": "Preserve recognizable facial identity, proportions, personality and established medical history from 2042 through recovery.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "design_decision_refs": [
+        "JACK-ANIM-01"
+      ]
     },
     {
       "id": "DS-CHARACTER-05-002",
@@ -5330,7 +5348,10 @@
         "expected": "Gradually evolve hair, beard, facial lines, skin, posture and wear",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "design_decision_refs": [
+        "JACK-ANIM-01"
+      ]
     },
     {
       "id": "DS-CHARACTER-05-012",
@@ -6485,7 +6506,10 @@
         "expected": "Apply DS-EMOTION-EXPRESSION in full: natural muscle movement, blinking, gaze, lip sync, tears, breathing, swallowing, mixed/concealed emotions and transitions.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "design_decision_refs": [
+        "JACK-ANIM-01"
+      ]
     },
     {
       "id": "DS-ANIMATION-06-002",
@@ -6506,7 +6530,10 @@
         "expected": "Grounded locomotion with weight, balance, acceleration/deceleration, turning, crouching, jumping/landing, swimming, crawling, resting and falling.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "design_decision_refs": [
+        "JACK-ANIM-01"
+      ]
     },
     {
       "id": "DS-ANIMATION-06-003",
@@ -6527,7 +6554,10 @@
         "expected": "Terrain-aware foot/hand placement on slopes, stairs, rocks, ledges, ladders, debris, branches, confined spaces and water",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "design_decision_refs": [
+        "JACK-ANIM-01"
+      ]
     },
     {
       "id": "DS-ANIMATION-06-004",
@@ -6569,7 +6599,10 @@
         "expected": "Physical object contact for doors, pickups, containers, repairs/tools, maps, binoculars, eating/drinking, sitting, ladders, debris and controls",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "design_decision_refs": [
+        "JACK-ANIM-01"
+      ]
     },
     {
       "id": "DS-ANIMATION-06-006",
@@ -6653,7 +6686,10 @@
         "expected": "Contextual exertion, injury, recovery, combat weight, cover and environmental reactions",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "design_decision_refs": [
+        "JACK-ANIM-01"
+      ]
     },
     {
       "id": "DS-ANIMATION-06-010",
@@ -6695,7 +6731,10 @@
         "expected": "Subtle contextual idle behavior without obvious loops.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "design_decision_refs": [
+        "JACK-ANIM-01"
+      ]
     },
     {
       "id": "DS-ANIMATION-06-012",
@@ -6737,7 +6776,10 @@
         "expected": "Unified exploration/conversation/combat/cinematic transitions preserve appearance, posture and emotional state.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "design_decision_refs": [
+        "JACK-ANIM-01"
+      ]
     },
     {
       "id": "DS-ANIMATION-06-014",
@@ -6758,7 +6800,10 @@
         "expected": "Treat sliding feet, clipping, floating, robotic expressions, poor lip sync, repeated gestures, abrupt posture changes, vacant gaze, clothing clipping and input delays as defects.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "design_decision_refs": [
+        "JACK-ANIM-01"
+      ]
     },
     {
       "id": "DS-ANIMATION-06-015",
@@ -6800,7 +6845,10 @@
         "expected": "Acceptance: readable emotion without audio, close-up realism, synchronized speech, grounded movement/contact, varied activities, seamless transitions, aging compatibility, natural animals, responsive controls and target-platform performance.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "design_decision_refs": [
+        "JACK-ANIM-01"
+      ]
     },
     {
       "id": "DS-ANIMATION-06-017",
@@ -14863,6 +14911,34 @@
         "state": "draft"
       },
       "evidence": []
+    }
+  ],
+  "approved_decisions": [
+    {
+      "id": "JACK-ANIM-01",
+      "title": "Jack Mercer · approved likeness and animation direction",
+      "status": "approved design; V4 technical proxy accepted; production/game implementation unverified",
+      "source": "development/decisions/JACK-ANIM-01.md",
+      "reference_summary": "Owner confirmed breakfast man on right and IMG_0304.jpeg as approved visual references. Preserve identity, age, field cap/wardrobe; 53 technical Actions including corrected seated arms, crossed-leg shoulder lean and casual interactions.",
+      "implementation": "Partial geometric proxy only; physical contact, production likeness, engine and visual acceptance pending.",
+      "requirement_ids": [
+        "DS-CHARACTER-05-001",
+        "DS-CHARACTER-05-011",
+        "DS-ANIMATION-06-001",
+        "DS-ANIMATION-06-002",
+        "DS-ANIMATION-06-003",
+        "DS-ANIMATION-06-005",
+        "DS-ANIMATION-06-009",
+        "DS-ANIMATION-06-011",
+        "DS-ANIMATION-06-013",
+        "DS-ANIMATION-06-014",
+        "DS-ANIMATION-06-016",
+        "DS-EMOTION-EXPRESSION-001",
+        "DS-EMOTION-EXPRESSION-002",
+        "DS-EMOTION-EXPRESSION-003",
+        "DS-EMOTION-EXPRESSION-004",
+        "DS-EMOTION-03A-024"
+      ]
     }
   ]
 }

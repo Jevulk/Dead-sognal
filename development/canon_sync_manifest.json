@@ -58,6 +58,10 @@
             "M01-I08"
           ],
           "all_campaign_acceptance_unexecuted": true
+        },
+        "jackAnim01": {
+          "record": "development/decisions/JACK-ANIM-01.md",
+          "scope": "approved reference pair and technical motion V4 direction; production, runtime or publication closure not inferred"
         }
       }
     },
@@ -147,6 +151,10 @@
             "M01-I08"
           ],
           "all_campaign_acceptance_unexecuted": true
+        },
+        "jackAnim01": {
+          "record": "development/decisions/JACK-ANIM-01.md",
+          "scope": "approved reference pair and technical motion V4 direction; production, runtime or publication closure not inferred"
         }
       }
     },
@@ -357,6 +365,10 @@
         "p0Batch11": {
           "record": "development/P0_RECONCILIATION_BATCH_11.md",
           "status": "Recovered officer continuity and M16 automatic activation clarification; exact scenes and downstream implementation remain pending"
+        },
+        "jackAnim01": {
+          "record": "development/decisions/JACK-ANIM-01.md",
+          "scope": "approved reference pair and technical motion V4 direction; production, runtime or publication closure not inferred"
         }
       }
     },
@@ -652,7 +664,7 @@
           "video_sha256": "7666ee1c9f46a7b54dba3d5393fc53a5ef5a71427b0ba164a9e573ff67de43d6",
           "bytes": 3497950,
           "blend_sha256": "d843e37eadbd12b42c6350357e070d36a214519cad4f376bbcf5f39beb2db69d",
-          "seconds": 12.0,
+          "seconds": 12,
           "actual_frames": 144,
           "native_resolution": [
             640,
@@ -670,6 +682,10 @@
           "verification": "144 distinct PNG renders; H264/AAC decode passed, five sampled video frames visually inspected; source scene 4 wheel assemblies, packed exact emblem; audio level/duration checked; listening unavailable, physical phone and final quality open",
           "record": "sponsorship/MOTION_FEASIBILITY.md",
           "status": "partial evidence; E16 remains open; no external release"
+        },
+        "jackAnim01": {
+          "record": "development/decisions/JACK-ANIM-01.md",
+          "scope": "approved reference pair and technical motion V4 direction; production, runtime or publication closure not inferred"
         }
       }
     },
@@ -709,7 +725,7 @@
           "video_sha256": "7666ee1c9f46a7b54dba3d5393fc53a5ef5a71427b0ba164a9e573ff67de43d6",
           "bytes": 3497950,
           "blend_sha256": "d843e37eadbd12b42c6350357e070d36a214519cad4f376bbcf5f39beb2db69d",
-          "seconds": 12.0,
+          "seconds": 12,
           "actual_frames": 144,
           "native_resolution": [
             640,
@@ -727,6 +743,10 @@
           "verification": "144 distinct PNG renders; H264/AAC decode passed, five sampled video frames visually inspected; source scene 4 wheel assemblies, packed exact emblem; audio level/duration checked; listening unavailable, physical phone and final quality open",
           "record": "sponsorship/MOTION_FEASIBILITY.md",
           "status": "partial evidence; E16 remains open; no external release"
+        },
+        "jackAnim01": {
+          "record": "development/decisions/JACK-ANIM-01.md",
+          "scope": "approved reference pair and technical motion V4 direction; production, runtime or publication closure not inferred"
         }
       }
     },
@@ -771,7 +791,7 @@
           "video_sha256": "7666ee1c9f46a7b54dba3d5393fc53a5ef5a71427b0ba164a9e573ff67de43d6",
           "bytes": 3497950,
           "blend_sha256": "d843e37eadbd12b42c6350357e070d36a214519cad4f376bbcf5f39beb2db69d",
-          "seconds": 12.0,
+          "seconds": 12,
           "actual_frames": 144,
           "native_resolution": [
             640,
@@ -789,6 +809,10 @@
           "verification": "144 distinct PNG renders; H264/AAC decode passed, five sampled video frames visually inspected; source scene 4 wheel assemblies, packed exact emblem; audio level/duration checked; listening unavailable, physical phone and final quality open",
           "record": "sponsorship/MOTION_FEASIBILITY.md",
           "status": "partial evidence; E16 remains open; no external release"
+        },
+        "jackAnim01": {
+          "record": "development/decisions/JACK-ANIM-01.md",
+          "scope": "approved reference pair and technical motion V4 direction; production, runtime or publication closure not inferred"
         }
       }
     },
@@ -899,6 +923,10 @@
           "landscape_depot_ms": 896,
           "portrait_depot_ms": 882,
           "android_depot_ms": 945
+        },
+        "jackAnim01": {
+          "record": "development/decisions/JACK-ANIM-01.md",
+          "scope": "approved reference pair and technical motion V4 direction; production, runtime or publication closure not inferred"
         }
       }
     },
@@ -1022,6 +1050,10 @@
           "landscape_depot_ms": 896,
           "portrait_depot_ms": 882,
           "android_depot_ms": 945
+        },
+        "jackAnim01": {
+          "record": "development/decisions/JACK-ANIM-01.md",
+          "scope": "approved reference pair and technical motion V4 direction; production, runtime or publication closure not inferred"
         }
       }
     },
@@ -1190,7 +1222,7 @@
           "video_sha256": "7666ee1c9f46a7b54dba3d5393fc53a5ef5a71427b0ba164a9e573ff67de43d6",
           "bytes": 3497950,
           "blend_sha256": "d843e37eadbd12b42c6350357e070d36a214519cad4f376bbcf5f39beb2db69d",
-          "seconds": 12.0,
+          "seconds": 12,
           "actual_frames": 144,
           "native_resolution": [
             640,
@@ -1208,6 +1240,10 @@
           "verification": "144 distinct PNG renders; H264/AAC decode passed, five sampled video frames visually inspected; source scene 4 wheel assemblies, packed exact emblem; audio level/duration checked; listening unavailable, physical phone and final quality open",
           "record": "sponsorship/MOTION_FEASIBILITY.md",
           "status": "partial evidence; E16 remains open; no external release"
+        },
+        "jackAnim01": {
+          "record": "development/decisions/JACK-ANIM-01.md",
+          "scope": "approved reference pair and technical motion V4 direction; production, runtime or publication closure not inferred"
         }
       }
     }

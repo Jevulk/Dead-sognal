@@ -33,8 +33,8 @@
       "filename": "Family-Breakfast.png",
       "sha256": "5f0f3ba399a0ff490354fab67e4084063a651e989712b39b355bc30f10621930",
       "bytes": 2421433,
-      "status": "registered 2042 family reference; exact approved individual likeness unverified",
-      "storage": "private candidate reference"
+      "status": "owner-approved 2042 family/home reference; man on right; original-byte hash verified 2026-12-27",
+      "storage": "private approved visual reference"
     },
     {
       "id": "watcher-proxy",
@@ -75,10 +75,18 @@
       "bytes": 243075,
       "status": "original generated environmental cue; final rights and human listening review pending",
       "storage": "private source"
+    },
+    {
+      "id": "jack-outdoor-reference",
+      "filename": "IMG_0304.jpeg",
+      "sha256": "a49502db717ea57d7eee8b276f82dd841a099c573075b74b3f3dff089f2c3e23",
+      "bytes": 90678,
+      "status": "owner-approved additional outdoor Jack visual reference 2026-12-27; original-byte hash verified; not a production mesh",
+      "storage": "private approved original reference"
     }
   ],
   "missing": [
-    "exact individual Jack likeness and age variants",
+    "production skinned Jack mesh, exact retargeted likeness and age variants",
     "Claire/Emma character rigs",
     "full articulated human motion library",
     "final machine production meshes",
@@ -90,9 +98,9 @@
     "watcher_height": 1.8,
     "jack_marker_height": 1.8,
     "van_marker_height": 2.3,
-    "watcher_jack_ratio": 1.0,
+    "watcher_jack_ratio": 1,
     "watcher_van_ratio": 0.7826,
-    "watcher_ground_z": -0.0,
+    "watcher_ground_z": 0,
     "ground_plane_z": 0,
     "calibration_status": "measured provisional template; human visual approval pending",
     "asset_status": "Watcher model remains provisional; Jack/van are geometric stand-ins",

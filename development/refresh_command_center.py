@@ -31,6 +31,7 @@ d["automation"]["runner"]=data["status"].get("runner",{})
 d["design"]["reviews"]=data["design_review_tracker"]["items"]
 d["design"]["requirements"]=data["requirements"]["requirements"]
 d["design"]["semantic_review"]=data["requirements"]["semantic_review"]
+d["design"]["approved_decisions"]=data["requirements"].get("approved_decisions",[])
 d["design"]["reconciliation"]=json.loads((root/"canon_sync_manifest.json").read_text())
 # Derived storyboard; no independent creative baseline.
 sources=["mission_continuity.json","dialogue_reconciled.csv","MASTER_DESIGN_V4_SUPPLEMENT.md","ashford_geography.json","decision_traceability.json","requirements.json","ASSET_CANON_REGISTER.md","canon_sync_manifest.json","../sponsorship/project_plan.json","../sponsorship/CREATIVE_LOCK.md","mission_acceptance_trace.json","asset_artifact_trace.json"]

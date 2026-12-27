@@ -40,3 +40,6 @@ Exact approved HAVEN IMG_0214.jpeg and Ascended IMG_0218.jpeg source images are 
 
 ## Batch 07 reconciliation
 Original 90-second table remains historical direction; the private v1.37 treatment and shot list differ at the officer/medic, escape montage and final transmission beats. Do not silently promote either variation to final locked cut; recover explicit sequence approval before revised render. Preserve approved theme of humanity, love and perseverance, distant unidentified Dominion and short separate combat montage. The existing 15-second study is a still edit, not verified photorealistic cinematic motion. Maintain private concept labels and no external release. Both emblems are exact source references; old chevrons and red triangle are not current branding. See development/asset_artifact_trace.json.
+
+## Jack identity and motion — JACK-ANIM-01 (2026-12-27)
+Owner approved the family breakfast man on right and supplied outdoor IMG_0304.jpeg as additional visual references; use both consistently with B144/B149. V4 technical movement direction accepted (53 Actions). Private photorealistic movement study only, clearly labeled concept; production mesh, gameplay and final trailer acceptance pending. No sponsor distribution, public release, unsupported footage claims or expense.

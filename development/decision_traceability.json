@@ -1039,6 +1039,77 @@
           "status": "source metadata regression only; gameplay and visual verification pending"
         }
       ]
+    },
+    {
+      "id": "JACK-ANIM-01",
+      "decision": "Approved Jack likeness references and V4 natural body/facial motion direction",
+      "approval_evidence": {
+        "reference": "Direct owner approval 2026-12-27: IMG_0304.jpeg and man on right in Family-Breakfast.png are both good Jack reference points; rest looks good, lock in and continue photorealism.",
+        "original_source_verification": "confirmed in current conversation; reference hashes verified"
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#jack-anim-01--jack-mercer-approved-identity-movement-and-emotional-performance-2026-12-27",
+      "mission_scene_links": [],
+      "requirement_ids": [
+        "DS-CHARACTER-05-001",
+        "DS-CHARACTER-05-011",
+        "DS-ANIMATION-06-001",
+        "DS-ANIMATION-06-002",
+        "DS-ANIMATION-06-003",
+        "DS-ANIMATION-06-005",
+        "DS-ANIMATION-06-009",
+        "DS-ANIMATION-06-011",
+        "DS-ANIMATION-06-013",
+        "DS-ANIMATION-06-014",
+        "DS-ANIMATION-06-016",
+        "DS-EMOTION-EXPRESSION-001",
+        "DS-EMOTION-EXPRESSION-002",
+        "DS-EMOTION-EXPRESSION-003",
+        "DS-EMOTION-EXPRESSION-004",
+        "DS-EMOTION-03A-024"
+      ],
+      "impact_assessment": "Cross-cutting character art/animation direction only; no mission, location, dialogue, HUD, map, weapon or chronology changes. Production visual acceptance remains open.",
+      "affected_artifacts": [
+        "master",
+        "requirements",
+        "characters",
+        "art_audio",
+        "marketing_pitch",
+        "sponsorship",
+        "engineering",
+        "tests",
+        "command_center"
+      ],
+      "artifact_links": [
+        {
+          "component": "decision",
+          "location": "development/decisions/JACK-ANIM-01.md",
+          "status": "approved and recorded"
+        },
+        {
+          "component": "approved reference inventory",
+          "location": "sponsorship/cinematic/asset-register.json",
+          "status": "two approved visual references, private original-byte hashes verified"
+        },
+        {
+          "component": "technical tests",
+          "location": "sponsorship/cinematic/jack/seat-correction/seat-correction-tests.json",
+          "status": "proxy only; production/game acceptance pending"
+        },
+        {
+          "component": "command center",
+          "location": "development/unified_command_center.html",
+          "status": "derived source record; private deployment tracked separately"
+        }
+      ],
+      "contradictions": [],
+      "verification": "approved design and technical V4 acceptance; production likeness, implementation and runtime validation pending",
+      "implementation": "partial technical proxy; gameplay unverified",
+      "tests": [
+        {
+          "id": "V4-seated-correction-tests",
+          "status": "technical proxy only; 53 actions"
+        }
+      ]
     }
   ],
   "dialogue_audit": {
