@@ -1372,6 +1372,11 @@
           "source": "sponsorship/CINEMATIC_PRODUCTION_STANDARD.md",
           "finding": "CPS-001 approved; asset register, shared scale, reusable rigs/animations, preview workflow and measurable efficiency still require implementation and verification.",
           "stage": "approved workflow; implementation open"
+        },
+        {
+          "source": "sponsorship/cinematic/README.md",
+          "finding": "Foundation-01: private editable Blender scale calibration, reference fingerprints, shot template, capped preview converter and approval gates implemented. 9 tests pass; measured provisional 1.8/1.8/2.3m markers and decoded 480p technical preview with audio. Human rig, exact asset approvals, camera/cover verification and visual acceptance outstanding.",
+          "stage": "partial implementation and technical verification; E17 remains open"
         }
       ],
       "approval_required": false
@@ -1438,7 +1443,7 @@
     "decision": "CPS-001",
     "approval": "approved 2026-12-27",
     "source": "sponsorship/CINEMATIC_PRODUCTION_STANDARD.md",
-    "implementation": "open; no production system or new cinematic acceptance certified",
+    "implementation": "foundation-01 partially implemented and technically verified; E17 remains open; exact human rig, reusable movement and final shot validation outstanding",
     "budget_usd": 0,
     "workflow": [
       "batched storyboard",
@@ -1447,6 +1452,7 @@
       "4K final only after gates",
       "batch private publication"
     ],
-    "next_task": "E17"
+    "next_task": "E17",
+    "foundation_source": "sponsorship/cinematic/README.md"
   }
 }

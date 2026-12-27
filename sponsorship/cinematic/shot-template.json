@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "decision": "CPS-001",
+  "shot_id": "WATCHER-VAN-01",
+  "revision": "foundation-01",
+  "purpose": "Private feasibility test of a single Watcher scan and Jack maintaining rear-van cover; not a locked story location or gameplay capture",
+  "assets": ["watcher-form", "haven-emblem", "jack-reference", "watcher-proxy", "van-pose-a", "van-pose-b"],
+  "scale": {"units": "metres-provisional", "jack_standing_m": 1.8, "watcher_extended_m": 1.8, "van_height_m": 2.3, "same_ground_plane": true, "approved_dimensions": false, "reference": "History B69/B71; Watcher six-view scale panel"},
+  "blocking": ["Jack behind rear bumper; classic low baseball cap", "Watcher approaches and scans", "Jack makes visible crouched weight shift, head/torso lean and hand contact", "Jack returns to cover"],
+  "animation_method": "Watcher 3D proxy; Jack image-based pose interpolation pending articulated rig",
+  "preview": {"width": 854, "height": 480, "fps": 24, "duration_s": 10, "budget_usd": 0},
+  "final": {"width": 3840, "height": 2160, "fps": 24, "duration_s": 10, "native_resolution_claim": false},
+  "gates": {"composition": {"status": "pending", "approval_ref": null}, "motion": {"status": "pending", "approval_ref": null}, "final_review": {"status": "pending", "approval_ref": null}},
+  "release": {"audience": "private", "external_approved": false},
+  "quality_checks": ["same-plane dimensions", "perspective and line-of-sight", "approved likeness and wardrobe", "feet and hand contact", "visible natural motion", "emblem source identity", "actual vs upscaled fidelity", "decode/audio/mobile review"],
+  "story_scope": "Noncanonical test location; atlas/player map and existing mission canon unchanged"
+}

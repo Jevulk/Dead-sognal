@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "governing_decision": "CPS-001",
+  "register": "development/asset_artifact_trace.json",
+  "private_only": true,
+  "assets": [
+    {
+      "id": "watcher-form",
+      "filename": "watcher.png",
+      "sha256": "cb53c77a24d1925ae06b7be260c868ae3f2a4a91e595a822aeadbc5ff62a25f2",
+      "bytes": 2424248,
+      "status": "approved visual proportions B69/B71; old markings superseded",
+      "storage": "private original reference"
+    },
+    {
+      "id": "haven-emblem",
+      "filename": "haven-emblem-approved.jpeg",
+      "sha256": "d89321de2f8deffcf0ac8ed030c22a3bab293237fa67c36448fdb6618835aea8",
+      "bytes": 140568,
+      "status": "approved exact original",
+      "storage": "private original reference"
+    },
+    {
+      "id": "ascended-emblem",
+      "filename": "ascended-emblem-approved.jpeg",
+      "sha256": "75ba0847bbccaa46f8c58a2b9524868bc31f7def351bf735b7d53049546ea806",
+      "bytes": 552218,
+      "status": "approved exact original",
+      "storage": "private original reference"
+    },
+    {
+      "id": "jack-reference",
+      "filename": "Family-Breakfast.png",
+      "sha256": "5f0f3ba399a0ff490354fab67e4084063a651e989712b39b355bc30f10621930",
+      "bytes": 2421433,
+      "status": "registered 2042 family reference; exact approved individual likeness unverified",
+      "storage": "private candidate reference"
+    },
+    {
+      "id": "watcher-proxy",
+      "filename": "DEAD-SIGNAL-Watcher-V9.blend",
+      "sha256": "2fa58be7ef1ed254b1ec715953188cb2baa4d9be494963266202a773c4bad6c5",
+      "bytes": 8076988,
+      "status": "provisional actual animated 3D model; unapproved exact dimensions",
+      "storage": "private editable source"
+    },
+    {
+      "id": "watcher-calibration",
+      "filename": "DEAD-SIGNAL-Scale-Calibration.blend",
+      "sha256": "cdb9b5ed02d5f1bd2c153a61e60d66b22d641bdafecb4bda16375a23641bc37d",
+      "bytes": 8193456,
+      "status": "measured provisional scale and ground-plane template; not approved numerical dimensions",
+      "storage": "private editable source"
+    },
+    {
+      "id": "van-pose-a",
+      "filename": "exec-9d753cd6-936e-41ec-abac-a45e8cbb4e2a.png",
+      "sha256": "3bc3ade17505533658798153928201baba25edc589a5791c0b4ad28e13b0a93a",
+      "bytes": 2046762,
+      "status": "V8 reference-guided concept, user scale/motion corrections pending",
+      "storage": "private reference concept"
+    },
+    {
+      "id": "van-pose-b",
+      "filename": "exec-3c4ea45b-1a8c-463a-a9a6-afe7b6b4e6d4.png",
+      "sha256": "7a6e8c5b64fd4db11b9079c74e1737f0bfc49a8ccd826971ff3eb5ee106b9341",
+      "bytes": 2023538,
+      "status": "V9 alternate pose; not approved, not a skeletal animation",
+      "storage": "private reference concept"
+    },
+    {
+      "id": "environment-audio",
+      "filename": "environmental_audio.m4a",
+      "sha256": "a7d410f589f09ae61b012b259ac7d548e14454e8b3495ea21a0f23bdaf74eb5c",
+      "bytes": 243075,
+      "status": "original generated environmental cue; final rights and human listening review pending",
+      "storage": "private source"
+    }
+  ],
+  "missing": [
+    "exact individual Jack likeness and age variants",
+    "Claire/Emma character rigs",
+    "full articulated human motion library",
+    "final machine production meshes",
+    "final vehicle models and calibrated camera geometry for shot",
+    "rights verification and final approval"
+  ],
+  "scale_calibration": {
+    "units": "metres (staging assumption only)",
+    "watcher_height": 1.8,
+    "jack_marker_height": 1.8,
+    "van_marker_height": 2.3,
+    "watcher_jack_ratio": 1.0,
+    "watcher_van_ratio": 0.7826,
+    "watcher_ground_z": -0.0,
+    "ground_plane_z": 0,
+    "calibration_status": "measured provisional template; human visual approval pending",
+    "asset_status": "Watcher model remains provisional; Jack/van are geometric stand-ins",
+    "reference": "History.md B69/B71, approved six-view Watcher scale panel"
+  }
+}
