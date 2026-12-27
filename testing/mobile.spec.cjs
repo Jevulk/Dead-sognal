@@ -147,3 +147,28 @@ test('fire tap after input reset is fresh and uninterrupted double tap still rel
  expect(result.afterReset).toEqual([2,12]);
  expect(result.doubleTap).toEqual([6,8]);
 });
+
+// A downed player cannot dismiss the only recovery action; normal panel close resumes after recovery.
+test('checkpoint recovery remains available until Jack recovers',async({page})=>{
+ const state=await page.evaluate(()=>{
+  saveCheckpoint();hp=8;gameTime=100;
+  Object.assign(bot,{active:true,x:px,z:pz,optic:2,weapon:2,attack:0});
+  updateBot(0);
+  const down={dead,hp,mode:panelMode};
+  $('closepanel').onclick({detail:0});
+  const attemptedClose={mode:panelMode,hidden:$('panel').hidden};
+  openPanel('map');
+  return {down,attemptedClose,mode:panelMode};
+ });
+ expect(state).toEqual({down:{dead:true,hp:0,mode:'bag'},attemptedClose:{mode:'bag',hidden:false},mode:'bag'});
+ await expect(page.locator('#panel')).toBeVisible();
+ await expect(page.locator('#closepanel')).toBeHidden();
+ await expect(page.locator('#retry')).toBeVisible();
+ await page.locator('#retry').tap();
+ await expect(page.locator('#panel')).toBeHidden();
+ expect(await page.evaluate(()=>({dead,hp,panelMode}))).toEqual({dead:false,hp:100,panelMode:''});
+ await page.evaluate(()=>openPanel('bag'));
+ await expect(page.locator('#closepanel')).toBeVisible();
+ await page.locator('#closepanel').tap();
+ await expect(page.locator('#panel')).toBeHidden();
+});

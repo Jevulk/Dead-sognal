@@ -47,14 +47,14 @@
   "execution": {
     "state": "idle",
     "startedAt": "2026-12-27T01:37:32.336354+00:00",
-    "heartbeatAt": "2026-12-27T01:42:42.075142+00:00",
-    "detail": "Local input reset repair and independent precommit checks complete; verify exact candidate CI. Prior radio candidate verified; historical bounded runner exhausted."
+    "heartbeatAt": "2026-12-27T01:47:34.764480+00:00",
+    "detail": "Local recovery-panel repair and independent tests complete; exact candidate CI pending. Prior fire reset candidate verified; historical runner exhausted."
   },
   "candidate": {
-    "sha": "1649103440d70b2afce1159bbe374b03ab70754b",
+    "sha": "99b30efe5f14023b9a623f1839607768e528276f",
     "verification": "passed",
-    "runId": "52039195337",
-    "gate": "Exact develop mobile browser quality gate (prototype defect repair)"
+    "runId": "52039716929",
+    "gate": "Exact develop mobile browser quality gate (prototype input reset repair)"
   },
   "runner": {
     "state": "batch_validated",
@@ -62,15 +62,15 @@
     "detail": "All queued assignments passed mobile tests; integration attempted by fast-forward push."
   },
   "previousCandidate": {
-    "sha": "24b6e609e226973915985fc488c5b379bec88a5a",
-    "verification": "passed",
-    "runId": "51645229230",
-    "gate": "Independent integrated-candidate mobile regression"
-  },
-  "verifiedDevelopHead": {
     "sha": "1649103440d70b2afce1159bbe374b03ab70754b",
     "verification": "passed",
     "runId": "52039195337",
+    "gate": "Exact develop mobile browser quality gate (prototype defect repair)"
+  },
+  "verifiedDevelopHead": {
+    "sha": "99b30efe5f14023b9a623f1839607768e528276f",
+    "verification": "passed",
+    "runId": "52039716929",
     "metadataOnlySinceCandidate": false
   },
   "automationAudit": {
@@ -114,9 +114,31 @@
     "implementation": "index.html resetInputs(): reset fireTap, fireHeld, fireDragged after stopFire; preserve pointer handlers and normal stopFire",
     "local_test": "testing/check_fire_reset.cjs",
     "browser_test": "fire tap after input reset is fresh and uninterrupted double tap still reloads",
-    "evidence": "Exact prior source failed interrupted-tap case; 3 isolated actual-handler scenarios pass on candidate, radio 2 scenarios pass; effects and DOM stubbed; full browser gate pending",
-    "state": "implemented_local_logic_tested_pending_ci",
+    "evidence": "Exact commit independent Node and integrated mobile browser quality gate passed; physical iPhone and campaign acceptance remain unverified.",
+    "state": "verified_exact_candidate_browser",
     "quality_reference": "development/QUALITY_STANDARD.md: no input drift or broken controls; preserve responsive controls",
+    "requirements_draft": 589,
+    "release": "not published",
+    "runner_admission": "not enqueued; scoped authorized defect repair",
+    "milestone": "not ready",
+    "verified_commit": "99b30efe5f14023b9a623f1839607768e528276f",
+    "mobile_run_id": 52039716929,
+    "mobile_conclusion": "success",
+    "workflow_preflight_run_id": 52039716948,
+    "canon_run_id": 52039716966,
+    "command_center_run_id": 52039716945
+  },
+  "prototypeRecoveryPanelFix": {
+    "scope": "Keep existing checkpoint recovery panel accessible while incapacitated; ordinary pack/map dismiss behavior unchanged. No checkpoint policy or combat tuning changes.",
+    "baseline_sha": "99b30efe5f14023b9a623f1839607768e528276f",
+    "baseline_index_blob": "3b9f7372070a86267d2c45288d3ceb677d132e3c",
+    "candidate_index_blob": "cf69ec55e027f4fe8d09ccc0560e26cfa9135bc4",
+    "implementation": "index.html openPanel(): force field pack and hide close while dead; close handler guards dead state.",
+    "local_test": "testing/check_recovery_panel.cjs",
+    "browser_test": "checkpoint recovery remains available until Jack recovers",
+    "evidence": "Exact prior source failed dismissal assertion; candidate passes isolated actual death/panel/recovery functions, map switch guard and ordinary pack close. DOM/geometry stubbed; exact candidate browser gate pending.",
+    "state": "implemented_local_logic_tested_pending_ci",
+    "quality_reference": "development/QUALITY_STANDARD.md; existing checkpoint recovery behavior",
     "requirements_draft": 589,
     "release": "not published",
     "runner_admission": "not enqueued; scoped authorized defect repair",

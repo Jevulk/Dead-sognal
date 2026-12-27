@@ -1,0 +1,23 @@
+/* Actual panel and death/recovery functions, isolated with DOM/geometry stubs. */
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+const source=fs.readFileSync(process.argv[2]||path.join(__dirname,'..','index.html'),'utf8');
+const extract=(a,b)=>{const start=source.indexOf(a),end=source.indexOf(b,start+a.length);assert(start>=0&&end>start);return source.slice(start,end)};
+const functions=[extract('function updateBot(dt)','function fire()'),extract('function openPanel(mode)','let fireX='),extract("bindTap('closepanel',",'function jump()'),extract('function saveCheckpoint()','let shelterFound=false,shelterReady=false')].join('\n');
+const dom={};
+const ctx=vm.createContext({checkpoint:null,px:0,pz:0,py:0,yaw:0,pitch:0,bodyYaw:0,armed:false,ammo:0,reserve:0,parts:0,clue:false,power:false,cacheFound:false,salvage:0,shelterFound:false,shelterReady:false,found:false,bot:{active:true,x:1,z:0,optic:2,weapon:2,attack:0,mobility:2},pickups:[],hp:8,gameTime:10,dead:false,climb:null,floor:0,vy:0,nearby:null,panelMode:'',joyX:0,joyY:0,vx:0,vz:0,running:false,visibleBetween(){return true},clearStick(){},stopFire(){},resetInputs(){},resetRegionalMap(){},syncDepotGate(){},storyGoal(){return 'Find family'},$:id=>dom[id]??={hidden:false,style:{},textContent:''}});
+vm.runInContext(functions,ctx);
+const run=code=>vm.runInContext(code,ctx);
+run('saveCheckpoint();updateBot(0)');
+assert.equal(ctx.dead,true);assert.equal(dom.retry.hidden,false);
+dom.closepanel.onclick({detail:0});
+assert.equal(dom.panel.hidden,false,'incapacitated player must retain visible checkpoint recovery');
+assert.equal(ctx.panelMode,'bag');
+assert.equal(dom.closepanel.hidden,true);
+run("openPanel('map')");
+assert.equal(ctx.panelMode,'bag','incapacitated player cannot switch away from recovery');
+run('recover()');
+assert.equal(ctx.dead,false);assert.equal(dom.panel.hidden,true);assert.equal(dom.retry.hidden,true);
+run("openPanel('bag')");
+assert.equal(dom.closepanel.hidden,false,'ordinary pack remains closable after recovery');
+dom.closepanel.onclick({detail:0});assert.equal(dom.panel.hidden,true);assert.equal(ctx.panelMode,'');
+console.log('Recovery panel: death, blocked dismissal, blocked map switch, recovery, ordinary close passed (isolated actual functions)');
