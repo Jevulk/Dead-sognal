@@ -1,0 +1,8 @@
+# Outcome-driven reconciliation batch 17 — December 26, 2026
+Exact baseline c469e97f50fa1e3aa54fff1cc3b291d092942408 passed mobile 52041580457, preflight 52041580459, canon 52041580454 and Command Center refresh 52041580492.
+
+Game: BASE-REST-03 existing prototype shelter restoration only. Prior source changed logical/restored map state but showed the identical world box. Added one visual-only mounted component derived solely from shelterReady, with existing body, coordinates, collision, component consumption, save/recovery and map rules unchanged. Baseline actual-function test failed; candidate four isolated cases passed. New browser regression checks rendered pixel hash delta and persistence; exact candidate gate pending. 589 draft/blocked remain, no engineering admission/mission closure. Local tests before commit, no production release or physical device acceptance.
+
+Sponsorship: V2 12-second private actual animation, historical Watcher silhouette and exact HAVEN reference texture; Sound-generated environmental study technically checked, listening unavailable. Still provisional and grainy, not approved art, gameplay, photorealistic footage or final soundtrack. Six candidate sponsor routes, two private personalized drafts, no outreach. E16 remains open under release hold. See sponsorship/MOTION_FEASIBILITY.md and SPONSOR_RESEARCH.md. Source assets and private draft remain in owner Library; no public artifact release. No additional expenses.
+
+Site: owner-only private publication metadata verified; existing bundle lagged GitHub while on-open sync exists. Separate source refresh/deployment to be verified independently; never infer live parity from GitHub CI. Preserve four tabs and atlas artwork/coordinates. Mission 19 held.

@@ -496,7 +496,14 @@
           "acceptance": "Capture before and after state of restored infrastructure; verify visible change persists",
           "blocker": "Split compound behavior where necessary; confirm source, fixtures and executable test before admission"
         }
-      ]
+      ],
+      "prototypeEvidence": {
+        "scope": "visible shelter component in existing prototype only",
+        "state": "implemented local logic tested; exact browser verification pending",
+        "test": "TEST-BASE-REST-03-PROTOTYPE",
+        "candidate_index_blob": "610a957de4670c48c9ca93fbf21a215a278ca849",
+        "record": "development/MILESTONE_EXECUTION_PLAN.md"
+      }
     },
     {
       "id": "BASE-UI-01",

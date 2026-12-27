@@ -23,3 +23,6 @@ Input, combat and exploration are already identified as incomplete scope in rele
 4. Keep M2 production-quality vertical slice subject to verified hardware/engine feasibility, a reconciled opening mission scope and user approval at the existing gates. No dates or feature scope invented.
 
 Sponsorship runs independently: see sponsorship/MILESTONE_ACCEPTANCE.md. Mission 19 remains held pending reconciliation.
+
+## Batch 17 scoped implementation evidence
+BASE-REST-03: the existing prototype shelter body and coordinates are unchanged; a single installed component is rendered only from the existing shelterReady checkpoint field. Exact baseline failed the visible-object regression. Candidate passes independent isolated actual render-filter/repair/recovery cases; mobile browser test asserts actual render pixel difference and repeat/recovery equality. This is a provisional proxy visual, not final approved shelter artwork, campaign restoration acceptance, or a new geographic decision. Exact candidate mobile gate is pending.

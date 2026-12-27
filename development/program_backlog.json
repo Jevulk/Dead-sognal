@@ -2976,6 +2976,36 @@
       },
       "verification": "Exact develop commit 3f563e3324552cff4ebc54eb0d5ab3471494bab0; all four CI checks passed including mobile 52040634377.",
       "release": "not published"
+    },
+    {
+      "id": "FIX-PROTOTYPE-SHELTER-VISUAL",
+      "title": "Render visible installed prototype shelter component after repair",
+      "track": "A",
+      "priority": "P0",
+      "status": "ongoing",
+      "requires": [
+        "FIX-PROTOTYPE-PAUSED-INPUT"
+      ],
+      "source": "development/baseline_priority_audit.json BASE-REST-03; existing shelter state",
+      "test_id": "TEST-BASE-REST-03-PROTOTYPE",
+      "code_target": "index.html shelter proxy/render object visibility",
+      "acceptance": "Failed repair leaves rendered state unchanged; successful component repair shows mounted proxy, repeat/recover preserve rendered state. No changed collision or location.",
+      "coverage": {
+        "scope": "BASE-REST-03 scoped prototype visible repair component, existing shelter location/body/collision unchanged; no campaign acceptance or final artwork.",
+        "baseline_sha": "c469e97f50fa1e3aa54fff1cc3b291d092942408",
+        "baseline_index_blob": "b4595f750c0ff5807011f50910f7f44cea270a78",
+        "candidate_index_blob": "610a957de4670c48c9ca93fbf21a215a278ca849",
+        "implementation": "Existing shelterReady checkpoint state determines visibility of one mounted proxy component; no new save field or economy rule.",
+        "local_test": "testing/check_shelter_visual.cjs",
+        "browser_test": "BASE-REST-03 prototype shelter visibly installs component and persists on recovery",
+        "evidence": "Exact prior source failed visible-object count after repair. Four isolated actual render-filter/use/recovery scenarios pass; new browser test checks pixel difference, unchanged failed interaction, repeat and recovery. Browser and physical iPhone pending.",
+        "state": "implemented_local_logic_tested_pending_ci",
+        "requirements_draft": 589,
+        "release": "not published",
+        "runner_admission": "not enqueued; approved scoped milestone defect repair"
+      },
+      "verification": "pending exact candidate GitHub mobile tests",
+      "release": "not published"
     }
   ],
   "automation": {

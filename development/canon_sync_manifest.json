@@ -475,6 +475,10 @@
           "status": "Exact prior prototype candidate mobile CI passed; no full campaign or physical acceptance",
           "verified_commit": "3f563e3324552cff4ebc54eb0d5ab3471494bab0",
           "mobile_run_id": 52040634377
+        },
+        "prototypeShelterVisualFix": {
+          "record": "development/MILESTONE_EXECUTION_PLAN.md",
+          "status": "BASE-REST-03 scoped local implementation and logic test passed; exact browser pending; no full requirement closure"
         }
       }
     },
@@ -519,6 +523,10 @@
         "sponsorshipMotionFeasibility": {
           "record": "sponsorship/MOTION_FEASIBILITY.md",
           "status": "12-second private proxy animation technical feasibility verified; final art, sound and release remain unverified"
+        },
+        "sponsorshipMotionFeasibilityV2": {
+          "record": "sponsorship/MOTION_FEASIBILITY.md",
+          "status": "private proxy animation and technical audio evidence; final art, audio review and release held"
         }
       }
     },
@@ -544,6 +552,10 @@
         "sponsorshipMotionFeasibility": {
           "record": "sponsorship/MOTION_FEASIBILITY.md",
           "status": "12-second private proxy animation technical feasibility verified; final art, sound and release remain unverified"
+        },
+        "sponsorshipMotionFeasibilityV2": {
+          "record": "sponsorship/MOTION_FEASIBILITY.md",
+          "status": "private proxy animation and technical audio evidence; final art, audio review and release held"
         }
       }
     },
@@ -606,6 +618,10 @@
           "status": "Exact prior prototype candidate mobile CI passed; no full campaign or physical acceptance",
           "verified_commit": "3f563e3324552cff4ebc54eb0d5ab3471494bab0",
           "mobile_run_id": 52040634377
+        },
+        "prototypeShelterVisualFix": {
+          "record": "development/MILESTONE_EXECUTION_PLAN.md",
+          "status": "BASE-REST-03 scoped local implementation and logic test passed; exact browser pending; no full requirement closure"
         }
       }
     },
@@ -681,6 +697,10 @@
           "status": "Exact prior prototype candidate mobile CI passed; no full campaign or physical acceptance",
           "verified_commit": "3f563e3324552cff4ebc54eb0d5ab3471494bab0",
           "mobile_run_id": 52040634377
+        },
+        "prototypeShelterVisualFix": {
+          "record": "development/MILESTONE_EXECUTION_PLAN.md",
+          "status": "BASE-REST-03 scoped local implementation and logic test passed; exact browser pending; no full requirement closure"
         }
       }
     },
@@ -800,6 +820,14 @@
         "sponsorshipMotionFeasibility": {
           "record": "sponsorship/MOTION_FEASIBILITY.md",
           "status": "12-second private proxy animation technical feasibility verified; final art, sound and release remain unverified"
+        },
+        "prototypeShelterVisualFix": {
+          "record": "development/MILESTONE_EXECUTION_PLAN.md",
+          "status": "BASE-REST-03 scoped local implementation and logic test passed; exact browser pending; no full requirement closure"
+        },
+        "sponsorshipMotionFeasibilityV2": {
+          "record": "sponsorship/MOTION_FEASIBILITY.md",
+          "status": "private proxy animation and technical audio evidence; final art, audio review and release held"
         }
       }
     }

@@ -10,3 +10,11 @@ Private planning only. No lead has been contacted, agreed to donate or confirmed
 | Exclude for now | PCs for People / Human-I-T | Official pages describe eligibility-based or low-cost devices, not a confirmed in-kind professional development workstation: https://www.pcsforpeople.org/eligibility/ ; https://www.human-i-t.org/low-cost-devices/ . No assumption about personal eligibility; no cost exception. |
 
 Ranking is a qualitative judgment based on relevant workstation expertise and a verified official contact route, not a probability of sponsorship. Next: expand direct refurbished/retired engineering hardware leads, verify specific partnership routing, reconcile the proposal and current visual proof, and create sponsor-specific private drafts. No outreach without explicit approval.
+
+## Second-pass routes, December 26, 2026
+- **ORIGIN PC** — https://www.originpc.com/company/contact/service/ explicitly publishes a marketing proposal route. Elevate to first contact candidate for routing fit (not likelihood of donation); confirm workstation workload and partnership eligibility. No contact made.
+- **HP Z** — https://www.hp.com/us-en/workstations/z-support.html official workstation advisor routing; https://www.hp.com/us-en/workstations/z-products.html product fit. No direct in-kind program found.
+- **Dell Pro Max/Precision** — https://www.dell.com/en-us/shop/lp/contact-us original corporate/partner routes and https://www.delltechnologies.com/asset/en-us/products/workstations/briefs-summaries/dell-pro-max-family-brochure.pdf creative workstation evidence. Outlet https://www.dell.com/en-us/dfh/lp/outlet lists refurbished or returned stock; ordinary shopping route, no donation or free hardware claim.
+- **Lenovo Certified Refurbished** — https://www.lenovo.com/us/outletus/en/workstations/ confirms certified refurbished workstations and a business inquiry contact. Retail offers are not no-cost sponsorship. No purchase.
+
+Revised provisional routing priority: ORIGIN PC, Puget Systems, BOXX, Lenovo, HP Z, Dell. The first two have private sponsor-specific drafts; neither sent. NVIDIA Inception and low-cost programs retain earlier holds. Actual independent developer eligibility and in-kind availability remain outstanding.

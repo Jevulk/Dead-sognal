@@ -377,7 +377,13 @@
       "priority": "P1",
       "dependencies": [],
       "status": "open",
-      "evidence": [],
+      "evidence": [
+        {
+          "source": "owner-private DEAD-SIGNAL-Private-Sponsor-Approach-Drafts.md",
+          "finding": "Two internal routing-specific drafts; no send or approval to distribute.",
+          "stage": "drafted, approval/review pending"
+        }
+      ],
       "approval_required": false,
       "design_refs": [
         "DS-HUNT-06"
@@ -696,7 +702,13 @@
         "D05"
       ],
       "status": "open",
-      "evidence": [],
+      "evidence": [
+        {
+          "source": "sponsorship/MOTION_FEASIBILITY.md",
+          "finding": "Historical Watcher sheet fingerprint matched and exact approved emblem source packed privately; no approved 3D model or character likeness.",
+          "stage": "partial reference evidence"
+        }
+      ],
       "approval_required": false,
       "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
@@ -798,7 +810,13 @@
       "priority": "P1",
       "dependencies": [],
       "status": "open",
-      "evidence": [],
+      "evidence": [
+        {
+          "source": "sponsorship/MOTION_FEASIBILITY.md",
+          "finding": "Sound-generated 12s environmental-audio study, gain and fades, AAC decode/duration/levels verified; naturalness/timing unreviewed.",
+          "stage": "partial technical evidence"
+        }
+      ],
       "approval_required": false,
       "design_refs": [
         "DS-HUNT-02"
@@ -878,6 +896,11 @@
           "source": "sponsorship/MOTION_FEASIBILITY.md",
           "finding": "12-second real motion proxy video and editable scene saved privately; 144 frames, visual sample and decode checked; no final art, sound or photorealistic proof.",
           "stage": "partial technical evidence; dependencies E04/E11 open"
+        },
+        {
+          "source": "sponsorship/MOTION_FEASIBILITY.md",
+          "finding": "12s V2 actual animation, original requested environmental sound mix, exact emblem packed and historical Watcher silhouette referenced. Still proxy, audio listening unavailable, quality/rights/phone pending.",
+          "stage": "partial technical evidence; remains open"
         }
       ],
       "approval_required": false,
@@ -1076,6 +1099,11 @@
           "source": "sponsorship/SPONSOR_RESEARCH.md",
           "finding": "Three official workstation routes, one ineligible-until-verified program and exclusions; actual sponsorship eligibility not confirmed. No outreach.",
           "stage": "partial source verification"
+        },
+        {
+          "source": "sponsorship/SPONSOR_RESEARCH.md",
+          "finding": "Expanded to six workstation makers. ORIGIN PC has published marketing proposal route; eligibility and willingness unconfirmed.",
+          "stage": "partial routing verification"
         }
       ],
       "approval_required": false
@@ -1108,7 +1136,13 @@
         "C01"
       ],
       "status": "open",
-      "evidence": [],
+      "evidence": [
+        {
+          "source": "owner-private DEAD-SIGNAL-Private-Sponsor-Approach-Drafts.md",
+          "finding": "ORIGIN PC and Puget Systems individualized drafts; proposal and fit verification outstanding.",
+          "stage": "partial draft"
+        }
+      ],
       "approval_required": false
     },
     {
@@ -1261,10 +1295,10 @@
   "next": [
     "E16",
     "E04",
-    "E11",
     "G05",
     "B01",
     "C01",
+    "E11",
     "A03",
     "A06"
   ],

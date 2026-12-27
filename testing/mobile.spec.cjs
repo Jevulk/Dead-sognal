@@ -196,3 +196,31 @@ test('paused gameplay input is ignored and fresh active input still works',async
  expect(result.active).toEqual({sid:1,lid:2,runId:3,crouched:true,w:true,yawChanged:true});
  expect(result.released).toBe(true);
 });
+
+// BASE-REST-03: visible, checkpoint-derived physical repair of the prototype shelter.
+test('BASE-REST-03 prototype shelter visibly installs component and persists on recovery',async({page},info)=>{
+ const r=await page.evaluate(()=>{
+  resetInputs();armed=false;bot.active=false;bot.salvaged=true;
+  px=shelter.x+1.2;pz=shelter.z+1.1;py=floor=0;yaw=bodyYaw=0;pitch=.12;
+  stance=gait=landing=0;crouched=false;climb=null;hp=30;shelterReady=false;salvage=0;
+  const visual=()=>{
+   const rendered=[];const original=mesh;
+   mesh=(o,polys)=>{if(o===shelterRepairPanel)rendered.push(o);return original(o,polys)};
+   try{render()}finally{mesh=original}
+   let pixels;
+   if(depthGL&&!depthGL.isContextLost()){pixels=new Uint8Array(W*H*4);depthGL.readPixels(0,0,W,H,depthGL.RGBA,depthGL.UNSIGNED_BYTE,pixels)}
+   else pixels=ctx.getImageData(0,0,W,H).data;
+   let hash=2166136261;for(let i=0;i<pixels.length;i++)hash=Math.imul(hash^pixels[i],16777619)>>>0;
+   return {models:rendered.length,hash};
+  };
+  saveCheckpoint();const before=visual();use();const failed=visual();
+  salvage=2;use();const repaired=visual();const restored={salvage,hp,ready:shelterReady};
+  use();const repeat=visual();shelterReady=false;recover();const recovered=visual();
+  return {before,failed,repaired,restored,repeat,recovered};
+ });
+ expect(r.before.models).toBe(0);expect(r.failed).toEqual(r.before);
+ expect(r.repaired.models).toBe(1);expect(r.repaired.hash).not.toBe(r.before.hash);
+ expect(r.restored).toEqual({salvage:1,hp:100,ready:true});
+ expect(r.repeat).toEqual(r.repaired);expect(r.recovered).toEqual(r.repaired);
+ await info.attach('shelter-visual-evidence',{body:JSON.stringify(r),contentType:'application/json'});
+});
