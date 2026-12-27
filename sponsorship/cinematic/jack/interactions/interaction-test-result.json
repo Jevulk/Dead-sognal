@@ -1,0 +1,106 @@
+{
+  "result": "PASS",
+  "preserved_original_action_hashes": 26,
+  "added_body_actions": 12,
+  "total_actions": 38,
+  "dense_samples_per_clip": 201,
+  "clips": {
+    "Fence_Lean_Enter": {
+      "duration_s": 1.7,
+      "frames": 42,
+      "max_target_residual_m": 0,
+      "max_consecutive_analytic_contact_drift_m": 2e-07,
+      "min_contact_markers": 1,
+      "max_evaluated_bone_length_error_m": 3e-07
+    },
+    "Fence_Lean_Idle": {
+      "duration_s": 3.0,
+      "frames": 73,
+      "max_target_residual_m": 0,
+      "max_consecutive_analytic_contact_drift_m": 2e-07,
+      "min_contact_markers": 4,
+      "max_evaluated_bone_length_error_m": 3e-07
+    },
+    "Fence_Lean_Exit": {
+      "duration_s": 1.7,
+      "frames": 42,
+      "max_target_residual_m": 0,
+      "max_consecutive_analytic_contact_drift_m": 2e-07,
+      "min_contact_markers": 1,
+      "max_evaluated_bone_length_error_m": 3e-07
+    },
+    "Wall_Lean_Enter": {
+      "duration_s": 1.5,
+      "frames": 37,
+      "max_target_residual_m": 0,
+      "max_consecutive_analytic_contact_drift_m": 2e-07,
+      "min_contact_markers": 1,
+      "max_evaluated_bone_length_error_m": 2e-07
+    },
+    "Wall_Lean_Idle": {
+      "duration_s": 3.0,
+      "frames": 73,
+      "max_target_residual_m": 0,
+      "max_consecutive_analytic_contact_drift_m": 2e-07,
+      "min_contact_markers": 2,
+      "max_evaluated_bone_length_error_m": 2e-07
+    },
+    "Wall_Lean_Exit": {
+      "duration_s": 1.5,
+      "frames": 37,
+      "max_target_residual_m": 0,
+      "max_consecutive_analytic_contact_drift_m": 2e-07,
+      "min_contact_markers": 1,
+      "max_evaluated_bone_length_error_m": 2e-07
+    },
+    "Car_Enter": {
+      "duration_s": 2.8,
+      "frames": 68,
+      "max_target_residual_m": 0,
+      "max_consecutive_analytic_contact_drift_m": 1e-07,
+      "min_contact_markers": 1,
+      "max_evaluated_bone_length_error_m": 3e-07
+    },
+    "Car_Exit": {
+      "duration_s": 2.8,
+      "frames": 68,
+      "max_target_residual_m": 0,
+      "max_consecutive_analytic_contact_drift_m": 1e-07,
+      "min_contact_markers": 1,
+      "max_evaluated_bone_length_error_m": 3e-07
+    },
+    "Truck_Enter": {
+      "duration_s": 3.4,
+      "frames": 83,
+      "max_target_residual_m": 0,
+      "max_consecutive_analytic_contact_drift_m": 1e-07,
+      "min_contact_markers": 1,
+      "max_evaluated_bone_length_error_m": 3e-07
+    },
+    "Truck_Exit": {
+      "duration_s": 3.4,
+      "frames": 83,
+      "max_target_residual_m": 0,
+      "max_consecutive_analytic_contact_drift_m": 1e-07,
+      "min_contact_markers": 1,
+      "max_evaluated_bone_length_error_m": 3e-07
+    },
+    "Ladder_Ascend": {
+      "duration_s": 2.8,
+      "frames": 68,
+      "max_target_residual_m": 0,
+      "max_consecutive_analytic_contact_drift_m": 1e-07,
+      "min_contact_markers": 3,
+      "max_evaluated_bone_length_error_m": 2e-07
+    },
+    "Ladder_Descend": {
+      "duration_s": 2.8,
+      "frames": 68,
+      "max_target_residual_m": 0,
+      "max_consecutive_analytic_contact_drift_m": 1e-07,
+      "min_contact_markers": 3,
+      "max_evaluated_bone_length_error_m": 2e-07
+    }
+  },
+  "limitations": "Endpoint pose diagnostics only; props and contact surfaces illustrative; no collision, hand deformation, physical load, approved Jack likeness, or engine verification."
+}
