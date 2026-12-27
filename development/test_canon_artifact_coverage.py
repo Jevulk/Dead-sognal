@@ -199,3 +199,22 @@ class MissionAcceptanceTraceTests(unittest.TestCase):
         self.assertTrue(validate_mission_acceptance(rows,base,missing,trace,master))
         altered=copy.deepcopy(trace);altered["missions"][0]["test_ids"]=[]
         self.assertTrue(validate_mission_acceptance(rows,base,jobs,altered,master))
+
+class AssetSourceReconciliationTests(unittest.TestCase):
+    def test_exact_emblems_and_release_holds(self):
+        import json
+        from pathlib import Path
+        root=Path(__file__).resolve().parent
+        trace=json.loads((root/"asset_artifact_trace.json").read_text())
+        emblems={x["file"]:x for x in trace["emblems"]}
+        self.assertEqual({k:v["sha256"] for k,v in emblems.items()},{
+            "art/haven-emblem-approved.jpeg":"d89321de2f8deffcf0ac8ed030c22a3bab293237fa67c36448fdb6618835aea8",
+            "art/ascended-emblem-approved.jpeg":"75ba0847bbccaa46f8c58a2b9524868bc31f7def351bf735b7d53049546ea806"})
+        self.assertTrue(all("owner-private" in x["notes"] for x in emblems.values()))
+        self.assertEqual(len(trace["fleet"]),4)
+        self.assertTrue(all("markings superseded" in x["status"] for x in trace["fleet"]))
+        self.assertTrue(all("draft" in x["status"] or "historical" in x["status"] for x in trace["materials"]))
+        sponsor=json.loads((root.parent/"sponsorship/project_plan.json").read_text())
+        self.assertEqual(sponsor["budget_usd"],0)
+        self.assertIn("release unverified",sponsor["asset_reconciliation"]["status"])
+        self.assertTrue(all(next(t for t in sponsor["tasks"] if t["id"]==k)["status"]=="open" for k in ["D09","E16","F06","F07"]))

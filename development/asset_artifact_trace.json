@@ -1,0 +1,161 @@
+{
+  "status": "partial source reconciliation; no external release clearance",
+  "asset_storage": "Original emblem files retained only in owner-private site and saved source library; public repository contains byte fingerprints, not image files.",
+  "approval_policy": "Original approval does not mean every derivative, source right, production asset, implementation, rendered output or release is verified.",
+  "emblems": [
+    {
+      "file": "art/haven-emblem-approved.jpeg",
+      "sha256": "d89321de2f8deffcf0ac8ed030c22a3bab293237fa67c36448fdb6618835aea8",
+      "bytes": 140568,
+      "status": "approved original; source bytes visually verified",
+      "notes": "Exact IMG_0214.jpeg recovered from saved file; owner-private Command Center only; original byte-for-byte."
+    },
+    {
+      "file": "art/ascended-emblem-approved.jpeg",
+      "sha256": "75ba0847bbccaa46f8c58a2b9524868bc31f7def351bf735b7d53049546ea806",
+      "bytes": 552218,
+      "status": "approved original; source bytes visually verified",
+      "notes": "Exact IMG_0218.jpeg recovered from saved file; owner-private Command Center only; original byte-for-byte."
+    }
+  ],
+  "fleet": [
+    {
+      "file": "art/watcher.png",
+      "sha256": "cb53c77a24d1925ae06b7be260c868ae3f2a4a91e595a822aeadbc5ff62a25f2",
+      "bytes": 2424248,
+      "status": "historical form/scale reference; markings superseded",
+      "notes": "HW-1047 label, wheels and mast visible; chevron not locked shield."
+    },
+    {
+      "file": "art/responder.png",
+      "sha256": "b78709e7a0b76b8293f1b24765d6f83232cadfbe2427f57730fbdb3a5a56e0ea",
+      "bytes": 2460334,
+      "status": "historical form/scale reference; markings superseded",
+      "notes": "HR-3121 label, rescue biped visible; chevron not locked shield."
+    },
+    {
+      "file": "art/breaker.png",
+      "sha256": "2db0e84887f4f14d2edb746a62b8fd8c66e2428313959345c783ac4ea7adec61",
+      "bytes": 2821033,
+      "status": "historical form/scale reference; markings superseded",
+      "notes": "HB-7780 label, heavy tracked utility form visible; chevron not locked shield."
+    },
+    {
+      "file": "art/guardian.png",
+      "sha256": "3958d584adf93eae4438c8ae377495c306a0bef43b06425d12189c4828bf0edb",
+      "bytes": 2490572,
+      "status": "historical form/scale reference; markings superseded",
+      "notes": "HG-4168 label, shield and scale visible; chevron not locked shield; configuration B separately governed."
+    }
+  ],
+  "other_references": [
+    {
+      "file": "art/fleet.png",
+      "sha256": "f4f77c8cc1bc3b79101995b141dd042a4d68473f7d8a067439e571b64ad34222",
+      "bytes": 2894650,
+      "status": "candidate/reference only; exact approval bytes not independently verified",
+      "notes": "Original lineup historical markings."
+    },
+    {
+      "file": "art/carry.png",
+      "sha256": "ee9079d23333883fe27d8668595165968af35db6e1b1a865fa46025e9766799f",
+      "bytes": 708699,
+      "status": "candidate/reference only; exact approval bytes not independently verified",
+      "notes": "Guardian B patrol study."
+    },
+    {
+      "file": "art/dusk.png",
+      "sha256": "42028ed230b2187e3af0c06fee7c97c939d1864a9d00d0749c5e05defa1aab87",
+      "bytes": 2474486,
+      "status": "candidate/reference only; exact approval bytes not independently verified",
+      "notes": "Guardian B exceptional-threat study."
+    },
+    {
+      "file": "art/master-000.jpg",
+      "sha256": "8bc59005abe88d402b04005c90800ca5191a644af7d9e913dc1d883c28cfca70",
+      "bytes": 278595,
+      "status": "candidate/reference only; exact approval bytes not independently verified",
+      "notes": "Poster candidate; private only."
+    },
+    {
+      "file": "art/master-002.jpg",
+      "sha256": "2cb3bf8aeb10c1997434b535bda795f1a78c614b981496da54ccab8892eb5387",
+      "bytes": 441055,
+      "status": "candidate/reference only; exact approval bytes not independently verified",
+      "notes": "K-56 candidate; full spoiler art not first contact."
+    },
+    {
+      "file": "art/master-003.jpg",
+      "sha256": "bd2d54a00d900532b7f19eccd9ef7d0c2cb667e349de8238f394cb3dc8fcbbc0",
+      "bytes": 209503,
+      "status": "candidate/reference only; exact approval bytes not independently verified",
+      "notes": "Component damage study candidate."
+    },
+    {
+      "file": "art/scene0.jpg",
+      "sha256": "9f3f33489195a6e330afbd9e2e90cd333cc268e10834e43c90d7eebd328cd286",
+      "bytes": 222571,
+      "status": "candidate/reference only; exact approval bytes not independently verified",
+      "notes": "Family concept candidate; precise likeness provenance pending."
+    }
+  ],
+  "materials": [
+    {
+      "file": "First-Signal.pdf",
+      "sha256": "f74943da44551f4daccd470c1219a6c9278418cfa9777161d3ad1122c5cd5467",
+      "bytes": 831842,
+      "status": "historical concept draft; hold distribution",
+      "notes": "Five pages; labels concept/early prototype; Watcher/Guardian historical markings, exact final art and spoiler review pending."
+    },
+    {
+      "file": "Equipment-Partnership.pdf",
+      "sha256": "c9671851b02cf338bc8556dcdff3f042ca6fbbc3ba09b8c0b100c80a940d7481",
+      "bytes": 323107,
+      "status": "private draft; hold distribution",
+      "notes": "One page; confirmed written terms no cash/equity/exclusivity/mandatory deadlines, sponsor-paid insured return, retains IP/control; proposal approval and visual/rights review pending."
+    },
+    {
+      "file": "proposal.pdf",
+      "sha256": "3b83cb70668135d582b28d0409f2fd115d4a4db483f435b4388e2aba8c3ea506",
+      "bytes": 663952,
+      "status": "private draft; hold distribution",
+      "notes": "Three pages; hardware values match project tracker; no guarantee; current art, rights and terms approval pending."
+    },
+    {
+      "file": "Fleet.pdf",
+      "sha256": "70a9188a6b901d65c01c97e65d4252f0a08ee9c82872e22222ccb8ba7f5a5cca",
+      "bytes": 2271749,
+      "status": "historical reference; markings superseded",
+      "notes": "Explicit downward chevron language superseded by final approved shield; archived unchanged."
+    },
+    {
+      "file": "The-Crossing.mp4",
+      "sha256": "27e741b1cd199ef15c87a4291b925b35d06b5d3f362c80c7506764aa94010bdb",
+      "bytes": 803285,
+      "status": "historical 15-second still study; not motion proof",
+      "notes": "Container duration 15.000 seconds; concept stills/recorded strings label; do not certify rights, frame continuity or cinematic feasibility without review."
+    },
+    {
+      "file": "Treatment.txt",
+      "sha256": "ba59a36ffd18b5d1291a297c11bb35b1090dc2b07e7d73c3d93f2d559f94f3ba",
+      "bytes": 2129,
+      "status": "historical 90-second script draft",
+      "notes": "Differs from earlier creative lock at 48–57 medic vs officer rescue; 65–78 draft variants and closing beat differ. No new sequence approval inferred."
+    },
+    {
+      "file": "Copy.txt",
+      "sha256": "3f5eb20ee8f1d3dc5569cba90c200d3d38a07688dc0412a17bcab48a4656dc04",
+      "bytes": 2672,
+      "status": "historical marketing draft; hold distribution",
+      "notes": "Avoid definite family whereabouts, unsupported playable scene claims, final release promises and spoiler wording."
+    }
+  ],
+  "open": [
+    "Apply exact emblems to actual production patches, robots, vehicles, facilities, docs and marketing without redesigning approved geometry.",
+    "Recover exact approved family, machine scale, Guardian B configuration, Ascended personnel/art and Dominion source provenance.",
+    "Review final artwork/character likeness, soundtrack provenance and source credits, frame-level footage and concept/verified-capture labels.",
+    "Reconcile 90-second shot variants with approval history; retain existing private drafts.",
+    "Validate free 10–15 second genuine cinematic motion proof; existing still edit is not that validation.",
+    "No sponsor outreach, public release, purchase or paid hosting."
+  ]
+}

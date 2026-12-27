@@ -220,7 +220,12 @@
         "source": "development/ASSET_CANON_REGISTER.md",
         "remaining": [
           "Exact approved reference inventory"
-        ]
+        ],
+        "p0Batch07": {
+          "record": "development/P0_RECONCILIATION_BATCH_07.md",
+          "trace": "development/asset_artifact_trace.json",
+          "status": "Exact emblem sources visually verified; historical forms and media labeled; production application, rights, rendered verification and external release pending"
+        }
       }
     },
     {
@@ -395,6 +400,11 @@
           "decision": "DEC-HAVEN-FLEET-20261226",
           "source": "development/decision_traceability.json",
           "status": "approved naming and source reconciliation; applicable downstream verification pending"
+        },
+        "p0Batch07": {
+          "record": "development/P0_RECONCILIATION_BATCH_07.md",
+          "trace": "development/asset_artifact_trace.json",
+          "status": "Exact emblem sources visually verified; historical forms and media labeled; production application, rights, rendered verification and external release pending"
         }
       }
     },
@@ -410,6 +420,11 @@
           "decision": "DEC-HAVEN-FLEET-20261226",
           "source": "development/decision_traceability.json",
           "status": "approved naming and source reconciliation; applicable downstream verification pending"
+        },
+        "p0Batch07": {
+          "record": "development/P0_RECONCILIATION_BATCH_07.md",
+          "trace": "development/asset_artifact_trace.json",
+          "status": "Exact emblem sources visually verified; historical forms and media labeled; production application, rights, rendered verification and external release pending"
         }
       }
     },
@@ -426,6 +441,11 @@
           "decision": "DEC-HAVEN-FLEET-20261226",
           "source": "development/decision_traceability.json",
           "status": "approved naming and source reconciliation; applicable downstream verification pending"
+        },
+        "p0Batch07": {
+          "record": "development/P0_RECONCILIATION_BATCH_07.md",
+          "trace": "development/asset_artifact_trace.json",
+          "status": "Exact emblem sources visually verified; historical forms and media labeled; production application, rights, rendered verification and external release pending"
         }
       }
     },
@@ -559,6 +579,11 @@
           "record": "development/P0_RECONCILIATION_BATCH_06.md",
           "trace": "development/mission_acceptance_trace.json",
           "status": "16 mission-specific engineering requirements and draft acceptance cases added; full semantic review and runtime evidence pending"
+        },
+        "p0Batch07": {
+          "record": "development/P0_RECONCILIATION_BATCH_07.md",
+          "trace": "development/asset_artifact_trace.json",
+          "status": "Exact emblem sources visually verified; historical forms and media labeled; production application, rights, rendered verification and external release pending"
         }
       }
     }

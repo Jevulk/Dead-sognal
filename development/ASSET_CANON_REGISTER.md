@@ -4,13 +4,13 @@ Scope: existing approvals only. Preserve original assets and historical versions
 
 | Asset | Governing reference | Status |
 |---|---|---|
-| HAVEN emblem | IMG_0214.jpeg: approved navy/silver/gold shield, slender winged angel, two-serpent medical staff, gold halo and border | Approval recovered; exact source bytes and deployment unverified |
-| Ascended emblem | IMG_0218.jpeg: approved muted gold/bronze on near-black, ascending triangle, geometric wings, DNA helix, heartbeat waveform and ASCENDED wordmark | Approval recovered; exact source bytes and deployment unverified |
+| HAVEN emblem | IMG_0214.jpeg: approved navy/silver/gold shield, slender winged angel, two-serpent medical staff, gold halo and border | Approved original recovered and visually verified; private reference publication and derivative application separately tracked |
+| Ascended emblem | IMG_0218.jpeg: approved muted gold/bronze on near-black, ascending triangle, geometric wings, DNA helix, heartbeat waveform and ASCENDED wordmark | Approved original recovered and visually verified; private reference publication and derivative application separately tracked |
 | Legacy Quiet Extinction Dossier | Library file Dead Signal: The Quiet Extinction Dossier.png; search evidence describes red triangular Ascended emblem | Historical only; exclude from active references until corrected |
 | Ascended military appearance | Dark gunmetal, steel, graphite; context-specific medical attire | Master, requirements and sponsorship aligned; actual artwork pending audit |
-| HAVEN machines | Approved distinct silhouettes; HW-1047 Watcher reconnaissance, HR-3121 Responder rescue/interception (replaces Tracker), HB-7780 Breaker larger, HG-4168 Guardian slightly taller with shield | Exact approved images and variants pending recovery |
+| HAVEN machines | Approved distinct silhouettes; HW-1047 Watcher reconnaissance, HR-3121 Responder rescue/interception (replaces Tracker), HB-7780 Breaker larger, HG-4168 Guardian slightly taller with shield | Four private six-view sheets visually inspected; former chevrons superseded; final emblem application and exact variants pending |
 | Dominion | K-56 approved proportions; distant unnamed first-contact marketing | Exact approved image pending recovery |
-| Character references | Preserve approved identities, age progression from 2042, Jack canvas jacket | Exact image inventory pending |
+| Character references | Preserve approved identities, age progression from 2042, Jack’s approved era-specific attire and outdoor cap/technical shell direction | Exact image inventory pending |
 | Music | Original acoustic guitar family/humanity motif; piano, cello, strings; deeper faster battle cues; no Emma-specific guitar association | Direction recovered; exact recordings, rights and approvals pending |
 | Trailer | Concept footage explicitly labeled; no spoilers or unsupported gameplay claims | Creative lock aligned; actual cut and asset verification pending |
 
@@ -20,7 +20,7 @@ Do not publish, replace approved images, or spend money. Apply emblem checks to 
 - Library DEAD_SIGNAL_Master_Game_Design.pdf, printed pages 13–14: captions identify official K-56 rendering and component/damage progression as approved artwork reproduced unchanged. Candidate recovery source; visual comparison and original bytes remain unverified. Surrounding historical prose is not current canon.
 - Library DEAD-SIGNAL-Campaign-v1.35.pdf, printed page 12: official valley poster labeled reveal-stage reference; candidate only, not first-contact marketing. Historical Claire ridge wording must not supersede later Jack/Emma approval.
 - Library Dead Signal: The Quiet Extinction.png: historical pitch collage contains obsolete protagonist background, cast, HAVEN motivation and red faction marking. Exclude from active marketing; preserve archive.
-- Exact IMG_0214.jpeg and IMG_0218.jpeg not returned by targeted Library search. Do not infer deletion or substitute approximations.
+- Earlier search did not return these files; superseded by exact source recovery in batch 07. No substitute approximations.
 
 ## Ascended concept artwork preparation (2026-12-24)
 User authorized provisional Sentinel artwork; image generation unavailable until December 26. No new art approved or produced. Historical Story Lock B39 corroborates aerial reconnaissance, light ground patrol, armored security vehicles, heavy assault and mobile command categories; it does not establish exact physical specifications. Preserve later dark military palette and current reveal chronology over historical wording.
@@ -38,3 +38,6 @@ Personnel reference recovery: medical relief, security, Changed, Enforcer, Bulwa
 
 ## M01 object anchors — approved 2026-12-26
 Preserve Mercer-Residence.pdf A1/A2/A3. Work keys and family keys above mudroom bench, jacket adjacent coat hook clear of garage path, dog bed beneath hooks, photo kitchen-facing partition, porch switch latch side, front door foyer, truck driver door. Exact transforms and parking positions pending validation; no new artwork or geometry approved.
+
+## P0 batch 07 — source recovery and release hold
+Both exact original emblems recovered from saved files, visually matched to locked descriptions, SHA-256 recorded in asset_artifact_trace.json. Private site only; no artwork uploaded to public GitHub. Existing HW-1047, HR-3121, HB-7780 and HG-4168 sheets visibly use older chevrons; preserve approved form and scale direction, not prior insignia. The Fleet.pdf instruction to preserve downward chevron is superseded. No generated replacement or asset repaint. Archive candidate family, poster and K-56 images without certifying exact bytes as final. Historical pitch PDFs, trailer and soundtrack remain draft/reference until downstream art, rights, frame and release review.

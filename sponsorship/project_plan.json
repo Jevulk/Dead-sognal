@@ -352,7 +352,13 @@
       "priority": "P0",
       "dependencies": [],
       "status": "open",
-      "evidence": [],
+      "evidence": [
+        {
+          "source": "development/asset_artifact_trace.json",
+          "finding": "Both proposal PDFs text checked: in-kind loan/donation, sponsor-paid insured shipping, no cash/equity/exclusivity/deadline/guarantee; review and approval pending.",
+          "stage": "partial source review; not task completion"
+        }
+      ],
       "approval_required": false
     },
     {
@@ -362,7 +368,13 @@
       "priority": "P1",
       "dependencies": [],
       "status": "open",
-      "evidence": [],
+      "evidence": [
+        {
+          "source": "development/asset_artifact_trace.json",
+          "finding": "Five-scene pitch and one-page proposal preserved as historical private drafts; art/rights/release hold.",
+          "stage": "partial source review; not task completion"
+        }
+      ],
       "approval_required": false,
       "design_refs": [
         "DS-HUNT-04",
@@ -379,7 +391,13 @@
         "C02"
       ],
       "status": "open",
-      "evidence": [],
+      "evidence": [
+        {
+          "source": "development/asset_artifact_trace.json",
+          "finding": "Private three-page proposal hardware values match current tracker; rendered art/rights release checks remain.",
+          "stage": "partial source review; not task completion"
+        }
+      ],
       "approval_required": false,
       "design_refs": [
         "DS-HUNT-05",
@@ -416,7 +434,13 @@
       "priority": "P0",
       "dependencies": [],
       "status": "open",
-      "evidence": [],
+      "evidence": [
+        {
+          "source": "development/asset_artifact_trace.json",
+          "finding": "Approved faction emblems recovered and visually verified; official title logo and derivative art not certified.",
+          "stage": "partial source review; not task completion"
+        }
+      ],
       "approval_required": false,
       "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
@@ -427,7 +451,13 @@
       "priority": "P1",
       "dependencies": [],
       "status": "open",
-      "evidence": [],
+      "evidence": [
+        {
+          "source": "development/asset_artifact_trace.json",
+          "finding": "Old chevron markings superseded; exact faction emblems preserved, production identity applications pending.",
+          "stage": "partial source review; not task completion"
+        }
+      ],
       "approval_required": false,
       "design_refs": [
         "DS-HUNT-06"
@@ -441,7 +471,13 @@
       "priority": "P0",
       "dependencies": [],
       "status": "open",
-      "evidence": [],
+      "evidence": [
+        {
+          "source": "development/asset_artifact_trace.json",
+          "finding": "Family candidate art retained; exact likeness/age reference recovery pending.",
+          "stage": "partial source review; not task completion"
+        }
+      ],
       "approval_required": false,
       "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
@@ -452,7 +488,13 @@
       "priority": "P0",
       "dependencies": [],
       "status": "open",
-      "evidence": [],
+      "evidence": [
+        {
+          "source": "development/asset_artifact_trace.json",
+          "finding": "Family candidate art retained; exact likeness reference recovery pending.",
+          "stage": "partial source review; not task completion"
+        }
+      ],
       "approval_required": false,
       "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
@@ -463,7 +505,13 @@
       "priority": "P0",
       "dependencies": [],
       "status": "open",
-      "evidence": [],
+      "evidence": [
+        {
+          "source": "development/asset_artifact_trace.json",
+          "finding": "K-56 candidate retained privately, exact source bytes/approval pending; no spoiler disclosure.",
+          "stage": "partial source review; not task completion"
+        }
+      ],
       "approval_required": false,
       "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
@@ -517,7 +565,13 @@
       "priority": "P1",
       "dependencies": [],
       "status": "open",
-      "evidence": [],
+      "evidence": [
+        {
+          "source": "development/asset_artifact_trace.json",
+          "finding": "Asset trace records exact emblem fingerprints and candidate reference hashes; rights and derivative checks pending.",
+          "stage": "partial source review; not task completion"
+        }
+      ],
       "approval_required": false,
       "design_refs": [
         "DS-HUNT-06"
@@ -557,7 +611,13 @@
       "priority": "P0",
       "dependencies": [],
       "status": "open",
-      "evidence": [],
+      "evidence": [
+        {
+          "source": "development/asset_artifact_trace.json",
+          "finding": "Private v1.37 treatment differs from earlier creative lock; reconcile variants before final cut.",
+          "stage": "partial source review; not task completion"
+        }
+      ],
       "approval_required": false,
       "design_refs": [
         "DS-HUNT-04",
@@ -759,7 +819,13 @@
         "E11"
       ],
       "status": "open",
-      "evidence": [],
+      "evidence": [
+        {
+          "source": "development/asset_artifact_trace.json",
+          "finding": "Existing historical 15.000-second still study verified duration only; genuine cinematic motion feasibility remains unverified.",
+          "stage": "partial source review; not task completion"
+        }
+      ],
       "approval_required": false,
       "design_refs": [
         "DS-HUNT-06"
@@ -849,7 +915,13 @@
       "priority": "P1",
       "dependencies": [],
       "status": "open",
-      "evidence": [],
+      "evidence": [
+        {
+          "source": "development/asset_artifact_trace.json",
+          "finding": "Do not externally publish artwork; only owner-private reference placement is authorized.",
+          "stage": "partial source review; not task completion"
+        }
+      ],
       "approval_required": true,
       "design_refs": [
         "DS-HUNT-06"
@@ -863,7 +935,13 @@
       "priority": "P1",
       "dependencies": [],
       "status": "open",
-      "evidence": [],
+      "evidence": [
+        {
+          "source": "development/asset_artifact_trace.json",
+          "finding": "No external trailer publication; proof of concept and rights pending.",
+          "stage": "partial source review; not task completion"
+        }
+      ],
       "approval_required": true,
       "design_refs": [
         "DS-HUNT-06"
@@ -1127,7 +1205,7 @@
     "id": "DS-HUNT",
     "hook": "The machines were built to save us. Then the world went dark.",
     "player": "Find your family. Survive the machines. Discover what really happened.",
-    "scope": "Single-player action-adventure. No hordes. First look uses one pursuer. Keep Refuge as a consequence, the Golden Age as backstory.",
+    "scope": "Single-player action-adventure in development. Ordinary encounters use finite threats; first look uses one pursuer. The separately approved final ORIGIN defense is not excluded. Refuge is a consequence, Golden Age is backstory.",
     "approval": "Creative direction locked 2026-12-19. Private concepts only. Artwork, footage and outreach require separate release approval.",
     "materials": [
       "First-Signal.pdf",
@@ -1147,12 +1225,14 @@
   "asset_reconciliation": {
     "register": "development/ASSET_CANON_REGISTER.md",
     "creative_lock": "sponsorship/CREATIVE_LOCK.md",
-    "status": "partial; exact artwork and rights unverified",
+    "status": "exact emblem originals recovered and visually verified; production application, candidate art, rights and release unverified",
     "release_blockers": [
-      "Exact approved emblem source images",
-      "Character and machine reference verification",
-      "Music and footage rights",
-      "Spoiler and concept disclosure checks"
+      "Apply exact emblems to production artwork and derivatives",
+      "Verify character, machine and Dominion source provenance",
+      "Music and footage source rights and frame-level continuity",
+      "Reconcile private trailer shot variants and verify concept disclosure",
+      "Genuine free 10–15 second cinematic motion proof",
+      "Explicit approval before external distribution or outreach"
     ],
     "archive_candidates": [
       "Master design PDF printed pages 13–14: Dominion rendering and damage reference",
@@ -1162,6 +1242,8 @@
       "No fixed unverified medic time caption",
       "Unidentified distant upper-chassis silhouette",
       "Original acoustic guitar with piano, cello and strings; no Emma-specific guitar motif"
-    ]
+    ],
+    "trace": "development/asset_artifact_trace.json",
+    "emblem_source_status": "both recovered; immutable SHA-256 fingerprints recorded; private originals only"
   }
 }
