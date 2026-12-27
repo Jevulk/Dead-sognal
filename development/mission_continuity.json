@@ -11,7 +11,8 @@
     "Library DEAD-SIGNAL-Dialogue-v1.37.csv",
     "development/P0_RECONCILIATION_BATCH_01.md",
     "development/P0_RECONCILIATION_BATCH_03.md",
-    "development/P0_RECONCILIATION_BATCH_04.md"
+    "development/P0_RECONCILIATION_BATCH_04.md",
+    "development/P0_RECONCILIATION_BATCH_05.md"
   ],
   "missions": [
     {
@@ -2126,6 +2127,393 @@
       "Mission 12 corridor/freight yard",
       "Mission 15 maintenance gate",
       "Blackwood Service Bridge"
-    ]
+    ],
+    "missionRouteReview": {
+      "status": "source topology review; not calibrated or gameplay verified",
+      "activeScaleCandidatesSquareMiles": [
+        24,
+        48
+      ],
+      "sourceRevision": "3dfc341494e0df8481ef11e4710fb144278f71b4e0d4eb5d45c7754cce997140",
+      "policy": "Only approved stop topology may be displayed as current; legacy pins and bends are recovered artwork references, not physical distances, routes or access approval. Cinematic home returns excluded from mandatory travel.",
+      "missions": [
+        {
+          "mission": 1,
+          "legacyAtlasScene": 1,
+          "legacyPins": [
+            "Home"
+          ],
+          "currentRouteStatus": "historical route only; current route verification pending",
+          "currentPins": [],
+          "legs": [],
+          "review": "Residence marker only; interior and truck transforms not established. Hospital arrival cinematic belongs to M01 handoff.",
+          "physicalDistance": null,
+          "travelTime": null,
+          "mandatoryCrossingCount": null
+        },
+        {
+          "mission": 2,
+          "legacyAtlasScene": 2,
+          "legacyPins": [
+            "Home",
+            "Hospital"
+          ],
+          "currentRouteStatus": "historical route only; current route verification pending",
+          "currentPins": [],
+          "legs": [],
+          "review": "Hospital and residence are recovered pixels, not a surveyed travel path. Parking canopy, access boundary, right-side vertical circulation and west-bay sightline need local design.",
+          "physicalDistance": null,
+          "travelTime": null,
+          "mandatoryCrossingCount": null
+        },
+        {
+          "mission": 3,
+          "legacyAtlasScene": 3,
+          "legacyPins": [
+            "Hospital",
+            "Crossing",
+            "Work"
+          ],
+          "currentRouteStatus": "historical route only; current route verification pending",
+          "currentPins": [],
+          "legs": [],
+          "review": "Crossing, hospital and work-stop references exist; truck placement, tracking blind spot and work-site route unverified.",
+          "physicalDistance": null,
+          "travelTime": null,
+          "mandatoryCrossingCount": null
+        },
+        {
+          "mission": 4,
+          "legacyAtlasScene": 4,
+          "legacyPins": [
+            "Work",
+            "Stop",
+            "Crossing"
+          ],
+          "currentRouteStatus": "historical route only; current route verification pending",
+          "currentPins": [],
+          "legs": [],
+          "review": "Stop, tower and dam impact positions recovered; restaurant curb, exact line of sight and service bay need elevation/local geometry. No blast impact repositioning.",
+          "physicalDistance": null,
+          "travelTime": null,
+          "mandatoryCrossingCount": null
+        },
+        {
+          "mission": 5,
+          "legacyAtlasScene": 5,
+          "legacyPins": [
+            "Crossing",
+            "Home"
+          ],
+          "currentRouteStatus": "historical route only; current route verification pending",
+          "currentPins": [],
+          "legs": [],
+          "review": "Crossing–Home waypoint sequence exists; pedestrian maintenance path and blind spot need local validation.",
+          "physicalDistance": null,
+          "travelTime": null,
+          "mandatoryCrossingCount": null
+        },
+        {
+          "mission": 6,
+          "legacyAtlasScene": 6,
+          "legacyPins": [
+            "Home",
+            "Hospital",
+            "Bay"
+          ],
+          "currentRouteStatus": "historical route only; current route verification pending",
+          "currentPins": [],
+          "legs": [],
+          "review": "Home–Hospital waypoints exist; hospital-to-bay path, parking canopy and witness sightline unverified.",
+          "physicalDistance": null,
+          "travelTime": null,
+          "mandatoryCrossingCount": null
+        },
+        {
+          "mission": 7,
+          "legacyAtlasScene": 7,
+          "legacyPins": [
+            "Bay",
+            "Depot",
+            "Shelter"
+          ],
+          "currentRouteStatus": "historical route only; current route verification pending",
+          "currentPins": [],
+          "legs": [],
+          "review": "Bay–Depot–Shelter pins exist; no recovered waypoints for either leg; night pedestrian route and obstruction staging unverified.",
+          "physicalDistance": null,
+          "travelTime": null,
+          "mandatoryCrossingCount": null
+        },
+        {
+          "mission": 8,
+          "legacyAtlasScene": 8,
+          "legacyPins": [
+            "Shelter",
+            "Pass",
+            "Annex",
+            "Yard"
+          ],
+          "currentRouteStatus": "historical route only; current route verification pending",
+          "currentPins": [],
+          "legs": [],
+          "review": "Shelter–Pass–Annex–Yard recovered pins; pedestrian-only clearance and all ramp, corridor, yard paths unverified.",
+          "physicalDistance": null,
+          "travelTime": null,
+          "mandatoryCrossingCount": null
+        },
+        {
+          "mission": 9,
+          "legacyAtlasScene": 9,
+          "legacyPins": [
+            "Yard",
+            "Annex",
+            "Desk",
+            "Ridge"
+          ],
+          "currentRouteStatus": "historical route only; current route verification pending",
+          "currentPins": [],
+          "legs": [],
+          "review": "Yard–Annex–Desk–Ridge historical path; only Desk–Ridge recovered waypoints; approved rescue/refusal does not calibrate travel.",
+          "physicalDistance": null,
+          "travelTime": null,
+          "mandatoryCrossingCount": null
+        },
+        {
+          "mission": 10,
+          "legacyAtlasScene": 10,
+          "legacyPins": [
+            "Ridge",
+            "Bridge",
+            "Rail",
+            "Home"
+          ],
+          "currentRouteStatus": "historical route only; current route verification pending",
+          "currentPins": [],
+          "legs": [],
+          "review": "Historical Ridge–Bridge–Rail–Home path is reference; north bridge proposed; day-five home return and actual travel mode/route not calibrated.",
+          "physicalDistance": null,
+          "travelTime": null,
+          "mandatoryCrossingCount": null
+        },
+        {
+          "mission": 11,
+          "legacyAtlasScene": null,
+          "legacyPins": [],
+          "currentRouteStatus": "unplaced or obsolete route",
+          "currentPins": [],
+          "legs": [],
+          "review": "Receiving center has no verified location. No automatic home return; M12 residence start requires intervening transition evidence.",
+          "physicalDistance": null,
+          "travelTime": null,
+          "mandatoryCrossingCount": null
+        },
+        {
+          "mission": 12,
+          "legacyAtlasScene": null,
+          "legacyPins": [],
+          "currentRouteStatus": "unplaced or obsolete route",
+          "currentPins": [],
+          "legs": [],
+          "review": "Residence anchor known; corridor/freight yard no confirmed equivalence to old underpass/depot; no route drawing. Home return cinematic.",
+          "physicalDistance": null,
+          "travelTime": null,
+          "mandatoryCrossingCount": null
+        },
+        {
+          "mission": 13,
+          "legacyAtlasScene": 11,
+          "legacyPins": [
+            "Home",
+            "Rail"
+          ],
+          "currentRouteStatus": "historical route only; current route verification pending",
+          "currentPins": [],
+          "legs": [],
+          "review": "Legacy Home–Rail only; railway collection point, refuge evacuation and route not calibrated; winter home return.",
+          "physicalDistance": null,
+          "travelTime": null,
+          "mandatoryCrossingCount": null
+        },
+        {
+          "mission": 14,
+          "legacyAtlasScene": 12,
+          "legacyPins": [
+            "Rail",
+            "Interchange",
+            "Home"
+          ],
+          "currentRouteStatus": "historical route only; current route verification pending",
+          "currentPins": [],
+          "legs": [],
+          "review": "Legacy Rail–Interchange–Home conflicts with current residence-to-Refuge start; dispatch facility location unresolved; no current path inferred.",
+          "physicalDistance": null,
+          "travelTime": null,
+          "mandatoryCrossingCount": null
+        },
+        {
+          "mission": 15,
+          "legacyAtlasScene": 13,
+          "legacyPins": [
+            "Home",
+            "Cedar",
+            "Spill",
+            "Home"
+          ],
+          "currentRouteStatus": "unplaced or obsolete route",
+          "currentPins": [],
+          "legs": [],
+          "review": "Legacy Cedar/Spill flood-scenario path superseded; civilian rescue maintenance gate not placed. Do not reuse old route; home cinematic.",
+          "physicalDistance": null,
+          "travelTime": null,
+          "mandatoryCrossingCount": null
+        },
+        {
+          "mission": 16,
+          "legacyAtlasScene": 14,
+          "legacyPins": [
+            "Home",
+            "Rail",
+            "Fort"
+          ],
+          "currentRouteStatus": "historical route only; current route verification pending",
+          "currentPins": [],
+          "legs": [],
+          "review": "Fort pin and Home–Rail–Fort historical sequence; actual approach, perimeter/crawl opening, home departure mode and geometry unverified.",
+          "physicalDistance": null,
+          "travelTime": null,
+          "mandatoryCrossingCount": null
+        },
+        {
+          "mission": 17,
+          "legacyAtlasScene": 15,
+          "legacyPins": [
+            "Fort",
+            "Rail",
+            "Interchange",
+            "Forest"
+          ],
+          "currentRouteStatus": "approved stop topology, geometry pending",
+          "currentPins": [
+            "Fort",
+            "Rail",
+            "Interchange",
+            "Forest",
+            "Interchange",
+            "Rail"
+          ],
+          "legs": [
+            {
+              "from": "Fort",
+              "to": "Rail",
+              "waypointReference": "Rail Fort",
+              "direction": "reverse",
+              "status": "legacy pixel waypoints; uncalibrated"
+            },
+            {
+              "from": "Rail",
+              "to": "Interchange",
+              "waypointReference": "Rail Interchange",
+              "direction": "forward",
+              "status": "legacy pixel waypoints; uncalibrated"
+            },
+            {
+              "from": "Interchange",
+              "to": "Forest",
+              "waypointReference": "Interchange Forest",
+              "direction": "forward",
+              "status": "legacy pixel waypoints; uncalibrated"
+            },
+            {
+              "from": "Forest",
+              "to": "Interchange",
+              "waypointReference": "Interchange Forest",
+              "direction": "reverse",
+              "status": "legacy pixel waypoints; uncalibrated"
+            },
+            {
+              "from": "Interchange",
+              "to": "Rail",
+              "waypointReference": "Rail Interchange",
+              "direction": "reverse",
+              "status": "legacy pixel waypoints; uncalibrated"
+            }
+          ],
+          "review": "Approved Fort–Refuge–Interchange–Blackwood–Interchange–Refuge stop sequence; all legs have legacy waypoints (reversed as needed); bridge approximate only, not North bridge; no route length.",
+          "physicalDistance": null,
+          "travelTime": null,
+          "mandatoryCrossingCount": null
+        },
+        {
+          "mission": 18,
+          "legacyAtlasScene": 16,
+          "legacyPins": [
+            "Forest",
+            "Cedar",
+            "Crossing",
+            "Home"
+          ],
+          "currentRouteStatus": "approved stop topology, geometry pending",
+          "currentPins": [
+            "Home",
+            "Rail",
+            "Interchange",
+            "Cedar",
+            "Brook"
+          ],
+          "legs": [
+            {
+              "from": "Home",
+              "to": "Rail",
+              "waypointReference": "Home Rail",
+              "direction": "forward",
+              "status": "legacy pixel waypoints; uncalibrated"
+            },
+            {
+              "from": "Rail",
+              "to": "Interchange",
+              "waypointReference": "Rail Interchange",
+              "direction": "forward",
+              "status": "legacy pixel waypoints; uncalibrated"
+            },
+            {
+              "from": "Interchange",
+              "to": "Cedar",
+              "waypointReference": null,
+              "direction": null,
+              "status": "no recovered road bends; schematic connection only"
+            },
+            {
+              "from": "Cedar",
+              "to": "Brook",
+              "waypointReference": null,
+              "direction": null,
+              "status": "no recovered road bends; schematic connection only"
+            }
+          ],
+          "review": "Approved Home–Refuge–Interchange–Cedar–Brook topology; Interchange–Cedar and Cedar–Brook bends absent. Brookhaven regional pin is not exact hospital endpoint. Home return cinematic.",
+          "physicalDistance": null,
+          "travelTime": null,
+          "mandatoryCrossingCount": null
+        },
+        {
+          "mission": 19,
+          "legacyAtlasScene": 17,
+          "legacyPins": [
+            "Home",
+            "Rail",
+            "Spill",
+            "Dam"
+          ],
+          "currentRouteStatus": "historical route only; current route verification pending",
+          "currentPins": [],
+          "legs": [],
+          "review": "Both Banks summer 2048 chronology known; detailed mission review pending; legacy Home–Rail–Spill–Dam route is not approved current route.",
+          "physicalDistance": null,
+          "travelTime": null,
+          "mandatoryCrossingCount": null
+        }
+      ]
+    }
   }
 }

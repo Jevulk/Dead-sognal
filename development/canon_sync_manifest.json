@@ -123,6 +123,10 @@
         "p0Batch04": {
           "record": "development/P0_RECONCILIATION_BATCH_04.md",
           "status": "Remaining mission evidence anchors and seven missing approved dialogue lines reconciled; exact scenes, geography, runtime and publication pending"
+        },
+        "p0Batch05": {
+          "record": "development/P0_RECONCILIATION_BATCH_05.md",
+          "status": "M01–19 shared geography review; legacy/current distinction, missing road bends and local placements explicit; calibration and runtime parity pending"
         }
       }
     },
@@ -150,6 +154,10 @@
         "p0Batch04": {
           "record": "development/P0_RECONCILIATION_BATCH_04.md",
           "status": "Remaining mission evidence anchors and seven missing approved dialogue lines reconciled; exact scenes, geography, runtime and publication pending"
+        },
+        "p0Batch05": {
+          "record": "development/P0_RECONCILIATION_BATCH_05.md",
+          "status": "M01–19 shared geography review; legacy/current distinction, missing road bends and local placements explicit; calibration and runtime parity pending"
         }
       }
     },
@@ -248,6 +256,10 @@
         "p0Batch04": {
           "record": "development/P0_RECONCILIATION_BATCH_04.md",
           "status": "Remaining mission evidence anchors and seven missing approved dialogue lines reconciled; exact scenes, geography, runtime and publication pending"
+        },
+        "p0Batch05": {
+          "record": "development/P0_RECONCILIATION_BATCH_05.md",
+          "status": "M01–19 shared geography review; legacy/current distinction, missing road bends and local placements explicit; calibration and runtime parity pending"
         }
       }
     },
@@ -307,6 +319,10 @@
         "p0Batch04": {
           "record": "development/P0_RECONCILIATION_BATCH_04.md",
           "status": "Remaining mission evidence anchors and seven missing approved dialogue lines reconciled; exact scenes, geography, runtime and publication pending"
+        },
+        "p0Batch05": {
+          "record": "development/P0_RECONCILIATION_BATCH_05.md",
+          "status": "M01–19 shared geography review; legacy/current distinction, missing road bends and local placements explicit; calibration and runtime parity pending"
         }
       }
     },
@@ -332,6 +348,10 @@
         "p0Batch04": {
           "record": "development/P0_RECONCILIATION_BATCH_04.md",
           "status": "Remaining mission evidence anchors and seven missing approved dialogue lines reconciled; exact scenes, geography, runtime and publication pending"
+        },
+        "p0Batch05": {
+          "record": "development/P0_RECONCILIATION_BATCH_05.md",
+          "status": "M01–19 shared geography review; legacy/current distinction, missing road bends and local placements explicit; calibration and runtime parity pending"
         }
       }
     },
@@ -425,6 +445,10 @@
         "p0Batch04": {
           "record": "development/P0_RECONCILIATION_BATCH_04.md",
           "status": "Remaining mission evidence anchors and seven missing approved dialogue lines reconciled; exact scenes, geography, runtime and publication pending"
+        },
+        "p0Batch05": {
+          "record": "development/P0_RECONCILIATION_BATCH_05.md",
+          "status": "M01–19 shared geography review; legacy/current distinction, missing road bends and local placements explicit; calibration and runtime parity pending"
         }
       }
     },
@@ -488,6 +512,10 @@
         "p0Batch04": {
           "record": "development/P0_RECONCILIATION_BATCH_04.md",
           "status": "Remaining mission evidence anchors and seven missing approved dialogue lines reconciled; exact scenes, geography, runtime and publication pending"
+        },
+        "p0Batch05": {
+          "record": "development/P0_RECONCILIATION_BATCH_05.md",
+          "status": "M01–19 shared geography review; legacy/current distinction, missing road bends and local placements explicit; calibration and runtime parity pending"
         }
       }
     }

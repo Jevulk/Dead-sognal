@@ -150,3 +150,30 @@ class RemainingMissionEvidenceTests(unittest.TestCase):
         self.assertFalse(missions[11]["homeReturnAfter"])
         self.assertEqual(missions[12]["route"][0],"Mercer residence")
         self.assertIn("unresolved",missions[11]["objectiveReview"]["reconciliationNotes"][1])
+
+class MissionGeographyReviewTests(unittest.TestCase):
+    def test_geographic_review_distinguishes_legacy_and_current_routes(self):
+        import json
+        from pathlib import Path
+        root=Path(__file__).resolve().parent
+        g=json.loads((root/"ashford_geography.json").read_text())
+        c=json.loads((root/"mission_continuity.json").read_text())
+        review=c["geography"]["missionRouteReview"]
+        self.assertEqual(review["sourceRevision"],g["atlas"]["geographyRevision"])
+        self.assertEqual(review["activeScaleCandidatesSquareMiles"],[24,48])
+        rows={r["mission"]:r for r in review["missions"]}
+        self.assertEqual(set(rows),set(range(1,20)))
+        for mid in (11,12,15):
+            self.assertEqual(rows[mid]["currentPins"],[])
+        self.assertIsNone(rows[11]["legacyAtlasScene"])
+        self.assertIsNone(rows[12]["legacyAtlasScene"])
+        for r in rows.values():
+            self.assertIsNone(r["physicalDistance"])
+            self.assertIsNone(r["travelTime"])
+            self.assertIsNone(r["mandatoryCrossingCount"])
+        for r in g["approvedRouteTopology"]:
+            self.assertEqual(rows[r["mission"]]["currentPins"],r["pins"])
+        self.assertEqual(len(rows[17]["legs"]),5)
+        self.assertTrue(all(x["waypointReference"] for x in rows[17]["legs"]))
+        self.assertEqual([x["waypointReference"] for x in rows[18]["legs"]],
+                         ["Home Rail","Rail Interchange",None,None])
