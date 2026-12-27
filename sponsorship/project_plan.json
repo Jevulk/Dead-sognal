@@ -774,6 +774,11 @@
           "source": "sponsorship/cinematic/jack/interactions/README.md",
           "finding": "Continuity validated via action signatures; approved Jack likeness is preserved as the reference but not yet integrated into the proxy rig.",
           "stage": "partial technical evidence; E04 open"
+        },
+        {
+          "source": "sponsorship/cinematic/jack/rest/README.md",
+          "finding": "Exact approved individual Jack reference or production mesh remains unresolved; asset register labels family reference candidate only. No substitute appearance created; preserve character reference and prioritize exact recovery before retargeting.",
+          "stage": "likeness dependency unverified; E04 remains open"
         }
       ],
       "approval_required": false,
@@ -1397,6 +1402,11 @@
           "source": "sponsorship/cinematic/jack/interactions/README.md",
           "finding": "Owner approved Foundation 01 technical baseline and environmental movement scope. Foundation 02 adds 12 actions (fence, wall, car/truck, ladder), verifies all 26 previous action hashes unchanged, and passes 201 samples per new clip; 38 total actions. Private editable .blend and 640x360 diagnostic preview. Production contact, likeness and game tests outstanding.",
           "stage": "approved baseline/scope; partial technical implementation and verification; E17 open"
+        },
+        {
+          "source": "sponsorship/cinematic/jack/rest/README.md",
+          "finding": "Foundation 02 approved for technical continuation. Foundation 03 expands seated and one-shoulder crossed-leg rest: 14 new Actions, 52 total; 201 pose samples each, three seat marker heights, saved-file verification. 13 legacy head-anchor technical repairs only; all non-head curves unchanged and v2 archive retained. Private editable rig and low-resolution diagnostic.",
+          "stage": "approved scope; partial technical implementation and verification; E17 remains open"
         }
       ],
       "approval_required": false
@@ -1463,7 +1473,7 @@
     "decision": "CPS-001",
     "approval": "approved 2026-12-27",
     "source": "sponsorship/CINEMATIC_PRODUCTION_STANDARD.md",
-    "implementation": "scale foundation and Jack body/facial and environmental interaction foundations implemented as tested technical proxies; production likeness, retargeting, collision/physics, animation transitions, final shot and engine verification outstanding; E17 remains open",
+    "implementation": "Jack Foundation 03: 52 technical Actions, 14 new seated/relaxed poses and 13 legacy head-anchor corrections; all prior non-head curves unchanged; full saved-file verification passed. Approved exact individual likeness/mesh, physical surface and skin contact, retargeting and engine/final cinematic acceptance remain outstanding.",
     "budget_usd": 0,
     "workflow": [
       "batched storyboard",
@@ -1476,6 +1486,8 @@
     "foundation_source": "sponsorship/cinematic/README.md",
     "jack_motion_source": "sponsorship/cinematic/jack/README.md",
     "jack_foundation_approval": "Owner approved Foundation 01 on 2026-12-27 as reusable technical development baseline; existing 26 actions locked and preserved, not production character or game acceptance",
-    "jack_interaction_source": "sponsorship/cinematic/jack/interactions/README.md"
+    "jack_interaction_source": "sponsorship/cinematic/jack/interactions/README.md",
+    "jack_interaction_approval": "Owner approved Foundation 02 technical direction on 2026-12-27 and specified seated feet-flat/elbows-on-knees/thighs or face coverage, plus straight crossed-leg single shoulder relaxed lean. Approved direction, not final production acceptance.",
+    "jack_rest_source": "sponsorship/cinematic/jack/rest/README.md"
   }
 }

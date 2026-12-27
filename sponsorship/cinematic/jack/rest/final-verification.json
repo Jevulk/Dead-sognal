@@ -1,0 +1,7 @@
+{
+  "result": "PASS",
+  "total_actions": 52,
+  "repaired_legacy_actions": 13,
+  "all_non_head_curves_unchanged": true,
+  "max_saved_head_neck_gap_m": 4e-07
+}

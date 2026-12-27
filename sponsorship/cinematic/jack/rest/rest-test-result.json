@@ -1,0 +1,183 @@
+{
+  "result": "PASS",
+  "previous_action_hashes_verified": 38,
+  "new_actions": 14,
+  "total_actions": 52,
+  "samples_per_clip": 201,
+  "tested_seat_heights_m": [
+    0.4,
+    0.46,
+    0.52
+  ],
+  "clips": {
+    "Sit_Down": {
+      "frames": 51,
+      "max_target_residual_m": 0,
+      "max_analytic_planted_foot_drift_m": 2e-07,
+      "max_elbow_to_knee_marker_error_m": 0.0002239,
+      "max_cheek_to_hand_segment_error_m": 0,
+      "max_shoulder_surface_marker_error_m": 0,
+      "min_supported_knee_angle_deg": null,
+      "max_foot_pitch_vertical_delta_m": 0,
+      "max_evaluated_bone_length_error_m": 3e-07,
+      "max_evaluated_supported_marker_error_m": 3e-07
+    },
+    "Sit_Thighs_Rest": {
+      "frames": 85,
+      "max_target_residual_m": 0,
+      "max_analytic_planted_foot_drift_m": 0,
+      "max_elbow_to_knee_marker_error_m": 0,
+      "max_cheek_to_hand_segment_error_m": 0,
+      "max_shoulder_surface_marker_error_m": 0,
+      "min_supported_knee_angle_deg": null,
+      "max_foot_pitch_vertical_delta_m": 0,
+      "max_evaluated_bone_length_error_m": 1e-07,
+      "max_evaluated_supported_marker_error_m": 2e-07
+    },
+    "Sit_Face_Cover_Enter": {
+      "frames": 37,
+      "max_target_residual_m": 0,
+      "max_analytic_planted_foot_drift_m": 0,
+      "max_elbow_to_knee_marker_error_m": 0,
+      "max_cheek_to_hand_segment_error_m": 0.0005403,
+      "max_shoulder_surface_marker_error_m": 0,
+      "min_supported_knee_angle_deg": null,
+      "max_foot_pitch_vertical_delta_m": 0,
+      "max_evaluated_bone_length_error_m": 2e-07,
+      "max_evaluated_supported_marker_error_m": 2e-07
+    },
+    "Sit_Face_Cover_Hold": {
+      "frames": 85,
+      "max_target_residual_m": 0,
+      "max_analytic_planted_foot_drift_m": 0,
+      "max_elbow_to_knee_marker_error_m": 0,
+      "max_cheek_to_hand_segment_error_m": 0.0,
+      "max_shoulder_surface_marker_error_m": 0,
+      "min_supported_knee_angle_deg": null,
+      "max_foot_pitch_vertical_delta_m": 0,
+      "max_evaluated_bone_length_error_m": 1e-07,
+      "max_evaluated_supported_marker_error_m": 2e-07
+    },
+    "Sit_Face_Cover_Release": {
+      "frames": 37,
+      "max_target_residual_m": 0,
+      "max_analytic_planted_foot_drift_m": 0,
+      "max_elbow_to_knee_marker_error_m": 0,
+      "max_cheek_to_hand_segment_error_m": 0.0005403,
+      "max_shoulder_surface_marker_error_m": 0,
+      "min_supported_knee_angle_deg": null,
+      "max_foot_pitch_vertical_delta_m": 0,
+      "max_evaluated_bone_length_error_m": 2e-07,
+      "max_evaluated_supported_marker_error_m": 2e-07
+    },
+    "Sit_Stand": {
+      "frames": 51,
+      "max_target_residual_m": 0,
+      "max_analytic_planted_foot_drift_m": 2e-07,
+      "max_elbow_to_knee_marker_error_m": 0.0002239,
+      "max_cheek_to_hand_segment_error_m": 0,
+      "max_shoulder_surface_marker_error_m": 0,
+      "min_supported_knee_angle_deg": null,
+      "max_foot_pitch_vertical_delta_m": 0,
+      "max_evaluated_bone_length_error_m": 3e-07,
+      "max_evaluated_supported_marker_error_m": 3e-07
+    },
+    "Shoulder_Rest_Enter": {
+      "frames": 47,
+      "max_target_residual_m": 0,
+      "max_analytic_planted_foot_drift_m": 2e-07,
+      "max_elbow_to_knee_marker_error_m": 0,
+      "max_cheek_to_hand_segment_error_m": 0,
+      "max_shoulder_surface_marker_error_m": 0.0011371,
+      "min_supported_knee_angle_deg": 144.41,
+      "max_foot_pitch_vertical_delta_m": 0,
+      "max_evaluated_bone_length_error_m": 3e-07,
+      "max_evaluated_supported_marker_error_m": 4e-07
+    },
+    "Shoulder_Rest_Idle": {
+      "frames": 85,
+      "max_target_residual_m": 0,
+      "max_analytic_planted_foot_drift_m": 0,
+      "max_elbow_to_knee_marker_error_m": 0,
+      "max_cheek_to_hand_segment_error_m": 0,
+      "max_shoulder_surface_marker_error_m": 0.0011371,
+      "min_supported_knee_angle_deg": 144.41,
+      "max_foot_pitch_vertical_delta_m": 0,
+      "max_evaluated_bone_length_error_m": 1e-07,
+      "max_evaluated_supported_marker_error_m": 3e-07
+    },
+    "Shoulder_Rest_Exit": {
+      "frames": 47,
+      "max_target_residual_m": 0,
+      "max_analytic_planted_foot_drift_m": 2e-07,
+      "max_elbow_to_knee_marker_error_m": 0,
+      "max_cheek_to_hand_segment_error_m": 0,
+      "max_shoulder_surface_marker_error_m": 0.0011371,
+      "min_supported_knee_angle_deg": 144.41,
+      "max_foot_pitch_vertical_delta_m": 0,
+      "max_evaluated_bone_length_error_m": 3e-07,
+      "max_evaluated_supported_marker_error_m": 4e-07
+    },
+    "Sit_Thighs_Low": {
+      "frames": 73,
+      "max_target_residual_m": 0,
+      "max_analytic_planted_foot_drift_m": 0,
+      "max_elbow_to_knee_marker_error_m": 0,
+      "max_cheek_to_hand_segment_error_m": 0,
+      "max_shoulder_surface_marker_error_m": 0,
+      "min_supported_knee_angle_deg": null,
+      "max_foot_pitch_vertical_delta_m": 0,
+      "max_evaluated_bone_length_error_m": 1e-07,
+      "max_evaluated_supported_marker_error_m": 2e-07
+    },
+    "Sit_Thighs_High": {
+      "frames": 73,
+      "max_target_residual_m": 0,
+      "max_analytic_planted_foot_drift_m": 0,
+      "max_elbow_to_knee_marker_error_m": 1e-07,
+      "max_cheek_to_hand_segment_error_m": 0,
+      "max_shoulder_surface_marker_error_m": 0,
+      "min_supported_knee_angle_deg": null,
+      "max_foot_pitch_vertical_delta_m": 0,
+      "max_evaluated_bone_length_error_m": 1e-07,
+      "max_evaluated_supported_marker_error_m": 3e-07
+    },
+    "Shoulder_Right_Enter": {
+      "frames": 47,
+      "max_target_residual_m": 0,
+      "max_analytic_planted_foot_drift_m": 2e-07,
+      "max_elbow_to_knee_marker_error_m": 0,
+      "max_cheek_to_hand_segment_error_m": 0,
+      "max_shoulder_surface_marker_error_m": 0.0011371,
+      "min_supported_knee_angle_deg": 144.41,
+      "max_foot_pitch_vertical_delta_m": 0,
+      "max_evaluated_bone_length_error_m": 3e-07,
+      "max_evaluated_supported_marker_error_m": 4e-07
+    },
+    "Shoulder_Right_Idle": {
+      "frames": 85,
+      "max_target_residual_m": 0,
+      "max_analytic_planted_foot_drift_m": 0,
+      "max_elbow_to_knee_marker_error_m": 0,
+      "max_cheek_to_hand_segment_error_m": 0,
+      "max_shoulder_surface_marker_error_m": 0.0011371,
+      "min_supported_knee_angle_deg": 144.41,
+      "max_foot_pitch_vertical_delta_m": 0,
+      "max_evaluated_bone_length_error_m": 1e-07,
+      "max_evaluated_supported_marker_error_m": 3e-07
+    },
+    "Shoulder_Right_Exit": {
+      "frames": 47,
+      "max_target_residual_m": 0,
+      "max_analytic_planted_foot_drift_m": 2e-07,
+      "max_elbow_to_knee_marker_error_m": 0,
+      "max_cheek_to_hand_segment_error_m": 0,
+      "max_shoulder_surface_marker_error_m": 0.0011371,
+      "min_supported_knee_angle_deg": 144.41,
+      "max_foot_pitch_vertical_delta_m": 0,
+      "max_evaluated_bone_length_error_m": 3e-07,
+      "max_evaluated_supported_marker_error_m": 4e-07
+    }
+  },
+  "limitations": "Analytic marker and evaluated transform validation only; no actual skin/surface collision, balance/physics, full hand or approved likeness verification."
+}
