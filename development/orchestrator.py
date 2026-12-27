@@ -1,17 +1,18 @@
 """Select approved, implemented assignments only; never invent executable code."""
 import json
+from execution_guard import MAX_PENDING, status_blocked, validate_queue
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent.parent
 def plan(queue,roadmap,status,limit=2):
     if status.get("milestone",{}).get("ready"):
         return [],"milestone_pause"
-    if any(t["state"] not in ("passed","pending") for t in queue):
+    if status_blocked(status) or validate_queue(queue,roadmap):
         return [],"blocked"
     if any(t["state"]=="pending" for t in queue):
         return [],"pending"
     done={t["id"] for t in queue if t["state"]=="passed"}
     eligible=[t for t in roadmap if t["id"] not in done and set(t.get("requires",[]))<=done]
-    return sorted(eligible,key=lambda t:(t["priority"],t["id"]))[:limit],"ready" if eligible else "roadmap_exhausted"
+    return sorted(eligible,key=lambda t:(t["priority"],t["id"]))[:max(0,min(MAX_PENDING,limit))],"ready" if eligible else "roadmap_exhausted"
 def main():
     from validate_requirements import report
     coverage=report()

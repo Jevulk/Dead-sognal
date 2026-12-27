@@ -6,7 +6,7 @@ class AdapterTests(unittest.TestCase):
     def test_bound(self):
         self.assertEqual(dispatch([],[],{},4,True)["action"],"stop")
     def test_eligible(self):
-        self.assertEqual(dispatch([], [{"id":"a"}],{},1,True)["action"],"gameplay_batch")
+        self.assertEqual(dispatch([], [{"id":"cache-checkpoint","priority":1,"requires":[],"requirement":"Checkpoint"}],{},1,True)["action"],"gameplay_batch")
     def test_milestone(self):
         self.assertEqual(dispatch([], [{"id":"a"}],{"milestone":{"ready":True}},1,True)["action"],"stop")
     def test_failed(self):

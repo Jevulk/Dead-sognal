@@ -2,7 +2,7 @@ name: Bounded AI development batch
 on:
   push:
     branches: [develop]
-    paths: ['.github/workflows/ai-development-batch.yml', 'development/assignment_queue.json', 'development/approved_roadmap.json', 'development/ai_planner.py', 'development/requirements_admission.py']
+    paths: ['.github/workflows/ai-development-batch.yml', 'development/assignment_queue.json', 'development/approved_roadmap.json', 'development/ai_planner.py', 'development/requirements_admission.py', 'development/execution_guard.py', 'development/continuation.py', 'development/orchestrator.py', 'development/run_batch.py']
   workflow_dispatch:
     inputs:
       remaining:
@@ -18,6 +18,8 @@ jobs:
   validate:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
+    outputs:
+      eligible: ${{ steps.admission.outputs.eligible }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -35,10 +37,26 @@ jobs:
           python -m unittest discover -s development -p test_execution_adapter.py
           python development/validate_canon_sync.py
           python development/validate_requirements.py
+      - name: Check bounded runner admission
+        id: admission
+        run: |
+          decision=$(python development/continuation.py 1)
+          if [ "$decision" = blocked ]; then
+            echo "::error::Runner admission blocked; inspect queue and recorded verification"
+            exit 1
+          fi
+          if [ "$decision" = continue ]; then
+            echo "eligible=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "eligible=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::No gameplay execution: $decision; no candidate generated"
+          fi
       - uses: actions/setup-node@v4
+        if: steps.admission.outputs.eligible == 'true'
         with:
           node-version: 22
-      - run: |
+      - if: steps.admission.outputs.eligible == 'true'
+        run: |
           npm install --no-save --no-package-lock @playwright/test@1.56.1
           npx playwright install --with-deps webkit chromium
           set -o pipefail
@@ -69,6 +87,7 @@ jobs:
             development/failure.log
           if-no-files-found: ignore
       - uses: actions/upload-artifact@v4
+        if: steps.admission.outputs.eligible == 'true'
         with:
           name: validated-batch
           path: |
@@ -77,6 +96,7 @@ jobs:
             development/assignment_queue.json
   publish:
     needs: validate
+    if: needs.validate.outputs.eligible == 'true'
     runs-on: ubuntu-24.04
     permissions:
       contents: write
@@ -122,8 +142,7 @@ jobs:
           git config user.email "dead-signal-runner@users.noreply.github.com"
           git add index.html testing/mobile.spec.cjs development/assignment_queue.json
           if git diff --cached --quiet; then
-            echo "No gameplay changes; verify existing head for stale tracker recovery"
-            echo "candidate=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+            echo "::notice::No gameplay or assignment changes; no candidate generated"
             echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi

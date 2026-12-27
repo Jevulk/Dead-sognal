@@ -92,14 +92,16 @@
       "title": "Continue existing bounded free automated development on approved scope; exact candidate tests and failure recovery",
       "status": "ongoing",
       "priority": "P0",
-      "track": "D"
+      "track": "D",
+      "reconciliationEvidence": "Batch 08: fail-closed runner admission, bounded queue and no-work gate; existing historical assignments passed; no new gameplay cycle or release evidence. Exact workflow verification pending. See P0_RECONCILIATION_BATCH_08.md."
     },
     {
       "id": "SDLC-02",
       "title": "Verify automatic handoff, idle recovery and no overlapping writers",
       "status": "open",
       "priority": "P0",
-      "track": "D"
+      "track": "D",
+      "reconciliationEvidence": "Batch 08: fail-closed runner admission, bounded queue and no-work gate; existing historical assignments passed; no new gameplay cycle or release evidence. Exact workflow verification pending. See P0_RECONCILIATION_BATCH_08.md."
     },
     {
       "id": "REL-01",
@@ -170,7 +172,8 @@
       "track": "D",
       "priority": "P0",
       "status": "open",
-      "sequence": 3
+      "sequence": 3,
+      "reconciliationEvidence": "Batch 08: fail-closed runner admission, bounded queue and no-work gate; existing historical assignments passed; no new gameplay cycle or release evidence. Exact workflow verification pending. See P0_RECONCILIATION_BATCH_08.md."
     },
     {
       "id": "AUTO-04",
@@ -181,7 +184,8 @@
       "track": "D",
       "priority": "P0",
       "status": "open",
-      "sequence": 4
+      "sequence": 4,
+      "reconciliationEvidence": "Batch 08: fail-closed runner admission, bounded queue and no-work gate; existing historical assignments passed; no new gameplay cycle or release evidence. Exact workflow verification pending. See P0_RECONCILIATION_BATCH_08.md."
     },
     {
       "id": "AUTO-05",
@@ -214,7 +218,8 @@
       "track": "D",
       "priority": "P0",
       "status": "open",
-      "sequence": 7
+      "sequence": 7,
+      "reconciliationEvidence": "Batch 08: fail-closed runner admission, bounded queue and no-work gate; existing historical assignments passed; no new gameplay cycle or release evidence. Exact workflow verification pending. See P0_RECONCILIATION_BATCH_08.md."
     },
     {
       "id": "REL-02",
@@ -247,7 +252,8 @@
       "track": "D",
       "priority": "P0",
       "status": "open",
-      "sequence": 10
+      "sequence": 10,
+      "reconciliationEvidence": "Batch 08: fail-closed runner admission, bounded queue and no-work gate; existing historical assignments passed; no new gameplay cycle or release evidence. Exact workflow verification pending. See P0_RECONCILIATION_BATCH_08.md."
     },
     {
       "id": "REL-05",

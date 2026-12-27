@@ -1,4 +1,5 @@
 import json,pathlib,subprocess,sys
+from execution_guard import SUPPORTED, status_blocked, validate_queue
 root=pathlib.Path(__file__).resolve().parent.parent
 queue=root/"development/assignment_queue.json"
 game=root/"index.html"
@@ -6,6 +7,9 @@ tests=root/"testing/mobile.spec.cjs"
 tasks=json.loads(queue.read_text())
 status=json.loads((root/"development/status.json").read_text())
 if status.get("milestone",{}).get("ready"): raise SystemExit("Milestone acceptance gate: paused")
+roadmap=json.loads((root/"development/approved_roadmap.json").read_text())
+errors=validate_queue(tasks,roadmap)
+if status_blocked(status) or errors: raise SystemExit("Admission blocked: "+"; ".join(errors or ["failed or blocked status"]))
 original=tests.read_text()
 if not any(t["state"]=="pending" for t in tasks): raise SystemExit("No pending assignments")
 checks={
@@ -24,50 +28,61 @@ checks={
 "cache-reward":"""test('cache reward once',async({page})=>{const r=await page.evaluate(()=>{px=0;pz=-10;py=floor=2.2;cacheFound=false;reserve=10;use();const first=reserve;use();return [first,reserve,cacheFound]});expect(r).toEqual([16,16,true])});""",
 "cache-feedback":"""test('cache reward feedback',async({page})=>{const r=await page.evaluate(()=>{px=0;pz=-10;py=floor=2.2;cacheFound=false;use();return document.getElementById('msg').textContent});expect(r).toContain('6 rounds')});"""
 }
+assert set(checks)==SUPPORTED, "Handler registry mismatch"
 def run(*args): subprocess.run(args,cwd=root,check=True)
-for task in tasks:
-    if task["state"]=="passed": continue
-    before=game.read_text()
-    try:
-        if task["id"]=="cache-reward": run(sys.executable,"development/gameplay_probe.py")
-        elif task["id"]=="cache-feedback":
-            # Deterministic follow-up to the AI-generated reward; no unrestricted code.
-            old="Hidden supply cache recovered"
-            assert before.count(old)==1
-            game.write_text(before.replace(old,"Hidden supply cache recovered — 6 rounds added"))
-        elif task["id"]=="cache-checkpoint":
-            old="cacheFound=true;$(\'msg\').textContent=\'Hidden supply cache recovered — 6 rounds added\';"
-            assert before.count(old)==1
-            game.write_text(before.replace(old,old+"saveCheckpoint();"))
-        elif task["id"]=="cache-discovery": pass # independent regression coverage
-        elif task["id"]=="shelter-map":
-            old="'Only explored ground is marked. You are the blue dot.'"
-            assert before.count(old)==1
-            game.write_text(before.replace(old,old+"+(shelterFound?' | Shelter: '+(shelterReady?'restored':'needs repair'):'')"))
-        elif task["id"]=="shelter-restored": pass
-        elif task["id"]=="shelter-marker":
-            old="m.fillStyle='#235d92';m.beginPath();"
-            assert before.count(old)==1
-            game.write_text(before.replace(old,"if(shelterFound){m.fillStyle=shelterReady?'#356b48':'#a66b27';m.fillRect(300+shelter.x/5*12-3,210+shelter.z/5*8-3,7,7)}"+old))
-        elif task["id"] in ("salvage-once","shelter-repair-cost","shelter-no-component","shelter-recovery","shelter-reuse","salvage-active-guard"): pass
-        elif task["id"]=="salvage-checkpoint":
-            old="bot.salvaged=true;reserve+=6;salvage++;"
-            assert before.count(old)==1
-            game.write_text(before.replace(old,old+"saveCheckpoint();"))
-        else: raise ValueError("Unknown assignment")
-        active=[t["id"] for t in tasks if t["state"]=="passed"]+[task["id"]]
-        tests.write_text(original+"\n"+"\n".join(checks[k] for k in active if checks[k] not in original)+"\n")
+# A direct invocation must not leave partially applied batch state if a later gate fails.
+batch_game=game.read_bytes()
+batch_queue=queue.read_bytes()
+batch_tests=tests.read_bytes()
+try:
+    for task in tasks:
+        if task["state"]!="pending": continue
+        before=game.read_text()
         try:
-            run("npx","playwright","test","--config=testing/playwright.config.cjs")
-        except subprocess.CalledProcessError:
-            print("Browser gate failed; retrying once without weakening tests",flush=True)
-            run("npx","playwright","test","--config=testing/playwright.config.cjs")
-        task["state"]="passed"
-        queue.write_text(json.dumps(tasks,indent=2))
-        print("Validated assignment:",task["id"],flush=True)
-    except Exception:
-        game.write_text(before)
-        raise
-    finally:
-        tests.write_text(original)
-tests.write_text(original+"\n"+"\n".join(checks[t["id"]] for t in tasks if t["state"]=="passed" and checks[t["id"]] not in original)+"\n")
+            if task["id"]=="cache-reward": run(sys.executable,"development/gameplay_probe.py")
+            elif task["id"]=="cache-feedback":
+                # Deterministic follow-up to the AI-generated reward; no unrestricted code.
+                old="Hidden supply cache recovered"
+                assert before.count(old)==1
+                game.write_text(before.replace(old,"Hidden supply cache recovered — 6 rounds added"))
+            elif task["id"]=="cache-checkpoint":
+                old="cacheFound=true;$(\'msg\').textContent=\'Hidden supply cache recovered — 6 rounds added\';"
+                assert before.count(old)==1
+                game.write_text(before.replace(old,old+"saveCheckpoint();"))
+            elif task["id"]=="cache-discovery": pass # independent regression coverage
+            elif task["id"]=="shelter-map":
+                old="'Only explored ground is marked. You are the blue dot.'"
+                assert before.count(old)==1
+                game.write_text(before.replace(old,old+"+(shelterFound?' | Shelter: '+(shelterReady?'restored':'needs repair'):'')"))
+            elif task["id"]=="shelter-restored": pass
+            elif task["id"]=="shelter-marker":
+                old="m.fillStyle='#235d92';m.beginPath();"
+                assert before.count(old)==1
+                game.write_text(before.replace(old,"if(shelterFound){m.fillStyle=shelterReady?'#356b48':'#a66b27';m.fillRect(300+shelter.x/5*12-3,210+shelter.z/5*8-3,7,7)}"+old))
+            elif task["id"] in ("salvage-once","shelter-repair-cost","shelter-no-component","shelter-recovery","shelter-reuse","salvage-active-guard"): pass
+            elif task["id"]=="salvage-checkpoint":
+                old="bot.salvaged=true;reserve+=6;salvage++;"
+                assert before.count(old)==1
+                game.write_text(before.replace(old,old+"saveCheckpoint();"))
+            else: raise ValueError("Unknown assignment")
+            active=[t["id"] for t in tasks if t["state"]=="passed"]+[task["id"]]
+            tests.write_text(original+"\n"+"\n".join(checks[k] for k in active if checks[k] not in original)+"\n")
+            try:
+                run("npx","playwright","test","--config=testing/playwright.config.cjs")
+            except subprocess.CalledProcessError:
+                print("Browser gate failed; retrying once without weakening tests",flush=True)
+                run("npx","playwright","test","--config=testing/playwright.config.cjs")
+            task["state"]="passed"
+            queue.write_text(json.dumps(tasks,indent=2))
+            print("Validated assignment:",task["id"],flush=True)
+        except Exception:
+            game.write_text(before)
+            raise
+        finally:
+            tests.write_text(original)
+    tests.write_text(original+"\n"+"\n".join(checks[t["id"]] for t in tasks if t["state"]=="passed" and checks[t["id"]] not in original)+"\n")
+except BaseException:
+    game.write_bytes(batch_game)
+    queue.write_bytes(batch_queue)
+    tests.write_bytes(batch_tests)
+    raise

@@ -1,6 +1,6 @@
 {
   "phase": "World interaction",
-  "activity": "Integrated candidate mobile regression passed",
+  "activity": "Approved runner roadmap exhausted; reconciliation and engineering readiness review continue",
   "tasks": [
     {
       "name": "Gameplay stability",
@@ -72,5 +72,17 @@
     "runId": "50648563727",
     "verification": "passed",
     "metadataOnlySinceCandidate": true
+  },
+  "automationAudit": {
+    "asOf": "2026-12-26",
+    "baselineSha": "978c95f029c414a1e0a4d4f6967fefab9ae735cb",
+    "queuePassed": 14,
+    "roadmapCompleted": 12,
+    "eligible": 0,
+    "state": "roadmap_exhausted",
+    "detail": "Historical candidate and runner verification below are scoped to their recorded SHA/run; neither proves current gameplay or live execution. No new gameplay candidate or milestone was produced in this audit.",
+    "requirementsDraft": 542,
+    "physicalAcceptance": "not requested",
+    "branchProtection": "not enforced; procedural gate only"
   }
 }
