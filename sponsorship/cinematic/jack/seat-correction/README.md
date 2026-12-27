@@ -1,0 +1,20 @@
+# Jack seated correction — Foundation 04
+2026-12-27 · CPS-001 · no additional expense
+
+## Approval, correction and scope
+Owner locks Foundation 03 and directs correction of Jack's bent seated arms. V3 source/archive is preserved. Interpreted the observed awkward rearward elbow/forearm fold as a request for a natural supported forward bend; to preserve earlier requested hands-on-thighs choice, a distinct palms-on-thighs pose is also retained. User review of corrected visual motion is outstanding. No story, mission, atlas, weapon design, existing art or release changed.
+- Eight existing sitting Actions corrected: forearm/hand transforms only (Sit_Down, Sit_Thighs_Rest, Sit_Face_Cover_Enter/Hold/Release, Sit_Stand, Sit_Thighs_Low/High). The historical Sit_Thighs_Rest name now denotes elbow-on-knee rest with wrists forward and hands relaxed beyond knees. Dedicated Sit_Palms_On_Thighs Action restores palms-on-thighs as a distinct pose, with free elbows slightly farther back instead of trying to hold kneecap support and palms on the same thighs simultaneously.
+- 53 Actions: 43 body + 10 facial. 44 unaffected prior Actions verified identical; all non-corrected curves in eight prior sitting Actions verified identical. Existing V3 archive remains intact.
+- 201 samples per clip; evaluated saved-file arm/foot marker checks, feet flat and face transition; right elbow included angle in ordinary seat hold 69.63 degrees -> 131.45 degrees; wrist forward offset -0.26757 m -> +0.23675 m. These are proxy diagnostic values, not canonical human measurements. Private 14.21s 640x360 before/after comparison produced and decoded. Test result seat-correction-tests.json. No actual anatomy/skin/mesh collision, finger anatomy, physics or engine acceptance.
+- E04/E16/E17 remain open. Trace: DS-ANIMATION-06, DS-EMOTION-EXPRESSION, DS-EMOTION-03A, DS-CHARACTER-05.
+
+## Likeness recovery / next recommendation
+Reviewed Story Lock v1.37 B144 and B149, the private Command Center snapshot Story Lock 1.37 section and the cinematic asset register. Recovered unchanged Family-Breakfast.png from snapshot (SHA-256 5f0f3ba399a0ff490354fab67e4084063a651e989712b39b355bc30f10621930, matches existing asset register; displayed in Story Lock section as family-and-pointer breakfast likeness study). B144 explicitly directs approved family art for Jack at home; exact file-to-approval association is not explicitly recorded, so candidate (adult man on right) must be confirmed, not promoted automatically. No approved production mesh exists in available records. Private original-byte candidate delivered separately. No new likeness generated.
+B144: preserve profile, neatly trimmed beard and established hair color at start; outdoors curved-brim low-crown baseball cap and matte black technical shell; no tall trucker crown; protect readable eyes, retain wardrobe continuity, cap removal inside by hand. B149: advance beard/gray organically 2042 to 2053 without changing underlying facial structure; time-aware clothes and age. Retarget plan: map existing root, spine/chest/neck/head, paired upper arms/forearms/hands, thighs/shins/feet; add calibrated finger, clavicle, pelvis, twist and facial deform controls to approved skinned mesh; preserve original Actions as references, create explicit contact/scale checkpoints, test seated hands/feet/elbow, face-cover and cross-legged lean with mesh, cloth and physics. User confirm exact art before building face; ordinary rig/animation and sponsorship tasks may proceed independently.
+
+## Reproduction
+With prior V3 .blend and Blender 4.3.2:
+`blender -b /path/DEAD-SIGNAL-Jack-Rest-Foundation-v3.blend -t 2 --python build_seat_correction.py -- /output`
+`blender -b /output/DEAD-SIGNAL-Jack-Seated-Correction-v4.blend -t 2 --python test_seat_correction.py -- /output`
+`python make_seat_preview.py /output /path/v3/preview-joints.json /preview.mp4`
+Private package includes source dependencies; Git uses sibling rest/ and parent motion_library.py. Preserve V3 separately. No public release, paid tools or final 4K.

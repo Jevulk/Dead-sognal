@@ -779,6 +779,11 @@
           "source": "sponsorship/cinematic/jack/rest/README.md",
           "finding": "Exact approved individual Jack reference or production mesh remains unresolved; asset register labels family reference candidate only. No substitute appearance created; preserve character reference and prioritize exact recovery before retargeting.",
           "stage": "likeness dependency unverified; E04 remains open"
+        },
+        {
+          "source": "sponsorship/cinematic/jack/seat-correction/README.md",
+          "finding": "Recovered original-byte Family-Breakfast.png from Story Lock 1.37 private snapshot; SHA-256 matches register. B144/B149 confirm family-reference/wardrobe/age constraints. Exact file-to-approval association and individual likeness require confirmation; no substitute appearance or mesh authored.",
+          "stage": "candidate source recovered, production likeness dependency open; E04 remains open"
         }
       ],
       "approval_required": false,
@@ -1407,6 +1412,11 @@
           "source": "sponsorship/cinematic/jack/rest/README.md",
           "finding": "Foundation 02 approved for technical continuation. Foundation 03 expands seated and one-shoulder crossed-leg rest: 14 new Actions, 52 total; 201 pose samples each, three seat marker heights, saved-file verification. 13 legacy head-anchor technical repairs only; all non-head curves unchanged and v2 archive retained. Private editable rig and low-resolution diagnostic.",
           "stage": "approved scope; partial technical implementation and verification; E17 remains open"
+        },
+        {
+          "source": "sponsorship/cinematic/jack/seat-correction/README.md",
+          "finding": "Foundation 03 accepted for technical continuation; eight sitting arm actions corrected, one palms-on-thighs variant created. 44 prior actions and all unrelated curves unchanged; 201 pose samples per corrected action, saved Blender tests and private before/after 640x360 video passed. Visual acceptance and physical contact open.",
+          "stage": "approved scope; partial technical implementation and verification; E17 remains open"
         }
       ],
       "approval_required": false
@@ -1473,7 +1483,7 @@
     "decision": "CPS-001",
     "approval": "approved 2026-12-27",
     "source": "sponsorship/CINEMATIC_PRODUCTION_STANDARD.md",
-    "implementation": "Jack Foundation 03: 52 technical Actions, 14 new seated/relaxed poses and 13 legacy head-anchor corrections; all prior non-head curves unchanged; full saved-file verification passed. Approved exact individual likeness/mesh, physical surface and skin contact, retargeting and engine/final cinematic acceptance remain outstanding.",
+    "implementation": "Jack Foundation 04: 53 technical Actions, 8 seated forearm/hand corrections and one distinct palms-on-thighs pose; all unaffected curves preserved, saved-file validation passed. Original family reference recovered and hash matched but exact identity sign-off and production mesh pending. Skin/physics, retargeting, engine/final cinematic acceptance remain outstanding.",
     "budget_usd": 0,
     "workflow": [
       "batched storyboard",
@@ -1488,6 +1498,8 @@
     "jack_foundation_approval": "Owner approved Foundation 01 on 2026-12-27 as reusable technical development baseline; existing 26 actions locked and preserved, not production character or game acceptance",
     "jack_interaction_source": "sponsorship/cinematic/jack/interactions/README.md",
     "jack_interaction_approval": "Owner approved Foundation 02 technical direction on 2026-12-27 and specified seated feet-flat/elbows-on-knees/thighs or face coverage, plus straight crossed-leg single shoulder relaxed lean. Approved direction, not final production acceptance.",
-    "jack_rest_source": "sponsorship/cinematic/jack/rest/README.md"
+    "jack_rest_source": "sponsorship/cinematic/jack/rest/README.md",
+    "jack_rest_approval": "Owner approved Foundation 03 direction and directed natural seated arm correction on 2026-12-27. V3 archive retained; visual acceptance of V4 remains open.",
+    "jack_seat_correction_source": "sponsorship/cinematic/jack/seat-correction/README.md"
   }
 }

@@ -1,0 +1,157 @@
+{
+  "result": "PASS",
+  "old_action_count": 52,
+  "corrected_existing_body_actions": 8,
+  "new_body_actions": 1,
+  "total_actions": 53,
+  "unchanged_entire_legacy_actions": 44,
+  "all_non_seated_arm_curves_unchanged": true,
+  "samples_per_clip": 201,
+  "actions": {
+    "Sit_Down": {
+      "min_elbow_angle_deg": 131.45,
+      "max_elbow_angle_deg": 174.37,
+      "min_forward_wrist_offset_at_rest_m": 0.236667,
+      "max_cheek_marker_gap_m": 0.0,
+      "max_palm_marker_gap_m": 0.0,
+      "max_saved_arm_or_foot_marker_error_m": 7e-07,
+      "sample_mid_right_arm": {
+        "old_elbow_angle_deg": 114.30063,
+        "elbow_angle_deg": 154.85139,
+        "old_wrist_forward_offset_m": -0.22977,
+        "wrist_forward_offset_m": 0.14372,
+        "palm_thigh_gap_m": null,
+        "face_marker_gap_m": null
+      }
+    },
+    "Sit_Thighs_Rest": {
+      "min_elbow_angle_deg": 131.45,
+      "max_elbow_angle_deg": 131.45,
+      "min_forward_wrist_offset_at_rest_m": 0.236749,
+      "max_cheek_marker_gap_m": 0.0,
+      "max_palm_marker_gap_m": 0.0,
+      "max_saved_arm_or_foot_marker_error_m": 6e-07,
+      "sample_mid_right_arm": {
+        "old_elbow_angle_deg": 69.63004,
+        "elbow_angle_deg": 131.45129,
+        "old_wrist_forward_offset_m": -0.26757,
+        "wrist_forward_offset_m": 0.23675,
+        "palm_thigh_gap_m": null,
+        "face_marker_gap_m": null
+      }
+    },
+    "Sit_Face_Cover_Enter": {
+      "min_elbow_angle_deg": 54.66,
+      "max_elbow_angle_deg": 131.45,
+      "min_forward_wrist_offset_at_rest_m": 0.236749,
+      "max_cheek_marker_gap_m": 0.001294,
+      "max_palm_marker_gap_m": 0.0,
+      "max_saved_arm_or_foot_marker_error_m": 9e-07,
+      "sample_mid_right_arm": {
+        "old_elbow_angle_deg": 26.09128,
+        "elbow_angle_deg": 87.10068,
+        "old_wrist_forward_offset_m": -0.1322,
+        "wrist_forward_offset_m": 0.24729,
+        "palm_thigh_gap_m": null,
+        "face_marker_gap_m": null
+      }
+    },
+    "Sit_Face_Cover_Hold": {
+      "min_elbow_angle_deg": 54.56,
+      "max_elbow_angle_deg": 54.74,
+      "min_forward_wrist_offset_at_rest_m": null,
+      "max_cheek_marker_gap_m": 0.0,
+      "max_palm_marker_gap_m": 0.0,
+      "max_saved_arm_or_foot_marker_error_m": 2e-07,
+      "sample_mid_right_arm": {
+        "old_elbow_angle_deg": 54.65642,
+        "elbow_angle_deg": 54.65642,
+        "old_wrist_forward_offset_m": 0.15742,
+        "wrist_forward_offset_m": 0.15742,
+        "palm_thigh_gap_m": null,
+        "face_marker_gap_m": 0.0
+      }
+    },
+    "Sit_Face_Cover_Release": {
+      "min_elbow_angle_deg": 54.66,
+      "max_elbow_angle_deg": 131.45,
+      "min_forward_wrist_offset_at_rest_m": 0.236749,
+      "max_cheek_marker_gap_m": 0.001294,
+      "max_palm_marker_gap_m": 0.0,
+      "max_saved_arm_or_foot_marker_error_m": 9e-07,
+      "sample_mid_right_arm": {
+        "old_elbow_angle_deg": 26.09128,
+        "elbow_angle_deg": 87.10068,
+        "old_wrist_forward_offset_m": -0.1322,
+        "wrist_forward_offset_m": 0.24729,
+        "palm_thigh_gap_m": null,
+        "face_marker_gap_m": null
+      }
+    },
+    "Sit_Stand": {
+      "min_elbow_angle_deg": 131.45,
+      "max_elbow_angle_deg": 174.37,
+      "min_forward_wrist_offset_at_rest_m": 0.236667,
+      "max_cheek_marker_gap_m": 0.0,
+      "max_palm_marker_gap_m": 0.0,
+      "max_saved_arm_or_foot_marker_error_m": 7e-07,
+      "sample_mid_right_arm": {
+        "old_elbow_angle_deg": 114.30063,
+        "elbow_angle_deg": 154.85139,
+        "old_wrist_forward_offset_m": -0.22977,
+        "wrist_forward_offset_m": 0.14372,
+        "palm_thigh_gap_m": null,
+        "face_marker_gap_m": null
+      }
+    },
+    "Sit_Thighs_Low": {
+      "min_elbow_angle_deg": 140.76,
+      "max_elbow_angle_deg": 140.76,
+      "min_forward_wrist_offset_at_rest_m": 0.236749,
+      "max_cheek_marker_gap_m": 0.0,
+      "max_palm_marker_gap_m": 0.0,
+      "max_saved_arm_or_foot_marker_error_m": 6e-07,
+      "sample_mid_right_arm": {
+        "old_elbow_angle_deg": 67.70484,
+        "elbow_angle_deg": 140.76483,
+        "old_wrist_forward_offset_m": -0.26998,
+        "wrist_forward_offset_m": 0.23675,
+        "palm_thigh_gap_m": null,
+        "face_marker_gap_m": null
+      }
+    },
+    "Sit_Thighs_High": {
+      "min_elbow_angle_deg": 121.26,
+      "max_elbow_angle_deg": 121.26,
+      "min_forward_wrist_offset_at_rest_m": 0.236749,
+      "max_cheek_marker_gap_m": 0.0,
+      "max_palm_marker_gap_m": 0.0,
+      "max_saved_arm_or_foot_marker_error_m": 6e-07,
+      "sample_mid_right_arm": {
+        "old_elbow_angle_deg": 72.06595,
+        "elbow_angle_deg": 121.26325,
+        "old_wrist_forward_offset_m": -0.25985,
+        "wrist_forward_offset_m": 0.23675,
+        "palm_thigh_gap_m": null,
+        "face_marker_gap_m": null
+      }
+    },
+    "Sit_Palms_On_Thighs": {
+      "min_elbow_angle_deg": 54.1,
+      "max_elbow_angle_deg": 54.1,
+      "min_forward_wrist_offset_at_rest_m": 0.18281,
+      "max_cheek_marker_gap_m": 0.0,
+      "max_palm_marker_gap_m": 0.0,
+      "max_saved_arm_or_foot_marker_error_m": 3e-07,
+      "sample_mid_right_arm": {
+        "old_elbow_angle_deg": 77.21536,
+        "elbow_angle_deg": 54.09816,
+        "old_wrist_forward_offset_m": 0.03526,
+        "wrist_forward_offset_m": 0.18281,
+        "palm_thigh_gap_m": 0.0,
+        "face_marker_gap_m": null
+      }
+    }
+  },
+  "limitations": "Geometric joint and contact marker checks, not skin, real collision, full finger pose or human photorealism."
+}

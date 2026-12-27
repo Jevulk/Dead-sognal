@@ -1,0 +1,228 @@
+{
+  "changed": [
+    "BODY_Sit_Down",
+    "BODY_Sit_Face_Cover_Enter",
+    "BODY_Sit_Face_Cover_Hold",
+    "BODY_Sit_Face_Cover_Release",
+    "BODY_Sit_Stand",
+    "BODY_Sit_Thighs_High",
+    "BODY_Sit_Thighs_Low",
+    "BODY_Sit_Thighs_Rest"
+  ],
+  "skip": [
+    "forearm.L",
+    "hand.L",
+    "forearm.R",
+    "hand.R"
+  ],
+  "actions": {
+    "BODY_Car_Enter": {
+      "full": "39c050f4059413730a80d9a1673651b047aab9426f46a31bf404f1c349128c4b",
+      "non_corrected": "39c050f4059413730a80d9a1673651b047aab9426f46a31bf404f1c349128c4b"
+    },
+    "BODY_Car_Exit": {
+      "full": "eaba5e2647b3ea9a0e2afe1354e647f4b33470c436a159ec7739947c798a032f",
+      "non_corrected": "eaba5e2647b3ea9a0e2afe1354e647f4b33470c436a159ec7739947c798a032f"
+    },
+    "BODY_Cover_Lean": {
+      "full": "73cfdcec776b74c8fa852ed73f0b463887905b57358d1b38831441d73be3a7b3",
+      "non_corrected": "73cfdcec776b74c8fa852ed73f0b463887905b57358d1b38831441d73be3a7b3"
+    },
+    "BODY_Crouch_Enter": {
+      "full": "3418c7dae00005c8f1234a0614a5af5dde81af878b26402efca350d878436f02",
+      "non_corrected": "3418c7dae00005c8f1234a0614a5af5dde81af878b26402efca350d878436f02"
+    },
+    "BODY_Crouch_Exit": {
+      "full": "737079adf39c331accf4ae297046d45a76773b5498d593df6bc9a5788698b7e7",
+      "non_corrected": "737079adf39c331accf4ae297046d45a76773b5498d593df6bc9a5788698b7e7"
+    },
+    "BODY_Crouch_Idle": {
+      "full": "d2b00c6c6419cf6c3ac6d2add3b8504a8bced03ca6fbf4865e30eb02ea314f47",
+      "non_corrected": "d2b00c6c6419cf6c3ac6d2add3b8504a8bced03ca6fbf4865e30eb02ea314f47"
+    },
+    "BODY_Fence_Lean_Enter": {
+      "full": "a2480be1f0be8ce56ec7f4a3f77438bc7159c9972a7947c18576ae6c1ac10cb0",
+      "non_corrected": "a2480be1f0be8ce56ec7f4a3f77438bc7159c9972a7947c18576ae6c1ac10cb0"
+    },
+    "BODY_Fence_Lean_Exit": {
+      "full": "2bce5d9c88c71e69ad3a806a6a19dd97b3516b102279499319743f0d3ffe77e9",
+      "non_corrected": "2bce5d9c88c71e69ad3a806a6a19dd97b3516b102279499319743f0d3ffe77e9"
+    },
+    "BODY_Fence_Lean_Idle": {
+      "full": "a8ed245d152e636c1bb7a47883df04e2a019a07768e5649f7ce862596263e0ea",
+      "non_corrected": "a8ed245d152e636c1bb7a47883df04e2a019a07768e5649f7ce862596263e0ea"
+    },
+    "BODY_Idle": {
+      "full": "4568f92fcd819a3e42dae110efedd62fa878bef10cadbf374300fe237901f9a8",
+      "non_corrected": "4568f92fcd819a3e42dae110efedd62fa878bef10cadbf374300fe237901f9a8"
+    },
+    "BODY_Jump_Land": {
+      "full": "6ce8499c23bae979c7ee5077a48307f4f9a6501328fe782cce19d356572bb927",
+      "non_corrected": "6ce8499c23bae979c7ee5077a48307f4f9a6501328fe782cce19d356572bb927"
+    },
+    "BODY_Ladder_Ascend": {
+      "full": "73e00b6a7dbf05949bdb9b16ba2cd4fbb307bf32e4f3409b821cc83780583fe8",
+      "non_corrected": "73e00b6a7dbf05949bdb9b16ba2cd4fbb307bf32e4f3409b821cc83780583fe8"
+    },
+    "BODY_Ladder_Descend": {
+      "full": "23af73346b4f61f0f8aa724966793b17dbe5551d0e674f825ed0fa9595b4d407",
+      "non_corrected": "23af73346b4f61f0f8aa724966793b17dbe5551d0e674f825ed0fa9595b4d407"
+    },
+    "BODY_Mantle_Up": {
+      "full": "c3d00338dcfcabf5811040fa147d1e72ea5d5e26b1d3b882b07fff6a537c8440",
+      "non_corrected": "c3d00338dcfcabf5811040fa147d1e72ea5d5e26b1d3b882b07fff6a537c8440"
+    },
+    "BODY_Pistol_Lower": {
+      "full": "ac3739df25fb4727b62d8b21ae83d073ec919f4bbdee9bb019ef489d1cb0bf19",
+      "non_corrected": "ac3739df25fb4727b62d8b21ae83d073ec919f4bbdee9bb019ef489d1cb0bf19"
+    },
+    "BODY_Pistol_Raise": {
+      "full": "1806699a50fed1b062454fc4691980e4170d4c7168dd2f865ca25d30ae28ffa4",
+      "non_corrected": "1806699a50fed1b062454fc4691980e4170d4c7168dd2f865ca25d30ae28ffa4"
+    },
+    "BODY_Rifle_Lower": {
+      "full": "d464baf40be04bec8d8be50b23f55abe190b28b83d57e41ba21729bd259e806c",
+      "non_corrected": "d464baf40be04bec8d8be50b23f55abe190b28b83d57e41ba21729bd259e806c"
+    },
+    "BODY_Rifle_Raise": {
+      "full": "22d3064360ac6e216a510a67b72339582b4a7a81e574ab2bb70d110b6d946c2a",
+      "non_corrected": "22d3064360ac6e216a510a67b72339582b4a7a81e574ab2bb70d110b6d946c2a"
+    },
+    "BODY_Run": {
+      "full": "ece5af1a2ac5eb244648c231eaed9aa74f6424ff5c59a0c7c81679c7d79c40e1",
+      "non_corrected": "ece5af1a2ac5eb244648c231eaed9aa74f6424ff5c59a0c7c81679c7d79c40e1"
+    },
+    "BODY_Shoulder_Rest_Enter": {
+      "full": "bd6f754619d3c7c3a46fe0b85b752057438e90dcac84cfdedc4bfc2928125959",
+      "non_corrected": "bd6f754619d3c7c3a46fe0b85b752057438e90dcac84cfdedc4bfc2928125959"
+    },
+    "BODY_Shoulder_Rest_Exit": {
+      "full": "a00c6ae3a7ed864170b3644631aca73ad9f7f39b825c8d721577d6d7c72ded87",
+      "non_corrected": "a00c6ae3a7ed864170b3644631aca73ad9f7f39b825c8d721577d6d7c72ded87"
+    },
+    "BODY_Shoulder_Rest_Idle": {
+      "full": "ad3ed31db9f9ad7378daf3fb715323ea5c01b44eb37083785d6ad6f432d11e91",
+      "non_corrected": "ad3ed31db9f9ad7378daf3fb715323ea5c01b44eb37083785d6ad6f432d11e91"
+    },
+    "BODY_Shoulder_Right_Enter": {
+      "full": "3dacb02d437f74b5f38895893058a1928c9708180cca2ddc08e8b85f30ee7c5a",
+      "non_corrected": "3dacb02d437f74b5f38895893058a1928c9708180cca2ddc08e8b85f30ee7c5a"
+    },
+    "BODY_Shoulder_Right_Exit": {
+      "full": "1d055c314e1e2a6e063c3dca6a191d2114bd08b8f51d558f65d8d6475910bea0",
+      "non_corrected": "1d055c314e1e2a6e063c3dca6a191d2114bd08b8f51d558f65d8d6475910bea0"
+    },
+    "BODY_Shoulder_Right_Idle": {
+      "full": "104033da59e1360fc8debf63eb9e06b9c4b77544a5ea28b462f2669ed153703c",
+      "non_corrected": "104033da59e1360fc8debf63eb9e06b9c4b77544a5ea28b462f2669ed153703c"
+    },
+    "BODY_Sit_Down": {
+      "full": "8697108f298c1ef2ec4c8dc7a5342639fc05ffb1b48fe02a8851f5bf78a95b7f",
+      "non_corrected": "12a1c8b19a33729cf8e6fe89b16c83bc4a48e23b2f29306276b21029ef7c9db0"
+    },
+    "BODY_Sit_Face_Cover_Enter": {
+      "full": "6789c409989738838279ecb8afde5cf1803acc0fb9c5bb78847efda7c4772063",
+      "non_corrected": "0f87c12a1497f52d1db0f4a7f2fdf5ae968930d78546788a5b9e2855c5243a3b"
+    },
+    "BODY_Sit_Face_Cover_Hold": {
+      "full": "3ad44a5c51c6fcce29eb6bd0e4b7f6f085b02e2d3cece66d29ee3887b06a8742",
+      "non_corrected": "5c834c28555fa5e9f1b1d2c4ac4fa28cc0f27f94fe8abe146354ce25f5c9707a"
+    },
+    "BODY_Sit_Face_Cover_Release": {
+      "full": "a87dda370b1679156368854b3266b8d5011a9edf29df46259e9d6f9689663581",
+      "non_corrected": "c87ae95e45f276f247217dd3e8a87d43573f0d51a1368918f5db1374aabd1d2d"
+    },
+    "BODY_Sit_Stand": {
+      "full": "05599dc81883d64f493555291a285fc0c43eba67868f1e41433e674eb1b31c1a",
+      "non_corrected": "581068da3d4499519470896ee37febecba48ea3d87bcd14a80496afd2f462194"
+    },
+    "BODY_Sit_Thighs_High": {
+      "full": "417631399c0f285c02bc8157bfc73ed23d9127afc6567ec814a7067b29557f4a",
+      "non_corrected": "6167365c34ac54626dbe2c55388f8591c55aec9efcdedb2302c51fc891efb585"
+    },
+    "BODY_Sit_Thighs_Low": {
+      "full": "0007254f3d351a9b3e4bb7edea0272abfe9e1dcf11554c237d8642cdcf56dfdb",
+      "non_corrected": "6e8973ca12f55f4c2b583a8c4fdf6f99ad8cc3f73b19cb6ebb1da6130608395f"
+    },
+    "BODY_Sit_Thighs_Rest": {
+      "full": "74b8a5b76ffc510153d9da2bf07d85e4638035029f084ff3c15b39e7e13483a5",
+      "non_corrected": "a78c5edcb18a0d8462459d39d3b501af21e1a8f7946a2f1ed882ee2d3af50ab1"
+    },
+    "BODY_Sprint": {
+      "full": "9d361b4d535dc2f0e889cf497240a120ba7b1d876a4acc8b04e57e96be01c7bf",
+      "non_corrected": "9d361b4d535dc2f0e889cf497240a120ba7b1d876a4acc8b04e57e96be01c7bf"
+    },
+    "BODY_Step_Up": {
+      "full": "4cbd82d07e3159ebb0a4dac53f563e1c68a58ec6f2d02a259711ecb2ed9fe7a7",
+      "non_corrected": "4cbd82d07e3159ebb0a4dac53f563e1c68a58ec6f2d02a259711ecb2ed9fe7a7"
+    },
+    "BODY_Truck_Enter": {
+      "full": "34c01a6de82ba1ed112ca2370e44f3c332b020d4ae145090f3fd090f4b3a5702",
+      "non_corrected": "34c01a6de82ba1ed112ca2370e44f3c332b020d4ae145090f3fd090f4b3a5702"
+    },
+    "BODY_Truck_Exit": {
+      "full": "e2a1caa3c513569d0f8648fc4946ad83484a49e9a0aa23a4eb046fc944810297",
+      "non_corrected": "e2a1caa3c513569d0f8648fc4946ad83484a49e9a0aa23a4eb046fc944810297"
+    },
+    "BODY_Turn_In_Place": {
+      "full": "4c4c351fee4cd594566455ea99174b06c167aa02033042f5e7e3554d198fd11d",
+      "non_corrected": "4c4c351fee4cd594566455ea99174b06c167aa02033042f5e7e3554d198fd11d"
+    },
+    "BODY_Walk": {
+      "full": "dd3bd361c3c32eb59979c5ce98ad881aec6398398bfae680250962477b3849c8",
+      "non_corrected": "dd3bd361c3c32eb59979c5ce98ad881aec6398398bfae680250962477b3849c8"
+    },
+    "BODY_Wall_Lean_Enter": {
+      "full": "aeb38640c2db550fe98b9696d8973e840b899ab36d69175d38190f89a9b413bb",
+      "non_corrected": "aeb38640c2db550fe98b9696d8973e840b899ab36d69175d38190f89a9b413bb"
+    },
+    "BODY_Wall_Lean_Exit": {
+      "full": "17f4d88c355d10f299d3e30e23429e2fd9a669e7acf2985fa8648a6dca116076",
+      "non_corrected": "17f4d88c355d10f299d3e30e23429e2fd9a669e7acf2985fa8648a6dca116076"
+    },
+    "BODY_Wall_Lean_Idle": {
+      "full": "a61bdfed8b17caf2df08b9ab10642740669c45aa9c38f2e07102127734fcd46f",
+      "non_corrected": "a61bdfed8b17caf2df08b9ab10642740669c45aa9c38f2e07102127734fcd46f"
+    },
+    "FACE_Affection": {
+      "full": "8a0d73b913b9ea4dbe12846d23354d94a400a877994202292cad6bf566e73434",
+      "non_corrected": "8a0d73b913b9ea4dbe12846d23354d94a400a877994202292cad6bf566e73434"
+    },
+    "FACE_Anger": {
+      "full": "d9c06b5494c753c2e1da0b5d44edec2bc434784e1a5b68c201ee8557e206903f",
+      "non_corrected": "d9c06b5494c753c2e1da0b5d44edec2bc434784e1a5b68c201ee8557e206903f"
+    },
+    "FACE_Concealed_Mixed": {
+      "full": "415765a88a52411faf60d09dad3519a4c8479f116de7be28a229ca636769a20a",
+      "non_corrected": "415765a88a52411faf60d09dad3519a4c8479f116de7be28a229ca636769a20a"
+    },
+    "FACE_Fear": {
+      "full": "c015f0bbc09839b87b70428cdedefd909fc737d05d6f90bce3cf00545d4f2cf9",
+      "non_corrected": "c015f0bbc09839b87b70428cdedefd909fc737d05d6f90bce3cf00545d4f2cf9"
+    },
+    "FACE_Grief": {
+      "full": "8ac0eaeb210efb5afcf5a509b29b372e1227f637e2a6a23ed0dad4e6c5296008",
+      "non_corrected": "8ac0eaeb210efb5afcf5a509b29b372e1227f637e2a6a23ed0dad4e6c5296008"
+    },
+    "FACE_Guilt": {
+      "full": "87758441d03517fa42a8fdb958f45f77dac587bb933ccc728ba8284cfae77baf",
+      "non_corrected": "87758441d03517fa42a8fdb958f45f77dac587bb933ccc728ba8284cfae77baf"
+    },
+    "FACE_Joy": {
+      "full": "afd0a56bd95133a6592c8bd4630760d176586a9729415903d0145441b257d46d",
+      "non_corrected": "afd0a56bd95133a6592c8bd4630760d176586a9729415903d0145441b257d46d"
+    },
+    "FACE_Neutral": {
+      "full": "93e9c8733300d1add79a7ee5258f8fc222db3c94b3da3cafb99dd0cf8fe0a275",
+      "non_corrected": "93e9c8733300d1add79a7ee5258f8fc222db3c94b3da3cafb99dd0cf8fe0a275"
+    },
+    "FACE_Relief": {
+      "full": "7744df399709f27dbd436a9c784657fdff8b60a62dbddf26776864b4ace9f381",
+      "non_corrected": "7744df399709f27dbd436a9c784657fdff8b60a62dbddf26776864b4ace9f381"
+    },
+    "FACE_Resolve": {
+      "full": "037be3d1cd0062176023bbff306731182ce80316d26b0e5b753e3d8206f1230e",
+      "non_corrected": "037be3d1cd0062176023bbff306731182ce80316d26b0e5b753e3d8206f1230e"
+    }
+  }
+}
