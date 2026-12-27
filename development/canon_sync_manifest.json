@@ -101,6 +101,10 @@
           "record": "development/P0_RECONCILIATION_BATCH_11.md",
           "status": "24 detailed late-mission/strategic requirement reviews plus source anchor links; no implementation or geographic change",
           "currentInventory": 589
+        },
+        "prototypeRadioFix": {
+          "record": "development/P0_RECONCILIATION_BATCH_12.md",
+          "status": "prototype implementation; isolated source-function regression passed; exact candidate mobile CI pending; no full requirement closure"
         }
       }
     },
@@ -445,6 +449,10 @@
           "record": "development/P0_RECONCILIATION_BATCH_06.md",
           "trace": "development/mission_acceptance_trace.json",
           "status": "16 mission-specific engineering requirements and draft acceptance cases added; full semantic review and runtime evidence pending"
+        },
+        "prototypeRadioFix": {
+          "record": "development/P0_RECONCILIATION_BATCH_12.md",
+          "status": "prototype implementation; isolated source-function regression passed; exact candidate mobile CI pending; no full requirement closure"
         }
       }
     },
@@ -544,6 +552,10 @@
           "record": "development/P0_RECONCILIATION_BATCH_11.md",
           "status": "24 detailed late-mission/strategic requirement reviews plus source anchor links; no implementation or geographic change",
           "currentInventory": 589
+        },
+        "prototypeRadioFix": {
+          "record": "development/P0_RECONCILIATION_BATCH_12.md",
+          "status": "prototype implementation; isolated source-function regression passed; exact candidate mobile CI pending; no full requirement closure"
         }
       }
     },
@@ -595,6 +607,10 @@
           "record": "development/P0_RECONCILIATION_BATCH_11.md",
           "status": "24 detailed late-mission/strategic requirement reviews plus source anchor links; no implementation or geographic change",
           "currentInventory": 589
+        },
+        "prototypeRadioFix": {
+          "record": "development/P0_RECONCILIATION_BATCH_12.md",
+          "status": "prototype implementation; isolated source-function regression passed; exact candidate mobile CI pending; no full requirement closure"
         }
       }
     },
@@ -686,6 +702,10 @@
           "record": "development/P0_RECONCILIATION_BATCH_11.md",
           "status": "24 detailed late-mission/strategic requirement reviews plus source anchor links; no implementation or geographic change",
           "currentInventory": 589
+        },
+        "prototypeRadioFix": {
+          "record": "development/P0_RECONCILIATION_BATCH_12.md",
+          "status": "prototype implementation; isolated source-function regression passed; exact candidate mobile CI pending; no full requirement closure"
         }
       }
     }

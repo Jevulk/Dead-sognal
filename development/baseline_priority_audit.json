@@ -356,7 +356,19 @@
           "acceptance": "Complete quest and advance chapter; outcome retained",
           "blocker": "Split compound behavior where necessary; confirm source, fixtures and executable test before admission"
         }
-      ]
+      ],
+      "prototype_partial_evidence": {
+        "scope": "Prototype radio completion commits exactly once on successful powered, reachable interaction; existing checkpoint recovery and objective state agree. No campaign/disk-save equivalence.",
+        "baseline_sha": "550a306da4e73e2a26bd6bde849837d049369f7f",
+        "baseline_index_blob": "92b880316bd42012ef07fa748844d39d260e37a0",
+        "candidate_index_blob": "7fb5fffa923cc5b4ac1e1bea1d31ec5c12d6eae4",
+        "implementation": "index.html use(): saveCheckpoint on initial successful radio completion only",
+        "local_test": "testing/check_radio_checkpoint.cjs",
+        "browser_test": "TEST-DS-PLAY-06-RADIO in testing/mobile.spec.cjs",
+        "evidence": "Reproduced failure before fix; 2 isolated actual-function scenarios pass after fix; DOM and geometry visibility stubbed; exact mobile browser CI pending",
+        "state": "implemented_local_logic_tested_pending_ci",
+        "limitation": "Prototype checkpoint recovery only; no narrative transitions or persistent campaign save."
+      }
     },
     {
       "id": "BASE-REST-01",

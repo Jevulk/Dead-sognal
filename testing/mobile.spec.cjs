@@ -104,3 +104,25 @@ test('TEST-DS-PLAY-06-PROTOTYPE committed checkpoint snapshot survives repeated 
  });
  expect(r.first).toEqual(r.committed);expect(r.second).toEqual(r.committed);
 });
+
+// Prototype-only completed objective persistence: not full campaign save coverage.
+test('TEST-DS-PLAY-06-RADIO completed radio objective persists without repeat checkpoint',async({page})=>{
+ const r=await page.evaluate(()=>{
+  px=12;pz=-65;py=floor=0;nearby=null;power=false;found=false;saveCheckpoint();
+  use();const locked={found,committed:checkpoint.found,message:$('msg').textContent};
+  power=true;syncDepotGate();saveCheckpoint();use();
+  const completed={found,committed:checkpoint.found,power,objective:$('objective').textContent};
+  const firstCheckpoint=checkpoint;
+  px=12;use();const sameCheckpoint=checkpoint===firstCheckpoint;const repeatedMessage=$('msg').textContent;
+  px=4;pz=-20;found=false;recover();const first={found,power,story:storyGoal()};
+  found=false;recover();const second={found,power,story:storyGoal()};
+  return {locked,completed,sameCheckpoint,repeatedMessage,first,second};
+ });
+ expect(r.locked).toEqual({found:false,committed:false,message:'Radio locked: restore depot power first'});
+ expect(r.completed).toEqual({found:true,committed:true,power:true,objective:'Radio recovered — demo objective complete'});
+ expect(r.sameCheckpoint).toBe(true);
+ expect(r.repeatedMessage).toBe('Claire? Emma? All I hear is static.');
+ expect(r.first).toEqual({found:true,power:true,story:'Radio recovered. Claire and Emma are still missing.'});
+ expect(r.second).toEqual(r.first);
+ await expect(page.locator('#objective')).toHaveText('Radio recovered — demo objective complete');
+});

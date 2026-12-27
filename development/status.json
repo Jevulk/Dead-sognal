@@ -1,6 +1,6 @@
 {
   "phase": "World interaction",
-  "activity": "Approved runner roadmap exhausted; reconciliation and engineering readiness review continue",
+  "activity": "Prototype radio completion checkpoint fixed; isolated logic regression passed; exact GitHub mobile gate required",
   "tasks": [
     {
       "name": "Gameplay stability",
@@ -46,9 +46,9 @@
   "designValidation": "Scoped 2042 civilian infrastructure puzzle; existing controls and canon preserved. Visual realism remains prototype quality.",
   "execution": {
     "state": "idle",
-    "startedAt": "2026-12-24T18:41:32.103892+00:00",
-    "heartbeatAt": "2026-12-24T18:41:32.103892+00:00",
-    "detail": "Integrated candidate verified; continuation evaluated"
+    "startedAt": "2026-12-27T01:37:32.336354+00:00",
+    "heartbeatAt": "2026-12-27T01:37:32.336354+00:00",
+    "detail": "Local scoped defect repair and independent precommit checks complete; exact candidate CI requires verification. Historical candidate/runner evidence remains scoped to its recorded SHA."
   },
   "candidate": {
     "sha": "24b6e609e226973915985fc488c5b379bec88a5a",
@@ -84,5 +84,20 @@
     "requirementsDraft": 542,
     "physicalAcceptance": "not requested",
     "branchProtection": "not enforced; procedural gate only"
+  },
+  "prototypeFix": {
+    "scope": "Prototype radio completion commits exactly once on successful powered, reachable interaction; existing checkpoint recovery and objective state agree. No campaign/disk-save equivalence.",
+    "baseline_sha": "550a306da4e73e2a26bd6bde849837d049369f7f",
+    "baseline_index_blob": "92b880316bd42012ef07fa748844d39d260e37a0",
+    "candidate_index_blob": "7fb5fffa923cc5b4ac1e1bea1d31ec5c12d6eae4",
+    "implementation": "index.html use(): saveCheckpoint on initial successful radio completion only",
+    "local_test": "testing/check_radio_checkpoint.cjs",
+    "browser_test": "TEST-DS-PLAY-06-RADIO in testing/mobile.spec.cjs",
+    "evidence": "Reproduced failure before fix; 2 isolated actual-function scenarios pass after fix; DOM and geometry visibility stubbed; exact mobile browser CI pending",
+    "state": "implemented_local_logic_tested_pending_ci",
+    "requirements_draft": 589,
+    "release": "not published",
+    "runner_admission": "not enqueued; scoped authorized defect repair",
+    "milestone": "not ready"
   }
 }

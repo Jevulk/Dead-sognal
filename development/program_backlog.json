@@ -1697,7 +1697,18 @@
       "action": "Implement and validate: Committed-state retention",
       "acceptance": "Given: Secured inventory/progress and unsecured mission evidence. When: Die or be captured before extraction; retry; complete extraction. Then: Committed inventory/resources/clues/objectives/world persist; unsecured mission-critical evidence is reacquired; committed evidence never duplicates. Negative control: Compare committed and unsecured evidence across failure, retry and success.",
       "blocker": "Campaign evidence transactions and persistence runtime pending",
-      "coverage": "Specified acceptance; campaign test not executable"
+      "coverage": "Specified acceptance; campaign test not executable",
+      "prototype_partial_evidence": {
+        "scope": "Prototype radio completion commits exactly once on successful powered, reachable interaction; existing checkpoint recovery and objective state agree. No campaign/disk-save equivalence.",
+        "baseline_sha": "550a306da4e73e2a26bd6bde849837d049369f7f",
+        "baseline_index_blob": "92b880316bd42012ef07fa748844d39d260e37a0",
+        "candidate_index_blob": "7fb5fffa923cc5b4ac1e1bea1d31ec5c12d6eae4",
+        "implementation": "index.html use(): saveCheckpoint on initial successful radio completion only",
+        "local_test": "testing/check_radio_checkpoint.cjs",
+        "browser_test": "TEST-DS-PLAY-06-RADIO in testing/mobile.spec.cjs",
+        "evidence": "Reproduced failure before fix; 2 isolated actual-function scenarios pass after fix; DOM and geometry visibility stubbed; exact mobile browser CI pending",
+        "state": "implemented_local_logic_tested_pending_ci"
+      }
     },
     {
       "id": "ENG-DS-PLAY-07",
@@ -2813,6 +2824,32 @@
         "dependency_requirements": [],
         "runtime_verified": false
       }
+    },
+    {
+      "id": "FIX-PROTOTYPE-RADIO-COMMIT",
+      "title": "Preserve completed radio objective on recovery",
+      "track": "A",
+      "priority": "P0",
+      "status": "ongoing",
+      "requires": [],
+      "requirement": "DS-PLAY-06",
+      "test_id": "TEST-DS-PLAY-06-RADIO",
+      "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md; DS-PLAY-06",
+      "code_target": "index.html use() radio completion",
+      "acceptance": "Unpowered or inaccessible interaction does not commit; successful completion commits once; repeated recoveries retain found=true and the existing completion objective, no duplicate checkpoint on repeated use.",
+      "coverage": {
+        "scope": "Prototype radio completion commits exactly once on successful powered, reachable interaction; existing checkpoint recovery and objective state agree. No campaign/disk-save equivalence.",
+        "baseline_sha": "550a306da4e73e2a26bd6bde849837d049369f7f",
+        "baseline_index_blob": "92b880316bd42012ef07fa748844d39d260e37a0",
+        "candidate_index_blob": "7fb5fffa923cc5b4ac1e1bea1d31ec5c12d6eae4",
+        "implementation": "index.html use(): saveCheckpoint on initial successful radio completion only",
+        "local_test": "testing/check_radio_checkpoint.cjs",
+        "browser_test": "TEST-DS-PLAY-06-RADIO in testing/mobile.spec.cjs",
+        "evidence": "Reproduced failure before fix; 2 isolated actual-function scenarios pass after fix; DOM and geometry visibility stubbed; exact mobile browser CI pending",
+        "state": "implemented_local_logic_tested_pending_ci"
+      },
+      "verification": "pending exact candidate GitHub mobile tests",
+      "release": "not published"
     }
   ],
   "automation": {
