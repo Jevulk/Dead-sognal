@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "dc5f48cbd755878719fd66478f8e9e9d31d19185",
+  "source_blob": "7adde16f8db80c682981026e310353b3742a7df3",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -3054,7 +3054,8 @@
       "design_decision_refs": [
         "JACK-ANIM-01",
         "JACK-ANIM-02",
-        "JACK-ANIM-03"
+        "JACK-ANIM-03",
+        "JACK-ANIM-04"
       ]
     },
     {
@@ -5141,7 +5142,8 @@
       "design_decision_refs": [
         "JACK-ANIM-01",
         "JACK-ANIM-02",
-        "JACK-ANIM-03"
+        "JACK-ANIM-03",
+        "JACK-ANIM-04"
       ]
     },
     {
@@ -5356,7 +5358,8 @@
       "design_decision_refs": [
         "JACK-ANIM-01",
         "JACK-ANIM-02",
-        "JACK-ANIM-03"
+        "JACK-ANIM-03",
+        "JACK-ANIM-04"
       ]
     },
     {
@@ -6540,7 +6543,8 @@
       "design_decision_refs": [
         "JACK-ANIM-01",
         "JACK-ANIM-02",
-        "JACK-ANIM-03"
+        "JACK-ANIM-03",
+        "JACK-ANIM-04"
       ]
     },
     {
@@ -6788,7 +6792,8 @@
       "design_decision_refs": [
         "JACK-ANIM-01",
         "JACK-ANIM-02",
-        "JACK-ANIM-03"
+        "JACK-ANIM-03",
+        "JACK-ANIM-04"
       ]
     },
     {
@@ -6814,7 +6819,8 @@
       "design_decision_refs": [
         "JACK-ANIM-01",
         "JACK-ANIM-02",
-        "JACK-ANIM-03"
+        "JACK-ANIM-03",
+        "JACK-ANIM-04"
       ]
     },
     {
@@ -14971,10 +14977,26 @@
     {
       "id": "JACK-ANIM-03",
       "title": "Jack Mercer · facial likeness refinement and locomotion",
-      "status": "approved refinement direction; new concept review and production verification pending",
+      "status": "V7 facial reference and concept direction owner approved; production verification pending",
       "source": "development/decisions/JACK-ANIM-03.md",
       "reference_summary": "Seven supplemental private male face references; preserve JACK-ANIM-02 outdoor cap and wardrobe.",
       "implementation": "Private generated studies only; 53 approved technical actions retained.",
+      "requirement_ids": [
+        "DS-CHARACTER-05-001",
+        "DS-CHARACTER-05-011",
+        "DS-ANIMATION-06-002",
+        "DS-ANIMATION-06-013",
+        "DS-ANIMATION-06-014",
+        "DS-EMOTION-EXPRESSION-004"
+      ]
+    },
+    {
+      "id": "JACK-ANIM-04",
+      "title": "Jack Mercer · V7 reference lock and locomotion continuation",
+      "status": "approved V7 reference and concept direction; V8 review pending",
+      "source": "development/decisions/JACK-ANIM-04.md",
+      "reference_summary": "V7 triptych approved; original face references, outdoor cap and wardrobe retained.",
+      "implementation": "Generated studies only; 53 approved technical actions retained.",
       "requirement_ids": [
         "DS-CHARACTER-05-001",
         "DS-CHARACTER-05-011",

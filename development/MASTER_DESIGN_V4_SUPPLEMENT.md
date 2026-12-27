@@ -547,3 +547,7 @@ Trace: JACK-ANIM-01 (retained except for this outdoor reference priority), DS-CH
 
 ## JACK-ANIM-03 — facial likeness refinement and locomotion continuation (2026-12-27)
 Owner authorized seven additional private facial references and continued locomotion studies. Preserve primary outdoor cap and outfit (JACK-ANIM-02), original family likeness and age progression, and 53 technical actions. Use reference-specific facial proportions, blue-gray eyes, short salt-and-pepper beard, natural skin and restrained emotion; no new outfit, story or weapon approvals. See `development/decisions/JACK-ANIM-03.md` for exact private source fingerprints and scope. New generated visuals await owner review; production rig, physical contacts and game validation remain open.
+
+
+## JACK-ANIM-04 — V7 visual reference lock and movement continuation (2026-12-27)
+Owner replied “Lock it in and let’s proceed” on 2026-12-27 to the V7 facial triptych and locomotion review. V7 facial design and concept movement direction accepted; not final 3D model, physics, engine or release acceptance. Preserve original identity, approved field outfit, age progression, all 53 technical actions and all existing gameplay/chronology decisions. V8 isolated walk/jog/deceleration/turn concept is for review, not production. See `development/decisions/JACK-ANIM-04.md`.

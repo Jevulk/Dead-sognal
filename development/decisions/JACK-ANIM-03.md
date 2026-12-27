@@ -17,3 +17,6 @@ Preserve all 53 approved technical actions and existing mission, atlas, dialogue
 - IMG_8430.webp — 56c4c785284e02710d53f85df0b377c64f88806996fd112f91ce652f7f4d25c8 — 140932 bytes — male at right; face reference only
 
 Study evidence: sponsorship/cinematic/jack/photoreal-study-v7.json. Trace: JACK-ANIM-01, JACK-ANIM-02, DS-CHARACTER-05, DS-ANIMATION-06, DS-EMOTION-EXPRESSION, CPS-001, E04/E16/E17.
+
+## Subsequent owner approval
+Owner replied “Lock it in and let’s proceed” on 2026-12-27 to the V7 facial triptych and locomotion review. V7 facial design and concept movement direction accepted; not final 3D model, physics, engine or release acceptance. See `development/decisions/JACK-ANIM-04.md`.

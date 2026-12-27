@@ -1,5 +1,5 @@
 {
-  "registryBlob": "379211c03978d90bcc29dd3971ef808d7820fcf3",
+  "registryBlob": "fe166131c11b6e56beca68a3d0aa2b350fe1d418",
   "scope": "589 inventory rows; batch 11 specifies 24 late mission/strategic records (9 new, 15 existing); semantic closure pending",
   "policy": "Triage only; no semantic approval or engineering readiness inferred. Existing approval contradictions and omissions block creative closure; future decomposition does not.",
   "items": [

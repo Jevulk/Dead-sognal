@@ -167,6 +167,12 @@
       "bytes": 140932,
       "status": "owner-supplied supplemental facial reference",
       "notes": "JACK-ANIM-03; male at right; face reference only; private Library only; production and release pending"
+    },
+    {
+      "file": "Jack Mercer Character Study Triptych.png",
+      "sha256": "436a80b5dde9a565df0b1aa106c45df485c9273d11ea6f44a0d9910398781616",
+      "status": "owner-approved generated visual reference",
+      "notes": "JACK-ANIM-04; private concept, production and release gates open"
     }
   ],
   "materials": [

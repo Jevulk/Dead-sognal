@@ -1,7 +1,7 @@
 {
   "id": "JACK-PHOTO-07",
   "decision": "JACK-ANIM-03",
-  "status": "private generated facial and movement concept; owner review pending; not production",
+  "status": "owner-approved V7 facial reference and movement concept direction; not production",
   "portrait": {
     "sha256": "436a80b5dde9a565df0b1aa106c45df485c9273d11ea6f44a0d9910398781616",
     "resolution": [
@@ -37,5 +37,6 @@
     "export_note": "Silent 24fps export repeats generated frames; no true 24fps production motion.",
     "review": "Five sampled frames show approach, deceleration/stop impression and lowering into crouch; head turn subtle; feet cropped near end, no reliable grounding or character likeness validation at this resolution."
   },
-  "remaining": "Owner review, close-up consistency, running and direction changes, production mesh/rig retarget, contact and gameplay; no sponsor release."
+  "remaining": "Production likeness consistency, running and direction changes, rig retarget, contact and gameplay; no sponsor release.",
+  "owner_approval": "Owner replied “Lock it in and let’s proceed” on 2026-12-27 to the V7 facial triptych and locomotion review. V7 facial design and concept movement direction accepted; not final 3D model, physics, engine or release acceptance."
 }

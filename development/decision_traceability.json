@@ -1174,7 +1174,8 @@
       "decision": "Additional facial references and locomotion refinement",
       "approval_evidence": {
         "reference": "Direct owner instruction 2026-12-27, seven photos supplied",
-        "original_source_verification": "exact original bytes verified; source files remain private"
+        "original_source_verification": "exact original bytes verified; source files remain private",
+        "subsequent_approval": "Owner replied “Lock it in and let’s proceed” on 2026-12-27 to the V7 facial triptych and locomotion review. V7 facial design and concept movement direction accepted; not final 3D model, physics, engine or release acceptance."
       },
       "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
       "mission_scene_links": [],
@@ -1212,16 +1213,72 @@
         {
           "component": "review",
           "location": "sponsorship/cinematic/jack/photoreal-study-v7.json",
-          "status": "concept review pending"
+          "status": "owner-approved V7 visual reference; production pending"
         }
       ],
       "contradictions": [],
-      "verification": "Original reference bytes verified; production likeness and physical motion pending",
+      "verification": "Owner accepted V7 visual direction; production and physical motion remain unverified",
       "implementation": "Generated concept only; gameplay unverified",
       "tests": [
         {
           "id": "JACK-PHOTO-07",
           "status": "private visual concept, no production acceptance"
+        }
+      ]
+    },
+    {
+      "id": "JACK-ANIM-04",
+      "decision": "Lock V7 visual reference and continue locomotion",
+      "approval_evidence": {
+        "reference": "Owner replied “Lock it in and let’s proceed” on 2026-12-27 to the V7 facial triptych and locomotion review. V7 facial design and concept movement direction accepted; not final 3D model, physics, engine or release acceptance.",
+        "original_source_verification": "direct current conversation"
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+      "mission_scene_links": [],
+      "requirement_ids": [
+        "DS-CHARACTER-05-001",
+        "DS-CHARACTER-05-011",
+        "DS-ANIMATION-06-002",
+        "DS-ANIMATION-06-013",
+        "DS-ANIMATION-06-014",
+        "DS-EMOTION-EXPRESSION-004"
+      ],
+      "impact_assessment": "Reference and isolated movement concept only; no story, atlas, outfit, equipment or game behavior changes.",
+      "affected_artifacts": [
+        "master",
+        "requirements",
+        "characters",
+        "art_audio",
+        "marketing_pitch",
+        "sponsorship",
+        "engineering",
+        "tests",
+        "command_center"
+      ],
+      "artifact_links": [
+        {
+          "component": "decision",
+          "location": "development/decisions/JACK-ANIM-04.md",
+          "status": "approved and recorded"
+        },
+        {
+          "component": "V7 visual reference",
+          "location": "sponsorship/cinematic/jack/photoreal-study-v7.json",
+          "status": "owner-approved appearance/concept; not production"
+        },
+        {
+          "component": "V8 study",
+          "location": "sponsorship/cinematic/jack/photoreal-study-v8.json",
+          "status": "review pending"
+        }
+      ],
+      "contradictions": [],
+      "verification": "owner approval of V7; production still pending",
+      "implementation": "generated concepts only; game unverified",
+      "tests": [
+        {
+          "id": "JACK-PHOTO-08",
+          "status": "visual review only; no physics claim"
         }
       ]
     }

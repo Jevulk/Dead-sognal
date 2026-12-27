@@ -51,3 +51,7 @@ IMG_0305.jpeg governs outdoor cap and field appearance (SHA-256 `459f84f4ca98162
 
 ### JACK-ANIM-03 — additional facial references (2026-12-27)
 Seven owner-supplied private facial references recorded by exact fingerprint in `development/decisions/JACK-ANIM-03.md`; use male subject faces only. Keep outdoor appearance governed by JACK-ANIM-02, 53 approved Actions and existing chronology unchanged. All new generated likeness and movement concepts require owner review; no raw personal photo redistribution, no sponsor release.
+
+
+### JACK-ANIM-04 — V7 generated facial reference approved (2026-12-27)
+Owner replied “Lock it in and let’s proceed” on 2026-12-27 to the V7 facial triptych and locomotion review. V7 facial design and concept movement direction accepted; not final 3D model, physics, engine or release acceptance. Governing outdoor field attire from JACK-ANIM-02 remains unchanged. V8 review candidate only; no raw photo redistribution or sponsor release.

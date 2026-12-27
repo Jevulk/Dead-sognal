@@ -147,6 +147,13 @@
       "bytes": 140932,
       "status": "owner-supplied facial reference; male at right; face reference only; original bytes verified; not a production asset",
       "storage": "private Library only; no raw source redistribution"
+    },
+    {
+      "id": "jack-v7-approved-face-triptych",
+      "filename": "Jack Mercer Character Study Triptych.png",
+      "sha256": "436a80b5dde9a565df0b1aa106c45df485c9273d11ea6f44a0d9910398781616",
+      "status": "owner-approved generated visual reference 2026-12-27; not production mesh or release artwork",
+      "storage": "Private Library and owner-private Command Center"
     }
   ],
   "missing": [

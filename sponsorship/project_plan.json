@@ -804,6 +804,11 @@
           "source": "sponsorship/cinematic/jack/photoreal-study-v7.json",
           "finding": "No-cap neutral, capped alert and capped fatigued close-ups. Specific facial structure, blue-gray eyes and beard detail apparent; outdoor cheeks/jaw, cap crown and consistent likeness require owner review. Five sampled frames show approach, deceleration/stop impression and lowering into crouch; head turn subtle; feet cropped near end, no reliable grounding or character likeness validation at this resolution.",
           "stage": "preliminary generated visual concept; task remains open"
+        },
+        {
+          "source": "sponsorship/cinematic/jack/photoreal-study-v8.json",
+          "finding": "V7 reference locked. Five sampled frames show walking, short jog with arm swing, deceleration and standing stop. Both boots in view in sampled frames; background and outfit broadly consistent, cap retained. Direction change modest; not a full running cycle. Ground contacts, facial identity, true physics and gameplay not verified.",
+          "stage": "V7 approved reference; V8 concept and production tasks remain open"
         }
       ],
       "approval_required": false,
@@ -1023,6 +1028,11 @@
           "source": "sponsorship/cinematic/jack/photoreal-study-v7.json",
           "finding": "No-cap neutral, capped alert and capped fatigued close-ups. Specific facial structure, blue-gray eyes and beard detail apparent; outdoor cheeks/jaw, cap crown and consistent likeness require owner review. Five sampled frames show approach, deceleration/stop impression and lowering into crouch; head turn subtle; feet cropped near end, no reliable grounding or character likeness validation at this resolution.",
           "stage": "preliminary generated visual concept; task remains open"
+        },
+        {
+          "source": "sponsorship/cinematic/jack/photoreal-study-v8.json",
+          "finding": "V7 reference locked. Five sampled frames show walking, short jog with arm swing, deceleration and standing stop. Both boots in view in sampled frames; background and outfit broadly consistent, cap retained. Direction change modest; not a full running cycle. Ground contacts, facial identity, true physics and gameplay not verified.",
+          "stage": "V7 approved reference; V8 concept and production tasks remain open"
         }
       ],
       "approval_required": false,
@@ -1472,6 +1482,11 @@
           "source": "sponsorship/cinematic/jack/photoreal-study-v7.json",
           "finding": "No-cap neutral, capped alert and capped fatigued close-ups. Specific facial structure, blue-gray eyes and beard detail apparent; outdoor cheeks/jaw, cap crown and consistent likeness require owner review. Five sampled frames show approach, deceleration/stop impression and lowering into crouch; head turn subtle; feet cropped near end, no reliable grounding or character likeness validation at this resolution.",
           "stage": "preliminary generated visual concept; task remains open"
+        },
+        {
+          "source": "sponsorship/cinematic/jack/photoreal-study-v8.json",
+          "finding": "V7 reference locked. Five sampled frames show walking, short jog with arm swing, deceleration and standing stop. Both boots in view in sampled frames; background and outfit broadly consistent, cap retained. Direction change modest; not a full running cycle. Ground contacts, facial identity, true physics and gameplay not verified.",
+          "stage": "V7 approved reference; V8 concept and production tasks remain open"
         }
       ],
       "approval_required": false
@@ -1568,13 +1583,13 @@
       "production": "not verified"
     },
     "jack_photoreal_study": {
-      "status": "private generated facial and movement concept; owner review pending; not production",
-      "source": "sponsorship/cinematic/jack/photoreal-study-v7.json",
-      "duration_s": 3.208333,
+      "status": "private generated movement concept; owner review pending; not production",
+      "source": "sponsorship/cinematic/jack/photoreal-study-v8.json",
+      "duration_s": 2.875,
       "production": "not rig-driven or gameplay"
     },
     "jack_facial_refinement": {
-      "status": "authorized direction; generated review pending",
+      "status": "V7 generated visual reference owner approved; production pending",
       "source": "development/decisions/JACK-ANIM-03.md",
       "study": "sponsorship/cinematic/jack/photoreal-study-v7.json",
       "privacy": "raw photographs remain private Library only"
