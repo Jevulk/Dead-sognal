@@ -31,6 +31,11 @@
           "decision": "DEC-HAVEN-FLEET-20261226",
           "source": "development/decision_traceability.json",
           "status": "approved naming and source reconciliation; applicable downstream verification pending"
+        },
+        "p0Batch06": {
+          "record": "development/P0_RECONCILIATION_BATCH_06.md",
+          "trace": "development/mission_acceptance_trace.json",
+          "status": "16 mission-specific engineering requirements and draft acceptance cases added; full semantic review and runtime evidence pending"
         }
       }
     },
@@ -70,6 +75,14 @@
         "p0Batch04": {
           "record": "development/P0_RECONCILIATION_BATCH_04.md",
           "status": "Remaining mission evidence anchors and seven missing approved dialogue lines reconciled; exact scenes, geography, runtime and publication pending"
+        },
+        "p0Batch06": {
+          "record": "development/P0_RECONCILIATION_BATCH_06.md",
+          "trace": "development/mission_acceptance_trace.json",
+          "status": "16 mission-specific engineering requirements and draft acceptance cases added; full semantic review and runtime evidence pending",
+          "inventoryCount": 542,
+          "newDraftAssignments": 16,
+          "newDraftTests": 16
         }
       }
     },
@@ -127,6 +140,11 @@
         "p0Batch05": {
           "record": "development/P0_RECONCILIATION_BATCH_05.md",
           "status": "M01–19 shared geography review; legacy/current distinction, missing road bends and local placements explicit; calibration and runtime parity pending"
+        },
+        "p0Batch06": {
+          "record": "development/P0_RECONCILIATION_BATCH_06.md",
+          "trace": "development/mission_acceptance_trace.json",
+          "status": "16 mission-specific engineering requirements and draft acceptance cases added; full semantic review and runtime evidence pending"
         }
       }
     },
@@ -158,6 +176,11 @@
         "p0Batch05": {
           "record": "development/P0_RECONCILIATION_BATCH_05.md",
           "status": "M01–19 shared geography review; legacy/current distinction, missing road bends and local placements explicit; calibration and runtime parity pending"
+        },
+        "p0Batch06": {
+          "record": "development/P0_RECONCILIATION_BATCH_06.md",
+          "trace": "development/mission_acceptance_trace.json",
+          "status": "16 mission-specific engineering requirements and draft acceptance cases added; full semantic review and runtime evidence pending"
         }
       }
     },
@@ -352,6 +375,11 @@
         "p0Batch05": {
           "record": "development/P0_RECONCILIATION_BATCH_05.md",
           "status": "M01–19 shared geography review; legacy/current distinction, missing road bends and local placements explicit; calibration and runtime parity pending"
+        },
+        "p0Batch06": {
+          "record": "development/P0_RECONCILIATION_BATCH_06.md",
+          "trace": "development/mission_acceptance_trace.json",
+          "status": "16 mission-specific engineering requirements and draft acceptance cases added; full semantic review and runtime evidence pending"
         }
       }
     },
@@ -417,6 +445,11 @@
           "decision": "DEC-HAVEN-FLEET-20261226",
           "source": "development/decision_traceability.json",
           "status": "approved naming and source reconciliation; applicable downstream verification pending"
+        },
+        "p0Batch06": {
+          "record": "development/P0_RECONCILIATION_BATCH_06.md",
+          "trace": "development/mission_acceptance_trace.json",
+          "status": "16 mission-specific engineering requirements and draft acceptance cases added; full semantic review and runtime evidence pending"
         }
       }
     },
@@ -449,6 +482,11 @@
         "p0Batch05": {
           "record": "development/P0_RECONCILIATION_BATCH_05.md",
           "status": "M01–19 shared geography review; legacy/current distinction, missing road bends and local placements explicit; calibration and runtime parity pending"
+        },
+        "p0Batch06": {
+          "record": "development/P0_RECONCILIATION_BATCH_06.md",
+          "trace": "development/mission_acceptance_trace.json",
+          "status": "16 mission-specific engineering requirements and draft acceptance cases added; full semantic review and runtime evidence pending"
         }
       }
     },
@@ -516,6 +554,11 @@
         "p0Batch05": {
           "record": "development/P0_RECONCILIATION_BATCH_05.md",
           "status": "M01–19 shared geography review; legacy/current distinction, missing road bends and local placements explicit; calibration and runtime parity pending"
+        },
+        "p0Batch06": {
+          "record": "development/P0_RECONCILIATION_BATCH_06.md",
+          "trace": "development/mission_acceptance_trace.json",
+          "status": "16 mission-specific engineering requirements and draft acceptance cases added; full semantic review and runtime evidence pending"
         }
       }
     }

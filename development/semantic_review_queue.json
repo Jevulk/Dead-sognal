@@ -1,5 +1,5 @@
 {
-  "registryBlob": "c628be2b548abede5f47f03f5bf5d6ac06ae1474",
+  "registryBlob": "5667224c14442055ac85698a95d7687b6e41f69f",
   "scope": "526 inventory rows; fleet naming delta recorded; semantic closure remains pending",
   "policy": "Triage only; no semantic approval or engineering readiness inferred. Existing approval contradictions and omissions block creative closure; future decomposition does not.",
   "items": [
@@ -4769,6 +4769,150 @@
       "canonDisposition": "pending",
       "engineeringDisposition": "blocked_pending_specification",
       "reviewNote": "Explicit user naming clarification recorded; source and downstream verification still distinct from implementation."
+    },
+    {
+      "id": "DS-MISSION-M02-01",
+      "source": "DS-MISSION",
+      "priority": "P0",
+      "reviewLane": "mission_approval_recovery",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Recovered approved behavior from CANON_DECISION_M02.md subsequent user approval; acceptance draft only and no runtime evidence."
+    },
+    {
+      "id": "DS-MISSION-M02-02",
+      "source": "DS-MISSION",
+      "priority": "P0",
+      "reviewLane": "mission_approval_recovery",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Recovered approved behavior from CANON_DECISION_M02.md circulation approach correction; acceptance draft only and no runtime evidence."
+    },
+    {
+      "id": "DS-MISSION-M02-03",
+      "source": "DS-MISSION",
+      "priority": "P0",
+      "reviewLane": "mission_approval_recovery",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Recovered approved behavior from CANON_DECISION_M02.md approved hospital design; acceptance draft only and no runtime evidence."
+    },
+    {
+      "id": "DS-MISSION-M11-01",
+      "source": "DS-MISSION",
+      "priority": "P0",
+      "reviewLane": "mission_approval_recovery",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Recovered approved behavior from MASTER_DESIGN_V4_SUPPLEMENT.md December 22 approval history; acceptance draft only and no runtime evidence."
+    },
+    {
+      "id": "DS-MISSION-M13-01",
+      "source": "DS-MISSION",
+      "priority": "P0",
+      "reviewLane": "mission_approval_recovery",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Recovered approved behavior from CANON_RECOVERY_M10_M13.md; mission_continuity.json recoveredApprovalEvidence; DS-PLAY-05; acceptance draft only and no runtime evidence."
+    },
+    {
+      "id": "DS-MISSION-M15-01",
+      "source": "DS-MISSION",
+      "priority": "P0",
+      "reviewLane": "mission_approval_recovery",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Recovered approved behavior from CANON_RECOVERY_M14_M18.md M15; mission_continuity.json recoveredApprovalEvidence; acceptance draft only and no runtime evidence."
+    },
+    {
+      "id": "DS-MISSION-M15-02",
+      "source": "DS-MISSION",
+      "priority": "P0",
+      "reviewLane": "mission_approval_recovery",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Recovered approved behavior from CANON_RECOVERY_M14_M18.md M15; mission_continuity.json recoveredApprovalEvidence; acceptance draft only and no runtime evidence."
+    },
+    {
+      "id": "DS-MISSION-M16-01",
+      "source": "DS-MISSION",
+      "priority": "P0",
+      "reviewLane": "mission_approval_recovery",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Recovered approved behavior from MASTER_DESIGN_V4_SUPPLEMENT.md M16 research archive and relief officer continuity; acceptance draft only and no runtime evidence."
+    },
+    {
+      "id": "DS-MISSION-M17-01",
+      "source": "DS-MISSION",
+      "priority": "P0",
+      "reviewLane": "mission_approval_recovery",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Recovered approved behavior from CANON_RECOVERY_M14_M18.md M17; mission_continuity.json approved route; acceptance draft only and no runtime evidence."
+    },
+    {
+      "id": "DS-MISSION-M17-02",
+      "source": "DS-MISSION",
+      "priority": "P0",
+      "reviewLane": "mission_approval_recovery",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Recovered approved behavior from CANON_RECOVERY_M14_M18.md M17; acceptance draft only and no runtime evidence."
+    },
+    {
+      "id": "DS-MISSION-M18-01",
+      "source": "DS-MISSION",
+      "priority": "P0",
+      "reviewLane": "mission_approval_recovery",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Recovered approved behavior from MASTER_DESIGN_V4_SUPPLEMENT.md M18 approved additions; CANON_DECISION_M18_ESCORT.md; acceptance draft only and no runtime evidence."
+    },
+    {
+      "id": "DS-MISSION-M18-02",
+      "source": "DS-MISSION",
+      "priority": "P0",
+      "reviewLane": "mission_approval_recovery",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Recovered approved behavior from MASTER_DESIGN_V4_SUPPLEMENT.md M18 approved additions; acceptance draft only and no runtime evidence."
+    },
+    {
+      "id": "DS-MISSION-M18-03",
+      "source": "DS-MISSION",
+      "priority": "P0",
+      "reviewLane": "mission_approval_recovery",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Recovered approved behavior from MASTER_DESIGN_V4_SUPPLEMENT.md M18 approved additions; acceptance draft only and no runtime evidence."
+    },
+    {
+      "id": "DS-MISSION-M18-04",
+      "source": "DS-MISSION",
+      "priority": "P0",
+      "reviewLane": "mission_approval_recovery",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Recovered approved behavior from MASTER_DESIGN_V4_SUPPLEMENT.md M18 approved additions; acceptance draft only and no runtime evidence."
+    },
+    {
+      "id": "DS-MISSION-M18-05",
+      "source": "DS-MISSION",
+      "priority": "P0",
+      "reviewLane": "mission_approval_recovery",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Recovered approved behavior from MASTER_DESIGN_V4_SUPPLEMENT.md M18 approved additions; acceptance draft only and no runtime evidence."
+    },
+    {
+      "id": "DS-MISSION-M18-06",
+      "source": "DS-MISSION",
+      "priority": "P0",
+      "reviewLane": "mission_approval_recovery",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Recovered approved behavior from MASTER_DESIGN_V4_SUPPLEMENT.md M18 approved defining alliance cinematic; dialogue_reconciled.csv rows 149–154; acceptance draft only and no runtime evidence."
     }
   ],
   "initialCriticalReview": {

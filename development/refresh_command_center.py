@@ -20,6 +20,12 @@ match=re.search(pattern,html,re.S)
 assert match, "Unified dashboard data block missing"
 d=json.loads(match[2])
 d["game"]["status"]=data["status"]
+# Keep all tabs' backlog views on the same repository source, including blocked execution drafts.
+tasks=data["program_backlog"]["tasks"]
+for area,tracks in (("game",{"A","E"}),("design",{"B","C"}),("automation",{"D"})):
+    d[area]["tasks"]=[t for t in tasks if t.get("track") in tracks]
+d["design"]["mission_acceptance_trace"]=json.loads((root/"mission_acceptance_trace.json").read_text())
+
 d["automation"]["execution"]=data["status"].get("execution",{})
 d["automation"]["runner"]=data["status"].get("runner",{})
 d["design"]["reviews"]=data["design_review_tracker"]["items"]
@@ -27,7 +33,7 @@ d["design"]["requirements"]=data["requirements"]["requirements"]
 d["design"]["semantic_review"]=data["requirements"]["semantic_review"]
 d["design"]["reconciliation"]=json.loads((root/"canon_sync_manifest.json").read_text())
 # Derived storyboard; no independent creative baseline.
-sources=["mission_continuity.json","dialogue_reconciled.csv","MASTER_DESIGN_V4_SUPPLEMENT.md","ashford_geography.json","decision_traceability.json","requirements.json","ASSET_CANON_REGISTER.md","canon_sync_manifest.json","../sponsorship/project_plan.json","../sponsorship/CREATIVE_LOCK.md"]
+sources=["mission_continuity.json","dialogue_reconciled.csv","MASTER_DESIGN_V4_SUPPLEMENT.md","ashford_geography.json","decision_traceability.json","requirements.json","ASSET_CANON_REGISTER.md","canon_sync_manifest.json","../sponsorship/project_plan.json","../sponsorship/CREATIVE_LOCK.md","mission_acceptance_trace.json"]
 continuity=json.loads((root/sources[0]).read_text())
 with (root/sources[1]).open(newline="",encoding="utf-8") as f:
     dialogue=list(csv.DictReader(f))

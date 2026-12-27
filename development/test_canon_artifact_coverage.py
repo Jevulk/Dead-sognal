@@ -177,3 +177,25 @@ class MissionGeographyReviewTests(unittest.TestCase):
         self.assertTrue(all(x["waypointReference"] for x in rows[17]["legs"]))
         self.assertEqual([x["waypointReference"] for x in rows[18]["legs"]],
                          ["Home Rail","Rail Interchange",None,None])
+
+class MissionAcceptanceTraceTests(unittest.TestCase):
+    def test_mission_specific_drafts_and_negative_controls(self):
+        import copy,json
+        from pathlib import Path
+        from validate_requirements import validate_mission_acceptance
+        p=Path(__file__).resolve().parent
+        rows=json.loads((p/"requirements.json").read_text())["requirements"]
+        base=json.loads((p/"baseline_priority_audit.json").read_text())["requirements"]
+        jobs=json.loads((p/"program_backlog.json").read_text())["tasks"]
+        trace=json.loads((p/"mission_acceptance_trace.json").read_text())
+        master=(p/"MASTER_DESIGN_V4_SUPPLEMENT.md").read_text()
+        self.assertEqual(len(trace["new_requirements"]),16)
+        self.assertEqual(validate_mission_acceptance(rows,base,jobs,trace,master),[])
+        altered=copy.deepcopy(rows)
+        r=next(x for x in altered if x["id"]=="DS-MISSION-M18-03")
+        r["status"]="verified"
+        self.assertTrue(validate_mission_acceptance(altered,base,jobs,trace,master))
+        missing=[x for x in jobs if x["id"]!="ENG-DS-MISSION-M02-01"]
+        self.assertTrue(validate_mission_acceptance(rows,base,missing,trace,master))
+        altered=copy.deepcopy(trace);altered["missions"][0]["test_ids"]=[]
+        self.assertTrue(validate_mission_acceptance(rows,base,jobs,altered,master))

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "e58be89983e0a62dcae55416f938b721593c2419",
+  "source_blob": "f86f9e965c56b7a00f5a8900ccd2c8bb99973d71",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -11412,6 +11412,497 @@
         "id": "TEST-DS-HAVEN-FLEET-03",
         "method": "pending_review",
         "expected": "Keep Watcher and Responder distinct in dialogue, mission assignments, artwork, engineering, tests, marketing and Command Center. Preserve Breaker and Guardian identities and existing approved artwork; do not introduce a separate active Tracker class or rename Watcher to Responder.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-MISSION-M02-01",
+      "source": "DS-MISSION",
+      "source_clause": "Permit immediate hospital parking area, covered walkway and entrance; Claire calls Jack back once near the exit. Continued departure stops Jack, turns him back, and immediately restores control without failure, countdown, teleportation or repeated dialogue.",
+      "source_reference": "CANON_DECISION_M02.md subsequent user approval",
+      "mission": 2,
+      "classification": "mission_specific_approval_recovery",
+      "parents": [
+        "BASE-TRV-02",
+        "DS-PLAY-01"
+      ],
+      "status": "blocked",
+      "blocker": "Exact site plan and boundary geometry pending.",
+      "feature": "Hospital exterior boundary",
+      "behavior": "Permit immediate hospital parking area, covered walkway and entrance; Claire calls Jack back once near the exit. Continued departure stops Jack, turns him back, and immediately restores control without failure, countdown, teleportation or repeated dialogue.",
+      "acceptance": "Walk to each exterior boundary; hear the recall once; continue, verify controlled turn-back and immediate control restoration; repeat, verify no duplicate dialogue, timer, failure or teleport. Validate against actual site plan.",
+      "assignment": {
+        "id": "ENG-DS-MISSION-M02-01",
+        "action": "Permit immediate hospital parking area, covered walkway and entrance; Claire calls Jack back once near the exit. Continued departure stops Jack, turns him back, and immediately restores control without failure, countdown, teleportation or repeated dialogue.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-MISSION-M02-01",
+        "method": "planned mission scenario and negative-control playtest; not executable yet",
+        "expected": "Walk to each exterior boundary; hear the recall once; continue, verify controlled turn-back and immediate control restoration; repeat, verify no duplicate dialogue, timer, failure or teleport. Validate against actual site plan.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-MISSION-M02-02",
+      "source": "DS-MISSION",
+      "source_clause": "Align stairwell and elevator vertically across floors. Approach stairs straight; immediately before the stairwell the elevator is on the right with entrance perpendicular to stair ascent. Preserve accessible routes.",
+      "source_reference": "CANON_DECISION_M02.md circulation approach correction",
+      "mission": 2,
+      "classification": "mission_specific_approval_recovery",
+      "parents": [
+        "BASE-TRV-02",
+        "DS-ATLAS-03"
+      ],
+      "status": "blocked",
+      "blocker": "Architectural plans, dimensions, orientation and transforms pending.",
+      "feature": "Hospital circulation",
+      "behavior": "Align stairwell and elevator vertically across floors. Approach stairs straight; immediately before the stairwell the elevator is on the right with entrance perpendicular to stair ascent. Preserve accessible routes.",
+      "acceptance": "Compare every validated floor plan and walk the approach: straight stair access, right-turn elevator access, vertically aligned cores and no blocked accessible route. Verify map and actual geometry.",
+      "assignment": {
+        "id": "ENG-DS-MISSION-M02-02",
+        "action": "Align stairwell and elevator vertically across floors. Approach stairs straight; immediately before the stairwell the elevator is on the right with entrance perpendicular to stair ascent. Preserve accessible routes.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-MISSION-M02-02",
+        "method": "planned mission scenario and negative-control playtest; not executable yet",
+        "expected": "Compare every validated floor plan and walk the approach: straight stair access, right-turn elevator access, vertically aligned cores and no blocked accessible route. Verify map and actual geometry.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-MISSION-M02-03",
+      "source": "DS-MISSION",
+      "source_clause": "Restrict free hospital navigation to reception, stairwell, immediate fourth-floor route and Voss exam room; no mandatory check-in. Preserve approved stair exchange, brief carrying memory and return to player-controlled climb.",
+      "source_reference": "CANON_DECISION_M02.md approved hospital design",
+      "mission": 2,
+      "classification": "mission_specific_approval_recovery",
+      "parents": [
+        "DS-PLAY-01",
+        "DS-DIALOGUE-006"
+      ],
+      "status": "blocked",
+      "blocker": "Complete scene boundaries, HUD strings and floor plan pending.",
+      "feature": "Required stair memory",
+      "behavior": "Restrict free hospital navigation to reception, stairwell, immediate fourth-floor route and Voss exam room; no mandatory check-in. Preserve approved stair exchange, brief carrying memory and return to player-controlled climb.",
+      "acceptance": "Enter via approved exterior, attempt reception and elevator alternate path, verify no check-in task or bypass of required exchange; memory plays then control returns and fourth-floor exam is reachable.",
+      "assignment": {
+        "id": "ENG-DS-MISSION-M02-03",
+        "action": "Restrict free hospital navigation to reception, stairwell, immediate fourth-floor route and Voss exam room; no mandatory check-in. Preserve approved stair exchange, brief carrying memory and return to player-controlled climb.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-MISSION-M02-03",
+        "method": "planned mission scenario and negative-control playtest; not executable yet",
+        "expected": "Enter via approved exterior, attempt reception and elevator alternate path, verify no check-in task or bypass of required exchange; memory plays then control returns and fourth-floor exam is reachable.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-MISSION-M11-01",
+      "source": "DS-MISSION",
+      "source_clause": "M11 is institutional corruption: relief officer remains trustworthy and alongside Jack, administrator evasive, no combat, family location unconfirmed and Voss responsibility undisclosed.",
+      "source_reference": "MASTER_DESIGN_V4_SUPPLEMENT.md December 22 approval history",
+      "mission": 11,
+      "classification": "mission_specific_approval_recovery",
+      "parents": [
+        "DS-DIALOGUE-004",
+        "DS-CAMPAIGN-002"
+      ],
+      "status": "blocked",
+      "blocker": "Exact script, route and M11–M12 transition pending.",
+      "feature": "Institutional betrayal knowledge gate",
+      "behavior": "M11 is institutional corruption: relief officer remains trustworthy and alongside Jack, administrator evasive, no combat, family location unconfirmed and Voss responsibility undisclosed.",
+      "acceptance": "Walk every required and optional conversation route; officer assists, no mandatory or optional authored combat introduced, no family-location confirmation or Voss attribution. Compare M13 personal betrayal.",
+      "assignment": {
+        "id": "ENG-DS-MISSION-M11-01",
+        "action": "M11 is institutional corruption: relief officer remains trustworthy and alongside Jack, administrator evasive, no combat, family location unconfirmed and Voss responsibility undisclosed.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-MISSION-M11-01",
+        "method": "planned mission scenario and negative-control playtest; not executable yet",
+        "expected": "Walk every required and optional conversation route; officer assists, no mandatory or optional authored combat introduced, no family-location confirmation or Voss attribution. Compare M13 personal betrayal.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-MISSION-M13-01",
+      "source": "DS-MISSION",
+      "source_clause": "Unintended capture or death during the extraction fails the mission; restart from the checkpoint before the betrayal cinematic. Critical timed expiry only where specified; ordinary exploration remains untimed.",
+      "source_reference": "CANON_RECOVERY_M10_M13.md; mission_continuity.json recoveredApprovalEvidence; DS-PLAY-05",
+      "mission": 13,
+      "classification": "mission_specific_approval_recovery",
+      "parents": [
+        "DS-PLAY-05",
+        "DS-PLAY-06",
+        "DS-PLAY-07"
+      ],
+      "status": "blocked",
+      "blocker": "Exact checkpoint snapshot, critical timer and encounter boundaries pending.",
+      "feature": "Extraction failure checkpoint",
+      "behavior": "Unintended capture or death during the extraction fails the mission; restart from the checkpoint before the betrayal cinematic. Critical timed expiry only where specified; ordinary exploration remains untimed.",
+      "acceptance": "Induce unintended capture and death independently; verify correct pre-betrayal checkpoint, previously viewed cinematic skip, retained committed evidence and no loss/failure outside active encounter. Test critical expiry only if authored.",
+      "assignment": {
+        "id": "ENG-DS-MISSION-M13-01",
+        "action": "Unintended capture or death during the extraction fails the mission; restart from the checkpoint before the betrayal cinematic. Critical timed expiry only where specified; ordinary exploration remains untimed.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-MISSION-M13-01",
+        "method": "planned mission scenario and negative-control playtest; not executable yet",
+        "expected": "Induce unintended capture and death independently; verify correct pre-betrayal checkpoint, previously viewed cinematic skip, retained committed evidence and no loss/failure outside active encounter. Test critical expiry only if authored.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-MISSION-M15-01",
+      "source": "DS-MISSION",
+      "source_clause": "Repair the jammed maintenance gate to evacuate all three civilians including one injured; all must survive and avoid capture. Guardian mobility repair is optional; checkpoint before evacuation.",
+      "source_reference": "CANON_RECOVERY_M14_M18.md M15; mission_continuity.json recoveredApprovalEvidence",
+      "mission": 15,
+      "classification": "mission_specific_approval_recovery",
+      "parents": [
+        "DS-PLAY-05",
+        "DS-PLAY-06",
+        "DS-COMPANION-07-024"
+      ],
+      "status": "blocked",
+      "blocker": "Exact gate, rescue geometry and encounter roster pending.",
+      "feature": "Three-civilian evacuation",
+      "behavior": "Repair the jammed maintenance gate to evacuate all three civilians including one injured; all must survive and avoid capture. Guardian mobility repair is optional; checkpoint before evacuation.",
+      "acceptance": "Exercise combat, stealth and mixed approaches, with and without Guardian repair. Required gate opens, all three safe for success; any civilian death or capture fails; checkpoint restores coherent civilians and equipment.",
+      "assignment": {
+        "id": "ENG-DS-MISSION-M15-01",
+        "action": "Repair the jammed maintenance gate to evacuate all three civilians including one injured; all must survive and avoid capture. Guardian mobility repair is optional; checkpoint before evacuation.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-MISSION-M15-01",
+        "method": "planned mission scenario and negative-control playtest; not executable yet",
+        "expected": "Exercise combat, stealth and mixed approaches, with and without Guardian repair. Required gate opens, all three safe for success; any civilian death or capture fails; checkpoint restores coherent civilians and equipment.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-MISSION-M15-02",
+      "source": "DS-MISSION",
+      "source_clause": "Use finite Ascended pursuit; HAVEN intervention occurs after safe evacuation. Cinematic adapts to surviving enemies and Guardian repair state; optional distant unidentified Dominion silhouette, no direct engagement.",
+      "source_reference": "CANON_RECOVERY_M14_M18.md M15; mission_continuity.json recoveredApprovalEvidence",
+      "mission": 15,
+      "classification": "mission_specific_approval_recovery",
+      "parents": [
+        "DS-HUNT-01",
+        "DS-CAMPAIGN-011",
+        "DS-DOMINION-TERRAIN-012"
+      ],
+      "status": "blocked",
+      "blocker": "Authored rosters, sightline, camera staging and difficulty variants pending.",
+      "feature": "Post-evacuation intervention",
+      "behavior": "Use finite Ascended pursuit; HAVEN intervention occurs after safe evacuation. Cinematic adapts to surviving enemies and Guardian repair state; optional distant unidentified Dominion silhouette, no direct engagement.",
+      "acceptance": "Simulate each pursuit outcome and optional repair state; no HAVEN intervention before safe evacuation, no respawn or extra enemies, no forced Dominion encounter or name reveal. Verify cinematic branches.",
+      "assignment": {
+        "id": "ENG-DS-MISSION-M15-02",
+        "action": "Use finite Ascended pursuit; HAVEN intervention occurs after safe evacuation. Cinematic adapts to surviving enemies and Guardian repair state; optional distant unidentified Dominion silhouette, no direct engagement.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-MISSION-M15-02",
+        "method": "planned mission scenario and negative-control playtest; not executable yet",
+        "expected": "Simulate each pursuit outcome and optional repair state; no HAVEN intervention before safe evacuation, no respawn or extra enemies, no forced Dominion encounter or name reveal. Verify cinematic branches.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-MISSION-M16-01",
+      "source": "DS-MISSION",
+      "source_clause": "Fort Resolute six research recordings progress from distinct personalities through improved abilities, synchronization, identical answers and movements, resistance and suppressed individuality. Definitive recognition of Ascended enemy precedes Ellis ordering Nexus deployment.",
+      "source_reference": "MASTER_DESIGN_V4_SUPPLEMENT.md M16 research archive and relief officer continuity",
+      "mission": 16,
+      "classification": "mission_specific_approval_recovery",
+      "parents": [
+        "DS-CAMPAIGN-003",
+        "DS-CANON-DELTA-01",
+        "DS-DIALOGUE-004"
+      ],
+      "status": "blocked",
+      "blocker": "Exact recordings, puzzle, archive staging and deployment cinematic pending.",
+      "feature": "Six recordings and recognition",
+      "behavior": "Fort Resolute six research recordings progress from distinct personalities through improved abilities, synchronization, identical answers and movements, resistance and suppressed individuality. Definitive recognition of Ascended enemy precedes Ellis ordering Nexus deployment.",
+      "acceptance": "Replay archive in authored order; confirm all six distinct evidence steps, no Nexus deployment before recognition, deployment after recognition, no premature confirmed family location or HAVEN alliance.",
+      "assignment": {
+        "id": "ENG-DS-MISSION-M16-01",
+        "action": "Fort Resolute six research recordings progress from distinct personalities through improved abilities, synchronization, identical answers and movements, resistance and suppressed individuality. Definitive recognition of Ascended enemy precedes Ellis ordering Nexus deployment.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-MISSION-M16-01",
+        "method": "planned mission scenario and negative-control playtest; not executable yet",
+        "expected": "Replay archive in authored order; confirm all six distinct evidence steps, no Nexus deployment before recognition, deployment after recognition, no premature confirmed family location or HAVEN alliance.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-MISSION-M17-01",
+      "source": "DS-MISSION",
+      "source_clause": "Repair the required Blackwood Service Bridge permanently; preserve the approved Fort–Refuge–Interchange–Blackwood–Refuge topology and distinguish approximate bridge placement from validated geometry.",
+      "source_reference": "CANON_RECOVERY_M14_M18.md M17; mission_continuity.json approved route",
+      "mission": 17,
+      "classification": "mission_specific_approval_recovery",
+      "parents": [
+        "BASE-SAVE-01",
+        "DS-ATLAS-02",
+        "DS-ATLAS-03"
+      ],
+      "status": "blocked",
+      "blocker": "Exact bridge, tributary, road geometry and engineering mechanic pending.",
+      "feature": "Blackwood bridge restoration",
+      "behavior": "Repair the required Blackwood Service Bridge permanently; preserve the approved Fort–Refuge–Interchange–Blackwood–Refuge topology and distinguish approximate bridge placement from validated geometry.",
+      "acceptance": "Verify Golden Age bridge intact, deteriorated before repair, mandatory crossing restored, persists through return and seasonal reload; both maps share revision without inventing coordinates or conflating North bridge.",
+      "assignment": {
+        "id": "ENG-DS-MISSION-M17-01",
+        "action": "Repair the required Blackwood Service Bridge permanently; preserve the approved Fort–Refuge–Interchange–Blackwood–Refuge topology and distinguish approximate bridge placement from validated geometry.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-MISSION-M17-01",
+        "method": "planned mission scenario and negative-control playtest; not executable yet",
+        "expected": "Verify Golden Age bridge intact, deteriorated before repair, mandatory crossing restored, persists through return and seasonal reload; both maps share revision without inventing coordinates or conflating North bridge.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-MISSION-M17-02",
+      "source": "DS-MISSION",
+      "source_clause": "Ethan received early incomplete independent GENESIS before compulsory synchronization; pursuit is finite and difficulty-based; he survives as persistent Refuge contact.",
+      "source_reference": "CANON_RECOVERY_M14_M18.md M17",
+      "mission": 17,
+      "classification": "mission_specific_approval_recovery",
+      "parents": [
+        "DS-HUNT-01",
+        "DS-PLAY-04",
+        "DS-DIALOGUE-004"
+      ],
+      "status": "blocked",
+      "blocker": "Exact dialogue, pursuit roster and officer survival staging pending.",
+      "feature": "Ethan continuity",
+      "behavior": "Ethan received early incomplete independent GENESIS before compulsory synchronization; pursuit is finite and difficulty-based; he survives as persistent Refuge contact.",
+      "acceptance": "Verify independent treatment explanation without implying compulsory synchronization; check each difficulty roster, rescue and checkpoint path; Ethan remains available at Refuge after completion and reload.",
+      "assignment": {
+        "id": "ENG-DS-MISSION-M17-02",
+        "action": "Ethan received early incomplete independent GENESIS before compulsory synchronization; pursuit is finite and difficulty-based; he survives as persistent Refuge contact.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-MISSION-M17-02",
+        "method": "planned mission scenario and negative-control playtest; not executable yet",
+        "expected": "Verify independent treatment explanation without implying compulsory synchronization; check each difficulty roster, rescue and checkpoint path; Ethan remains available at Refuge after completion and reload.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-MISSION-M18-01",
+      "source": "DS-MISSION",
+      "source_clause": "Jack drives a separate escort vehicle and actively protects medical transport, investigates obstructions and clears the route. Dynamic operational boundary permits flanking, engineering and local exploration.",
+      "source_reference": "MASTER_DESIGN_V4_SUPPLEMENT.md M18 approved additions; CANON_DECISION_M18_ESCORT.md",
+      "mission": 18,
+      "classification": "mission_specific_approval_recovery",
+      "parents": [
+        "CV-10",
+        "DS-PLAY-01",
+        "DS-ATLAS-03"
+      ],
+      "status": "blocked",
+      "blocker": "Exact route bends, convoy controls and boundary thresholds pending.",
+      "feature": "Active medical escort",
+      "behavior": "Jack drives a separate escort vehicle and actively protects medical transport, investigates obstructions and clears the route. Dynamic operational boundary permits flanking, engineering and local exploration.",
+      "acceptance": "Drive escort on approved stop sequence, investigate obstruction and flank while convoy protected; verify operational boundary allows relevant local actions, not arbitrary small radius; no unattended substitute for required player action.",
+      "assignment": {
+        "id": "ENG-DS-MISSION-M18-01",
+        "action": "Jack drives a separate escort vehicle and actively protects medical transport, investigates obstructions and clears the route. Dynamic operational boundary permits flanking, engineering and local exploration.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-MISSION-M18-01",
+        "method": "planned mission scenario and negative-control playtest; not executable yet",
+        "expected": "Drive escort on approved stop sequence, investigate obstruction and flank while convoy protected; verify operational boundary allows relevant local actions, not arbitrary small radius; no unattended substitute for required player action.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-MISSION-M18-02",
+      "source": "DS-MISSION",
+      "source_clause": "Jack performs mandatory Cedar Crossing Guardian repair during the medical escort.",
+      "source_reference": "MASTER_DESIGN_V4_SUPPLEMENT.md M18 approved additions",
+      "mission": 18,
+      "classification": "mission_specific_approval_recovery",
+      "parents": [
+        "DS-COMPANION-07-024",
+        "DS-PLAY-06"
+      ],
+      "status": "blocked",
+      "blocker": "Exact repair interaction and persistence boundaries pending.",
+      "feature": "Required Cedar Guardian repair",
+      "behavior": "Jack performs mandatory Cedar Crossing Guardian repair during the medical escort.",
+      "acceptance": "Attempt progression before repair; verify it cannot complete; perform repair, continue escort, reload and verify committed repair state without duplication.",
+      "assignment": {
+        "id": "ENG-DS-MISSION-M18-02",
+        "action": "Jack performs mandatory Cedar Crossing Guardian repair during the medical escort.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-MISSION-M18-02",
+        "method": "planned mission scenario and negative-control playtest; not executable yet",
+        "expected": "Attempt progression before repair; verify it cannot complete; perform repair, continue escort, reload and verify committed repair state without duplication.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-MISSION-M18-03",
+      "source": "DS-MISSION",
+      "source_clause": "Unrelated abandonment triggers progressive radio/HUD warnings, then attack by predetermined finite Ascended forces, then mission failure if convoy destroyed. No arbitrary small radius or magical spawns. Restart last valid checkpoint.",
+      "source_reference": "MASTER_DESIGN_V4_SUPPLEMENT.md M18 approved additions",
+      "mission": 18,
+      "classification": "mission_specific_approval_recovery",
+      "parents": [
+        "DS-PLAY-05",
+        "DS-HUNT-01",
+        "CV-10"
+      ],
+      "status": "blocked",
+      "blocker": "Authored thresholds, difficulty roster, convoy failure and checkpoint state pending.",
+      "feature": "Convoy abandonment failure",
+      "behavior": "Unrelated abandonment triggers progressive radio/HUD warnings, then attack by predetermined finite Ascended forces, then mission failure if convoy destroyed. No arbitrary small radius or magical spawns. Restart last valid checkpoint.",
+      "acceptance": "Test valid flanking, brief exit, returning after warning, and sustained abandonment. Warnings precede finite attack; destruction fails once; restore last valid checkpoint and coherent roster/convoy; no arbitrary spawn or indefinite wait.",
+      "assignment": {
+        "id": "ENG-DS-MISSION-M18-03",
+        "action": "Unrelated abandonment triggers progressive radio/HUD warnings, then attack by predetermined finite Ascended forces, then mission failure if convoy destroyed. No arbitrary small radius or magical spawns. Restart last valid checkpoint.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-MISSION-M18-03",
+        "method": "planned mission scenario and negative-control playtest; not executable yet",
+        "expected": "Test valid flanking, brief exit, returning after warning, and sustained abandonment. Warnings precede finite attack; destruction fails once; restore last valid checkpoint and coherent roster/convoy; no arbitrary spawn or indefinite wait.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-MISSION-M18-04",
+      "source": "DS-MISSION",
+      "source_clause": "At occupied Brookhaven hospital, Jack directs medical transport to sheltered holding position, investigates approaches, clears machines and protects personnel entering hospital. Guardian abandons advantageous position to shield Maya and medical personnel, sustaining significant damage.",
+      "source_reference": "MASTER_DESIGN_V4_SUPPLEMENT.md M18 approved additions",
+      "mission": 18,
+      "classification": "mission_specific_approval_recovery",
+      "parents": [
+        "DS-HUNT-01",
+        "DS-PLAY-01",
+        "DS-ATLAS-02"
+      ],
+      "status": "blocked",
+      "blocker": "Exact hospital/clinic identity, grounds geometry, encounter roster and triggers pending.",
+      "feature": "Hospital approach and personnel protection",
+      "behavior": "At occupied Brookhaven hospital, Jack directs medical transport to sheltered holding position, investigates approaches, clears machines and protects personnel entering hospital. Guardian abandons advantageous position to shield Maya and medical personnel, sustaining significant damage.",
+      "acceptance": "Test safe holding, scene progression and largest finite M18 encounter; Guardian protection occurs at authored trigger, Maya/personnel reach hospital, damage persists; no extra waves or premature completion.",
+      "assignment": {
+        "id": "ENG-DS-MISSION-M18-04",
+        "action": "At occupied Brookhaven hospital, Jack directs medical transport to sheltered holding position, investigates approaches, clears machines and protects personnel entering hospital. Guardian abandons advantageous position to shield Maya and medical personnel, sustaining significant damage.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-MISSION-M18-04",
+        "method": "planned mission scenario and negative-control playtest; not executable yet",
+        "expected": "Test safe holding, scene progression and largest finite M18 encounter; Guardian protection occurs at authored trigger, Maya/personnel reach hospital, damage persists; no extra waves or premature completion.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-MISSION-M18-05",
+      "source": "DS-MISSION",
+      "source_clause": "Delivery completes and hospital becomes persistent functioning facility with regular medical traffic on County Route 6.",
+      "source_reference": "MASTER_DESIGN_V4_SUPPLEMENT.md M18 approved additions",
+      "mission": 18,
+      "classification": "mission_specific_approval_recovery",
+      "parents": [
+        "BASE-SAVE-01",
+        "BASE-SAVE-03",
+        "DS-ATLAS-03"
+      ],
+      "status": "blocked",
+      "blocker": "Exact endpoint, traffic schedules, local geometry and performance pending.",
+      "feature": "Medical corridor persistence",
+      "behavior": "Delivery completes and hospital becomes persistent functioning facility with regular medical traffic on County Route 6.",
+      "acceptance": "Complete delivery; reload, revisit and advance season; functioning hospital and road repair/medical traffic remain; verify discovery-gated route on both map consumers.",
+      "assignment": {
+        "id": "ENG-DS-MISSION-M18-05",
+        "action": "Delivery completes and hospital becomes persistent functioning facility with regular medical traffic on County Route 6.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-MISSION-M18-05",
+        "method": "planned mission scenario and negative-control playtest; not executable yet",
+        "expected": "Complete delivery; reload, revisit and advance season; functioning hospital and road repair/medical traffic remain; verify discovery-gated route on both map consumers.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-MISSION-M18-06",
+      "source": "DS-MISSION",
+      "source_clause": "After hospital battle Jack approaches damaged Guardian, lowers weapon and asks for help finding his family; Guardian agrees. Preserve six approved cinematic lines, restrained acoustic theme and trust without forgiveness.",
+      "source_reference": "MASTER_DESIGN_V4_SUPPLEMENT.md M18 approved defining alliance cinematic; dialogue_reconciled.csv rows 149–154",
+      "mission": 18,
+      "classification": "mission_specific_approval_recovery",
+      "parents": [
+        "DS-DIALOGUE-002",
+        "DS-DIALOGUE-004",
+        "DS-PLAY-01"
+      ],
+      "status": "blocked",
+      "blocker": "Exact containment dialogue placement, cinematic production and runtime validation pending.",
+      "feature": "Defining HAVEN alliance",
+      "behavior": "After hospital battle Jack approaches damaged Guardian, lowers weapon and asks for help finding his family; Guardian agrees. Preserve six approved cinematic lines, restrained acoustic theme and trust without forgiveness.",
+      "acceptance": "After successful battle, compare six exact lines and speaker order against approved CSV; verify lowered weapon, cinematic HUD hidden and restrained audio cue, relationship transitions once, never before M18 or conflated with M16 recognition.",
+      "assignment": {
+        "id": "ENG-DS-MISSION-M18-06",
+        "action": "After hospital battle Jack approaches damaged Guardian, lowers weapon and asks for help finding his family; Guardian agrees. Preserve six approved cinematic lines, restrained acoustic theme and trust without forgiveness.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-MISSION-M18-06",
+        "method": "planned mission scenario and negative-control playtest; not executable yet",
+        "expected": "After successful battle, compare six exact lines and speaker order against approved CSV; verify lowered weapon, cinematic HUD hidden and restrained audio cue, relationship transitions once, never before M18 or conflated with M16 recognition.",
         "state": "draft"
       },
       "evidence": []

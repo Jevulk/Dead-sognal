@@ -2,6 +2,33 @@
 import json, subprocess, sys
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent.parent
+def validate_mission_acceptance(registry, baseline, tasks, trace, master):
+    """Validate trace integrity, explicitly not gameplay acceptance."""
+    errors=[]
+    rows={x["id"]:x for x in registry}
+    known=set(rows)|{x["id"] for x in baseline}
+    jobs={x["id"]:x for x in tasks}
+    missions=trace.get("missions",[])
+    if sorted(x.get("mission") for x in missions)!=list(range(1,19)):
+        errors.append("Mission acceptance coverage must contain M01–18 exactly once")
+    for m in missions:
+        keys=m.get("requirement_ids",[])
+        if not keys or not set(keys)<=known or len(keys)!=len(set(keys)) or m.get("test_ids")!=["TEST-"+k for k in keys] or not m.get("gap") or m.get("execution")!="not verified":
+            errors.append("Invalid mission acceptance trace M"+str(m.get("mission")))
+    new={k for k in rows if k.startswith("DS-MISSION-")}
+    if set(trace.get("new_requirements",[]))!=new or {k for k in jobs if k.startswith("ENG-DS-MISSION-")}!={"ENG-"+k for k in new}:
+        errors.append("Missing or orphan mission requirements/assignments")
+    for key in new:
+        row=rows[key]; assignment=row.get("assignment",{}); test=row.get("test",{}); job=jobs.get("ENG-"+key,{})
+        linked=[m["mission"] for m in missions if key in m.get("requirement_ids",[])]
+        if linked!=[row.get("mission")] or not row.get("source_reference") or not row.get("source_clause") or row["source_clause"] not in master or not row.get("parents") or not set(row["parents"])<=known:
+            errors.append("Broken mission source/parent trace "+key)
+        if assignment.get("id")!="ENG-"+key or job.get("requirement")!=key or test.get("id")!="TEST-"+key or job.get("test_id")!=test.get("id") or row.get("acceptance")!=test.get("expected") or row.get("acceptance")!=job.get("acceptance") or not row.get("acceptance") or job.get("action")!=assignment.get("action") or job.get("requires")!=assignment.get("dependencies"):
+            errors.append("Broken mission assignment/test trace "+key)
+        if row.get("status")!="blocked" or not row.get("blocker") or assignment.get("state")!="draft" or test.get("state")!="draft" or row.get("evidence") or job.get("status")!="blocked":
+            errors.append("Unverified mission work improperly promoted "+key)
+    return errors
+
 def report():
     d=json.loads((ROOT/"development/requirements.json").read_text())
     rows=d["requirements"]
@@ -75,6 +102,8 @@ def report():
             errors.append("Missing pursuit case "+k)
     if any(k not in hunt for keys in media.values() for k in keys if k.startswith("DS-HUNT-")):
         errors.append("Orphan pursuit material")
+    trace=json.loads((folder/"mission_acceptance_trace.json").read_text())
+    errors.extend(validate_mission_acceptance(rows,baseline,tasks,trace,design))
     from validate_canon_sync import report as canon_report
     canon = canon_report(ROOT)
     errors.extend(canon["errors"])

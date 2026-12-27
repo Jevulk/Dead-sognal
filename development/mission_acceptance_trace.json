@@ -1,0 +1,308 @@
+{
+  "status": "partial semantic linkage; draft acceptance only; no gameplay execution or release clearance",
+  "policy": "Existing broad requirements are partial coverage, not equivalence to each mission scene. New mission-specific rows remain blocked. Source-approved design and recorded engineering acceptance are distinct.",
+  "missions": [
+    {
+      "mission": 1,
+      "requirement_ids": [
+        "DS-CANON-DELTA-08",
+        "DS-CANON-DELTA-09",
+        "DS-CANON-DELTA-10",
+        "DS-CANON-DELTA-11",
+        "DS-CANON-DELTA-12",
+        "DS-CANON-DELTA-13",
+        "DS-CANON-DELTA-14",
+        "DS-CANON-DELTA-15",
+        "DS-CANON-DELTA-16",
+        "DS-CANON-DELTA-17",
+        "DS-CANON-DELTA-18",
+        "DS-CANON-DELTA-19"
+      ],
+      "test_ids": [
+        "TEST-DS-CANON-DELTA-08",
+        "TEST-DS-CANON-DELTA-09",
+        "TEST-DS-CANON-DELTA-10",
+        "TEST-DS-CANON-DELTA-11",
+        "TEST-DS-CANON-DELTA-12",
+        "TEST-DS-CANON-DELTA-13",
+        "TEST-DS-CANON-DELTA-14",
+        "TEST-DS-CANON-DELTA-15",
+        "TEST-DS-CANON-DELTA-16",
+        "TEST-DS-CANON-DELTA-17",
+        "TEST-DS-CANON-DELTA-18",
+        "TEST-DS-CANON-DELTA-19"
+      ],
+      "gap": "M01 twelve approved acceptance targets; exact transforms and executable scene tests pending.",
+      "execution": "not verified"
+    },
+    {
+      "mission": 2,
+      "requirement_ids": [
+        "DS-MISSION-M02-01",
+        "DS-MISSION-M02-02",
+        "DS-MISSION-M02-03"
+      ],
+      "test_ids": [
+        "TEST-DS-MISSION-M02-01",
+        "TEST-DS-MISSION-M02-02",
+        "TEST-DS-MISSION-M02-03"
+      ],
+      "gap": "Exact HUD, floor plans and boundary tests pending.",
+      "execution": "not verified"
+    },
+    {
+      "mission": 3,
+      "requirement_ids": [
+        "DS-HAVEN-FLEET-01",
+        "DS-PLAY-01",
+        "DS-DIALOGUE-006"
+      ],
+      "test_ids": [
+        "TEST-DS-HAVEN-FLEET-01",
+        "TEST-DS-PLAY-01",
+        "TEST-DS-DIALOGUE-006"
+      ],
+      "gap": "Exact repair interaction/verification and scene tests not yet atomic.",
+      "execution": "not verified"
+    },
+    {
+      "mission": 4,
+      "requirement_ids": [
+        "DS-CAMPAIGN-001",
+        "DS-ATLAS-02",
+        "DS-HAVEN-FLEET-01"
+      ],
+      "test_ids": [
+        "TEST-DS-CAMPAIGN-001",
+        "TEST-DS-ATLAS-02",
+        "TEST-DS-HAVEN-FLEET-01"
+      ],
+      "gap": "Source scene actions recovered; exact tower/dam sightline, cinematic and safe cart interaction checks pending.",
+      "execution": "not verified"
+    },
+    {
+      "mission": 5,
+      "requirement_ids": [
+        "DS-HAVEN-FLEET-01",
+        "BASE-TRV-02",
+        "DS-PLAY-01"
+      ],
+      "test_ids": [
+        "TEST-DS-HAVEN-FLEET-01",
+        "TEST-BASE-TRV-02",
+        "TEST-DS-PLAY-01"
+      ],
+      "gap": "No-shot route, override denial and forty-minute continuity need mission-specific acceptance tests.",
+      "execution": "not verified"
+    },
+    {
+      "mission": 6,
+      "requirement_ids": [
+        "DS-DIALOGUE-006",
+        "DS-PLAY-03",
+        "DS-PLAY-06"
+      ],
+      "test_ids": [
+        "TEST-DS-DIALOGUE-006",
+        "TEST-DS-PLAY-03",
+        "TEST-DS-PLAY-06"
+      ],
+      "gap": "Unique Route 12 clue match, optional order and persistence need atomic tests.",
+      "execution": "not verified"
+    },
+    {
+      "mission": 7,
+      "requirement_ids": [
+        "DS-DIALOGUE-006",
+        "DS-PLAY-04",
+        "DS-PLAY-06"
+      ],
+      "test_ids": [
+        "TEST-DS-DIALOGUE-006",
+        "TEST-DS-PLAY-04",
+        "TEST-DS-PLAY-06"
+      ],
+      "gap": "Power puzzle, partial recording/replay and paper dependency need atomic tests.",
+      "execution": "not verified"
+    },
+    {
+      "mission": 8,
+      "requirement_ids": [
+        "DS-HUNT-01",
+        "DS-PLAY-05",
+        "DS-PLAY-06",
+        "BASE-SAVE-01"
+      ],
+      "test_ids": [
+        "TEST-DS-HUNT-01",
+        "TEST-DS-PLAY-05",
+        "TEST-DS-PLAY-06",
+        "TEST-BASE-SAVE-01"
+      ],
+      "gap": "Finite ramp and pedestrian gate coverage, separate driver identities, no premature family reveal need scene tests.",
+      "execution": "not verified"
+    },
+    {
+      "mission": 9,
+      "requirement_ids": [
+        "DS-DIALOGUE-004",
+        "DS-CAMPAIGN-010"
+      ],
+      "test_ids": [
+        "TEST-DS-DIALOGUE-004",
+        "TEST-DS-CAMPAIGN-010"
+      ],
+      "gap": "Approved rescue/refusal need explicit tests; six working cues, cue 02 absent.",
+      "execution": "not verified"
+    },
+    {
+      "mission": 10,
+      "requirement_ids": [
+        "DS-DIALOGUE-004",
+        "DS-PLAY-03",
+        "DS-CANON-DELTA-15"
+      ],
+      "test_ids": [
+        "TEST-DS-DIALOGUE-004",
+        "TEST-DS-PLAY-03",
+        "TEST-DS-CANON-DELTA-15"
+      ],
+      "gap": "Maya draft wording, homecoming/wall checkpoint and elapsed time remain open.",
+      "execution": "not verified"
+    },
+    {
+      "mission": 11,
+      "requirement_ids": [
+        "DS-MISSION-M11-01"
+      ],
+      "test_ids": [
+        "TEST-DS-MISSION-M11-01"
+      ],
+      "gap": "Exact conversation cues, geometry, transition and HUD not locked.",
+      "execution": "not verified"
+    },
+    {
+      "mission": 12,
+      "requirement_ids": [
+        "DS-PLAY-01",
+        "DS-PLAY-03",
+        "DS-PLAY-06"
+      ],
+      "test_ids": [
+        "TEST-DS-PLAY-01",
+        "TEST-DS-PLAY-03",
+        "TEST-DS-PLAY-06"
+      ],
+      "gap": "Missing records scene and home return, M11–12 intervening transition unresolved.",
+      "execution": "not verified"
+    },
+    {
+      "mission": 13,
+      "requirement_ids": [
+        "DS-MISSION-M13-01",
+        "DS-PLAY-07",
+        "DS-CAMPAIGN-003"
+      ],
+      "test_ids": [
+        "TEST-DS-MISSION-M13-01",
+        "TEST-DS-PLAY-07",
+        "TEST-DS-CAMPAIGN-003"
+      ],
+      "gap": "Full evacuation success and Guardian intervention acceptance, officer fate and route pending.",
+      "execution": "not verified"
+    },
+    {
+      "mission": 14,
+      "requirement_ids": [
+        "DS-PLAY-05",
+        "DS-PLAY-06",
+        "DS-PLAY-07"
+      ],
+      "test_ids": [
+        "TEST-DS-PLAY-05",
+        "TEST-DS-PLAY-06",
+        "TEST-DS-PLAY-07"
+      ],
+      "gap": "General respawn and retention explicit; mission-specific evidence and location pending.",
+      "execution": "not verified"
+    },
+    {
+      "mission": 15,
+      "requirement_ids": [
+        "DS-MISSION-M15-01",
+        "DS-MISSION-M15-02"
+      ],
+      "test_ids": [
+        "TEST-DS-MISSION-M15-01",
+        "TEST-DS-MISSION-M15-02"
+      ],
+      "gap": "Precise mission objectives, checkpoints/roster, map placement and cinematic variants pending.",
+      "execution": "not verified"
+    },
+    {
+      "mission": 16,
+      "requirement_ids": [
+        "DS-MISSION-M16-01",
+        "DS-CANON-DELTA-01"
+      ],
+      "test_ids": [
+        "TEST-DS-MISSION-M16-01",
+        "TEST-DS-CANON-DELTA-01"
+      ],
+      "gap": "Exact recording scripts, Fort route and Nexus cinematic not implemented or verified.",
+      "execution": "not verified"
+    },
+    {
+      "mission": 17,
+      "requirement_ids": [
+        "DS-MISSION-M17-01",
+        "DS-MISSION-M17-02"
+      ],
+      "test_ids": [
+        "TEST-DS-MISSION-M17-01",
+        "TEST-DS-MISSION-M17-02"
+      ],
+      "gap": "Bridge geometry, officer fate and pursuit tests pending.",
+      "execution": "not verified"
+    },
+    {
+      "mission": 18,
+      "requirement_ids": [
+        "DS-MISSION-M18-01",
+        "DS-MISSION-M18-02",
+        "DS-MISSION-M18-03",
+        "DS-MISSION-M18-04",
+        "DS-MISSION-M18-05",
+        "DS-MISSION-M18-06"
+      ],
+      "test_ids": [
+        "TEST-DS-MISSION-M18-01",
+        "TEST-DS-MISSION-M18-02",
+        "TEST-DS-MISSION-M18-03",
+        "TEST-DS-MISSION-M18-04",
+        "TEST-DS-MISSION-M18-05",
+        "TEST-DS-MISSION-M18-06"
+      ],
+      "gap": "Full escort route geometry, thresholds, authored roster and actual scene tests pending.",
+      "execution": "not verified"
+    }
+  ],
+  "new_requirements": [
+    "DS-MISSION-M02-01",
+    "DS-MISSION-M02-02",
+    "DS-MISSION-M02-03",
+    "DS-MISSION-M11-01",
+    "DS-MISSION-M13-01",
+    "DS-MISSION-M15-01",
+    "DS-MISSION-M15-02",
+    "DS-MISSION-M16-01",
+    "DS-MISSION-M17-01",
+    "DS-MISSION-M17-02",
+    "DS-MISSION-M18-01",
+    "DS-MISSION-M18-02",
+    "DS-MISSION-M18-03",
+    "DS-MISSION-M18-04",
+    "DS-MISSION-M18-05",
+    "DS-MISSION-M18-06"
+  ]
+}

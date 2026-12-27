@@ -430,3 +430,86 @@ HR-3121 Responder replaces the retired Tracker class name; its distinct function
 
 ### DS-HAVEN-FLEET-03 · Cross-artifact parity
 Keep Watcher and Responder distinct in dialogue, mission assignments, artwork, engineering, tests, marketing and Command Center. Preserve Breaker and Guardian identities and existing approved artwork; do not introduce a separate active Tracker class or rename Watcher to Responder.
+
+## P0 mission-specific engineering trace — recovered approved design, 2026-12-26
+These atomic engineering draft clauses restate the existing approved/recovered decisions cited below. They do not authorize new scene wording, geometry, thresholds, implementation or release. Exact original evidence and dependent artifacts remain subject to validation.
+
+### DS-MISSION-M02-01 · Hospital exterior boundary
+Permit immediate hospital parking area, covered walkway and entrance; Claire calls Jack back once near the exit. Continued departure stops Jack, turns him back, and immediately restores control without failure, countdown, teleportation or repeated dialogue.
+Source: CANON_DECISION_M02.md subsequent user approval.
+Draft acceptance: Walk to each exterior boundary; hear the recall once; continue, verify controlled turn-back and immediate control restoration; repeat, verify no duplicate dialogue, timer, failure or teleport. Validate against actual site plan.
+
+### DS-MISSION-M02-02 · Hospital circulation
+Align stairwell and elevator vertically across floors. Approach stairs straight; immediately before the stairwell the elevator is on the right with entrance perpendicular to stair ascent. Preserve accessible routes.
+Source: CANON_DECISION_M02.md circulation approach correction.
+Draft acceptance: Compare every validated floor plan and walk the approach: straight stair access, right-turn elevator access, vertically aligned cores and no blocked accessible route. Verify map and actual geometry.
+
+### DS-MISSION-M02-03 · Required stair memory
+Restrict free hospital navigation to reception, stairwell, immediate fourth-floor route and Voss exam room; no mandatory check-in. Preserve approved stair exchange, brief carrying memory and return to player-controlled climb.
+Source: CANON_DECISION_M02.md approved hospital design.
+Draft acceptance: Enter via approved exterior, attempt reception and elevator alternate path, verify no check-in task or bypass of required exchange; memory plays then control returns and fourth-floor exam is reachable.
+
+### DS-MISSION-M11-01 · Institutional betrayal knowledge gate
+M11 is institutional corruption: relief officer remains trustworthy and alongside Jack, administrator evasive, no combat, family location unconfirmed and Voss responsibility undisclosed.
+Source: MASTER_DESIGN_V4_SUPPLEMENT.md December 22 approval history.
+Draft acceptance: Walk every required and optional conversation route; officer assists, no mandatory or optional authored combat introduced, no family-location confirmation or Voss attribution. Compare M13 personal betrayal.
+
+### DS-MISSION-M13-01 · Extraction failure checkpoint
+Unintended capture or death during the extraction fails the mission; restart from the checkpoint before the betrayal cinematic. Critical timed expiry only where specified; ordinary exploration remains untimed.
+Source: CANON_RECOVERY_M10_M13.md; mission_continuity.json recoveredApprovalEvidence; DS-PLAY-05.
+Draft acceptance: Induce unintended capture and death independently; verify correct pre-betrayal checkpoint, previously viewed cinematic skip, retained committed evidence and no loss/failure outside active encounter. Test critical expiry only if authored.
+
+### DS-MISSION-M15-01 · Three-civilian evacuation
+Repair the jammed maintenance gate to evacuate all three civilians including one injured; all must survive and avoid capture. Guardian mobility repair is optional; checkpoint before evacuation.
+Source: CANON_RECOVERY_M14_M18.md M15; mission_continuity.json recoveredApprovalEvidence.
+Draft acceptance: Exercise combat, stealth and mixed approaches, with and without Guardian repair. Required gate opens, all three safe for success; any civilian death or capture fails; checkpoint restores coherent civilians and equipment.
+
+### DS-MISSION-M15-02 · Post-evacuation intervention
+Use finite Ascended pursuit; HAVEN intervention occurs after safe evacuation. Cinematic adapts to surviving enemies and Guardian repair state; optional distant unidentified Dominion silhouette, no direct engagement.
+Source: CANON_RECOVERY_M14_M18.md M15; mission_continuity.json recoveredApprovalEvidence.
+Draft acceptance: Simulate each pursuit outcome and optional repair state; no HAVEN intervention before safe evacuation, no respawn or extra enemies, no forced Dominion encounter or name reveal. Verify cinematic branches.
+
+### DS-MISSION-M16-01 · Six recordings and recognition
+Fort Resolute six research recordings progress from distinct personalities through improved abilities, synchronization, identical answers and movements, resistance and suppressed individuality. Definitive recognition of Ascended enemy precedes Ellis ordering Nexus deployment.
+Source: MASTER_DESIGN_V4_SUPPLEMENT.md M16 research archive and relief officer continuity.
+Draft acceptance: Replay archive in authored order; confirm all six distinct evidence steps, no Nexus deployment before recognition, deployment after recognition, no premature confirmed family location or HAVEN alliance.
+
+### DS-MISSION-M17-01 · Blackwood bridge restoration
+Repair the required Blackwood Service Bridge permanently; preserve the approved Fort–Refuge–Interchange–Blackwood–Refuge topology and distinguish approximate bridge placement from validated geometry.
+Source: CANON_RECOVERY_M14_M18.md M17; mission_continuity.json approved route.
+Draft acceptance: Verify Golden Age bridge intact, deteriorated before repair, mandatory crossing restored, persists through return and seasonal reload; both maps share revision without inventing coordinates or conflating North bridge.
+
+### DS-MISSION-M17-02 · Ethan continuity
+Ethan received early incomplete independent GENESIS before compulsory synchronization; pursuit is finite and difficulty-based; he survives as persistent Refuge contact.
+Source: CANON_RECOVERY_M14_M18.md M17.
+Draft acceptance: Verify independent treatment explanation without implying compulsory synchronization; check each difficulty roster, rescue and checkpoint path; Ethan remains available at Refuge after completion and reload.
+
+### DS-MISSION-M18-01 · Active medical escort
+Jack drives a separate escort vehicle and actively protects medical transport, investigates obstructions and clears the route. Dynamic operational boundary permits flanking, engineering and local exploration.
+Source: MASTER_DESIGN_V4_SUPPLEMENT.md M18 approved additions; CANON_DECISION_M18_ESCORT.md.
+Draft acceptance: Drive escort on approved stop sequence, investigate obstruction and flank while convoy protected; verify operational boundary allows relevant local actions, not arbitrary small radius; no unattended substitute for required player action.
+
+### DS-MISSION-M18-02 · Required Cedar Guardian repair
+Jack performs mandatory Cedar Crossing Guardian repair during the medical escort.
+Source: MASTER_DESIGN_V4_SUPPLEMENT.md M18 approved additions.
+Draft acceptance: Attempt progression before repair; verify it cannot complete; perform repair, continue escort, reload and verify committed repair state without duplication.
+
+### DS-MISSION-M18-03 · Convoy abandonment failure
+Unrelated abandonment triggers progressive radio/HUD warnings, then attack by predetermined finite Ascended forces, then mission failure if convoy destroyed. No arbitrary small radius or magical spawns. Restart last valid checkpoint.
+Source: MASTER_DESIGN_V4_SUPPLEMENT.md M18 approved additions.
+Draft acceptance: Test valid flanking, brief exit, returning after warning, and sustained abandonment. Warnings precede finite attack; destruction fails once; restore last valid checkpoint and coherent roster/convoy; no arbitrary spawn or indefinite wait.
+
+### DS-MISSION-M18-04 · Hospital approach and personnel protection
+At occupied Brookhaven hospital, Jack directs medical transport to sheltered holding position, investigates approaches, clears machines and protects personnel entering hospital. Guardian abandons advantageous position to shield Maya and medical personnel, sustaining significant damage.
+Source: MASTER_DESIGN_V4_SUPPLEMENT.md M18 approved additions.
+Draft acceptance: Test safe holding, scene progression and largest finite M18 encounter; Guardian protection occurs at authored trigger, Maya/personnel reach hospital, damage persists; no extra waves or premature completion.
+
+### DS-MISSION-M18-05 · Medical corridor persistence
+Delivery completes and hospital becomes persistent functioning facility with regular medical traffic on County Route 6.
+Source: MASTER_DESIGN_V4_SUPPLEMENT.md M18 approved additions.
+Draft acceptance: Complete delivery; reload, revisit and advance season; functioning hospital and road repair/medical traffic remain; verify discovery-gated route on both map consumers.
+
+### DS-MISSION-M18-06 · Defining HAVEN alliance
+After hospital battle Jack approaches damaged Guardian, lowers weapon and asks for help finding his family; Guardian agrees. Preserve six approved cinematic lines, restrained acoustic theme and trust without forgiveness.
+Source: MASTER_DESIGN_V4_SUPPLEMENT.md M18 approved defining alliance cinematic; dialogue_reconciled.csv rows 149–154.
+Draft acceptance: After successful battle, compare six exact lines and speaker order against approved CSV; verify lowered weapon, cinematic HUD hidden and restrained audio cue, relationship transitions once, never before M18 or conflated with M16 recognition.
