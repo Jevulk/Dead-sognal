@@ -10,7 +10,8 @@
     "Library DEAD-SIGNAL-Story-Lock-v1.37.md",
     "Library DEAD-SIGNAL-Dialogue-v1.37.csv",
     "development/P0_RECONCILIATION_BATCH_01.md",
-    "development/P0_RECONCILIATION_BATCH_03.md"
+    "development/P0_RECONCILIATION_BATCH_03.md",
+    "development/P0_RECONCILIATION_BATCH_04.md"
   ],
   "missions": [
     {
@@ -196,7 +197,72 @@
       "objectiveReview": {
         "status": "pending_scene_level_verification",
         "policy": "objectivePolicy",
-        "sceneCoverage": [],
+        "sceneCoverage": [
+          {
+            "evidenceId": "M02-E01",
+            "heading": "Arrival and exterior traversal",
+            "source": "development/CANON_DECISION_M02.md; master PDF pp7,24; dialogue v1.37",
+            "boundaryStatus": "recovered event/cue; final scene boundary unverified",
+            "sourceAction": "Current M02 decision: immediate parking area, covered walkway and entrance. Claire calls Jack back; continued departure turns him back with immediate control; no countdown, failure or teleportation.",
+            "dialogueRows": [
+              148
+            ],
+            "objectiveText": null,
+            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M02-E02",
+            "heading": "Stair exchange and memory",
+            "source": "development/CANON_DECISION_M02.md; master PDF pp7,24; dialogue v1.37",
+            "boundaryStatus": "recovered event/cue; final scene boundary unverified",
+            "sourceAction": "Right-wall elevator before straight approach to stairs; preserve required stair exchange, brief carrying memory then player climb. No reception check-in.",
+            "dialogueRows": [
+              13,
+              14
+            ],
+            "objectiveText": null,
+            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M02-E03",
+            "heading": "Fourth-floor approach and Voss exam",
+            "source": "development/CANON_DECISION_M02.md; master PDF pp7,24; dialogue v1.37",
+            "boundaryStatus": "recovered event/cue; final scene boundary unverified",
+            "sourceAction": "Immediate corridor and exam room only; preserve prior medical context and existing approved dialogue.",
+            "dialogueRows": [
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24
+            ],
+            "objectiveText": null,
+            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M02-E04",
+            "heading": "Hospital departure",
+            "source": "development/CANON_DECISION_M02.md; master PDF pp7,24; dialogue v1.37",
+            "boundaryStatus": "recovered event/cue; final scene boundary unverified",
+            "sourceAction": "Exterior departure required; morning parking canopy and west-bay lift/stub establish later clues; detailed blocking unverified.",
+            "dialogueRows": [],
+            "objectiveText": null,
+            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          }
+        ],
         "recoveredEventInventory": {
           "status": "historical source headings and event anchors only; not a full scene approval or exact objective wording",
           "source": "development/CANON_DECISION_M02.md",
@@ -244,7 +310,60 @@
       "objectiveReview": {
         "status": "pending_scene_level_verification",
         "policy": "objectivePolicy",
-        "sceneCoverage": [],
+        "sceneCoverage": [
+          {
+            "evidenceId": "M03-E01",
+            "heading": "Hospital departure and dispatch request",
+            "source": "master PDF p7; campaign v1.37 p2; dialogue v1.37",
+            "boundaryStatus": "recovered event/cue; final scene boundary unverified",
+            "sourceAction": "Dispatch calls Jack as he leaves hospital; crossing unit acting up.",
+            "dialogueRows": [
+              25,
+              26,
+              27,
+              28
+            ],
+            "objectiveText": null,
+            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M03-E02",
+            "heading": "Crossing repair and object-tracking check",
+            "source": "master PDF p7; campaign v1.37 p2; dialogue v1.37",
+            "boundaryStatus": "recovered event/cue; final scene boundary unverified",
+            "sourceAction": "Sticking sensor, driver exchange, repair; stand behind maintenance truck, mast loses then regains contact; HW-1047 Watcher.",
+            "dialogueRows": [
+              29,
+              30,
+              31,
+              32,
+              33,
+              34
+            ],
+            "objectiveText": null,
+            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M03-E03",
+            "heading": "Return to work route",
+            "source": "master PDF p7; campaign v1.37 p2; dialogue v1.37",
+            "boundaryStatus": "recovered event/cue; final scene boundary unverified",
+            "sourceAction": "Dispatch sign-off before M04 service route; exact transition and HUD unverified.",
+            "dialogueRows": [
+              35,
+              36,
+              37
+            ],
+            "objectiveText": null,
+            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          }
+        ],
         "recoveredEventInventory": {
           "status": "historical source headings and event anchors only; not a full scene approval or exact objective wording",
           "source": "Library DEAD_SIGNAL_Master_Game_Design.pdf; DEAD-SIGNAL-Dialogue-v1.37.csv",
@@ -939,7 +1058,109 @@
       "objectiveReview": {
         "status": "pending_scene_level_verification",
         "policy": "objectivePolicy",
-        "sceneCoverage": [],
+        "sceneCoverage": [
+          {
+            "evidenceId": "M09-E01",
+            "heading": "01 • 06:51 | The tray",
+            "source": "dialogue v1.37 cues (working); Story Lock B154–155; master PDF p7; campaign p5",
+            "boundaryStatus": "recovered event/cue; final scene boundary unverified",
+            "sourceAction": "Emma handwriting and volunteer evidence; van carried siblings, no confirmation family onboard or current whereabouts.",
+            "dialogueRows": [
+              103,
+              104,
+              105,
+              106,
+              107
+            ],
+            "objectiveText": null,
+            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M09-E02",
+            "heading": "03 • 18:51 | The record",
+            "source": "dialogue v1.37 cues (working); Story Lock B154–155; master PDF p7; campaign p5",
+            "boundaryStatus": "recovered event/cue; final scene boundary unverified",
+            "sourceAction": "CPA station cannot retrieve missing audio; officer returns; volunteer lead. Cue 02 absent from recovered dialogue; no invented scene.",
+            "dialogueRows": [
+              108,
+              109,
+              110,
+              111,
+              112,
+              113
+            ],
+            "objectiveText": null,
+            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M09-E03",
+            "heading": "04 • Night to 06:51 | The ride",
+            "source": "dialogue v1.37 cues (working); Story Lock B154–155; master PDF p7; campaign p5",
+            "boundaryStatus": "recovered event/cue; final scene boundary unverified",
+            "sourceAction": "Volunteer saw siblings board, not Mercers; ridge ride offered. Working names and times not locked.",
+            "dialogueRows": [
+              114,
+              115,
+              116,
+              117
+            ],
+            "objectiveText": null,
+            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M09-E04",
+            "heading": "05 • Day four, midday | A seat on the truck",
+            "source": "dialogue v1.37 cues (working); Story Lock B154–155; master PDF p7; campaign p5",
+            "boundaryStatus": "recovered event/cue; final scene boundary unverified",
+            "sourceAction": "Civilian refusal honored by officer; action approved, exact working dialogue not individually approved.",
+            "dialogueRows": [
+              118,
+              119
+            ],
+            "objectiveText": null,
+            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M09-E05",
+            "heading": "06 • Afternoon | Get the officer out",
+            "source": "dialogue v1.37 cues (working); Story Lock B154–155; master PDF p7; campaign p5",
+            "boundaryStatus": "recovered event/cue; final scene boundary unverified",
+            "sourceAction": "Jack reciprocates M08 rescue through player action; no premature villain reveal. Working choreography remains unverified.",
+            "dialogueRows": [
+              120,
+              121,
+              122,
+              123
+            ],
+            "objectiveText": null,
+            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M09-E06",
+            "heading": "07 • 18:51 | Seventy-two hours",
+            "source": "dialogue v1.37 cues (working); Story Lock B154–155; master PDF p7; campaign p5",
+            "boundaryStatus": "recovered event/cue; final scene boundary unverified",
+            "sourceAction": "Outbound record and rail shelter lead; handoff to M10; no facility location established.",
+            "dialogueRows": [
+              124,
+              125
+            ],
+            "objectiveText": null,
+            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          }
+        ],
         "recoveredEventInventory": {
           "status": "historical source headings and event anchors only; not a full scene approval or exact objective wording",
           "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B154–155; Master Game Design p28; dialogue v1.37",
@@ -965,7 +1186,11 @@
               "objectiveText": null
             }
           ]
-        }
+        },
+        "reconciliationNotes": [
+          "Cue 02 absent from dialogue source; no inferred scene or HUD objective.",
+          "B154 locks reciprocal rescue and refusal, not working wording; retain M13 personal betrayal."
+        ]
       }
     },
     {
@@ -979,8 +1204,50 @@
       "objectiveReview": {
         "status": "pending_scene_level_verification",
         "policy": "objectivePolicy",
-        "sceneCoverage": [],
-        "coverageGap": "Scene inventory not recovered; empty list is not evidence of complete coverage.",
+        "sceneCoverage": [
+          {
+            "evidenceId": "M10-E01",
+            "heading": "Transfer-index assistance",
+            "source": "development/CANON_RECOVERY_M10_M13.md; master supplement; dialogue v1.37 draft",
+            "boundaryStatus": "recovered event/cue; final scene boundary unverified",
+            "sourceAction": "Officer still trustworthy; advance investigation without identifying Voss or family location.",
+            "dialogueRows": [],
+            "objectiveText": null,
+            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M10-E02",
+            "heading": "03 • Maya’s count",
+            "source": "development/CANON_RECOVERY_M10_M13.md; master supplement; dialogue v1.37 draft",
+            "boundaryStatus": "recovered event/cue; final scene boundary unverified",
+            "sourceAction": "Maya confirms two children reached safety, not the Mercers; existing four lines draft only.",
+            "dialogueRows": [
+              126,
+              127,
+              128,
+              129
+            ],
+            "objectiveText": null,
+            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M10-E03",
+            "heading": "Home return and evidence wall",
+            "source": "development/CANON_RECOVERY_M10_M13.md; master supplement; dialogue v1.37 draft",
+            "boundaryStatus": "recovered event/cue; final scene boundary unverified",
+            "sourceAction": "Day-five return after four nights away per recovered discussion; neighbor care approved; objective-gated wall; exact staging and wording pending.",
+            "dialogueRows": [],
+            "objectiveText": null,
+            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          }
+        ],
+        "coverageGap": "Partial recovered anchors; complete original scene inventory and exact HUD objectives not established.",
         "recoveredEventInventory": {
           "status": "master corroborated event anchors only; not a complete scene inventory or exact objective approval",
           "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
@@ -1059,6 +1326,10 @@
             "status": "exact wording unverified",
             "sceneType": "unverified"
           }
+        ],
+        "reconciliationNotes": [
+          "No combat; officer trustworthy and alongside Jack; administrative evasion, no confirmed family location or Voss reveal.",
+          "M11 has no automatic home return; M12 begins at home; exact transition/travel staging unresolved."
         ]
       }
     },
@@ -1130,6 +1401,10 @@
             "status": "HUD hidden per approved policy; entry/exit and next objective evidence pending",
             "sceneType": "cinematic"
           }
+        ],
+        "reconciliationNotes": [
+          "Missing records and departure; home cinematic at end; rejected ambiguous wording not reused.",
+          "M11 endpoint to M12 residence start requires recovery; do not silently add an automatic M11 home return."
         ]
       }
     },
@@ -1143,8 +1418,69 @@
       "objectiveReview": {
         "status": "pending_scene_level_verification",
         "policy": "objectivePolicy",
-        "sceneCoverage": [],
-        "coverageGap": "Scene inventory not recovered; empty list is not evidence of complete coverage.",
+        "sceneCoverage": [
+          {
+            "evidenceId": "M13-E01",
+            "heading": "Travel from home to railway collection point",
+            "source": "development/CANON_RECOVERY_M10_M13.md; recoveredApprovalEvidence",
+            "boundaryStatus": "recovered event/cue; final scene boundary unverified",
+            "sourceAction": "Winter transition, exact route unresolved.",
+            "dialogueRows": [],
+            "objectiveText": null,
+            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M13-E02",
+            "heading": "Personal officer betrayal",
+            "source": "development/CANON_RECOVERY_M10_M13.md; recoveredApprovalEvidence",
+            "boundaryStatus": "recovered event/cue; final scene boundary unverified",
+            "sourceAction": "Involuntary transfers; distinct from M11 institutional betrayal; checkpoint before betrayal cinematic.",
+            "dialogueRows": [],
+            "objectiveText": null,
+            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M13-E03",
+            "heading": "Scene 4 — extraction failure rules",
+            "source": "development/CANON_RECOVERY_M10_M13.md; recoveredApprovalEvidence",
+            "boundaryStatus": "recovered event/cue; final scene boundary unverified",
+            "sourceAction": "Unintended capture or death fails; critical timed expiry if applicable; no generic exploration timer.",
+            "dialogueRows": [],
+            "objectiveText": null,
+            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M13-E04",
+            "heading": "Scene 5 — Guardian protects civilians",
+            "source": "development/CANON_RECOVERY_M10_M13.md; recoveredApprovalEvidence",
+            "boundaryStatus": "recovered event/cue; final scene boundary unverified",
+            "sourceAction": "HG-4168 shields civilians; Jack doubts HAVEN hostility, not formal alliance; no Nexus deployment.",
+            "dialogueRows": [],
+            "objectiveText": null,
+            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M13-E05",
+            "heading": "Refuge and home return",
+            "source": "development/CANON_RECOVERY_M10_M13.md; recoveredApprovalEvidence",
+            "boundaryStatus": "recovered event/cue; final scene boundary unverified",
+            "sourceAction": "Evacuate to safety; home return approved; exact escort route and officer fate unresolved.",
+            "dialogueRows": [],
+            "objectiveText": null,
+            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          }
+        ],
+        "coverageGap": "Partial recovered anchors; complete original scene inventory and exact HUD objectives not established.",
         "recoveredEventInventory": {
           "status": "master corroborated event anchors only; not a complete scene inventory or exact objective approval",
           "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
@@ -1207,8 +1543,45 @@
       "objectiveReview": {
         "status": "pending_scene_level_verification",
         "policy": "objectivePolicy",
-        "sceneCoverage": [],
-        "coverageGap": "Scene inventory not recovered; empty list is not evidence of complete coverage."
+        "sceneCoverage": [
+          {
+            "evidenceId": "M14-E01",
+            "heading": "Mercer residence to Refuge",
+            "source": "development/CANON_RECOVERY_M14_M18.md; recoveredApprovalEvidence",
+            "boundaryStatus": "recovered event/cue; final scene boundary unverified",
+            "sourceAction": "Approved start and home return; dispatch facility route proposed, not exact placement.",
+            "dialogueRows": [],
+            "objectiveText": null,
+            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M14-E02",
+            "heading": "Investigation and secured evidence",
+            "source": "development/CANON_RECOVERY_M14_M18.md; recoveredApprovalEvidence",
+            "boundaryStatus": "recovered event/cue; final scene boundary unverified",
+            "sourceAction": "Dated survival-record proposal; precise objective and dialogue not verified. Free exploration local safe respawn; encounter checkpoint; critical traversal may restart.",
+            "dialogueRows": [],
+            "objectiveText": null,
+            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M14-E03",
+            "heading": "Return home",
+            "source": "development/CANON_RECOVERY_M14_M18.md; recoveredApprovalEvidence",
+            "boundaryStatus": "recovered event/cue; final scene boundary unverified",
+            "sourceAction": "Retain independently secured progress; reacquire unsecured mission-critical evidence. Viewed cinematics skippable.",
+            "dialogueRows": [],
+            "objectiveText": null,
+            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          }
+        ],
+        "coverageGap": "Partial recovered anchors; complete original scene inventory and exact HUD objectives not established."
       },
       "recoveredApprovalEvidence": {
         "status": "partial historical recovery; exact scenes and dialogue not verified",
@@ -1296,6 +1669,10 @@
             "status": "HUD hidden per approved policy; entry/exit and next objective evidence pending",
             "sceneType": "cinematic"
           }
+        ],
+        "reconciliationNotes": [
+          "All three civilians must survive and avoid capture; required jammed gate, optional Guardian repair, checkpoint before evacuation.",
+          "Finite pursuit, HAVEN intervention after safe evacuation, adaptive cinematic, unidentified distant Dominion; exact placement unresolved."
         ]
       },
       "recoveredApprovalEvidence": {
@@ -1341,8 +1718,45 @@
       "objectiveReview": {
         "status": "pending_scene_level_verification",
         "policy": "objectivePolicy",
-        "sceneCoverage": [],
-        "coverageGap": "Scene inventory not recovered; empty list is not evidence of complete coverage.",
+        "sceneCoverage": [
+          {
+            "evidenceId": "M16-E01",
+            "heading": "Fort Resolute access",
+            "source": "development/CANON_RECOVERY_M14_M18.md; master supplement M16 research archive",
+            "boundaryStatus": "recovered event/cue; final scene boundary unverified",
+            "sourceAction": "Permanent perimeter, guarded gate station, central largest headquarters; foliage-concealed deteriorated crawl opening; no Site Zero access.",
+            "dialogueRows": [],
+            "objectiveText": null,
+            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M16-E02",
+            "heading": "Six research recordings",
+            "source": "development/CANON_RECOVERY_M14_M18.md; master supplement M16 research archive",
+            "boundaryStatus": "recovered event/cue; final scene boundary unverified",
+            "sourceAction": "Distinct personalities, improved abilities, synchronized responses, identical answers/movements, resistance, suppressed individuality; no exact scripts inferred.",
+            "dialogueRows": [],
+            "objectiveText": null,
+            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M16-E03",
+            "heading": "Recognition and deployment",
+            "source": "development/CANON_RECOVERY_M14_M18.md; master supplement M16 research archive",
+            "boundaryStatus": "recovered event/cue; final scene boundary unverified",
+            "sourceAction": "Definitive Ascended enemy recognition precedes Ellis ordering five Nexus platforms; optional encounters later; no family location confirmation.",
+            "dialogueRows": [],
+            "objectiveText": null,
+            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          }
+        ],
+        "coverageGap": "Partial recovered anchors; complete original scene inventory and exact HUD objectives not established.",
         "recoveredEventInventory": {
           "status": "master corroborated event anchors only; not a complete scene inventory or exact objective approval",
           "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
@@ -1391,8 +1805,45 @@
       "objectiveReview": {
         "status": "pending_scene_level_verification",
         "policy": "objectivePolicy",
-        "sceneCoverage": [],
-        "coverageGap": "Scene inventory not recovered; empty list is not evidence of complete coverage.",
+        "sceneCoverage": [
+          {
+            "evidenceId": "M17-E01",
+            "heading": "Fort–Refuge–Interchange",
+            "source": "development/CANON_RECOVERY_M14_M18.md; master supplement chronology",
+            "boundaryStatus": "recovered event/cue; final scene boundary unverified",
+            "sourceAction": "Same winter; Ethan early incomplete independent GENESIS and finite difficulty-scaled pursuit; officer identity/fate unresolved.",
+            "dialogueRows": [],
+            "objectiveText": null,
+            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M17-E02",
+            "heading": "Blackwood Service Bridge",
+            "source": "development/CANON_RECOVERY_M14_M18.md; master supplement chronology",
+            "boundaryStatus": "recovered event/cue; final scene boundary unverified",
+            "sourceAction": "Required permanent forestry bridge repair; 15–20 m steel/timber, Pine Creek tributary; approximate (222,332) unverified, not a new atlas pin.",
+            "dialogueRows": [],
+            "objectiveText": null,
+            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M17-E03",
+            "heading": "Return to Refuge and home",
+            "source": "development/CANON_RECOVERY_M14_M18.md; master supplement chronology",
+            "boundaryStatus": "recovered event/cue; final scene boundary unverified",
+            "sourceAction": "Ethan survives as persistent Refuge contact; route via Interchange; cinematic elapsed seasons to spring 2047.",
+            "dialogueRows": [],
+            "objectiveText": null,
+            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          }
+        ],
+        "coverageGap": "Partial recovered anchors; complete original scene inventory and exact HUD objectives not established.",
         "recoveredEventInventory": {
           "status": "master corroborated event anchors only; not a complete scene inventory or exact objective approval",
           "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
@@ -1430,8 +1881,76 @@
       "objectiveReview": {
         "status": "pending_scene_level_verification",
         "policy": "objectivePolicy",
-        "sceneCoverage": [],
-        "coverageGap": "Scene inventory not recovered; empty list is not evidence of complete coverage.",
+        "sceneCoverage": [
+          {
+            "evidenceId": "M18-E01",
+            "heading": "Wake at home and Refuge",
+            "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md, M18 approved additions 2026-12-23; development/CANON_RECOVERY_M14_M18.md",
+            "boundaryStatus": "recovered event/cue; final scene boundary unverified",
+            "sourceAction": "Spring 2047 after approved seasonal montage; objective Refuge per recovery record, exact HUD wording unverified.",
+            "dialogueRows": [],
+            "objectiveText": null,
+            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M18-E02",
+            "heading": "County Route 6 medical escort",
+            "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md, M18 approved additions 2026-12-23; development/CANON_RECOVERY_M14_M18.md",
+            "boundaryStatus": "recovered event/cue; final scene boundary unverified",
+            "sourceAction": "Separate escort vehicle, clear obstructions, protect transport, mandatory Cedar Crossing Guardian repair; no indefinite convoy waiting; abandonment warnings then finite attack and failure if destroyed.",
+            "dialogueRows": [],
+            "objectiveText": null,
+            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M18-E03",
+            "heading": "Brookhaven hospital approach",
+            "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md, M18 approved additions 2026-12-23; development/CANON_RECOVERY_M14_M18.md",
+            "boundaryStatus": "recovered event/cue; final scene boundary unverified",
+            "sourceAction": "Sheltered holding position; clear occupied grounds and protect medical personnel; exact hospital/clinic location unresolved.",
+            "dialogueRows": [],
+            "objectiveText": null,
+            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M18-E04",
+            "heading": "Guardian shields personnel and delivery",
+            "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md, M18 approved additions 2026-12-23; development/CANON_RECOVERY_M14_M18.md",
+            "boundaryStatus": "recovered event/cue; final scene boundary unverified",
+            "sourceAction": "Guardian gives up advantageous position, sustains damage; finite encounter, delivery and persistent medical traffic; no waves.",
+            "dialogueRows": [],
+            "objectiveText": null,
+            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          },
+          {
+            "evidenceId": "M18-E05",
+            "heading": "Defining alliance cinematic",
+            "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md, M18 approved additions 2026-12-23; development/CANON_RECOVERY_M14_M18.md",
+            "boundaryStatus": "recovered event/cue; final scene boundary unverified",
+            "sourceAction": "Approved six lines restored; weapon lowers with restrained acoustic theme; trust, not forgiveness. Containment exchange placement still unresolved.",
+            "dialogueRows": [
+              149,
+              150,
+              151,
+              152,
+              153,
+              154
+            ],
+            "objectiveText": null,
+            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "implementationStatus": "not verified",
+            "testStatus": "not executed"
+          }
+        ],
+        "coverageGap": "Partial recovered anchors; complete original scene inventory and exact HUD objectives not established.",
         "recoveredEventInventory": {
           "status": "master corroborated event anchors only; not a complete scene inventory or exact objective approval",
           "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",

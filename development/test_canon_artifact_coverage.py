@@ -121,3 +121,32 @@ class OpeningSceneEvidenceTests(unittest.TestCase):
             {"to":5,"objectiveText":"Reach the Mercer residence"},
             {"to":7,"objectiveText":"Find the Route 12 dispatch record"},
             {"to":9,"objectiveText":"Compare the corrected intake list with Claire’s handoff"}])
+
+class RemainingMissionEvidenceTests(unittest.TestCase):
+    def test_all_missions_have_partial_evidence_and_restored_lines(self):
+        import json,csv
+        from pathlib import Path
+        root=Path(__file__).resolve().parent
+        missions={m["id"]:m for m in json.loads((root/"mission_continuity.json").read_text())["missions"]}
+        with (root/"dialogue_reconciled.csv").open(newline="",encoding="utf-8") as f:
+            rows=list(csv.DictReader(f))
+        by_id={int(r["index"]):r for r in rows}
+        self.assertEqual(len(rows),len(by_id))
+        for mid in range(2,19):
+            review=missions[mid]["objectiveReview"]
+            self.assertTrue(review["sceneCoverage"],mid)
+            self.assertEqual(review["status"],"pending_scene_level_verification")
+            for e in review["sceneCoverage"]:
+                for rid in e.get("dialogueRows",[]):
+                    self.assertEqual(int(by_id[rid]["Mission"]),mid)
+        self.assertTrue(all(by_id[i]["Approval"]=="Working line" for i in range(103,126)))
+        self.assertTrue(all(by_id[i]["Approval"]=="Draft" for i in range(126,130)))
+        self.assertEqual(by_id[148]["Line"],"Jack, come on. We don't want to be late.")
+        self.assertEqual([(by_id[i]["Speaker"],by_id[i]["Line"]) for i in range(149,155)],[
+            ("Jack","You could've walked away."),("Guardian","Civilian survival remained the priority."),
+            ("Jack","Even if it meant losing yourself?"),("Guardian","Yes."),
+            ("Jack","Then help me find my family."),("Guardian","I will.")])
+        self.assertTrue(all(by_id[i]["Approval"]=="Approved" for i in range(148,155)))
+        self.assertFalse(missions[11]["homeReturnAfter"])
+        self.assertEqual(missions[12]["route"][0],"Mercer residence")
+        self.assertIn("unresolved",missions[11]["objectiveReview"]["reconciliationNotes"][1])

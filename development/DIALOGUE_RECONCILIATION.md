@@ -37,3 +37,6 @@ No full original M11–M18 scripts recovered. Preserve direct decisions separate
 
 ## HAVEN fleet clarification — 2026-12-26
 Direct user clarification 2026-12-26: "Responder replaces tracker as tracker and watcher were too similar in role." M3–M5 speaker metadata restored from the historical v1.37 CSV to HW-1047 Watcher. All other fields, lines and approval statuses unchanged. HR-3121 Responder is the replacement for Tracker, not Watcher. Exact dialogue and playback verification remains pending.
+
+## P0 batch 04 — approved literal dialogue restoration
+The active CSV now contains 154 rows (147 prior rows unchanged, plus seven). Row 148 is Claire’s exact exterior recall from CANON_DECISION_M02.md, subsequent user approval. Rows 149–154 are the six exact lines in MASTER_DESIGN_V4_SUPPLEMENT.md, “Mission 18 Right of Way — approved additions, 2026-12-23”, defining alliance cinematic. Cue labels are descriptive source references, not independently approved scene numbers. No M11–17 proposed excerpts or M9/M10 working lines have been promoted. Full M18 containment exchange and remaining scripts still require evidence.
