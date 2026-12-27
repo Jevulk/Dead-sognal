@@ -817,7 +817,11 @@
       "track": "A",
       "priority": "P0",
       "status": "blocked",
-      "requires": [],
+      "requires": [
+        "ENG-DS-PLAY-05",
+        "ENG-DS-PLAY-06",
+        "ENG-DS-PLAY-07"
+      ],
       "requirement": "DS-MISSION-M13-01",
       "test_id": "TEST-DS-MISSION-M13-01",
       "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#DS-MISSION-M13-01",
@@ -825,7 +829,44 @@
       "action": "Unintended capture or death during the extraction fails the mission; restart from the checkpoint before the betrayal cinematic. Critical timed expiry only where specified; ordinary exploration remains untimed.",
       "acceptance": "Induce unintended capture and death independently; verify correct pre-betrayal checkpoint, previously viewed cinematic skip, retained committed evidence and no loss/failure outside active encounter. Test critical expiry only if authored.",
       "blocker": "Exact checkpoint snapshot, critical timer and encounter boundaries pending.",
-      "coverage": "Draft acceptance; no executed gameplay test"
+      "coverage": "Draft acceptance; no executed gameplay test",
+      "late_engineering_review": {
+        "status": "specified_blocked",
+        "cases": [
+          {
+            "case": "Unintended capture",
+            "given_when": "Active extraction; deliberately induce capture",
+            "expected": "Fail and restart before betrayal cinematic"
+          },
+          {
+            "case": "Death",
+            "given_when": "Active extraction; induce death separately",
+            "expected": "Same checkpoint; committed evidence preserved"
+          },
+          {
+            "case": "Critical expiry",
+            "given_when": "Only if authored timer exists",
+            "expected": "Expiry fails; ordinary exploration without active timed objective never expires"
+          },
+          {
+            "case": "Retry",
+            "given_when": "Already viewed cinematic at retry",
+            "expected": "Skip only previously viewed cinematic; coherent checkpoint"
+          },
+          {
+            "case": "Critical inactivity/restraint",
+            "given_when": "During authored critical Scene 4 condition, allow inactivity or unintended restraint to fail",
+            "expected": "Fail/replay at pre-betrayal checkpoint; no generic timer or ordinary free-roam inactivity failure"
+          }
+        ],
+        "remaining": "Exact checkpoint snapshot, critical timer and encounter boundaries pending.",
+        "dependency_requirements": [
+          "DS-PLAY-05",
+          "DS-PLAY-06",
+          "DS-PLAY-07"
+        ],
+        "runtime_verified": false
+      }
     },
     {
       "id": "ENG-DS-MISSION-M15-01",
@@ -833,7 +874,11 @@
       "track": "A",
       "priority": "P0",
       "status": "blocked",
-      "requires": [],
+      "requires": [
+        "ENG-DS-PLAY-05",
+        "ENG-DS-PLAY-06",
+        "ENG-DS-PLAY-04"
+      ],
       "requirement": "DS-MISSION-M15-01",
       "test_id": "TEST-DS-MISSION-M15-01",
       "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#DS-MISSION-M15-01",
@@ -841,7 +886,34 @@
       "action": "Repair the jammed maintenance gate to evacuate all three civilians including one injured; all must survive and avoid capture. Guardian mobility repair is optional; checkpoint before evacuation.",
       "acceptance": "Exercise combat, stealth and mixed approaches, with and without Guardian repair. Required gate opens, all three safe for success; any civilian death or capture fails; checkpoint restores coherent civilians and equipment.",
       "blocker": "Exact gate, rescue geometry and encounter roster pending.",
-      "coverage": "Draft acceptance; no executed gameplay test"
+      "coverage": "Draft acceptance; no executed gameplay test",
+      "late_engineering_review": {
+        "status": "specified_blocked",
+        "cases": [
+          {
+            "case": "Gate repair",
+            "given_when": "Gate jammed; try evacuation before and after repair",
+            "expected": "Required engineering gate opens; no bypass of mandatory repair"
+          },
+          {
+            "case": "Rescue variants",
+            "given_when": "Combat, stealth and mixed, each with and without optional Guardian repair",
+            "expected": "All three civilians including injured civilian reach safety; optional repair never required"
+          },
+          {
+            "case": "Failure",
+            "given_when": "Each civilian independently dies or is captured",
+            "expected": "Rescue fails; checkpoint before evacuation restores coherent state"
+          }
+        ],
+        "remaining": "Exact gate, rescue geometry and encounter roster pending.",
+        "dependency_requirements": [
+          "DS-PLAY-05",
+          "DS-PLAY-06",
+          "DS-PLAY-04"
+        ],
+        "runtime_verified": false
+      }
     },
     {
       "id": "ENG-DS-MISSION-M15-02",
@@ -849,7 +921,9 @@
       "track": "A",
       "priority": "P0",
       "status": "blocked",
-      "requires": [],
+      "requires": [
+        "ENG-DS-MISSION-M15-01"
+      ],
       "requirement": "DS-MISSION-M15-02",
       "test_id": "TEST-DS-MISSION-M15-02",
       "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#DS-MISSION-M15-02",
@@ -857,7 +931,32 @@
       "action": "Use finite Ascended pursuit; HAVEN intervention occurs after safe evacuation. Cinematic adapts to surviving enemies and Guardian repair state; optional distant unidentified Dominion silhouette, no direct engagement.",
       "acceptance": "Simulate each pursuit outcome and optional repair state; no HAVEN intervention before safe evacuation, no respawn or extra enemies, no forced Dominion encounter or name reveal. Verify cinematic branches.",
       "blocker": "Authored rosters, sightline, camera staging and difficulty variants pending.",
-      "coverage": "Draft acceptance; no executed gameplay test"
+      "coverage": "Draft acceptance; no executed gameplay test",
+      "late_engineering_review": {
+        "status": "specified_blocked",
+        "cases": [
+          {
+            "case": "Intervention order",
+            "given_when": "Try successful and failed evacuation",
+            "expected": "HAVEN intervention only after all civilians safe"
+          },
+          {
+            "case": "Cinematic branches",
+            "given_when": "Guardian repaired/unrepaired and surviving enemy/no surviving enemy states",
+            "expected": "Branch reflects actual state; finite pursuit, no arbitrary additional forces"
+          },
+          {
+            "case": "Dominion glimpse",
+            "given_when": "Look toward/away from sightline",
+            "expected": "Optional distant unidentified upper chassis; no engagement or label"
+          }
+        ],
+        "remaining": "Authored rosters, sightline, camera staging and difficulty variants pending.",
+        "dependency_requirements": [
+          "DS-MISSION-M15-01"
+        ],
+        "runtime_verified": false
+      }
     },
     {
       "id": "ENG-DS-MISSION-M16-01",
@@ -865,7 +964,10 @@
       "track": "A",
       "priority": "P0",
       "status": "blocked",
-      "requires": [],
+      "requires": [
+        "ENG-DS-PLAY-01",
+        "ENG-DS-PLAY-06"
+      ],
       "requirement": "DS-MISSION-M16-01",
       "test_id": "TEST-DS-MISSION-M16-01",
       "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#DS-MISSION-M16-01",
@@ -873,7 +975,33 @@
       "action": "Fort Resolute six research recordings progress from distinct personalities through improved abilities, synchronization, identical answers and movements, resistance and suppressed individuality. Definitive recognition of Ascended enemy precedes Ellis ordering Nexus deployment.",
       "acceptance": "Replay archive in authored order; confirm all six distinct evidence steps, no Nexus deployment before recognition, deployment after recognition, no premature confirmed family location or HAVEN alliance.",
       "blocker": "Exact recordings, puzzle, archive staging and deployment cinematic pending.",
-      "coverage": "Draft acceptance; no executed gameplay test"
+      "coverage": "Draft acceptance; no executed gameplay test",
+      "late_engineering_review": {
+        "status": "specified_blocked",
+        "cases": [
+          {
+            "case": "Archive sequence",
+            "given_when": "Collect all six recordings in authored order",
+            "expected": "Distinct personalities → improved abilities → synchronization → identical answers/movements → resistance → suppressed individuality"
+          },
+          {
+            "case": "Incomplete archive",
+            "given_when": "Stop before definitive recognition",
+            "expected": "No Ellis deployment/Nexus activation before recognition"
+          },
+          {
+            "case": "Recognition complete",
+            "given_when": "Complete archive and recognition",
+            "expected": "Ellis orders five platforms afterward; no family confirmation or formal alliance"
+          }
+        ],
+        "remaining": "Exact recordings, puzzle, archive staging and deployment cinematic pending.",
+        "dependency_requirements": [
+          "DS-PLAY-01",
+          "DS-PLAY-06"
+        ],
+        "runtime_verified": false
+      }
     },
     {
       "id": "ENG-DS-MISSION-M17-01",
@@ -881,7 +1009,10 @@
       "track": "A",
       "priority": "P0",
       "status": "blocked",
-      "requires": [],
+      "requires": [
+        "ENG-DS-ATLAS-03",
+        "ENG-DS-PLAY-06"
+      ],
       "requirement": "DS-MISSION-M17-01",
       "test_id": "TEST-DS-MISSION-M17-01",
       "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#DS-MISSION-M17-01",
@@ -889,7 +1020,33 @@
       "action": "Repair the required Blackwood Service Bridge permanently; preserve the approved Fort–Refuge–Interchange–Blackwood–Refuge topology and distinguish approximate bridge placement from validated geometry.",
       "acceptance": "Verify Golden Age bridge intact, deteriorated before repair, mandatory crossing restored, persists through return and seasonal reload; both maps share revision without inventing coordinates or conflating North bridge.",
       "blocker": "Exact bridge, tributary, road geometry and engineering mechanic pending.",
-      "coverage": "Draft acceptance; no executed gameplay test"
+      "coverage": "Draft acceptance; no executed gameplay test",
+      "late_engineering_review": {
+        "status": "specified_blocked",
+        "cases": [
+          {
+            "case": "Era state",
+            "given_when": "Compare Golden Age, winter 2046 before repair and after repair",
+            "expected": "Forestry bridge intact then deteriorated, restored permanently; 15–20 m steel/timber design direction"
+          },
+          {
+            "case": "Route topology",
+            "given_when": "Complete Fort–Refuge–Interchange–Blackwood–Interchange–Refuge",
+            "expected": "No skipped required bridge or wrong location; source waypoint order preserved"
+          },
+          {
+            "case": "Map and reload",
+            "given_when": "Revisit after save and season change",
+            "expected": "Repair persists; maps share geography revision; approximate pixel coordinate not calibrated world geometry"
+          }
+        ],
+        "remaining": "Exact bridge, tributary, road geometry and engineering mechanic pending.",
+        "dependency_requirements": [
+          "DS-ATLAS-03",
+          "DS-PLAY-06"
+        ],
+        "runtime_verified": false
+      }
     },
     {
       "id": "ENG-DS-MISSION-M17-02",
@@ -897,7 +1054,11 @@
       "track": "A",
       "priority": "P0",
       "status": "blocked",
-      "requires": [],
+      "requires": [
+        "ENG-DS-PLAY-04",
+        "ENG-DS-PLAY-05",
+        "ENG-DS-PLAY-06"
+      ],
       "requirement": "DS-MISSION-M17-02",
       "test_id": "TEST-DS-MISSION-M17-02",
       "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#DS-MISSION-M17-02",
@@ -905,7 +1066,39 @@
       "action": "Ethan received early incomplete independent GENESIS before compulsory synchronization; pursuit is finite and difficulty-based; he survives as persistent Refuge contact.",
       "acceptance": "Verify independent treatment explanation without implying compulsory synchronization; check each difficulty roster, rescue and checkpoint path; Ethan remains available at Refuge after completion and reload.",
       "blocker": "Exact dialogue, pursuit roster and officer survival staging pending.",
-      "coverage": "Draft acceptance; no executed gameplay test"
+      "coverage": "Draft acceptance; no executed gameplay test",
+      "late_engineering_review": {
+        "status": "specified_blocked",
+        "cases": [
+          {
+            "case": "GENESIS context",
+            "given_when": "Observe Ethan explanation",
+            "expected": "Early incomplete independent GENESIS precedes compulsory synchronization; no fabricated dialogue"
+          },
+          {
+            "case": "Pursuit",
+            "given_when": "Run configured difficulties",
+            "expected": "Finite authored roster; no arbitrary reinforcements or new officer identity"
+          },
+          {
+            "case": "Contact continuity",
+            "given_when": "Complete mission and revisit Refuge after reload",
+            "expected": "Ethan survives and remains contact; officer fate requires confirmation"
+          },
+          {
+            "case": "Officer continuity",
+            "given_when": "Complete M13 and later M17 pursuit",
+            "expected": "Preserve same relief officer survival and return in M17 per recovered approval direction; no invented escape, final fate or motivation"
+          }
+        ],
+        "remaining": "Exact dialogue, pursuit roster and officer survival staging pending.",
+        "dependency_requirements": [
+          "DS-PLAY-04",
+          "DS-PLAY-05",
+          "DS-PLAY-06"
+        ],
+        "runtime_verified": false
+      }
     },
     {
       "id": "ENG-DS-MISSION-M18-01",
@@ -913,7 +1106,11 @@
       "track": "A",
       "priority": "P0",
       "status": "blocked",
-      "requires": [],
+      "requires": [
+        "ENG-DS-PLAY-01",
+        "ENG-DS-PLAY-05",
+        "ENG-DS-ATLAS-03"
+      ],
       "requirement": "DS-MISSION-M18-01",
       "test_id": "TEST-DS-MISSION-M18-01",
       "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#DS-MISSION-M18-01",
@@ -921,7 +1118,34 @@
       "action": "Jack drives a separate escort vehicle and actively protects medical transport, investigates obstructions and clears the route. Dynamic operational boundary permits flanking, engineering and local exploration.",
       "acceptance": "Drive escort on approved stop sequence, investigate obstruction and flank while convoy protected; verify operational boundary allows relevant local actions, not arbitrary small radius; no unattended substitute for required player action.",
       "blocker": "Exact route bends, convoy controls and boundary thresholds pending.",
-      "coverage": "Draft acceptance; no executed gameplay test"
+      "coverage": "Draft acceptance; no executed gameplay test",
+      "late_engineering_review": {
+        "status": "specified_blocked",
+        "cases": [
+          {
+            "case": "Separate escort",
+            "given_when": "Drive separate vehicle behind/along convoy as authored",
+            "expected": "Player actively protects transport; no unattended substitute"
+          },
+          {
+            "case": "Obstruction",
+            "given_when": "Investigate/clear each authored obstruction",
+            "expected": "Relevant local flanking and engineering permitted; no arbitrary narrow radius"
+          },
+          {
+            "case": "Route",
+            "given_when": "Follow Refuge–Interchange–Cedar Crossing–Brookhaven",
+            "expected": "Stop order preserved; no invented road bends or endpoint coordinates"
+          }
+        ],
+        "remaining": "Exact route bends, convoy controls and boundary thresholds pending.",
+        "dependency_requirements": [
+          "DS-PLAY-01",
+          "DS-PLAY-05",
+          "DS-ATLAS-03"
+        ],
+        "runtime_verified": false
+      }
     },
     {
       "id": "ENG-DS-MISSION-M18-02",
@@ -929,7 +1153,10 @@
       "track": "A",
       "priority": "P0",
       "status": "blocked",
-      "requires": [],
+      "requires": [
+        "ENG-DS-MISSION-M18-01",
+        "ENG-DS-PLAY-06"
+      ],
       "requirement": "DS-MISSION-M18-02",
       "test_id": "TEST-DS-MISSION-M18-02",
       "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#DS-MISSION-M18-02",
@@ -937,7 +1164,28 @@
       "action": "Jack performs mandatory Cedar Crossing Guardian repair during the medical escort.",
       "acceptance": "Attempt progression before repair; verify it cannot complete; perform repair, continue escort, reload and verify committed repair state without duplication.",
       "blocker": "Exact repair interaction and persistence boundaries pending.",
-      "coverage": "Draft acceptance; no executed gameplay test"
+      "coverage": "Draft acceptance; no executed gameplay test",
+      "late_engineering_review": {
+        "status": "specified_blocked",
+        "cases": [
+          {
+            "case": "Repair gate",
+            "given_when": "Try required continuation before repair",
+            "expected": "Cannot complete required Cedar Crossing repair objective without player action"
+          },
+          {
+            "case": "Repair complete",
+            "given_when": "Repair Guardian; continue and reload",
+            "expected": "Repair persists as committed state; no duplicate repair reward"
+          }
+        ],
+        "remaining": "Exact repair interaction and persistence boundaries pending.",
+        "dependency_requirements": [
+          "DS-MISSION-M18-01",
+          "DS-PLAY-06"
+        ],
+        "runtime_verified": false
+      }
     },
     {
       "id": "ENG-DS-MISSION-M18-03",
@@ -945,7 +1193,11 @@
       "track": "A",
       "priority": "P0",
       "status": "blocked",
-      "requires": [],
+      "requires": [
+        "ENG-DS-MISSION-M18-01",
+        "ENG-DS-PLAY-04",
+        "ENG-DS-PLAY-05"
+      ],
       "requirement": "DS-MISSION-M18-03",
       "test_id": "TEST-DS-MISSION-M18-03",
       "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#DS-MISSION-M18-03",
@@ -953,7 +1205,34 @@
       "action": "Unrelated abandonment triggers progressive radio/HUD warnings, then attack by predetermined finite Ascended forces, then mission failure if convoy destroyed. No arbitrary small radius or magical spawns. Restart last valid checkpoint.",
       "acceptance": "Test valid flanking, brief exit, returning after warning, and sustained abandonment. Warnings precede finite attack; destruction fails once; restore last valid checkpoint and coherent roster/convoy; no arbitrary spawn or indefinite wait.",
       "blocker": "Authored thresholds, difficulty roster, convoy failure and checkpoint state pending.",
-      "coverage": "Draft acceptance; no executed gameplay test"
+      "coverage": "Draft acceptance; no executed gameplay test",
+      "late_engineering_review": {
+        "status": "specified_blocked",
+        "cases": [
+          {
+            "case": "Relevant detour",
+            "given_when": "Flank, clear road, brief departure and return after warning",
+            "expected": "Relevant actions and return permitted; no arbitrary small radius"
+          },
+          {
+            "case": "Abandonment",
+            "given_when": "Persist in unrelated departure beyond authored window",
+            "expected": "Progressive radio/HUD warnings precede predetermined finite attack, not indefinite waiting"
+          },
+          {
+            "case": "Failure",
+            "given_when": "Convoy destroyed; retry",
+            "expected": "Fails once, returns last valid checkpoint with coherent convoy/roster; no magical spawns"
+          }
+        ],
+        "remaining": "Authored thresholds, difficulty roster, convoy failure and checkpoint state pending.",
+        "dependency_requirements": [
+          "DS-MISSION-M18-01",
+          "DS-PLAY-04",
+          "DS-PLAY-05"
+        ],
+        "runtime_verified": false
+      }
     },
     {
       "id": "ENG-DS-MISSION-M18-04",
@@ -961,7 +1240,11 @@
       "track": "A",
       "priority": "P0",
       "status": "blocked",
-      "requires": [],
+      "requires": [
+        "ENG-DS-MISSION-M18-02",
+        "ENG-DS-MISSION-M18-03",
+        "ENG-DS-PLAY-04"
+      ],
       "requirement": "DS-MISSION-M18-04",
       "test_id": "TEST-DS-MISSION-M18-04",
       "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#DS-MISSION-M18-04",
@@ -969,7 +1252,34 @@
       "action": "At occupied Brookhaven hospital, Jack directs medical transport to sheltered holding position, investigates approaches, clears machines and protects personnel entering hospital. Guardian abandons advantageous position to shield Maya and medical personnel, sustaining significant damage.",
       "acceptance": "Test safe holding, scene progression and largest finite M18 encounter; Guardian protection occurs at authored trigger, Maya/personnel reach hospital, damage persists; no extra waves or premature completion.",
       "blocker": "Exact hospital/clinic identity, grounds geometry, encounter roster and triggers pending.",
-      "coverage": "Draft acceptance; no executed gameplay test"
+      "coverage": "Draft acceptance; no executed gameplay test",
+      "late_engineering_review": {
+        "status": "specified_blocked",
+        "cases": [
+          {
+            "case": "Approach",
+            "given_when": "Transport arrives at occupied grounds",
+            "expected": "Direct transport to sheltered holding, investigate and clear approaches before personnel move"
+          },
+          {
+            "case": "Guardian protection",
+            "given_when": "Authored threat to Maya/personnel",
+            "expected": "Guardian leaves advantageous position, shields personnel and sustains significant damage"
+          },
+          {
+            "case": "Finite battle",
+            "given_when": "Test all authored difficulty variants",
+            "expected": "Largest M18 battle uses bounded forces; observe entry/protection; no extra waves or premature completion"
+          }
+        ],
+        "remaining": "Exact hospital/clinic identity, grounds geometry, encounter roster and triggers pending.",
+        "dependency_requirements": [
+          "DS-MISSION-M18-02",
+          "DS-MISSION-M18-03",
+          "DS-PLAY-04"
+        ],
+        "runtime_verified": false
+      }
     },
     {
       "id": "ENG-DS-MISSION-M18-05",
@@ -977,7 +1287,11 @@
       "track": "A",
       "priority": "P0",
       "status": "blocked",
-      "requires": [],
+      "requires": [
+        "ENG-DS-MISSION-M18-04",
+        "ENG-DS-PLAY-06",
+        "ENG-DS-ATLAS-03"
+      ],
       "requirement": "DS-MISSION-M18-05",
       "test_id": "TEST-DS-MISSION-M18-05",
       "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#DS-MISSION-M18-05",
@@ -985,7 +1299,34 @@
       "action": "Delivery completes and hospital becomes persistent functioning facility with regular medical traffic on County Route 6.",
       "acceptance": "Complete delivery; reload, revisit and advance season; functioning hospital and road repair/medical traffic remain; verify discovery-gated route on both map consumers.",
       "blocker": "Exact endpoint, traffic schedules, local geometry and performance pending.",
-      "coverage": "Draft acceptance; no executed gameplay test"
+      "coverage": "Draft acceptance; no executed gameplay test",
+      "late_engineering_review": {
+        "status": "specified_blocked",
+        "cases": [
+          {
+            "case": "Delivery",
+            "given_when": "Complete delivery and required protection",
+            "expected": "Hospital becomes persistent functioning facility"
+          },
+          {
+            "case": "Revisit",
+            "given_when": "Reload and advance season",
+            "expected": "Road repair and regular medical traffic persist"
+          },
+          {
+            "case": "Map discovery",
+            "given_when": "Compare both map consumers before/after discovery",
+            "expected": "Shared revision, known route only on player map; no invented hospital/clinic pin"
+          }
+        ],
+        "remaining": "Exact endpoint, traffic schedules, local geometry and performance pending.",
+        "dependency_requirements": [
+          "DS-MISSION-M18-04",
+          "DS-PLAY-06",
+          "DS-ATLAS-03"
+        ],
+        "runtime_verified": false
+      }
     },
     {
       "id": "ENG-DS-MISSION-M18-06",
@@ -993,7 +1334,12 @@
       "track": "A",
       "priority": "P0",
       "status": "blocked",
-      "requires": [],
+      "requires": [
+        "ENG-DS-MISSION-M18-04",
+        "ENG-DS-MISSION-M18-05",
+        "ENG-DS-PLAY-01",
+        "ENG-DS-PLAY-06"
+      ],
       "requirement": "DS-MISSION-M18-06",
       "test_id": "TEST-DS-MISSION-M18-06",
       "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#DS-MISSION-M18-06",
@@ -1001,7 +1347,35 @@
       "action": "After hospital battle Jack approaches damaged Guardian, lowers weapon and asks for help finding his family; Guardian agrees. Preserve six approved cinematic lines, restrained acoustic theme and trust without forgiveness.",
       "acceptance": "After successful battle, compare six exact lines and speaker order against approved CSV; verify lowered weapon, cinematic HUD hidden and restrained audio cue, relationship transitions once, never before M18 or conflated with M16 recognition.",
       "blocker": "Exact containment dialogue placement, cinematic production and runtime validation pending.",
-      "coverage": "Draft acceptance; no executed gameplay test"
+      "coverage": "Draft acceptance; no executed gameplay test",
+      "late_engineering_review": {
+        "status": "specified_blocked",
+        "cases": [
+          {
+            "case": "Exact dialogue",
+            "given_when": "Complete hospital battle and inspect cinematic",
+            "expected": "Six approved CSV lines 149–154 in speaker order; weapon lowers; restrained acoustic cue; HUD hidden"
+          },
+          {
+            "case": "Early attempt",
+            "given_when": "Before M18 battle, M13/M15/M16 progression",
+            "expected": "No formal alliance before M18; M16 Nexus deployment independent"
+          },
+          {
+            "case": "Retry/reload",
+            "given_when": "Replay after successful scene",
+            "expected": "Relationship transitions once; no forgiveness or family reunion; containment exchange separately recovered"
+          }
+        ],
+        "remaining": "Exact containment dialogue placement, cinematic production and runtime validation pending.",
+        "dependency_requirements": [
+          "DS-MISSION-M18-04",
+          "DS-MISSION-M18-05",
+          "DS-PLAY-01",
+          "DS-PLAY-06"
+        ],
+        "runtime_verified": false
+      }
     },
     {
       "id": "ENG-DS-CANON-DELTA-08",
@@ -1967,6 +2341,478 @@
       "acceptance": "Given: M10 investigation concludes. When: Return home and review evidence wall. Then: Recovered day-five/four-nights staging subject to verification; approved neighbor care remains; wall gated by discoveries. Negative control: No invented exact elapsed time, home upkeep, or clues before discovery.",
       "blocker": "Exact elapsed time/staging, wall state and checkpoint; historical approval and runtime verification pending",
       "coverage": "Historical source scenario; approval and executable test pending"
+    },
+    {
+      "id": "ENG-DS-LATE-M13-01",
+      "title": "M13 · Winter opening and railway lead",
+      "track": "A",
+      "priority": "P0",
+      "status": "blocked",
+      "requires": [
+        "ENG-DS-PLAY-01",
+        "ENG-DS-ATLAS-03"
+      ],
+      "requirement": "DS-LATE-M13-01",
+      "test_id": "TEST-DS-LATE-M13-01",
+      "source": "development/mission_continuity.json#M13-E01",
+      "action": "Specify and implement only confirmed behavior: Winter opening and railway lead",
+      "code_target": "Campaign scene/runtime target, unimplemented",
+      "acceptance": "Given/when: Start after M12 return/winter transition; Mercer residence opening. Then: Travel to railway collection point only through authored route; preserve winter 2043 and transition. Negative control: No inferred route, coordinate or premature investigation objective.",
+      "blocker": "Exact railway location, route and objective pending",
+      "coverage": "Draft scenario; no runtime execution",
+      "late_engineering_review": {
+        "status": "specified_blocked",
+        "cases": [
+          {
+            "case": "Positive scenario and negative control",
+            "given_when": "Start after M12 return/winter transition; Mercer residence opening",
+            "expected": "Travel to railway collection point only through authored route; preserve winter 2043 and transition",
+            "negative_control": "No inferred route, coordinate or premature investigation objective"
+          }
+        ],
+        "remaining": "Exact railway location, route and objective pending",
+        "dependency_requirements": [
+          "DS-PLAY-01",
+          "DS-ATLAS-03"
+        ],
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "ENG-DS-LATE-M13-02",
+      "title": "M13 · Personal betrayal and involuntary transfers",
+      "track": "A",
+      "priority": "P0",
+      "status": "blocked",
+      "requires": [
+        "ENG-DS-MISSION-M13-01"
+      ],
+      "requirement": "DS-LATE-M13-02",
+      "test_id": "TEST-DS-LATE-M13-02",
+      "source": "development/mission_continuity.json#M13-E02",
+      "action": "Specify and implement only confirmed behavior: Personal betrayal and involuntary transfers",
+      "code_target": "Campaign scene/runtime target, unimplemented",
+      "acceptance": "Given/when: Observe the authored railway transfer and relief officer capture order. Then: M13 personal betrayal distinct from M11 trustworthy officer/institutional corruption; pre-betrayal checkpoint. Negative control: No premature M11 betrayal, invented motivation or confirmed officer death.",
+      "blocker": "Officer identity/fate, dialogue and capture staging pending",
+      "coverage": "Draft scenario; no runtime execution",
+      "late_engineering_review": {
+        "status": "specified_blocked",
+        "cases": [
+          {
+            "case": "Positive scenario and negative control",
+            "given_when": "Observe the authored railway transfer and relief officer capture order",
+            "expected": "M13 personal betrayal distinct from M11 trustworthy officer/institutional corruption; pre-betrayal checkpoint",
+            "negative_control": "No premature M11 betrayal, invented motivation or confirmed officer death"
+          },
+          {
+            "case": "Officer continuity",
+            "given_when": "Complete M13 and later M17 pursuit",
+            "expected": "Preserve same relief officer survival and return in M17 per recovered approval direction; no invented escape, final fate or motivation"
+          }
+        ],
+        "remaining": "Officer survival staging/final fate, dialogue and capture staging pending",
+        "dependency_requirements": [
+          "DS-MISSION-M13-01"
+        ],
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "ENG-DS-LATE-M13-03",
+      "title": "M13 · Guardian protection and doubt",
+      "track": "A",
+      "priority": "P0",
+      "status": "blocked",
+      "requires": [
+        "ENG-DS-MISSION-M13-01"
+      ],
+      "requirement": "DS-LATE-M13-03",
+      "test_id": "TEST-DS-LATE-M13-03",
+      "source": "development/mission_continuity.json#M13-E04",
+      "action": "Specify and implement only confirmed behavior: Guardian protection and doubt",
+      "code_target": "Campaign scene/runtime target, unimplemented",
+      "acceptance": "Given/when: Reach authored civilian protection incident. Then: HG-4168 shields civilians; Jack doubts HAVEN hostility; no formal alliance or Nexus deployment. Negative control: No definitive enemy recognition, alliance, or active Nexus markers.",
+      "blocker": "Exact protection staging and dialogue pending",
+      "coverage": "Draft scenario; no runtime execution",
+      "late_engineering_review": {
+        "status": "specified_blocked",
+        "cases": [
+          {
+            "case": "Positive scenario and negative control",
+            "given_when": "Reach authored civilian protection incident",
+            "expected": "HG-4168 shields civilians; Jack doubts HAVEN hostility; no formal alliance or Nexus deployment",
+            "negative_control": "No definitive enemy recognition, alliance, or active Nexus markers"
+          }
+        ],
+        "remaining": "Exact protection staging and dialogue pending",
+        "dependency_requirements": [
+          "DS-MISSION-M13-01"
+        ],
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "ENG-DS-LATE-M13-04",
+      "title": "M13 · Evacuation and home return",
+      "track": "A",
+      "priority": "P0",
+      "status": "blocked",
+      "requires": [
+        "ENG-DS-MISSION-M13-01",
+        "ENG-DS-LATE-M13-03",
+        "ENG-DS-PLAY-06"
+      ],
+      "requirement": "DS-LATE-M13-04",
+      "test_id": "TEST-DS-LATE-M13-04",
+      "source": "development/mission_continuity.json#M13-E05",
+      "action": "Specify and implement only confirmed behavior: Evacuation and home return",
+      "code_target": "Campaign scene/runtime target, unimplemented",
+      "acceptance": "Given/when: Complete extraction and reach safe destination. Then: Refuge safe destination and home return per approved chronology; committed progress retained. Negative control: No fabricated route or officer fate; no success before safety.",
+      "blocker": "Exact evacuation route, success criteria and officer fate pending",
+      "coverage": "Draft scenario; no runtime execution",
+      "late_engineering_review": {
+        "status": "specified_blocked",
+        "cases": [
+          {
+            "case": "Positive scenario and negative control",
+            "given_when": "Complete extraction and reach safe destination",
+            "expected": "Refuge safe destination and home return per approved chronology; committed progress retained",
+            "negative_control": "No fabricated route or officer fate; no success before safety"
+          },
+          {
+            "case": "Officer continuity",
+            "given_when": "Complete M13 and later M17 pursuit",
+            "expected": "Preserve same relief officer survival and return in M17 per recovered approval direction; no invented escape, final fate or motivation"
+          }
+        ],
+        "remaining": "Exact evacuation route, success criteria and officer survival staging and final fate pending",
+        "dependency_requirements": [
+          "DS-MISSION-M13-01",
+          "DS-LATE-M13-03",
+          "DS-PLAY-06"
+        ],
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "ENG-DS-LATE-M14-01",
+      "title": "M14 · Fall 2044 start and home return",
+      "track": "A",
+      "priority": "P0",
+      "status": "blocked",
+      "requires": [
+        "ENG-DS-PLAY-01",
+        "ENG-DS-ATLAS-03",
+        "ENG-DS-PLAY-06"
+      ],
+      "requirement": "DS-LATE-M14-01",
+      "test_id": "TEST-DS-LATE-M14-01",
+      "source": "development/mission_continuity.json#M14-E01",
+      "action": "Specify and implement only confirmed behavior: Fall 2044 start and home return",
+      "code_target": "Campaign scene/runtime target, unimplemented",
+      "acceptance": "Given/when: Begin M14 at Mercer residence and travel to Refuge; complete investigation. Then: Approved start and home return retained; dispatch facility route remains proposed. Negative control: No unapproved facility location, dated records dialogue or shortcut to family.",
+      "blocker": "Exact dispatch site, route, investigation evidence and cinematic staging pending",
+      "coverage": "Draft scenario; no runtime execution",
+      "late_engineering_review": {
+        "status": "specified_blocked",
+        "cases": [
+          {
+            "case": "Positive scenario and negative control",
+            "given_when": "Begin M14 at Mercer residence and travel to Refuge; complete investigation",
+            "expected": "Approved start and home return retained; dispatch facility route remains proposed",
+            "negative_control": "No unapproved facility location, dated records dialogue or shortcut to family"
+          }
+        ],
+        "remaining": "Exact dispatch site, route, investigation evidence and cinematic staging pending",
+        "dependency_requirements": [
+          "DS-PLAY-01",
+          "DS-ATLAS-03",
+          "DS-PLAY-06"
+        ],
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "ENG-DS-LATE-M16-01",
+      "title": "M16 · Fort perimeter and Site Zero gate",
+      "track": "A",
+      "priority": "P0",
+      "status": "blocked",
+      "requires": [
+        "ENG-DS-ATLAS-03",
+        "ENG-DS-PLAY-01"
+      ],
+      "requirement": "DS-LATE-M16-01",
+      "test_id": "TEST-DS-LATE-M16-01",
+      "source": "development/mission_continuity.json#M16-E01",
+      "action": "Specify and implement only confirmed behavior: Fort perimeter and Site Zero gate",
+      "code_target": "Campaign scene/runtime target, unimplemented",
+      "acceptance": "Given/when: Approach main gate, permanent perimeter and foliage-concealed crawl opening. Then: Largest central HQ; guarded gate; access via credible deteriorated opening; immediate Site Zero remains inaccessible. Negative control: No easy main gate, invisible map shortcut or premature Site Zero access.",
+      "blocker": "Fort geometry, crawl dimensions, roster, Site Zero access topology pending",
+      "coverage": "Draft scenario; no runtime execution",
+      "late_engineering_review": {
+        "status": "specified_blocked",
+        "cases": [
+          {
+            "case": "Positive scenario and negative control",
+            "given_when": "Approach main gate, permanent perimeter and foliage-concealed crawl opening",
+            "expected": "Largest central HQ; guarded gate; access via credible deteriorated opening; immediate Site Zero remains inaccessible",
+            "negative_control": "No easy main gate, invisible map shortcut or premature Site Zero access"
+          },
+          {
+            "case": "Automatic objective",
+            "given_when": "M15 closing home cinematic and wake",
+            "expected": "M16 main objective activates automatically, not selectable; precise HUD text unverified"
+          }
+        ],
+        "remaining": "Fort geometry, crawl dimensions, roster, Site Zero access topology pending",
+        "dependency_requirements": [
+          "DS-ATLAS-03",
+          "DS-PLAY-01"
+        ],
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "ENG-DS-LATE-M17-01",
+      "title": "M17 · Refuge contact and elapsed winter-to-spring transition",
+      "track": "A",
+      "priority": "P0",
+      "status": "blocked",
+      "requires": [
+        "ENG-DS-MISSION-M17-01",
+        "ENG-DS-MISSION-M17-02",
+        "ENG-DS-PLAY-06"
+      ],
+      "requirement": "DS-LATE-M17-01",
+      "test_id": "TEST-DS-LATE-M17-01",
+      "source": "development/mission_continuity.json#M17-E03",
+      "action": "Specify and implement only confirmed behavior: Refuge contact and elapsed winter-to-spring transition",
+      "code_target": "Campaign scene/runtime target, unimplemented",
+      "acceptance": "Given/when: Complete bridge/pursuit and return to Refuge; finish M17. Then: Ethan remains at Refuge; automatic home cinematic with elapsed seasons; wake home spring 2047. Negative control: No earlier spring jump, forced daily home return or premature alliance.",
+      "blocker": "Exact cinematic montage and HUD; Ethan/ officer staging pending",
+      "coverage": "Draft scenario; no runtime execution",
+      "late_engineering_review": {
+        "status": "specified_blocked",
+        "cases": [
+          {
+            "case": "Positive scenario and negative control",
+            "given_when": "Complete bridge/pursuit and return to Refuge; finish M17",
+            "expected": "Ethan remains at Refuge; automatic home cinematic with elapsed seasons; wake home spring 2047",
+            "negative_control": "No earlier spring jump, forced daily home return or premature alliance"
+          }
+        ],
+        "remaining": "Exact cinematic montage and HUD; Ethan/ officer staging pending",
+        "dependency_requirements": [
+          "DS-MISSION-M17-01",
+          "DS-MISSION-M17-02",
+          "DS-PLAY-06"
+        ],
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "ENG-DS-LATE-M18-01",
+      "title": "M18 · Spring 2047 opening",
+      "track": "A",
+      "priority": "P0",
+      "status": "blocked",
+      "requires": [
+        "ENG-DS-LATE-M17-01",
+        "ENG-DS-PLAY-01"
+      ],
+      "requirement": "DS-LATE-M18-01",
+      "test_id": "TEST-DS-LATE-M18-01",
+      "source": "development/mission_continuity.json#M18-E01",
+      "action": "Specify and implement only confirmed behavior: Spring 2047 opening",
+      "code_target": "Campaign scene/runtime target, unimplemented",
+      "acceptance": "Given/when: After M17 home/elapsed-time cinematic. Then: Wake home, main objective to Refuge; spring 2047, no omitted transition. Negative control: No invented exact HUD words or time jump between scenes.",
+      "blocker": "Approved transition staging and exact objective wording pending",
+      "coverage": "Draft scenario; no runtime execution",
+      "late_engineering_review": {
+        "status": "specified_blocked",
+        "cases": [
+          {
+            "case": "Positive scenario and negative control",
+            "given_when": "After M17 home/elapsed-time cinematic",
+            "expected": "Wake home, main objective to Refuge; spring 2047, no omitted transition",
+            "negative_control": "No invented exact HUD words or time jump between scenes"
+          }
+        ],
+        "remaining": "Approved transition staging and exact objective wording pending",
+        "dependency_requirements": [
+          "DS-LATE-M17-01",
+          "DS-PLAY-01"
+        ],
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "ENG-DS-LATE-M18-02",
+      "title": "M18 · Ascended healthcare motive",
+      "track": "A",
+      "priority": "P0",
+      "status": "blocked",
+      "requires": [
+        "ENG-DS-MISSION-M18-04"
+      ],
+      "requirement": "DS-LATE-M18-02",
+      "test_id": "TEST-DS-LATE-M18-02",
+      "source": "development/CANON_DECISION_M18_ESCORT.md",
+      "action": "Specify and implement only confirmed behavior: Ascended healthcare motive",
+      "code_target": "Campaign scene/runtime target, unimplemented",
+      "acceptance": "Given/when: Inspect approved M18 healthcare confrontation / narrative evidence as authored. Then: Independent healthcare targeted to destroy supplies, suppress resistance and enforce reliance on Ascended facilities and GENESIS; Ellis control, Voss dependency. Negative control: No arbitrary motive, invented dialogue or implication of completed ORIGIN.",
+      "blocker": "Exact narrative delivery and dialogue placement pending",
+      "coverage": "Draft scenario; no runtime execution",
+      "late_engineering_review": {
+        "status": "specified_blocked",
+        "cases": [
+          {
+            "case": "Positive scenario and negative control",
+            "given_when": "Inspect approved M18 healthcare confrontation / narrative evidence as authored",
+            "expected": "Independent healthcare targeted to destroy supplies, suppress resistance and enforce reliance on Ascended facilities and GENESIS; Ellis control, Voss dependency",
+            "negative_control": "No arbitrary motive, invented dialogue or implication of completed ORIGIN"
+          }
+        ],
+        "remaining": "Exact narrative delivery and dialogue placement pending",
+        "dependency_requirements": [
+          "DS-MISSION-M18-04"
+        ],
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "ENG-DS-CANON-DELTA-01",
+      "title": "Nexus lifecycle and discovery",
+      "track": "A",
+      "priority": "P0",
+      "status": "blocked",
+      "requires": [
+        "ENG-DS-MISSION-M16-01",
+        "ENG-DS-PLAY-07",
+        "ENG-DS-ATLAS-03"
+      ],
+      "requirement": "DS-CANON-DELTA-01",
+      "test_id": "TEST-DS-CANON-DELTA-01",
+      "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+      "action": "Implement and verify approved scope: Nexus lifecycle and discovery",
+      "code_target": "Campaign state and existing two map consumers; no invented runtime",
+      "acceptance": "Deployment: Before and after M16 recognition → No platform activation or markers before recognition; Ellis orders exactly five afterward; local Conductors report regional commands; Discovery: Acquire credible evidence then identify physically/accidentally → No pre-evidence marker; opaque off-center search circle after evidence; exact location only after identification; Persistence: Fail encounter, retry, destroy successfully, revisit → Unfinished resets; committed destruction never regenerates; regional disruption, not all enemies eliminated or GENESIS reversed",
+      "blocker": "Current exact deployment zones, calibrated geometry, finite roster and transaction runtime pending; historical schematic anchors not approved live positions.",
+      "coverage": "Draft scenario; no runtime verification",
+      "late_engineering_review": {
+        "status": "specified_blocked",
+        "cases": [
+          {
+            "case": "Deployment",
+            "given_when": "Before and after M16 recognition",
+            "expected": "No platform activation or markers before recognition; Ellis orders exactly five afterward; local Conductors report regional commands"
+          },
+          {
+            "case": "Discovery",
+            "given_when": "Acquire credible evidence then identify physically/accidentally",
+            "expected": "No pre-evidence marker; opaque off-center search circle after evidence; exact location only after identification"
+          },
+          {
+            "case": "Persistence",
+            "given_when": "Fail encounter, retry, destroy successfully, revisit",
+            "expected": "Unfinished resets; committed destruction never regenerates; regional disruption, not all enemies eliminated or GENESIS reversed"
+          }
+        ],
+        "remaining": "Current exact deployment zones, calibrated geometry, finite roster and transaction runtime pending; historical schematic anchors not approved live positions.",
+        "dependency_requirements": [
+          "DS-MISSION-M16-01",
+          "DS-PLAY-07",
+          "DS-ATLAS-03"
+        ],
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "ENG-DS-DOMINION-TERRAIN-012",
+      "title": "Dominion visibility and story gate",
+      "track": "A",
+      "priority": "P0",
+      "status": "blocked",
+      "requires": [
+        "ENG-DS-MISSION-M15-02",
+        "ENG-DS-LATE-M16-01",
+        "ENG-DS-ATLAS-03"
+      ],
+      "requirement": "DS-DOMINION-TERRAIN-012",
+      "test_id": "TEST-DS-DOMINION-TERRAIN-012",
+      "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+      "action": "Implement and verify approved scope: Dominion visibility and story gate",
+      "code_target": "Campaign state and existing two map consumers; no invented runtime",
+      "acceptance": "Distant reveal: M15 optional sightline and later Site Zero approaches → Unidentified distant sound/upper chassis; player looking away may miss; credible loss of view; no direct battle; First close view: Post-reunion ridge observation with Emma → First close observation after reunion; no earlier direct engagement; Final gate: Later authored boss encounter → Direct engagement only at later approved fight; Site Zero access after appropriate gate",
+      "blocker": "Actual terrain elevations, occlusion, sound positioning and boss access geometry pending.",
+      "coverage": "Draft scenario; no runtime verification",
+      "late_engineering_review": {
+        "status": "specified_blocked",
+        "cases": [
+          {
+            "case": "Distant reveal",
+            "given_when": "M15 optional sightline and later Site Zero approaches",
+            "expected": "Unidentified distant sound/upper chassis; player looking away may miss; credible loss of view; no direct battle"
+          },
+          {
+            "case": "First close view",
+            "given_when": "Post-reunion ridge observation with Emma",
+            "expected": "First close observation after reunion; no earlier direct engagement"
+          },
+          {
+            "case": "Final gate",
+            "given_when": "Later authored boss encounter",
+            "expected": "Direct engagement only at later approved fight; Site Zero access after appropriate gate"
+          }
+        ],
+        "remaining": "Actual terrain elevations, occlusion, sound positioning and boss access geometry pending.",
+        "dependency_requirements": [
+          "DS-MISSION-M15-02",
+          "DS-LATE-M16-01",
+          "DS-ATLAS-03"
+        ],
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "ENG-DS-ATLAS-02",
+      "title": "Coordinate calibration and discovery",
+      "track": "A",
+      "priority": "P0",
+      "status": "blocked",
+      "requires": [],
+      "requirement": "DS-ATLAS-02",
+      "test_id": "TEST-DS-ATLAS-02",
+      "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+      "action": "Implement and verify approved scope: Coordinate calibration and discovery",
+      "code_target": "Campaign state and existing two map consumers; no invented runtime",
+      "acceptance": "Historical map: Compare approved M17/M18 route topology and source artwork → Pixel positions/pins remain shared; no world-distance inference or invented route bends; Proxy endpoint: Compare Brookhaven, existing Hospital pin and M18 destination → Current regional proxy and Hospital label not proof of M18 facility identity; no new pin without source verification; Discovery: Compare design and Jack map before and after discovery → Only known player markers; no future Nexus or Site Zero exposure",
+      "blocker": "Physical scale, bridge coordinates and M18 hospital/clinic identity pending.",
+      "coverage": "Draft scenario; no runtime verification",
+      "late_engineering_review": {
+        "status": "specified_blocked",
+        "cases": [
+          {
+            "case": "Historical map",
+            "given_when": "Compare approved M17/M18 route topology and source artwork",
+            "expected": "Pixel positions/pins remain shared; no world-distance inference or invented route bends"
+          },
+          {
+            "case": "Proxy endpoint",
+            "given_when": "Compare Brookhaven, existing Hospital pin and M18 destination",
+            "expected": "Current regional proxy and Hospital label not proof of M18 facility identity; no new pin without source verification"
+          },
+          {
+            "case": "Discovery",
+            "given_when": "Compare design and Jack map before and after discovery",
+            "expected": "Only known player markers; no future Nexus or Site Zero exposure"
+          }
+        ],
+        "remaining": "Physical scale, bridge coordinates and M18 hospital/clinic identity pending.",
+        "dependency_requirements": [],
+        "runtime_verified": false
+      }
     }
   ],
   "automation": {

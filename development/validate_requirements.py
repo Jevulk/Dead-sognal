@@ -111,6 +111,9 @@ def report():
     with (folder/"dialogue_reconciled.csv").open(newline="",encoding="utf-8") as stream:
         dialogue=list(csv.DictReader(stream))
     errors.extend(validate_scene_recovery(rows,baseline,tasks,trace,continuity,dialogue,semantic_queue))
+    from validate_late_mission_review import validate_late_review
+    geography=json.loads((folder/"ashford_geography.json").read_text())
+    errors.extend(validate_late_review(rows,tasks,trace,continuity,dialogue,geography,design,semantic_queue))
     from validate_canon_sync import report as canon_report
     canon = canon_report(ROOT)
     errors.extend(canon["errors"])

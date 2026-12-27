@@ -1,6 +1,6 @@
 {
-  "registryBlob": "d752478980c6bce7e8871cd3f116c39fe94bbd88",
-  "scope": "580 inventory rows; batch 10 adds 38 historical-source scene reviews, 20 prior specified blocked rows; semantic closure pending",
+  "registryBlob": "2e0b0bb52899912d35e5cc58f1cbd312d2623ba6",
+  "scope": "589 inventory rows; batch 11 specifies 24 late mission/strategic records (9 new, 15 existing); semantic closure pending",
   "policy": "Triage only; no semantic approval or engineering readiness inferred. Existing approval contradictions and omissions block creative closure; future decomposition does not.",
   "items": [
     {
@@ -834,8 +834,8 @@
       "priority": "P1",
       "reviewLane": "legacy_clause_semantic_review",
       "canonDisposition": "correction_committed_pending_verification",
-      "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Initial clause review only; source provenance, downstream coverage and engineering readiness remain open."
+      "engineeringDisposition": "specified_blocked",
+      "reviewNote": "Detailed mission scenario/negative checks; exact authored fixtures, runtime and approval provenance pending."
     },
     {
       "id": "DS-DOMINION-TERRAIN-013",
@@ -4551,8 +4551,8 @@
       "priority": "P0",
       "reviewLane": "source_delta",
       "canonDisposition": "pending",
-      "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Newly captured source clause; not semantically closed or implemented."
+      "engineeringDisposition": "specified_blocked",
+      "reviewNote": "Detailed mission scenario/negative checks; exact authored fixtures, runtime and approval provenance pending."
     },
     {
       "id": "DS-CANON-DELTA-02",
@@ -4731,8 +4731,8 @@
       "priority": "P0",
       "reviewLane": "source_delta",
       "canonDisposition": "pending",
-      "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Newly captured source clause; not semantically closed or implemented."
+      "engineeringDisposition": "specified_blocked",
+      "reviewNote": "Detailed mission scenario/negative checks; exact authored fixtures, runtime and approval provenance pending."
     },
     {
       "id": "DS-ATLAS-03",
@@ -4812,8 +4812,8 @@
       "priority": "P0",
       "reviewLane": "mission_approval_recovery",
       "canonDisposition": "pending",
-      "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Recovered approved behavior from CANON_RECOVERY_M10_M13.md; mission_continuity.json recoveredApprovalEvidence; DS-PLAY-05; acceptance draft only and no runtime evidence."
+      "engineeringDisposition": "specified_blocked",
+      "reviewNote": "Detailed mission scenario/negative checks; exact authored fixtures, runtime and approval provenance pending."
     },
     {
       "id": "DS-MISSION-M15-01",
@@ -4821,8 +4821,8 @@
       "priority": "P0",
       "reviewLane": "mission_approval_recovery",
       "canonDisposition": "pending",
-      "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Recovered approved behavior from CANON_RECOVERY_M14_M18.md M15; mission_continuity.json recoveredApprovalEvidence; acceptance draft only and no runtime evidence."
+      "engineeringDisposition": "specified_blocked",
+      "reviewNote": "Detailed mission scenario/negative checks; exact authored fixtures, runtime and approval provenance pending."
     },
     {
       "id": "DS-MISSION-M15-02",
@@ -4830,8 +4830,8 @@
       "priority": "P0",
       "reviewLane": "mission_approval_recovery",
       "canonDisposition": "pending",
-      "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Recovered approved behavior from CANON_RECOVERY_M14_M18.md M15; mission_continuity.json recoveredApprovalEvidence; acceptance draft only and no runtime evidence."
+      "engineeringDisposition": "specified_blocked",
+      "reviewNote": "Detailed mission scenario/negative checks; exact authored fixtures, runtime and approval provenance pending."
     },
     {
       "id": "DS-MISSION-M16-01",
@@ -4839,8 +4839,8 @@
       "priority": "P0",
       "reviewLane": "mission_approval_recovery",
       "canonDisposition": "pending",
-      "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Recovered approved behavior from MASTER_DESIGN_V4_SUPPLEMENT.md M16 research archive and relief officer continuity; acceptance draft only and no runtime evidence."
+      "engineeringDisposition": "specified_blocked",
+      "reviewNote": "Detailed mission scenario/negative checks; exact authored fixtures, runtime and approval provenance pending."
     },
     {
       "id": "DS-MISSION-M17-01",
@@ -4848,8 +4848,8 @@
       "priority": "P0",
       "reviewLane": "mission_approval_recovery",
       "canonDisposition": "pending",
-      "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Recovered approved behavior from CANON_RECOVERY_M14_M18.md M17; mission_continuity.json approved route; acceptance draft only and no runtime evidence."
+      "engineeringDisposition": "specified_blocked",
+      "reviewNote": "Detailed mission scenario/negative checks; exact authored fixtures, runtime and approval provenance pending."
     },
     {
       "id": "DS-MISSION-M17-02",
@@ -4857,8 +4857,8 @@
       "priority": "P0",
       "reviewLane": "mission_approval_recovery",
       "canonDisposition": "pending",
-      "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Recovered approved behavior from CANON_RECOVERY_M14_M18.md M17; acceptance draft only and no runtime evidence."
+      "engineeringDisposition": "specified_blocked",
+      "reviewNote": "Detailed mission scenario/negative checks; exact authored fixtures, runtime and approval provenance pending."
     },
     {
       "id": "DS-MISSION-M18-01",
@@ -4866,8 +4866,8 @@
       "priority": "P0",
       "reviewLane": "mission_approval_recovery",
       "canonDisposition": "pending",
-      "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Recovered approved behavior from MASTER_DESIGN_V4_SUPPLEMENT.md M18 approved additions; CANON_DECISION_M18_ESCORT.md; acceptance draft only and no runtime evidence."
+      "engineeringDisposition": "specified_blocked",
+      "reviewNote": "Detailed mission scenario/negative checks; exact authored fixtures, runtime and approval provenance pending."
     },
     {
       "id": "DS-MISSION-M18-02",
@@ -4875,8 +4875,8 @@
       "priority": "P0",
       "reviewLane": "mission_approval_recovery",
       "canonDisposition": "pending",
-      "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Recovered approved behavior from MASTER_DESIGN_V4_SUPPLEMENT.md M18 approved additions; acceptance draft only and no runtime evidence."
+      "engineeringDisposition": "specified_blocked",
+      "reviewNote": "Detailed mission scenario/negative checks; exact authored fixtures, runtime and approval provenance pending."
     },
     {
       "id": "DS-MISSION-M18-03",
@@ -4884,8 +4884,8 @@
       "priority": "P0",
       "reviewLane": "mission_approval_recovery",
       "canonDisposition": "pending",
-      "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Recovered approved behavior from MASTER_DESIGN_V4_SUPPLEMENT.md M18 approved additions; acceptance draft only and no runtime evidence."
+      "engineeringDisposition": "specified_blocked",
+      "reviewNote": "Detailed mission scenario/negative checks; exact authored fixtures, runtime and approval provenance pending."
     },
     {
       "id": "DS-MISSION-M18-04",
@@ -4893,8 +4893,8 @@
       "priority": "P0",
       "reviewLane": "mission_approval_recovery",
       "canonDisposition": "pending",
-      "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Recovered approved behavior from MASTER_DESIGN_V4_SUPPLEMENT.md M18 approved additions; acceptance draft only and no runtime evidence."
+      "engineeringDisposition": "specified_blocked",
+      "reviewNote": "Detailed mission scenario/negative checks; exact authored fixtures, runtime and approval provenance pending."
     },
     {
       "id": "DS-MISSION-M18-05",
@@ -4902,8 +4902,8 @@
       "priority": "P0",
       "reviewLane": "mission_approval_recovery",
       "canonDisposition": "pending",
-      "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Recovered approved behavior from MASTER_DESIGN_V4_SUPPLEMENT.md M18 approved additions; acceptance draft only and no runtime evidence."
+      "engineeringDisposition": "specified_blocked",
+      "reviewNote": "Detailed mission scenario/negative checks; exact authored fixtures, runtime and approval provenance pending."
     },
     {
       "id": "DS-MISSION-M18-06",
@@ -4911,8 +4911,8 @@
       "priority": "P0",
       "reviewLane": "mission_approval_recovery",
       "canonDisposition": "pending",
-      "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Recovered approved behavior from MASTER_DESIGN_V4_SUPPLEMENT.md M18 approved defining alliance cinematic; dialogue_reconciled.csv rows 149–154; acceptance draft only and no runtime evidence."
+      "engineeringDisposition": "specified_blocked",
+      "reviewNote": "Detailed mission scenario/negative checks; exact authored fixtures, runtime and approval provenance pending."
     },
     {
       "id": "DS-SCENE-M03-E01",
@@ -5255,6 +5255,87 @@
       "canonDisposition": "pending",
       "engineeringDisposition": "source_review_blocked",
       "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-LATE-M13-01",
+      "source": "late mission recovered approval review",
+      "priority": "P0",
+      "reviewLane": "late_mission_source_review",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "specified_blocked",
+      "reviewNote": "Approved direction and recovered source, exact scene/runtime verification pending."
+    },
+    {
+      "id": "DS-LATE-M13-02",
+      "source": "late mission recovered approval review",
+      "priority": "P0",
+      "reviewLane": "late_mission_source_review",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "specified_blocked",
+      "reviewNote": "Approved direction and recovered source, exact scene/runtime verification pending."
+    },
+    {
+      "id": "DS-LATE-M13-03",
+      "source": "late mission recovered approval review",
+      "priority": "P0",
+      "reviewLane": "late_mission_source_review",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "specified_blocked",
+      "reviewNote": "Approved direction and recovered source, exact scene/runtime verification pending."
+    },
+    {
+      "id": "DS-LATE-M13-04",
+      "source": "late mission recovered approval review",
+      "priority": "P0",
+      "reviewLane": "late_mission_source_review",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "specified_blocked",
+      "reviewNote": "Approved direction and recovered source, exact scene/runtime verification pending."
+    },
+    {
+      "id": "DS-LATE-M14-01",
+      "source": "late mission recovered approval review",
+      "priority": "P0",
+      "reviewLane": "late_mission_source_review",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "specified_blocked",
+      "reviewNote": "Approved direction and recovered source, exact scene/runtime verification pending."
+    },
+    {
+      "id": "DS-LATE-M16-01",
+      "source": "late mission recovered approval review",
+      "priority": "P0",
+      "reviewLane": "late_mission_source_review",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "specified_blocked",
+      "reviewNote": "Approved direction and recovered source, exact scene/runtime verification pending."
+    },
+    {
+      "id": "DS-LATE-M17-01",
+      "source": "late mission recovered approval review",
+      "priority": "P0",
+      "reviewLane": "late_mission_source_review",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "specified_blocked",
+      "reviewNote": "Approved direction and recovered source, exact scene/runtime verification pending."
+    },
+    {
+      "id": "DS-LATE-M18-01",
+      "source": "late mission recovered approval review",
+      "priority": "P0",
+      "reviewLane": "late_mission_source_review",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "specified_blocked",
+      "reviewNote": "Approved direction and recovered source, exact scene/runtime verification pending."
+    },
+    {
+      "id": "DS-LATE-M18-02",
+      "source": "late mission recovered approval review",
+      "priority": "P0",
+      "reviewLane": "late_mission_source_review",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "specified_blocked",
+      "reviewNote": "Approved direction and recovered source, exact scene/runtime verification pending."
     }
   ],
   "initialCriticalReview": {

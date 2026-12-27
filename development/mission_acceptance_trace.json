@@ -278,12 +278,20 @@
       "requirement_ids": [
         "DS-MISSION-M13-01",
         "DS-PLAY-07",
-        "DS-CAMPAIGN-003"
+        "DS-CAMPAIGN-003",
+        "DS-LATE-M13-01",
+        "DS-LATE-M13-02",
+        "DS-LATE-M13-03",
+        "DS-LATE-M13-04"
       ],
       "test_ids": [
         "TEST-DS-MISSION-M13-01",
         "TEST-DS-PLAY-07",
-        "TEST-DS-CAMPAIGN-003"
+        "TEST-DS-CAMPAIGN-003",
+        "TEST-DS-LATE-M13-01",
+        "TEST-DS-LATE-M13-02",
+        "TEST-DS-LATE-M13-03",
+        "TEST-DS-LATE-M13-04"
       ],
       "gap": "Full evacuation success and Guardian intervention acceptance, officer fate and route pending.",
       "execution": "not verified"
@@ -293,12 +301,14 @@
       "requirement_ids": [
         "DS-PLAY-05",
         "DS-PLAY-06",
-        "DS-PLAY-07"
+        "DS-PLAY-07",
+        "DS-LATE-M14-01"
       ],
       "test_ids": [
         "TEST-DS-PLAY-05",
         "TEST-DS-PLAY-06",
-        "TEST-DS-PLAY-07"
+        "TEST-DS-PLAY-07",
+        "TEST-DS-LATE-M14-01"
       ],
       "gap": "General respawn and retention explicit; mission-specific evidence and location pending.",
       "execution": "not verified"
@@ -320,11 +330,13 @@
       "mission": 16,
       "requirement_ids": [
         "DS-MISSION-M16-01",
-        "DS-CANON-DELTA-01"
+        "DS-CANON-DELTA-01",
+        "DS-LATE-M16-01"
       ],
       "test_ids": [
         "TEST-DS-MISSION-M16-01",
-        "TEST-DS-CANON-DELTA-01"
+        "TEST-DS-CANON-DELTA-01",
+        "TEST-DS-LATE-M16-01"
       ],
       "gap": "Exact recording scripts, Fort route and Nexus cinematic not implemented or verified.",
       "execution": "not verified"
@@ -333,11 +345,13 @@
       "mission": 17,
       "requirement_ids": [
         "DS-MISSION-M17-01",
-        "DS-MISSION-M17-02"
+        "DS-MISSION-M17-02",
+        "DS-LATE-M17-01"
       ],
       "test_ids": [
         "TEST-DS-MISSION-M17-01",
-        "TEST-DS-MISSION-M17-02"
+        "TEST-DS-MISSION-M17-02",
+        "TEST-DS-LATE-M17-01"
       ],
       "gap": "Bridge geometry, officer fate and pursuit tests pending.",
       "execution": "not verified"
@@ -350,7 +364,9 @@
         "DS-MISSION-M18-03",
         "DS-MISSION-M18-04",
         "DS-MISSION-M18-05",
-        "DS-MISSION-M18-06"
+        "DS-MISSION-M18-06",
+        "DS-LATE-M18-01",
+        "DS-LATE-M18-02"
       ],
       "test_ids": [
         "TEST-DS-MISSION-M18-01",
@@ -358,7 +374,9 @@
         "TEST-DS-MISSION-M18-03",
         "TEST-DS-MISSION-M18-04",
         "TEST-DS-MISSION-M18-05",
-        "TEST-DS-MISSION-M18-06"
+        "TEST-DS-MISSION-M18-06",
+        "TEST-DS-LATE-M18-01",
+        "TEST-DS-LATE-M18-02"
       ],
       "gap": "Full escort route geometry, thresholds, authored roster and actual scene tests pending.",
       "execution": "not verified"
@@ -600,6 +618,318 @@
         "Exact HUD text, full dialogue and scene boundaries not recovered"
       ],
       "disposition": "No change to canonical approved designs or dialogue CSV; do not promote historical scene claims."
+    }
+  },
+  "late_mission_batch_11": {
+    "status": "specified_blocked; approved direction distinct from exact scene verification or runtime evidence",
+    "reviewed_requirements": [
+      "DS-MISSION-M13-01",
+      "DS-MISSION-M15-01",
+      "DS-MISSION-M15-02",
+      "DS-MISSION-M16-01",
+      "DS-MISSION-M17-01",
+      "DS-MISSION-M17-02",
+      "DS-MISSION-M18-01",
+      "DS-MISSION-M18-02",
+      "DS-MISSION-M18-03",
+      "DS-MISSION-M18-04",
+      "DS-MISSION-M18-05",
+      "DS-MISSION-M18-06",
+      "DS-LATE-M13-01",
+      "DS-LATE-M13-02",
+      "DS-LATE-M13-03",
+      "DS-LATE-M13-04",
+      "DS-LATE-M14-01",
+      "DS-LATE-M16-01",
+      "DS-LATE-M17-01",
+      "DS-LATE-M18-01",
+      "DS-LATE-M18-02",
+      "DS-CANON-DELTA-01",
+      "DS-DOMINION-TERRAIN-012",
+      "DS-ATLAS-02"
+    ],
+    "new_requirements": [
+      "DS-LATE-M13-01",
+      "DS-LATE-M13-02",
+      "DS-LATE-M13-03",
+      "DS-LATE-M13-04",
+      "DS-LATE-M14-01",
+      "DS-LATE-M16-01",
+      "DS-LATE-M17-01",
+      "DS-LATE-M18-01",
+      "DS-LATE-M18-02"
+    ],
+    "source_anchors": [
+      {
+        "mission": 13,
+        "evidence_id": "M13-E01",
+        "source_action": "Winter transition, exact route unresolved.",
+        "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
+        "requirement_ids": [
+          "DS-LATE-M13-01"
+        ],
+        "status": "source_anchored_not_executed"
+      },
+      {
+        "mission": 13,
+        "evidence_id": "M13-E02",
+        "source_action": "Involuntary transfers; distinct from M11 institutional betrayal; checkpoint before betrayal cinematic.",
+        "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
+        "requirement_ids": [
+          "DS-LATE-M13-02",
+          "DS-MISSION-M13-01"
+        ],
+        "status": "source_anchored_not_executed"
+      },
+      {
+        "mission": 13,
+        "evidence_id": "M13-E03",
+        "source_action": "Unintended capture or death fails; critical timed expiry if applicable; no generic exploration timer.",
+        "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
+        "requirement_ids": [
+          "DS-MISSION-M13-01"
+        ],
+        "status": "source_anchored_not_executed"
+      },
+      {
+        "mission": 13,
+        "evidence_id": "M13-E04",
+        "source_action": "HG-4168 shields civilians; Jack doubts HAVEN hostility, not formal alliance; no Nexus deployment.",
+        "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
+        "requirement_ids": [
+          "DS-LATE-M13-03"
+        ],
+        "status": "source_anchored_not_executed"
+      },
+      {
+        "mission": 13,
+        "evidence_id": "M13-E05",
+        "source_action": "Evacuate to safety; home return approved; exact escort route and officer fate unresolved.",
+        "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
+        "requirement_ids": [
+          "DS-LATE-M13-04"
+        ],
+        "status": "source_anchored_not_executed"
+      },
+      {
+        "mission": 14,
+        "evidence_id": "M14-E01",
+        "source_action": "Approved start and home return; dispatch facility route proposed, not exact placement.",
+        "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
+        "requirement_ids": [
+          "DS-LATE-M14-01"
+        ],
+        "status": "source_anchored_not_executed"
+      },
+      {
+        "mission": 14,
+        "evidence_id": "M14-E02",
+        "source_action": "Dated survival-record proposal; precise objective and dialogue not verified. Free exploration local safe respawn; encounter checkpoint; critical traversal may restart.",
+        "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
+        "requirement_ids": [
+          "DS-PLAY-05",
+          "DS-PLAY-06"
+        ],
+        "status": "source_anchored_not_executed"
+      },
+      {
+        "mission": 14,
+        "evidence_id": "M14-E03",
+        "source_action": "Retain independently secured progress; reacquire unsecured mission-critical evidence. Viewed cinematics skippable.",
+        "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
+        "requirement_ids": [
+          "DS-PLAY-06",
+          "DS-PLAY-07"
+        ],
+        "status": "source_anchored_not_executed"
+      },
+      {
+        "mission": 16,
+        "evidence_id": "M16-E01",
+        "source_action": "Permanent perimeter, guarded gate station, central largest headquarters; foliage-concealed deteriorated crawl opening; no Site Zero access.",
+        "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
+        "requirement_ids": [
+          "DS-LATE-M16-01"
+        ],
+        "status": "source_anchored_not_executed"
+      },
+      {
+        "mission": 16,
+        "evidence_id": "M16-E02",
+        "source_action": "Distinct personalities, improved abilities, synchronized responses, identical answers/movements, resistance, suppressed individuality; no exact scripts inferred.",
+        "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
+        "requirement_ids": [
+          "DS-MISSION-M16-01"
+        ],
+        "status": "source_anchored_not_executed"
+      },
+      {
+        "mission": 16,
+        "evidence_id": "M16-E03",
+        "source_action": "Definitive Ascended enemy recognition precedes Ellis ordering five Nexus platforms; optional encounters later; no family location confirmation.",
+        "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
+        "requirement_ids": [
+          "DS-MISSION-M16-01",
+          "DS-CANON-DELTA-01"
+        ],
+        "status": "source_anchored_not_executed"
+      },
+      {
+        "mission": 17,
+        "evidence_id": "M17-E01",
+        "source_action": "Same winter; Ethan early incomplete independent GENESIS and finite difficulty-scaled pursuit; officer identity/fate unresolved.",
+        "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
+        "requirement_ids": [
+          "DS-MISSION-M17-02"
+        ],
+        "status": "source_anchored_not_executed"
+      },
+      {
+        "mission": 17,
+        "evidence_id": "M17-E02",
+        "source_action": "Required permanent forestry bridge repair; 15–20 m steel/timber, Pine Creek tributary; approximate (222,332) unverified, not a new atlas pin.",
+        "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
+        "requirement_ids": [
+          "DS-MISSION-M17-01",
+          "DS-ATLAS-02"
+        ],
+        "status": "source_anchored_not_executed"
+      },
+      {
+        "mission": 17,
+        "evidence_id": "M17-E03",
+        "source_action": "Ethan survives as persistent Refuge contact; route via Interchange; cinematic elapsed seasons to spring 2047.",
+        "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
+        "requirement_ids": [
+          "DS-LATE-M17-01",
+          "DS-MISSION-M17-02"
+        ],
+        "status": "source_anchored_not_executed"
+      },
+      {
+        "mission": 18,
+        "evidence_id": "M18-E01",
+        "source_action": "Spring 2047 after approved seasonal montage; objective Refuge per recovery record, exact HUD wording unverified.",
+        "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
+        "requirement_ids": [
+          "DS-LATE-M18-01"
+        ],
+        "status": "source_anchored_not_executed"
+      },
+      {
+        "mission": 18,
+        "evidence_id": "M18-E02",
+        "source_action": "Separate escort vehicle, clear obstructions, protect transport, mandatory Cedar Crossing Guardian repair; no indefinite convoy waiting; abandonment warnings then finite attack and failure if destroyed.",
+        "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
+        "requirement_ids": [
+          "DS-MISSION-M18-01",
+          "DS-MISSION-M18-02",
+          "DS-MISSION-M18-03"
+        ],
+        "status": "source_anchored_not_executed"
+      },
+      {
+        "mission": 18,
+        "evidence_id": "M18-E03",
+        "source_action": "Sheltered holding position; clear occupied grounds and protect medical personnel; exact hospital/clinic location unresolved.",
+        "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
+        "requirement_ids": [
+          "DS-MISSION-M18-04",
+          "DS-ATLAS-02"
+        ],
+        "status": "source_anchored_not_executed"
+      },
+      {
+        "mission": 18,
+        "evidence_id": "M18-E04",
+        "source_action": "Guardian gives up advantageous position, sustains damage; finite encounter, delivery and persistent medical traffic; no waves.",
+        "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
+        "requirement_ids": [
+          "DS-MISSION-M18-04",
+          "DS-MISSION-M18-05"
+        ],
+        "status": "source_anchored_not_executed"
+      },
+      {
+        "mission": 18,
+        "evidence_id": "M18-E05",
+        "source_action": "Approved six lines restored; weapon lowers with restrained acoustic theme; trust, not forgiveness. Containment exchange placement still unresolved.",
+        "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
+        "requirement_ids": [
+          "DS-MISSION-M18-06"
+        ],
+        "status": "source_anchored_not_executed"
+      }
+    ],
+    "heading_only": [
+      {
+        "mission": 15,
+        "ordinal": 1,
+        "scene": "Three-civilian rescue",
+        "related_requirement_ids": [
+          "DS-MISSION-M15-01"
+        ],
+        "status": "heading_only_exact_action_missing"
+      },
+      {
+        "mission": 15,
+        "ordinal": 2,
+        "scene": "Jammed maintenance gate repair",
+        "related_requirement_ids": [
+          "DS-MISSION-M15-01"
+        ],
+        "status": "heading_only_exact_action_missing"
+      },
+      {
+        "mission": 15,
+        "ordinal": 3,
+        "scene": "Evacuation",
+        "related_requirement_ids": [
+          "DS-MISSION-M15-01",
+          "DS-MISSION-M15-02"
+        ],
+        "status": "heading_only_exact_action_missing"
+      },
+      {
+        "mission": 15,
+        "ordinal": 4,
+        "scene": "HAVEN intervention",
+        "related_requirement_ids": [
+          "DS-MISSION-M15-02",
+          "DS-DOMINION-TERRAIN-012"
+        ],
+        "status": "heading_only_exact_action_missing"
+      },
+      {
+        "mission": 15,
+        "ordinal": 5,
+        "scene": "Cinematic home return",
+        "related_requirement_ids": [
+          "DS-PLAY-06"
+        ],
+        "status": "heading_only_exact_action_missing"
+      }
+    ],
+    "m14_proposal_hold": [
+      "Former transportation dispatch facility",
+      "Dated Claire/Emma survival records",
+      "No general timer",
+      "Dialogue: You're alive. / I'm coming. I promise."
+    ],
+    "open_conflicts": [
+      "Recovered user lock supports M13 officer survival and M17 return; exact original transcript, identity staging, credible survival choreography, final fate and motivation remain unverified.",
+      "M18 Brookhaven Hospital regional proxy and existing Hospital pin are not proof of facility equivalence; confirm actual site (clinic/hospital), maintain approved map.",
+      "Nexus schematic anchors not calibrated, some outside current 780x520 artwork frame; no positions adopted.",
+      "Exact Dominion sightlines and optional first glimpse not calibrated.",
+      "M16 Six Answers and M17 The Return Run remain recorded titles; Fort Resolute and bridge are locations."
+    ],
+    "targeted_history_review": {
+      "status": "reported user approval corroborated by targeted prior conversation retrieval; exact original transcript and encounter staging not verified",
+      "references": [
+        "2026-12-22T07:16:52Z reported user approval of M17 geography/season/difficulty, Ethan survives and relief officer returns",
+        "2026-12-24T00:53:29Z reported user lock of M16 research progression, knowledge boundaries and relief-officer continuity; adjacent assistant proposal 2026-12-24T00:47:58Z"
+      ],
+      "constraint": "Preserve relief officer survival through M13 and return in M17 directing pursuit; exact credible survival/return choreography, final fate and motivation remain unresolved; do not fabricate scripts or outcomes."
     }
   }
 }

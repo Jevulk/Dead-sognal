@@ -1533,6 +1533,14 @@
           "Railway collection point coordinates and evacuation route",
           "Officer identity and fate"
         ]
+      },
+      "officerContinuityReview": {
+        "status": "reported user approval corroborated by targeted prior conversation retrieval; exact original transcript and encounter staging not verified",
+        "references": [
+          "2026-12-22T07:16:52Z reported user approval of M17 geography/season/difficulty, Ethan survives and relief officer returns",
+          "2026-12-24T00:53:29Z reported user lock of M16 research progression, knowledge boundaries and relief-officer continuity; adjacent assistant proposal 2026-12-24T00:47:58Z"
+        ],
+        "constraint": "Preserve relief officer survival through M13 and return in M17 directing pursuit; exact credible survival/return choreography, final fate and motivation remain unresolved; do not fabricate scripts or outcomes."
       }
     },
     {
@@ -1785,6 +1793,11 @@
             }
           ]
         }
+      },
+      "activationReview": {
+        "status": "recovered approved direction, exact runtime and objective wording pending",
+        "source": "2026-12-22T06:50:55Z reported user approval",
+        "constraint": "After M15 home cinematic and wake, M16 is automatic main mission; not selectable."
       }
     },
     {
@@ -1862,6 +1875,14 @@
             }
           ]
         }
+      },
+      "officerContinuityReview": {
+        "status": "reported user approval corroborated by targeted prior conversation retrieval; exact original transcript and encounter staging not verified",
+        "references": [
+          "2026-12-22T07:16:52Z reported user approval of M17 geography/season/difficulty, Ethan survives and relief officer returns",
+          "2026-12-24T00:53:29Z reported user lock of M16 research progression, knowledge boundaries and relief-officer continuity; adjacent assistant proposal 2026-12-24T00:47:58Z"
+        ],
+        "constraint": "Preserve relief officer survival through M13 and return in M17 directing pursuit; exact credible survival/return choreography, final fate and motivation remain unresolved; do not fabricate scripts or outcomes."
       }
     },
     {

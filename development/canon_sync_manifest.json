@@ -36,6 +36,10 @@
           "record": "development/P0_RECONCILIATION_BATCH_06.md",
           "trace": "development/mission_acceptance_trace.json",
           "status": "16 mission-specific engineering requirements and draft acceptance cases added; full semantic review and runtime evidence pending"
+        },
+        "p0Batch11": {
+          "record": "development/P0_RECONCILIATION_BATCH_11.md",
+          "status": "Recovered officer continuity and M16 automatic activation clarification; exact scenes and downstream implementation remain pending"
         }
       }
     },
@@ -92,6 +96,11 @@
           "record": "development/P0_RECONCILIATION_BATCH_10.md",
           "status": "38 historical-source scene scenarios and 11 heading-only gaps; approval, implementation, runtime tests and private publication remain unverified",
           "currentInventory": 580
+        },
+        "p0Batch11": {
+          "record": "development/P0_RECONCILIATION_BATCH_11.md",
+          "status": "24 detailed late-mission/strategic requirement reviews plus source anchor links; no implementation or geographic change",
+          "currentInventory": 589
         }
       }
     },
@@ -154,6 +163,10 @@
           "record": "development/P0_RECONCILIATION_BATCH_06.md",
           "trace": "development/mission_acceptance_trace.json",
           "status": "16 mission-specific engineering requirements and draft acceptance cases added; full semantic review and runtime evidence pending"
+        },
+        "p0Batch11": {
+          "record": "development/P0_RECONCILIATION_BATCH_11.md",
+          "status": "Recovered officer continuity and M16 automatic activation clarification; exact scenes and downstream implementation remain pending"
         }
       }
     },
@@ -199,6 +212,11 @@
           "record": "development/P0_RECONCILIATION_BATCH_10.md",
           "status": "38 historical-source scene scenarios and 11 heading-only gaps; approval, implementation, runtime tests and private publication remain unverified",
           "currentInventory": 580
+        },
+        "p0Batch11": {
+          "record": "development/P0_RECONCILIATION_BATCH_11.md",
+          "status": "24 detailed late-mission/strategic requirement reviews plus source anchor links; no implementation or geographic change",
+          "currentInventory": 589
         }
       }
     },
@@ -233,6 +251,11 @@
           "record": "development/P0_RECONCILIATION_BATCH_10.md",
           "status": "38 historical-source scene scenarios and 11 heading-only gaps; approval, implementation, runtime tests and private publication remain unverified",
           "currentInventory": 580
+        },
+        "p0Batch11": {
+          "record": "development/P0_RECONCILIATION_BATCH_11.md",
+          "status": "24 detailed late-mission/strategic requirement reviews plus source anchor links; no implementation or geographic change",
+          "currentInventory": 589
         }
       }
     },
@@ -248,6 +271,10 @@
           "record": "development/P0_RECONCILIATION_BATCH_07.md",
           "trace": "development/asset_artifact_trace.json",
           "status": "Exact emblem sources visually verified; historical forms and media labeled; production application, rights, rendered verification and external release pending"
+        },
+        "p0Batch11": {
+          "record": "development/P0_RECONCILIATION_BATCH_11.md",
+          "status": "Recovered officer continuity and M16 automatic activation clarification; exact scenes and downstream implementation remain pending"
         }
       }
     },
@@ -311,6 +338,11 @@
         "p0Batch05": {
           "record": "development/P0_RECONCILIATION_BATCH_05.md",
           "status": "M01–19 shared geography review; legacy/current distinction, missing road bends and local placements explicit; calibration and runtime parity pending"
+        },
+        "p0Batch11": {
+          "record": "development/P0_RECONCILIATION_BATCH_11.md",
+          "status": "24 detailed late-mission/strategic requirement reviews plus source anchor links; no implementation or geographic change",
+          "currentInventory": 589
         }
       }
     },
@@ -374,6 +406,11 @@
         "p0Batch05": {
           "record": "development/P0_RECONCILIATION_BATCH_05.md",
           "status": "M01–19 shared geography review; legacy/current distinction, missing road bends and local placements explicit; calibration and runtime parity pending"
+        },
+        "p0Batch11": {
+          "record": "development/P0_RECONCILIATION_BATCH_11.md",
+          "status": "24 detailed late-mission/strategic requirement reviews plus source anchor links; no implementation or geographic change",
+          "currentInventory": 589
         }
       }
     },
@@ -502,6 +539,11 @@
           "record": "development/P0_RECONCILIATION_BATCH_10.md",
           "status": "38 historical-source scene scenarios and 11 heading-only gaps; approval, implementation, runtime tests and private publication remain unverified",
           "currentInventory": 580
+        },
+        "p0Batch11": {
+          "record": "development/P0_RECONCILIATION_BATCH_11.md",
+          "status": "24 detailed late-mission/strategic requirement reviews plus source anchor links; no implementation or geographic change",
+          "currentInventory": 589
         }
       }
     },
@@ -548,6 +590,11 @@
           "record": "development/P0_RECONCILIATION_BATCH_10.md",
           "status": "38 historical-source scene scenarios and 11 heading-only gaps; approval, implementation, runtime tests and private publication remain unverified",
           "currentInventory": 580
+        },
+        "p0Batch11": {
+          "record": "development/P0_RECONCILIATION_BATCH_11.md",
+          "status": "24 detailed late-mission/strategic requirement reviews plus source anchor links; no implementation or geographic change",
+          "currentInventory": 589
         }
       }
     },
@@ -634,6 +681,11 @@
           "record": "development/P0_RECONCILIATION_BATCH_10.md",
           "status": "38 historical-source scene scenarios and 11 heading-only gaps; approval, implementation, runtime tests and private publication remain unverified",
           "currentInventory": 580
+        },
+        "p0Batch11": {
+          "record": "development/P0_RECONCILIATION_BATCH_11.md",
+          "status": "24 detailed late-mission/strategic requirement reviews plus source anchor links; no implementation or geographic change",
+          "currentInventory": 589
         }
       }
     }
