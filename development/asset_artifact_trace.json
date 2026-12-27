@@ -118,6 +118,55 @@
       "bytes": 489328,
       "status": "owner-approved governing outdoor reference; bytes hash verified",
       "notes": "JACK-ANIM-02; private source; no weapon approval or production/release verification"
+    },
+    {
+      "file": "IMG_0105.jpeg",
+      "sha256": "6408b6c363aa3aabf84498858f0871091bfea702a6a705bdf38ebb6fb23c3024",
+      "bytes": 58429,
+      "status": "owner-supplied supplemental facial reference",
+      "notes": "JACK-ANIM-03; solo male face reference; private Library only; production and release pending"
+    },
+    {
+      "file": "IMG_0519.jpeg",
+      "sha256": "ad7244e460ca1a22bb7dc54dcf255394fd442ecaf009cc70642af41be9afeaf5",
+      "bytes": 567985,
+      "status": "owner-supplied supplemental facial reference",
+      "notes": "JACK-ANIM-03; solo male face reference; private Library only; production and release pending"
+    },
+    {
+      "file": "IMG_6979.webp",
+      "sha256": "737eae6a8bfabc15d7770b7514834875a82c81396b4c0111913d235987154cea",
+      "bytes": 35172,
+      "status": "owner-supplied supplemental facial reference",
+      "notes": "JACK-ANIM-03; solo male face reference; private Library only; production and release pending"
+    },
+    {
+      "file": "IMG_1621.jpeg",
+      "sha256": "bf2b9bb9096a7f0d6b9d6bf0d06c1ed9428317877c1afc5dd27d3e9186362c17",
+      "bytes": 563146,
+      "status": "owner-supplied supplemental facial reference",
+      "notes": "JACK-ANIM-03; male at left; face reference only; private Library only; production and release pending"
+    },
+    {
+      "file": "IMG_1652.jpeg",
+      "sha256": "4f476315e596efd81d1fb9ecbee3ed987b71b1d932b24612be349a593c12f905",
+      "bytes": 415000,
+      "status": "owner-supplied supplemental facial reference",
+      "notes": "JACK-ANIM-03; male at left; face reference only; private Library only; production and release pending"
+    },
+    {
+      "file": "IMG_8432(1).webp",
+      "sha256": "6f56213b9af1c6878a625f71a91851df571018858e504a19a8d12d8984754c9c",
+      "bytes": 127028,
+      "status": "owner-supplied supplemental facial reference",
+      "notes": "JACK-ANIM-03; male at right; face reference only; private Library only; production and release pending"
+    },
+    {
+      "file": "IMG_8430.webp",
+      "sha256": "56c4c785284e02710d53f85df0b377c64f88806996fd112f91ce652f7f4d25c8",
+      "bytes": 140932,
+      "status": "owner-supplied supplemental facial reference",
+      "notes": "JACK-ANIM-03; male at right; face reference only; private Library only; production and release pending"
     }
   ],
   "materials": [

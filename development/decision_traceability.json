@@ -1168,6 +1168,62 @@
           "status": "sampled generated reference-guided motion; owner review and production tests pending"
         }
       ]
+    },
+    {
+      "id": "JACK-ANIM-03",
+      "decision": "Additional facial references and locomotion refinement",
+      "approval_evidence": {
+        "reference": "Direct owner instruction 2026-12-27, seven photos supplied",
+        "original_source_verification": "exact original bytes verified; source files remain private"
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+      "mission_scene_links": [],
+      "requirement_ids": [
+        "DS-CHARACTER-05-001",
+        "DS-CHARACTER-05-011",
+        "DS-ANIMATION-06-002",
+        "DS-ANIMATION-06-013",
+        "DS-ANIMATION-06-014",
+        "DS-EMOTION-EXPRESSION-004"
+      ],
+      "impact_assessment": "Reference and isolated locomotion study only; no changes to mission, dialogue, atlas, gameplay, wardrobe, weapon or age progression.",
+      "affected_artifacts": [
+        "master",
+        "requirements",
+        "characters",
+        "art_audio",
+        "marketing_pitch",
+        "sponsorship",
+        "engineering",
+        "tests",
+        "command_center"
+      ],
+      "artifact_links": [
+        {
+          "component": "decision",
+          "location": "development/decisions/JACK-ANIM-03.md",
+          "status": "authorized direction recorded"
+        },
+        {
+          "component": "reference inventory",
+          "location": "sponsorship/cinematic/asset-register.json",
+          "status": "private fingerprints verified"
+        },
+        {
+          "component": "review",
+          "location": "sponsorship/cinematic/jack/photoreal-study-v7.json",
+          "status": "concept review pending"
+        }
+      ],
+      "contradictions": [],
+      "verification": "Original reference bytes verified; production likeness and physical motion pending",
+      "implementation": "Generated concept only; gameplay unverified",
+      "tests": [
+        {
+          "id": "JACK-PHOTO-07",
+          "status": "private visual concept, no production acceptance"
+        }
+      ]
     }
   ],
   "dialogue_audit": {

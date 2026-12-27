@@ -799,6 +799,11 @@
           "source": "sponsorship/cinematic/jack/photoreal-study-v6.json",
           "finding": "Four sampled frames show seated posture, forward weight shift, rise and walking; low rounded curved-brim cap and dark field clothing broadly match reference. Exact likeness, contacts, gear and continuous natural motion remain unverified; unloaded for locomotion isolation.",
           "stage": "preliminary concept; task remains open"
+        },
+        {
+          "source": "sponsorship/cinematic/jack/photoreal-study-v7.json",
+          "finding": "No-cap neutral, capped alert and capped fatigued close-ups. Specific facial structure, blue-gray eyes and beard detail apparent; outdoor cheeks/jaw, cap crown and consistent likeness require owner review. Five sampled frames show approach, deceleration/stop impression and lowering into crouch; head turn subtle; feet cropped near end, no reliable grounding or character likeness validation at this resolution.",
+          "stage": "preliminary generated visual concept; task remains open"
         }
       ],
       "approval_required": false,
@@ -1013,6 +1018,11 @@
           "source": "sponsorship/cinematic/jack/photoreal-study-v6.json",
           "finding": "Four sampled frames show seated posture, forward weight shift, rise and walking; low rounded curved-brim cap and dark field clothing broadly match reference. Exact likeness, contacts, gear and continuous natural motion remain unverified; unloaded for locomotion isolation.",
           "stage": "preliminary concept; task remains open"
+        },
+        {
+          "source": "sponsorship/cinematic/jack/photoreal-study-v7.json",
+          "finding": "No-cap neutral, capped alert and capped fatigued close-ups. Specific facial structure, blue-gray eyes and beard detail apparent; outdoor cheeks/jaw, cap crown and consistent likeness require owner review. Five sampled frames show approach, deceleration/stop impression and lowering into crouch; head turn subtle; feet cropped near end, no reliable grounding or character likeness validation at this resolution.",
+          "stage": "preliminary generated visual concept; task remains open"
         }
       ],
       "approval_required": false,
@@ -1457,6 +1467,11 @@
           "source": "sponsorship/cinematic/jack/photoreal-study-v6.json",
           "finding": "Four sampled frames show seated posture, forward weight shift, rise and walking; low rounded curved-brim cap and dark field clothing broadly match reference. Exact likeness, contacts, gear and continuous natural motion remain unverified; unloaded for locomotion isolation.",
           "stage": "preliminary concept; task remains open"
+        },
+        {
+          "source": "sponsorship/cinematic/jack/photoreal-study-v7.json",
+          "finding": "No-cap neutral, capped alert and capped fatigued close-ups. Specific facial structure, blue-gray eyes and beard detail apparent; outdoor cheeks/jaw, cap crown and consistent likeness require owner review. Five sampled frames show approach, deceleration/stop impression and lowering into crouch; head turn subtle; feet cropped near end, no reliable grounding or character likeness validation at this resolution.",
+          "stage": "preliminary generated visual concept; task remains open"
         }
       ],
       "approval_required": false
@@ -1553,10 +1568,16 @@
       "production": "not verified"
     },
     "jack_photoreal_study": {
-      "status": "private generated concept; owner review pending; not production",
-      "source": "sponsorship/cinematic/jack/photoreal-study-v6.json",
-      "duration_s": 3.375,
-      "production": "not rig-driven or game capture"
+      "status": "private generated facial and movement concept; owner review pending; not production",
+      "source": "sponsorship/cinematic/jack/photoreal-study-v7.json",
+      "duration_s": 3.208333,
+      "production": "not rig-driven or gameplay"
+    },
+    "jack_facial_refinement": {
+      "status": "authorized direction; generated review pending",
+      "source": "development/decisions/JACK-ANIM-03.md",
+      "study": "sponsorship/cinematic/jack/photoreal-study-v7.json",
+      "privacy": "raw photographs remain private Library only"
     }
   }
 }

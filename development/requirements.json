@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "9b1e5fc3a9b9a74c1dc0729c0789218472913866",
+  "source_blob": "dc5f48cbd755878719fd66478f8e9e9d31d19185",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -3053,7 +3053,8 @@
       "evidence": [],
       "design_decision_refs": [
         "JACK-ANIM-01",
-        "JACK-ANIM-02"
+        "JACK-ANIM-02",
+        "JACK-ANIM-03"
       ]
     },
     {
@@ -5139,7 +5140,8 @@
       "evidence": [],
       "design_decision_refs": [
         "JACK-ANIM-01",
-        "JACK-ANIM-02"
+        "JACK-ANIM-02",
+        "JACK-ANIM-03"
       ]
     },
     {
@@ -5353,7 +5355,8 @@
       "evidence": [],
       "design_decision_refs": [
         "JACK-ANIM-01",
-        "JACK-ANIM-02"
+        "JACK-ANIM-02",
+        "JACK-ANIM-03"
       ]
     },
     {
@@ -6536,7 +6539,8 @@
       "evidence": [],
       "design_decision_refs": [
         "JACK-ANIM-01",
-        "JACK-ANIM-02"
+        "JACK-ANIM-02",
+        "JACK-ANIM-03"
       ]
     },
     {
@@ -6783,7 +6787,8 @@
       "evidence": [],
       "design_decision_refs": [
         "JACK-ANIM-01",
-        "JACK-ANIM-02"
+        "JACK-ANIM-02",
+        "JACK-ANIM-03"
       ]
     },
     {
@@ -6808,7 +6813,8 @@
       "evidence": [],
       "design_decision_refs": [
         "JACK-ANIM-01",
-        "JACK-ANIM-02"
+        "JACK-ANIM-02",
+        "JACK-ANIM-03"
       ]
     },
     {
@@ -14953,6 +14959,22 @@
       "source": "development/decisions/JACK-ANIM-02.md",
       "reference_summary": "IMG_0305.jpeg governs cap and outdoor field appearance; preserve family identity and prior motion approvals.",
       "implementation": "V6 private generated locomotion concept only; no rig or gameplay integration.",
+      "requirement_ids": [
+        "DS-CHARACTER-05-001",
+        "DS-CHARACTER-05-011",
+        "DS-ANIMATION-06-002",
+        "DS-ANIMATION-06-013",
+        "DS-ANIMATION-06-014",
+        "DS-EMOTION-EXPRESSION-004"
+      ]
+    },
+    {
+      "id": "JACK-ANIM-03",
+      "title": "Jack Mercer · facial likeness refinement and locomotion",
+      "status": "approved refinement direction; new concept review and production verification pending",
+      "source": "development/decisions/JACK-ANIM-03.md",
+      "reference_summary": "Seven supplemental private male face references; preserve JACK-ANIM-02 outdoor cap and wardrobe.",
+      "implementation": "Private generated studies only; 53 approved technical actions retained.",
       "requirement_ids": [
         "DS-CHARACTER-05-001",
         "DS-CHARACTER-05-011",

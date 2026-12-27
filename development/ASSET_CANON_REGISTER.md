@@ -48,3 +48,7 @@ Two owner-approved Jack source reference images recovered and fingerprinted in `
 
 ### JACK-ANIM-02 — governing outdoor reference (2026-12-27)
 IMG_0305.jpeg governs outdoor cap and field appearance (SHA-256 `459f84f4ca98162cc8ae49ae0856199e0c71f8433582a2a2f3f170e7ab296439`). Retain approved breakfast identity and IMG_0304 supplementary pose/context reference. V5 outdoor cap superseded; retain motion evidence only. V6 is private generated concept; not production or release acceptance. No weapon/inventory approval or sponsor distribution.
+
+
+### JACK-ANIM-03 — additional facial references (2026-12-27)
+Seven owner-supplied private facial references recorded by exact fingerprint in `development/decisions/JACK-ANIM-03.md`; use male subject faces only. Keep outdoor appearance governed by JACK-ANIM-02, 53 approved Actions and existing chronology unchanged. All new generated likeness and movement concepts require owner review; no raw personal photo redistribution, no sponsor release.

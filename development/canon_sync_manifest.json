@@ -63,7 +63,8 @@
           "record": "development/decisions/JACK-ANIM-01.md",
           "scope": "approved reference pair and technical motion V4 direction; production, runtime or publication closure not inferred"
         },
-        "jackAnim02": "development/decisions/JACK-ANIM-02.md; approved visual direction only, production verification pending"
+        "jackAnim02": "development/decisions/JACK-ANIM-02.md; approved visual direction only, production verification pending",
+        "jackAnim03": "development/decisions/JACK-ANIM-03.md; approved refinement only; production pending"
       }
     },
     {
@@ -157,7 +158,8 @@
           "record": "development/decisions/JACK-ANIM-01.md",
           "scope": "approved reference pair and technical motion V4 direction; production, runtime or publication closure not inferred"
         },
-        "jackAnim02": "development/decisions/JACK-ANIM-02.md; approved visual direction only, production verification pending"
+        "jackAnim02": "development/decisions/JACK-ANIM-02.md; approved visual direction only, production verification pending",
+        "jackAnim03": "development/decisions/JACK-ANIM-03.md; approved refinement only; production pending"
       }
     },
     {
@@ -372,7 +374,8 @@
           "record": "development/decisions/JACK-ANIM-01.md",
           "scope": "approved reference pair and technical motion V4 direction; production, runtime or publication closure not inferred"
         },
-        "jackAnim02": "development/decisions/JACK-ANIM-02.md; approved visual direction only, production verification pending"
+        "jackAnim02": "development/decisions/JACK-ANIM-02.md; approved visual direction only, production verification pending",
+        "jackAnim03": "development/decisions/JACK-ANIM-03.md; approved refinement only; production pending"
       }
     },
     {
@@ -690,7 +693,8 @@
           "record": "development/decisions/JACK-ANIM-01.md",
           "scope": "approved reference pair and technical motion V4 direction; production, runtime or publication closure not inferred"
         },
-        "jackAnim02": "development/decisions/JACK-ANIM-02.md; approved visual direction only, production verification pending"
+        "jackAnim02": "development/decisions/JACK-ANIM-02.md; approved visual direction only, production verification pending",
+        "jackAnim03": "development/decisions/JACK-ANIM-03.md; approved refinement only; production pending"
       }
     },
     {
@@ -752,7 +756,8 @@
           "record": "development/decisions/JACK-ANIM-01.md",
           "scope": "approved reference pair and technical motion V4 direction; production, runtime or publication closure not inferred"
         },
-        "jackAnim02": "development/decisions/JACK-ANIM-02.md; approved visual direction only, production verification pending"
+        "jackAnim02": "development/decisions/JACK-ANIM-02.md; approved visual direction only, production verification pending",
+        "jackAnim03": "development/decisions/JACK-ANIM-03.md; approved refinement only; production pending"
       }
     },
     {
@@ -819,7 +824,8 @@
           "record": "development/decisions/JACK-ANIM-01.md",
           "scope": "approved reference pair and technical motion V4 direction; production, runtime or publication closure not inferred"
         },
-        "jackAnim02": "development/decisions/JACK-ANIM-02.md; approved visual direction only, production verification pending"
+        "jackAnim02": "development/decisions/JACK-ANIM-02.md; approved visual direction only, production verification pending",
+        "jackAnim03": "development/decisions/JACK-ANIM-03.md; approved refinement only; production pending"
       }
     },
     {
@@ -934,7 +940,8 @@
           "record": "development/decisions/JACK-ANIM-01.md",
           "scope": "approved reference pair and technical motion V4 direction; production, runtime or publication closure not inferred"
         },
-        "jackAnim02": "development/decisions/JACK-ANIM-02.md; approved visual direction only, production verification pending"
+        "jackAnim02": "development/decisions/JACK-ANIM-02.md; approved visual direction only, production verification pending",
+        "jackAnim03": "development/decisions/JACK-ANIM-03.md; approved refinement only; production pending"
       }
     },
     {
@@ -1062,7 +1069,8 @@
           "record": "development/decisions/JACK-ANIM-01.md",
           "scope": "approved reference pair and technical motion V4 direction; production, runtime or publication closure not inferred"
         },
-        "jackAnim02": "development/decisions/JACK-ANIM-02.md; approved visual direction only, production verification pending"
+        "jackAnim02": "development/decisions/JACK-ANIM-02.md; approved visual direction only, production verification pending",
+        "jackAnim03": "development/decisions/JACK-ANIM-03.md; approved refinement only; production pending"
       }
     },
     {
@@ -1253,7 +1261,8 @@
           "record": "development/decisions/JACK-ANIM-01.md",
           "scope": "approved reference pair and technical motion V4 direction; production, runtime or publication closure not inferred"
         },
-        "jackAnim02": "development/decisions/JACK-ANIM-02.md; approved visual direction only, production verification pending"
+        "jackAnim02": "development/decisions/JACK-ANIM-02.md; approved visual direction only, production verification pending",
+        "jackAnim03": "development/decisions/JACK-ANIM-03.md; approved refinement only; production pending"
       }
     }
   ],

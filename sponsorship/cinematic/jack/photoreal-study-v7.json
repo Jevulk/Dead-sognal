@@ -1,0 +1,41 @@
+{
+  "id": "JACK-PHOTO-07",
+  "decision": "JACK-ANIM-03",
+  "status": "private generated facial and movement concept; owner review pending; not production",
+  "portrait": {
+    "sha256": "436a80b5dde9a565df0b1aa106c45df485c9273d11ea6f44a0d9910398781616",
+    "resolution": [
+      1774,
+      887
+    ],
+    "source_references": [
+      "IMG_0105.jpeg",
+      "IMG_0519.jpeg",
+      "IMG_6979.webp",
+      "IMG_8432(1).webp",
+      "IMG_0305.jpeg"
+    ],
+    "review": "No-cap neutral, capped alert and capped fatigued close-ups. Specific facial structure, blue-gray eyes and beard detail apparent; outdoor cheeks/jaw, cap crown and consistent likeness require owner review."
+  },
+  "movement": {
+    "source_references": [
+      "IMG_0105.jpeg",
+      "IMG_6979.webp",
+      "IMG_8432(1).webp",
+      "IMG_0305.jpeg"
+    ],
+    "source_gif_sha256": "82dfc5351d5448e588806814435c1f423deae3fff2913422c531b05c9959ed53",
+    "mobile_mp4_sha256": "9da51c1a7fec17d35ef8284424f6e0420e965048c886d0c9e804058ea6c3c2ee",
+    "source_frames": 16,
+    "source_frame_duration_ms": 200,
+    "source_resolution": [
+      312,
+      312
+    ],
+    "export_duration_seconds": 3.208333,
+    "export_frames": 77,
+    "export_note": "Silent 24fps export repeats generated frames; no true 24fps production motion.",
+    "review": "Five sampled frames show approach, deceleration/stop impression and lowering into crouch; head turn subtle; feet cropped near end, no reliable grounding or character likeness validation at this resolution."
+  },
+  "remaining": "Owner review, close-up consistency, running and direction changes, production mesh/rig retarget, contact and gameplay; no sponsor release."
+}
