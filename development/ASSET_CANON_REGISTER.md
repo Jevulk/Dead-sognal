@@ -44,3 +44,7 @@ Both exact original emblems recovered from saved files, visually matched to lock
 
 ## JACK-ANIM-01 (2026-12-27)
 Two owner-approved Jack source reference images recovered and fingerprinted in `development/asset_artifact_trace.json` and `sponsorship/cinematic/asset-register.json`. Retain private originals. Generated motion studies are separate derivatives and not approval of actual skinning, production visuals, rights or release. See `development/decisions/JACK-ANIM-01.md`.
+
+
+### JACK-ANIM-02 — governing outdoor reference (2026-12-27)
+IMG_0305.jpeg governs outdoor cap and field appearance (SHA-256 `459f84f4ca98162cc8ae49ae0856199e0c71f8433582a2a2f3f170e7ab296439`). Retain approved breakfast identity and IMG_0304 supplementary pose/context reference. V5 outdoor cap superseded; retain motion evidence only. V6 is private generated concept; not production or release acceptance. No weapon/inventory approval or sponsor distribution.

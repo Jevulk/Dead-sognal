@@ -43,3 +43,7 @@ Original 90-second table remains historical direction; the private v1.37 treatme
 
 ## Jack identity and motion — JACK-ANIM-01 (2026-12-27)
 Owner approved the family breakfast man on right and supplied outdoor IMG_0304.jpeg as additional visual references; use both consistently with B144/B149. V4 technical movement direction accepted (53 Actions). Private photorealistic movement study only, clearly labeled concept; production mesh, gameplay and final trailer acceptance pending. No sponsor distribution, public release, unsupported footage claims or expense.
+
+
+### JACK-ANIM-02 — governing outdoor reference (2026-12-27)
+IMG_0305.jpeg governs outdoor cap and field appearance (SHA-256 `459f84f4ca98162cc8ae49ae0856199e0c71f8433582a2a2f3f170e7ab296439`). Retain approved breakfast identity and IMG_0304 supplementary pose/context reference. V5 outdoor cap superseded; retain motion evidence only. V6 is private generated concept; not production or release acceptance. No weapon/inventory approval or sponsor distribution.

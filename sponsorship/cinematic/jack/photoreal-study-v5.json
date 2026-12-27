@@ -1,7 +1,7 @@
 {
   "id": "JACK-PHOTO-05",
   "decision": "JACK-ANIM-01",
-  "status": "private generated photorealistic visual motion concept; not owner-approved final visuals or gameplay",
+  "status": "historical motion concept; outdoor cap/field look superseded by JACK-ANIM-02; not current appearance or release footage",
   "source_reference_fingerprints": [
     "a49502db717ea57d7eee8b276f82dd841a099c573075b74b3f3dff089f2c3e23",
     "5f0f3ba399a0ff490354fab67e4084063a651e989712b39b355bc30f10621930"
@@ -18,5 +18,6 @@
   "export_frames": 52,
   "export_note": "24fps presentation from twelve generated frames; repeated frames, not native 24fps motion. Silent.",
   "visual_review": "Five sampled frames show seated resting posture, rise of hands, bowed head and return; broadly consistent face/wardrobe and stage. Exact per-frame hand and skin contact and identity fidelity not independently validated.",
-  "remaining": "production rig retarget, pose/physics/contact, consistent identity through all angles, skin and facial motion, engine performance and owner review. No new expense or 4K; no sponsor outreach."
+  "remaining": "production rig retarget, pose/physics/contact, consistent identity through all angles, skin and facial motion, engine performance and owner review. No new expense or 4K; no sponsor outreach.",
+  "visual_correction": "development/decisions/JACK-ANIM-02.md"
 }

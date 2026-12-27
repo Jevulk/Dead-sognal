@@ -19,3 +19,6 @@ Approved and recorded: identity pair and motion design/technical V4 direction. A
 
 ## Acceptance trace
 Existing design requirements DS-CHARACTER-05, DS-ANIMATION-06, DS-EMOTION-EXPRESSION and DS-EMOTION-03A remain open for engineering decomposition, production integration and acceptance. Maintain current requirement IDs and source clauses; link this approved decision without promoting blocked implementation or tests. Test exact visual continuity across age/wardrobe, authentic joint/hand/face positions and body scale, contact/no sliding/clipping, natural motion/transition, facial and body context in both cinematics and gameplay, and engine performance. Marketing/proposal can privately use only clearly labeled concept material pending final review; no claim of playable capture or production implementation. E04/E16/E17 remain open pending production assets and verification.
+
+## Later outdoor visual clarification
+JACK-ANIM-02 (2026-12-27) governs default outdoor field appearance and cap; previous IMG_0304.jpeg remains supplementary contextual source. Family likeness and all 53 approved technical Actions remain intact. See JACK-ANIM-02.md. V5 generated seated motion is historical only for visual styling.

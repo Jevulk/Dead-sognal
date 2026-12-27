@@ -1,0 +1,22 @@
+{
+  "id": "JACK-PHOTO-06",
+  "decision": "JACK-ANIM-02",
+  "status": "private generated concept; owner review pending; not production",
+  "source_reference_fingerprints": [
+    "459f84f4ca98162cc8ae49ae0856199e0c71f8433582a2a2f3f170e7ab296439",
+    "5f0f3ba399a0ff490354fab67e4084063a651e989712b39b355bc30f10621930"
+  ],
+  "source_gif_sha256": "03108fbf969392a98d3116c9ab62fdc42f493c6ef24220a1e411c3c69c677e2b",
+  "mobile_mp4_sha256": "e48f121b03e708a56e7ab9051ed1d3dd23b1ff6665ef2cc7677bbaf671c0c597",
+  "source_frames": 16,
+  "source_frame_duration_ms": 210,
+  "source_resolution": [
+    312,
+    312
+  ],
+  "export_duration_seconds": 3.375,
+  "export_frames": 81,
+  "export_note": "24fps video repeats generated frames; no native 24fps motion, silent low-resolution preview.",
+  "visual_review": "Four sampled frames show seated posture, forward weight shift, rise and walking; low rounded curved-brim cap and dark field clothing broadly match reference. Exact likeness, contacts, gear and continuous natural motion remain unverified; unloaded for locomotion isolation.",
+  "remaining": "Owner review, production asset and rig retarget, contact/physics, game performance and final 4K gates. No extra cost."
+}

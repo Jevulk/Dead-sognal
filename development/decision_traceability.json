@@ -1110,6 +1110,64 @@
           "status": "technical proxy only; 53 actions"
         }
       ]
+    },
+    {
+      "id": "JACK-ANIM-02",
+      "decision": "IMG_0305 governing outdoor cap and field appearance",
+      "approval_evidence": {
+        "reference": "Direct owner instruction 2026-12-27; preserve approved visuals; supplied IMG_0305.jpeg",
+        "original_source_verification": "Original private bytes verified"
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+      "mission_scene_links": [],
+      "requirement_ids": [
+        "DS-CHARACTER-05-001",
+        "DS-CHARACTER-05-011",
+        "DS-ANIMATION-06-002",
+        "DS-ANIMATION-06-013",
+        "DS-ANIMATION-06-014",
+        "DS-EMOTION-EXPRESSION-004"
+      ],
+      "impact_assessment": "Reference priority only; no story, mission, dialogue, geography, inventory or gameplay changes.",
+      "affected_artifacts": [
+        "master",
+        "requirements",
+        "characters",
+        "art_audio",
+        "marketing_pitch",
+        "sponsorship",
+        "engineering",
+        "tests",
+        "command_center"
+      ],
+      "artifact_links": [
+        {
+          "component": "decision",
+          "location": "development/decisions/JACK-ANIM-02.md",
+          "status": "approved and recorded"
+        },
+        {
+          "component": "reference",
+          "location": "sponsorship/cinematic/asset-register.json",
+          "status": "original bytes verified; private"
+        },
+        {
+          "component": "visual study",
+          "location": "sponsorship/cinematic/jack/photoreal-study-v6.json",
+          "status": "generated concept; review pending"
+        }
+      ],
+      "contradictions": [
+        "V5 outdoor cap superseded; other previously approved references and 53 technical actions preserved"
+      ],
+      "verification": "approved direction and exact source bytes; sampled concept frames only",
+      "implementation": "production mesh and game implementation unverified",
+      "tests": [
+        {
+          "id": "JACK-PHOTO-06",
+          "status": "sampled generated reference-guided motion; owner review and production tests pending"
+        }
+      ]
     }
   ],
   "dialogue_audit": {

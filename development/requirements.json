@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "313a9339b44c77a0cd8e308feb2da38271a4de85",
+  "source_blob": "9b1e5fc3a9b9a74c1dc0729c0789218472913866",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -3052,7 +3052,8 @@
       },
       "evidence": [],
       "design_decision_refs": [
-        "JACK-ANIM-01"
+        "JACK-ANIM-01",
+        "JACK-ANIM-02"
       ]
     },
     {
@@ -5137,7 +5138,8 @@
       },
       "evidence": [],
       "design_decision_refs": [
-        "JACK-ANIM-01"
+        "JACK-ANIM-01",
+        "JACK-ANIM-02"
       ]
     },
     {
@@ -5350,7 +5352,8 @@
       },
       "evidence": [],
       "design_decision_refs": [
-        "JACK-ANIM-01"
+        "JACK-ANIM-01",
+        "JACK-ANIM-02"
       ]
     },
     {
@@ -6532,7 +6535,8 @@
       },
       "evidence": [],
       "design_decision_refs": [
-        "JACK-ANIM-01"
+        "JACK-ANIM-01",
+        "JACK-ANIM-02"
       ]
     },
     {
@@ -6778,7 +6782,8 @@
       },
       "evidence": [],
       "design_decision_refs": [
-        "JACK-ANIM-01"
+        "JACK-ANIM-01",
+        "JACK-ANIM-02"
       ]
     },
     {
@@ -6802,7 +6807,8 @@
       },
       "evidence": [],
       "design_decision_refs": [
-        "JACK-ANIM-01"
+        "JACK-ANIM-01",
+        "JACK-ANIM-02"
       ]
     },
     {
@@ -14919,7 +14925,7 @@
       "title": "Jack Mercer · approved likeness and animation direction",
       "status": "approved design; V4 technical proxy accepted; production/game implementation unverified",
       "source": "development/decisions/JACK-ANIM-01.md",
-      "reference_summary": "Owner confirmed breakfast man on right and IMG_0304.jpeg as approved visual references. Preserve identity, age, field cap/wardrobe; 53 technical Actions including corrected seated arms, crossed-leg shoulder lean and casual interactions.",
+      "reference_summary": "Owner confirmed breakfast man on right and IMG_0304.jpeg as approved visual references. Preserve identity, age, field cap/wardrobe; 53 technical Actions including corrected seated arms, crossed-leg shoulder lean and casual interactions. JACK-ANIM-02 controls outdoor cap and field look; IMG_0304 remains supplementary.",
       "implementation": "Partial geometric proxy only; physical contact, production likeness, engine and visual acceptance pending.",
       "requirement_ids": [
         "DS-CHARACTER-05-001",
@@ -14938,6 +14944,22 @@
         "DS-EMOTION-EXPRESSION-003",
         "DS-EMOTION-EXPRESSION-004",
         "DS-EMOTION-03A-024"
+      ]
+    },
+    {
+      "id": "JACK-ANIM-02",
+      "title": "Jack Mercer · governing outdoor appearance",
+      "status": "approved reference direction; production unverified",
+      "source": "development/decisions/JACK-ANIM-02.md",
+      "reference_summary": "IMG_0305.jpeg governs cap and outdoor field appearance; preserve family identity and prior motion approvals.",
+      "implementation": "V6 private generated locomotion concept only; no rig or gameplay integration.",
+      "requirement_ids": [
+        "DS-CHARACTER-05-001",
+        "DS-CHARACTER-05-011",
+        "DS-ANIMATION-06-002",
+        "DS-ANIMATION-06-013",
+        "DS-ANIMATION-06-014",
+        "DS-EMOTION-EXPRESSION-004"
       ]
     }
   ]

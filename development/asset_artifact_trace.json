@@ -110,7 +110,14 @@
       "sha256": "a49502db717ea57d7eee8b276f82dd841a099c573075b74b3f3dff089f2c3e23",
       "bytes": 90678,
       "status": "owner-approved outdoor Jack visual reference; bytes hash verified",
-      "notes": "JACK-ANIM-01; private source; production mesh/release not verified"
+      "notes": "JACK-ANIM-01; private source; production mesh/release not verified; JACK-ANIM-02 clarifies supplementary role, not governing cap"
+    },
+    {
+      "file": "IMG_0305.jpeg",
+      "sha256": "459f84f4ca98162cc8ae49ae0856199e0c71f8433582a2a2f3f170e7ab296439",
+      "bytes": 489328,
+      "status": "owner-approved governing outdoor reference; bytes hash verified",
+      "notes": "JACK-ANIM-02; private source; no weapon approval or production/release verification"
     }
   ],
   "materials": [

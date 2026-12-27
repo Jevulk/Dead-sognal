@@ -794,6 +794,11 @@
           "source": "sponsorship/cinematic/jack/photoreal-study-v5.json",
           "finding": "2.16s, 12 source frames, 352x352 private reference-guided seated emotional motion concept, decoded mobile MP4 and sampled frames reviewed. Not production rig or game capture; exact likeness and full cinematic acceptance not verified.",
           "stage": "preliminary generated visual concept; task remains open"
+        },
+        {
+          "source": "sponsorship/cinematic/jack/photoreal-study-v6.json",
+          "finding": "Four sampled frames show seated posture, forward weight shift, rise and walking; low rounded curved-brim cap and dark field clothing broadly match reference. Exact likeness, contacts, gear and continuous natural motion remain unverified; unloaded for locomotion isolation.",
+          "stage": "preliminary concept; task remains open"
         }
       ],
       "approval_required": false,
@@ -1003,6 +1008,11 @@
           "source": "sponsorship/cinematic/jack/photoreal-study-v5.json",
           "finding": "2.16s, 12 source frames, 352x352 private reference-guided seated emotional motion concept, decoded mobile MP4 and sampled frames reviewed. Not production rig or game capture; exact likeness and full cinematic acceptance not verified.",
           "stage": "preliminary generated visual concept; task remains open"
+        },
+        {
+          "source": "sponsorship/cinematic/jack/photoreal-study-v6.json",
+          "finding": "Four sampled frames show seated posture, forward weight shift, rise and walking; low rounded curved-brim cap and dark field clothing broadly match reference. Exact likeness, contacts, gear and continuous natural motion remain unverified; unloaded for locomotion isolation.",
+          "stage": "preliminary concept; task remains open"
         }
       ],
       "approval_required": false,
@@ -1442,6 +1452,11 @@
           "source": "sponsorship/cinematic/jack/photoreal-study-v5.json",
           "finding": "2.16s, 12 source frames, 352x352 private reference-guided seated emotional motion concept, decoded mobile MP4 and sampled frames reviewed. Not production rig or game capture; exact likeness and full cinematic acceptance not verified.",
           "stage": "preliminary generated visual concept; task remains open"
+        },
+        {
+          "source": "sponsorship/cinematic/jack/photoreal-study-v6.json",
+          "finding": "Four sampled frames show seated posture, forward weight shift, rise and walking; low rounded curved-brim cap and dark field clothing broadly match reference. Exact likeness, contacts, gear and continuous natural motion remain unverified; unloaded for locomotion isolation.",
+          "stage": "preliminary concept; task remains open"
         }
       ],
       "approval_required": false
@@ -1508,7 +1523,7 @@
     "decision": "CPS-001",
     "approval": "approved 2026-12-27",
     "source": "sponsorship/CINEMATIC_PRODUCTION_STANDARD.md",
-    "implementation": "Jack Foundation 04 accepted as technical motion baseline (53 Actions). Owner approved both visual reference images; originals verified. Production skin/rig retarget, character likeness in motion, physics, engine and final cinematic acceptance remain open.",
+    "implementation": "Jack Foundation 04 accepted as technical motion baseline (53 Actions). Owner approved both visual reference images; originals verified. Production skin/rig retarget, character likeness in motion, physics, engine and final cinematic acceptance remain open. JACK-ANIM-02 reference priority recorded; V6 generated locomotion concept only.",
     "budget_usd": 0,
     "workflow": [
       "batched storyboard",
@@ -1528,19 +1543,20 @@
     "jack_seat_correction_source": "sponsorship/cinematic/jack/seat-correction/README.md",
     "jack_seat_approval": "Owner approved V4 technical motion direction on 2026-12-27; 53 actions, preserve source and corrected posture.",
     "jack_reference_approval": {
-      "status": "approved reference pair, exact original hashes verified",
+      "status": "approved governing outdoor reference plus prior supporting identity/pose references",
       "references": [
-        "Family-Breakfast.png (man on right)",
-        "IMG_0304.jpeg (outdoor Jack)"
+        "IMG_0305.jpeg (governing outdoor)",
+        "Family-Breakfast.png (man on right, identity/home)",
+        "IMG_0304.jpeg (supplementary)"
       ],
-      "source": "development/decisions/JACK-ANIM-01.md",
-      "production": "skinned mesh and photorealistic animation not verified"
+      "source": "development/decisions/JACK-ANIM-02.md",
+      "production": "not verified"
     },
     "jack_photoreal_study": {
-      "status": "private generated visual motion concept; review pending",
-      "source": "sponsorship/cinematic/jack/photoreal-study-v5.json",
-      "duration_s": 2.16,
-      "production": "not rig-driven or gameplay"
+      "status": "private generated concept; owner review pending; not production",
+      "source": "sponsorship/cinematic/jack/photoreal-study-v6.json",
+      "duration_s": 3.375,
+      "production": "not rig-driven or game capture"
     }
   }
 }
