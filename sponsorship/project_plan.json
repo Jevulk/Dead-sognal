@@ -750,7 +750,8 @@
       "dependencies": [
         "D03",
         "D04",
-        "D05"
+        "D05",
+        "E17"
       ],
       "status": "open",
       "evidence": [
@@ -962,6 +963,11 @@
           "source": "sponsorship/MOTION_FEASIBILITY.md",
           "finding": "Version 3 private actual animation: revised provisional Watcher geometry, wheel motion, street setting, practical lighting and timed environmental effect. Technical export verified; visual realism, phone/audio listening, approved model, rights and release clearance open.",
           "stage": "partial technical evidence; task remains open"
+        },
+        {
+          "source": "sponsorship/CINEMATIC_PRODUCTION_STANDARD.md",
+          "finding": "V7/V8 are private concept iterations; scale and visible movement corrections pending acceptance. Apply composition and motion approval gates before final 4K.",
+          "stage": "workflow approved; task remains open"
         }
       ],
       "approval_required": false,
@@ -1351,11 +1357,30 @@
       "status": "open",
       "evidence": [],
       "approval_required": false
+    },
+    {
+      "id": "E17",
+      "track": "Trailer",
+      "title": "Reusable cinematic production system and shared scale",
+      "priority": "P0",
+      "dependencies": [
+        "E03"
+      ],
+      "status": "open",
+      "evidence": [
+        {
+          "source": "sponsorship/CINEMATIC_PRODUCTION_STANDARD.md",
+          "finding": "CPS-001 approved; asset register, shared scale, reusable rigs/animations, preview workflow and measurable efficiency still require implementation and verification.",
+          "stage": "approved workflow; implementation open"
+        }
+      ],
+      "approval_required": false
     }
   ],
   "next": [
-    "E16",
+    "E17",
     "E04",
+    "E16",
     "G05",
     "B01",
     "C01",
@@ -1408,5 +1433,20 @@
     ],
     "trace": "development/asset_artifact_trace.json",
     "emblem_source_status": "both recovered; immutable SHA-256 fingerprints recorded; private originals only"
+  },
+  "cinematic_production": {
+    "decision": "CPS-001",
+    "approval": "approved 2026-12-27",
+    "source": "sponsorship/CINEMATIC_PRODUCTION_STANDARD.md",
+    "implementation": "open; no production system or new cinematic acceptance certified",
+    "budget_usd": 0,
+    "workflow": [
+      "batched storyboard",
+      "still composition approval",
+      "short low-resolution motion approval",
+      "4K final only after gates",
+      "batch private publication"
+    ],
+    "next_task": "E17"
   }
 }
