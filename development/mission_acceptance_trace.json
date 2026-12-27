@@ -55,12 +55,18 @@
       "requirement_ids": [
         "DS-HAVEN-FLEET-01",
         "DS-PLAY-01",
-        "DS-DIALOGUE-006"
+        "DS-DIALOGUE-006",
+        "DS-SCENE-M03-E01",
+        "DS-SCENE-M03-E02",
+        "DS-SCENE-M03-E03"
       ],
       "test_ids": [
         "TEST-DS-HAVEN-FLEET-01",
         "TEST-DS-PLAY-01",
-        "TEST-DS-DIALOGUE-006"
+        "TEST-DS-DIALOGUE-006",
+        "TEST-DS-SCENE-M03-E01",
+        "TEST-DS-SCENE-M03-E02",
+        "TEST-DS-SCENE-M03-E03"
       ],
       "gap": "Exact repair interaction/verification and scene tests not yet atomic.",
       "execution": "not verified"
@@ -70,12 +76,22 @@
       "requirement_ids": [
         "DS-CAMPAIGN-001",
         "DS-ATLAS-02",
-        "DS-HAVEN-FLEET-01"
+        "DS-HAVEN-FLEET-01",
+        "DS-SCENE-M04-E01",
+        "DS-SCENE-M04-E02",
+        "DS-SCENE-M04-E03",
+        "DS-SCENE-M04-E04",
+        "DS-SCENE-M04-E05"
       ],
       "test_ids": [
         "TEST-DS-CAMPAIGN-001",
         "TEST-DS-ATLAS-02",
-        "TEST-DS-HAVEN-FLEET-01"
+        "TEST-DS-HAVEN-FLEET-01",
+        "TEST-DS-SCENE-M04-E01",
+        "TEST-DS-SCENE-M04-E02",
+        "TEST-DS-SCENE-M04-E03",
+        "TEST-DS-SCENE-M04-E04",
+        "TEST-DS-SCENE-M04-E05"
       ],
       "gap": "Source scene actions recovered; exact tower/dam sightline, cinematic and safe cart interaction checks pending.",
       "execution": "not verified"
@@ -85,12 +101,20 @@
       "requirement_ids": [
         "DS-HAVEN-FLEET-01",
         "BASE-TRV-02",
-        "DS-PLAY-01"
+        "DS-PLAY-01",
+        "DS-SCENE-M05-E01",
+        "DS-SCENE-M05-E02",
+        "DS-SCENE-M05-E03",
+        "DS-SCENE-M05-E04"
       ],
       "test_ids": [
         "TEST-DS-HAVEN-FLEET-01",
         "TEST-BASE-TRV-02",
-        "TEST-DS-PLAY-01"
+        "TEST-DS-PLAY-01",
+        "TEST-DS-SCENE-M05-E01",
+        "TEST-DS-SCENE-M05-E02",
+        "TEST-DS-SCENE-M05-E03",
+        "TEST-DS-SCENE-M05-E04"
       ],
       "gap": "No-shot route, override denial and forty-minute continuity need mission-specific acceptance tests.",
       "execution": "not verified"
@@ -100,12 +124,20 @@
       "requirement_ids": [
         "DS-DIALOGUE-006",
         "DS-PLAY-03",
-        "DS-PLAY-06"
+        "DS-PLAY-06",
+        "DS-SCENE-M06-E01",
+        "DS-SCENE-M06-E02",
+        "DS-SCENE-M06-E03",
+        "DS-SCENE-M06-E04"
       ],
       "test_ids": [
         "TEST-DS-DIALOGUE-006",
         "TEST-DS-PLAY-03",
-        "TEST-DS-PLAY-06"
+        "TEST-DS-PLAY-06",
+        "TEST-DS-SCENE-M06-E01",
+        "TEST-DS-SCENE-M06-E02",
+        "TEST-DS-SCENE-M06-E03",
+        "TEST-DS-SCENE-M06-E04"
       ],
       "gap": "Unique Route 12 clue match, optional order and persistence need atomic tests.",
       "execution": "not verified"
@@ -115,12 +147,24 @@
       "requirement_ids": [
         "DS-DIALOGUE-006",
         "DS-PLAY-04",
-        "DS-PLAY-06"
+        "DS-PLAY-06",
+        "DS-SCENE-M07-E01",
+        "DS-SCENE-M07-E02",
+        "DS-SCENE-M07-E03",
+        "DS-SCENE-M07-E04",
+        "DS-SCENE-M07-E05",
+        "DS-SCENE-M07-E06"
       ],
       "test_ids": [
         "TEST-DS-DIALOGUE-006",
         "TEST-DS-PLAY-04",
-        "TEST-DS-PLAY-06"
+        "TEST-DS-PLAY-06",
+        "TEST-DS-SCENE-M07-E01",
+        "TEST-DS-SCENE-M07-E02",
+        "TEST-DS-SCENE-M07-E03",
+        "TEST-DS-SCENE-M07-E04",
+        "TEST-DS-SCENE-M07-E05",
+        "TEST-DS-SCENE-M07-E06"
       ],
       "gap": "Power puzzle, partial recording/replay and paper dependency need atomic tests.",
       "execution": "not verified"
@@ -131,13 +175,27 @@
         "DS-HUNT-01",
         "DS-PLAY-05",
         "DS-PLAY-06",
-        "BASE-SAVE-01"
+        "BASE-SAVE-01",
+        "DS-SCENE-M08-E01",
+        "DS-SCENE-M08-E02",
+        "DS-SCENE-M08-E03",
+        "DS-SCENE-M08-E04",
+        "DS-SCENE-M08-E05",
+        "DS-SCENE-M08-E06",
+        "DS-SCENE-M08-E07"
       ],
       "test_ids": [
         "TEST-DS-HUNT-01",
         "TEST-DS-PLAY-05",
         "TEST-DS-PLAY-06",
-        "TEST-BASE-SAVE-01"
+        "TEST-BASE-SAVE-01",
+        "TEST-DS-SCENE-M08-E01",
+        "TEST-DS-SCENE-M08-E02",
+        "TEST-DS-SCENE-M08-E03",
+        "TEST-DS-SCENE-M08-E04",
+        "TEST-DS-SCENE-M08-E05",
+        "TEST-DS-SCENE-M08-E06",
+        "TEST-DS-SCENE-M08-E07"
       ],
       "gap": "Finite ramp and pedestrian gate coverage, separate driver identities, no premature family reveal need scene tests.",
       "execution": "not verified"
@@ -146,11 +204,23 @@
       "mission": 9,
       "requirement_ids": [
         "DS-DIALOGUE-004",
-        "DS-CAMPAIGN-010"
+        "DS-CAMPAIGN-010",
+        "DS-SCENE-M09-E01",
+        "DS-SCENE-M09-E02",
+        "DS-SCENE-M09-E03",
+        "DS-SCENE-M09-E04",
+        "DS-SCENE-M09-E05",
+        "DS-SCENE-M09-E06"
       ],
       "test_ids": [
         "TEST-DS-DIALOGUE-004",
-        "TEST-DS-CAMPAIGN-010"
+        "TEST-DS-CAMPAIGN-010",
+        "TEST-DS-SCENE-M09-E01",
+        "TEST-DS-SCENE-M09-E02",
+        "TEST-DS-SCENE-M09-E03",
+        "TEST-DS-SCENE-M09-E04",
+        "TEST-DS-SCENE-M09-E05",
+        "TEST-DS-SCENE-M09-E06"
       ],
       "gap": "Approved rescue/refusal need explicit tests; six working cues, cue 02 absent.",
       "execution": "not verified"
@@ -159,11 +229,17 @@
       "mission": 10,
       "requirement_ids": [
         "DS-DIALOGUE-004",
-        "DS-PLAY-03"
+        "DS-PLAY-03",
+        "DS-SCENE-M10-E01",
+        "DS-SCENE-M10-E02",
+        "DS-SCENE-M10-E03"
       ],
       "test_ids": [
         "TEST-DS-DIALOGUE-004",
-        "TEST-DS-PLAY-03"
+        "TEST-DS-PLAY-03",
+        "TEST-DS-SCENE-M10-E01",
+        "TEST-DS-SCENE-M10-E02",
+        "TEST-DS-SCENE-M10-E03"
       ],
       "gap": "Maya draft wording, homecoming/wall checkpoint and elapsed time remain open.",
       "execution": "not verified",
@@ -179,7 +255,7 @@
       "test_ids": [
         "TEST-DS-MISSION-M11-01"
       ],
-      "gap": "Exact conversation cues, geometry, transition and HUD not locked.",
+      "gap": "Five heading-only scenes; approved institutional corruption/no combat/officer trust gate remains DS-MISSION-M11-01; no automatic M11 home return. M11→M12 transition and receiving-center placement unresolved.",
       "execution": "not verified"
     },
     {
@@ -194,7 +270,7 @@
         "TEST-DS-PLAY-03",
         "TEST-DS-PLAY-06"
       ],
-      "gap": "Missing records scene and home return, M11–12 intervening transition unresolved.",
+      "gap": "Six heading-only scenes; user locked mission direction and home return; no reconciled M12 dialogue rows. Recover corrected missing-records wording and approval, departure and cinematic home return; exact M11→M12 handoff unresolved.",
       "execution": "not verified"
     },
     {
@@ -331,5 +407,199 @@
       "DS-ATLAS-03"
     ],
     "runtime_verified": false
+  },
+  "scene_recovery_batch_10": {
+    "status": "38 source-anchored scene scenarios; 11 heading-only recovery gaps; not new approvals, complete mission acceptance, or gameplay evidence",
+    "requirements": [
+      "DS-SCENE-M03-E01",
+      "DS-SCENE-M03-E02",
+      "DS-SCENE-M03-E03",
+      "DS-SCENE-M04-E01",
+      "DS-SCENE-M04-E02",
+      "DS-SCENE-M04-E03",
+      "DS-SCENE-M04-E04",
+      "DS-SCENE-M04-E05",
+      "DS-SCENE-M05-E01",
+      "DS-SCENE-M05-E02",
+      "DS-SCENE-M05-E03",
+      "DS-SCENE-M05-E04",
+      "DS-SCENE-M06-E01",
+      "DS-SCENE-M06-E02",
+      "DS-SCENE-M06-E03",
+      "DS-SCENE-M06-E04",
+      "DS-SCENE-M07-E01",
+      "DS-SCENE-M07-E02",
+      "DS-SCENE-M07-E03",
+      "DS-SCENE-M07-E04",
+      "DS-SCENE-M07-E05",
+      "DS-SCENE-M07-E06",
+      "DS-SCENE-M08-E01",
+      "DS-SCENE-M08-E02",
+      "DS-SCENE-M08-E03",
+      "DS-SCENE-M08-E04",
+      "DS-SCENE-M08-E05",
+      "DS-SCENE-M08-E06",
+      "DS-SCENE-M08-E07",
+      "DS-SCENE-M09-E01",
+      "DS-SCENE-M09-E02",
+      "DS-SCENE-M09-E03",
+      "DS-SCENE-M09-E04",
+      "DS-SCENE-M09-E05",
+      "DS-SCENE-M09-E06",
+      "DS-SCENE-M10-E01",
+      "DS-SCENE-M10-E02",
+      "DS-SCENE-M10-E03"
+    ],
+    "heading_only_gaps": [
+      {
+        "mission": 11,
+        "ordinal": 1,
+        "scene": "Relief operations center",
+        "status": "source_action_missing",
+        "objective_text": null,
+        "scene_type": "unverified",
+        "action": "Recover exact source action, approval, dialogue and transition before defining executable scene acceptance; no inferred action."
+      },
+      {
+        "mission": 11,
+        "ordinal": 2,
+        "scene": "Receiving center",
+        "status": "source_action_missing",
+        "objective_text": null,
+        "scene_type": "unverified",
+        "action": "Recover exact source action, approval, dialogue and transition before defining executable scene acceptance; no inferred action."
+      },
+      {
+        "mission": 11,
+        "ordinal": 3,
+        "scene": "Receiving-center records station",
+        "status": "source_action_missing",
+        "objective_text": null,
+        "scene_type": "unverified",
+        "action": "Recover exact source action, approval, dialogue and transition before defining executable scene acceptance; no inferred action."
+      },
+      {
+        "mission": 11,
+        "ordinal": 4,
+        "scene": "Receiving-center administrative area",
+        "status": "source_action_missing",
+        "objective_text": null,
+        "scene_type": "unverified",
+        "action": "Recover exact source action, approval, dialogue and transition before defining executable scene acceptance; no inferred action."
+      },
+      {
+        "mission": 11,
+        "ordinal": 5,
+        "scene": "Outside receiving center",
+        "status": "source_action_missing",
+        "objective_text": null,
+        "scene_type": "unverified",
+        "action": "Recover exact source action, approval, dialogue and transition before defining executable scene acceptance; no inferred action."
+      },
+      {
+        "mission": 12,
+        "ordinal": 1,
+        "scene": "Mercer residence / evidence wall",
+        "status": "source_action_missing",
+        "objective_text": null,
+        "scene_type": "unverified",
+        "action": "Recover exact source action, approval, dialogue and transition before defining executable scene acceptance; no inferred action."
+      },
+      {
+        "mission": 12,
+        "ordinal": 2,
+        "scene": "Corridor conflict",
+        "status": "source_action_missing",
+        "objective_text": null,
+        "scene_type": "unverified",
+        "action": "Recover exact source action, approval, dialogue and transition before defining executable scene acceptance; no inferred action."
+      },
+      {
+        "mission": 12,
+        "ordinal": 3,
+        "scene": "Freight yard investigation",
+        "status": "source_action_missing",
+        "objective_text": null,
+        "scene_type": "unverified",
+        "action": "Recover exact source action, approval, dialogue and transition before defining executable scene acceptance; no inferred action."
+      },
+      {
+        "mission": 12,
+        "ordinal": 4,
+        "scene": "Missing records",
+        "status": "source_action_missing",
+        "objective_text": null,
+        "scene_type": "unverified",
+        "action": "Recover exact source action, approval, dialogue and transition before defining executable scene acceptance; no inferred action."
+      },
+      {
+        "mission": 12,
+        "ordinal": 5,
+        "scene": "Departure",
+        "status": "source_action_missing",
+        "objective_text": null,
+        "scene_type": "unverified",
+        "action": "Recover exact source action, approval, dialogue and transition before defining executable scene acceptance; no inferred action."
+      },
+      {
+        "mission": 12,
+        "ordinal": 6,
+        "scene": "Cinematic home return",
+        "status": "source_action_missing",
+        "objective_text": null,
+        "scene_type": "cinematic",
+        "action": "Recover exact source action, approval, dialogue and transition before defining executable scene acceptance; no inferred action."
+      }
+    ],
+    "m11_m12_checks": [
+      {
+        "mission": 11,
+        "source": "DS-MISSION-M11-01; mission_continuity.json",
+        "check": "No combat, officer remains trustworthy and alongside Jack, administrator evasive, no confirmed family location or Voss reveal; no automatic home return.",
+        "status": "draft_not_executed"
+      },
+      {
+        "mission": 12,
+        "source": "CANON_RECOVERY_M10_M13.md; mission_continuity.json",
+        "check": "Missing-records scene and departure precede home cinematic; preserve recovered corrected dialogue only after exact approval reconciliation; hide HUD during cinematic; no invented M11 transition or geographic pin.",
+        "status": "draft_not_executed"
+      }
+    ],
+    "dialogue_gaps": [
+      "M09 cue 02 missing",
+      "M10 four Maya count lines draft",
+      "M12 no reconciled dialogue rows; recovered corrected line remains source evidence, not verified exact approval"
+    ],
+    "geography_gaps": [
+      "M11 receiving center exact placement unresolved",
+      "M12 corridor/freight yard exact placement unresolved; not equivalent to earlier locations"
+    ],
+    "dependency_policy": "Parent requirement IDs describe related systems, not proof of equivalence or passed execution prerequisites. Do not enqueue.",
+    "targeted_history_review": {
+      "scope": "Project conversation retrieval of M11–M12 on 2026-12-26; summaries/partial excerpts, not complete original transcripts",
+      "evidence": [
+        {
+          "date_utc": "2026-12-22T00:13:48Z",
+          "scope": "M07 overnight closure from war-damaged vehicles; mission-lock direction",
+          "status": "reported user lock; exact scene details still pending"
+        },
+        {
+          "date_utc": "2026-12-22T05:03:26Z",
+          "scope": "M12 mission lock; rejected unclear wording; persistent main objective and field journal rules",
+          "status": "reported user lock; corrected subsequent dialogue proposal not verified as exact approved script"
+        },
+        {
+          "date_utc": "2026-12-24T06:50:32Z",
+          "scope": "M11 no automatic home return; M12 home return; latest chronology",
+          "status": "corroborates existing recorded approved decision"
+        }
+      ],
+      "unresolved": [
+        "M12 missing-records wording: retrieved corrected proposal excerpt and later shortened recovery fragment are not identical evidence; full verbatim approval unavailable",
+        "M11 receiving-center to M12 home transition not recovered",
+        "Exact HUD text, full dialogue and scene boundaries not recovered"
+      ],
+      "disposition": "No change to canonical approved designs or dialogue CSV; do not promote historical scene claims."
+    }
   }
 }

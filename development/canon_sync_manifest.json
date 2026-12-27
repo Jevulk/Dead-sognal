@@ -87,6 +87,11 @@
         "p0Batch09": {
           "record": "development/P0_RECONCILIATION_BATCH_09.md",
           "status": "20 existing requirements specified; no gameplay readiness or acceptance claim"
+        },
+        "p0Batch10": {
+          "record": "development/P0_RECONCILIATION_BATCH_10.md",
+          "status": "38 historical-source scene scenarios and 11 heading-only gaps; approval, implementation, runtime tests and private publication remain unverified",
+          "currentInventory": 580
         }
       }
     },
@@ -189,6 +194,11 @@
         "p0Batch09": {
           "record": "development/P0_RECONCILIATION_BATCH_09.md",
           "status": "20 existing requirements specified; no gameplay readiness or acceptance claim"
+        },
+        "p0Batch10": {
+          "record": "development/P0_RECONCILIATION_BATCH_10.md",
+          "status": "38 historical-source scene scenarios and 11 heading-only gaps; approval, implementation, runtime tests and private publication remain unverified",
+          "currentInventory": 580
         }
       }
     },
@@ -218,6 +228,11 @@
         "p0Batch04": {
           "record": "development/P0_RECONCILIATION_BATCH_04.md",
           "status": "Remaining mission evidence anchors and seven missing approved dialogue lines reconciled; exact scenes, geography, runtime and publication pending"
+        },
+        "p0Batch10": {
+          "record": "development/P0_RECONCILIATION_BATCH_10.md",
+          "status": "38 historical-source scene scenarios and 11 heading-only gaps; approval, implementation, runtime tests and private publication remain unverified",
+          "currentInventory": 580
         }
       }
     },
@@ -482,6 +497,11 @@
         "p0Batch09": {
           "record": "development/P0_RECONCILIATION_BATCH_09.md",
           "status": "20 existing requirements specified; no gameplay readiness or acceptance claim"
+        },
+        "p0Batch10": {
+          "record": "development/P0_RECONCILIATION_BATCH_10.md",
+          "status": "38 historical-source scene scenarios and 11 heading-only gaps; approval, implementation, runtime tests and private publication remain unverified",
+          "currentInventory": 580
         }
       }
     },
@@ -523,6 +543,11 @@
         "p0Batch09": {
           "record": "development/P0_RECONCILIATION_BATCH_09.md",
           "status": "20 existing requirements specified; no gameplay readiness or acceptance claim"
+        },
+        "p0Batch10": {
+          "record": "development/P0_RECONCILIATION_BATCH_10.md",
+          "status": "38 historical-source scene scenarios and 11 heading-only gaps; approval, implementation, runtime tests and private publication remain unverified",
+          "currentInventory": 580
         }
       }
     },
@@ -604,6 +629,11 @@
         "p0Batch09": {
           "record": "development/P0_RECONCILIATION_BATCH_09.md",
           "status": "20 existing requirements specified; no gameplay readiness or acceptance claim"
+        },
+        "p0Batch10": {
+          "record": "development/P0_RECONCILIATION_BATCH_10.md",
+          "status": "38 historical-source scene scenarios and 11 heading-only gaps; approval, implementation, runtime tests and private publication remain unverified",
+          "currentInventory": 580
         }
       }
     }

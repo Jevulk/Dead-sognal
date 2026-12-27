@@ -1,6 +1,6 @@
 {
-  "registryBlob": "5667224c14442055ac85698a95d7687b6e41f69f",
-  "scope": "542 inventory rows; 20 explicitly specified blocked acceptance rows in batch 09; semantic closure pending",
+  "registryBlob": "d752478980c6bce7e8871cd3f116c39fe94bbd88",
+  "scope": "580 inventory rows; batch 10 adds 38 historical-source scene reviews, 20 prior specified blocked rows; semantic closure pending",
   "policy": "Triage only; no semantic approval or engineering readiness inferred. Existing approval contradictions and omissions block creative closure; future decomposition does not.",
   "items": [
     {
@@ -4913,6 +4913,348 @@
       "canonDisposition": "pending",
       "engineeringDisposition": "blocked_pending_specification",
       "reviewNote": "Recovered approved behavior from MASTER_DESIGN_V4_SUPPLEMENT.md M18 approved defining alliance cinematic; dialogue_reconciled.csv rows 149–154; acceptance draft only and no runtime evidence."
+    },
+    {
+      "id": "DS-SCENE-M03-E01",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M03-E02",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M03-E03",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M04-E01",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M04-E02",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M04-E03",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M04-E04",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M04-E05",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M05-E01",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M05-E02",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M05-E03",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M05-E04",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M06-E01",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M06-E02",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M06-E03",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M06-E04",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M07-E01",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M07-E02",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M07-E03",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M07-E04",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M07-E05",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M07-E06",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M08-E01",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M08-E02",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M08-E03",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M08-E04",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M08-E05",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M08-E06",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M08-E07",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M09-E01",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M09-E02",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M09-E03",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M09-E04",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M09-E05",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M09-E06",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M10-E01",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M10-E02",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
+    },
+    {
+      "id": "DS-SCENE-M10-E03",
+      "source": "mission_continuity.json recovered scene evidence",
+      "priority": "P0",
+      "reviewLane": "scene_source_approval_and_engineering",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "source_review_blocked",
+      "reviewNote": "Source direction only; approval, exact scene boundary and runtime test not verified."
     }
   ],
   "initialCriticalReview": {

@@ -104,6 +104,13 @@ def report():
         errors.append("Orphan pursuit material")
     trace=json.loads((folder/"mission_acceptance_trace.json").read_text())
     errors.extend(validate_mission_acceptance(rows,baseline,tasks,trace,design))
+    from validate_scene_recovery import validate_scene_recovery
+    import csv
+    continuity=json.loads((folder/"mission_continuity.json").read_text())
+    semantic_queue=json.loads((folder/"semantic_review_queue.json").read_text())
+    with (folder/"dialogue_reconciled.csv").open(newline="",encoding="utf-8") as stream:
+        dialogue=list(csv.DictReader(stream))
+    errors.extend(validate_scene_recovery(rows,baseline,tasks,trace,continuity,dialogue,semantic_queue))
     from validate_canon_sync import report as canon_report
     canon = canon_report(ROOT)
     errors.extend(canon["errors"])

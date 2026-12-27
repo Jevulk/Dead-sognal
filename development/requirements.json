@@ -12246,6 +12246,1703 @@
         "state": "draft"
       },
       "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M03-E01",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "Dispatch calls Jack as he leaves hospital; crossing unit acting up.",
+      "source_reference": "master PDF p7; campaign v1.37 p2; dialogue v1.37",
+      "mission": 3,
+      "scene_evidence_id": "M03-E01",
+      "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-HAVEN-FLEET-01",
+        "DS-PLAY-01"
+      ],
+      "status": "blocked",
+      "blocker": "Dispatch location, call trigger and exact objective; historical approval and runtime verification pending",
+      "feature": "Hospital departure and dispatch request",
+      "acceptance": "Given: Hospital departure. When: Trigger dispatch call on departure. Then: Crossing-unit issue is communicated before service task begins. Negative control: Do not trigger before hospital departure; preserve source wording status.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "Hospital departure",
+        "when": "Trigger dispatch call on departure",
+        "then": "Crossing-unit issue is communicated before service task begins",
+        "negative_control": "Do not trigger before hospital departure; preserve source wording status",
+        "source_boundary_status": "recovered event/cue; final scene boundary unverified",
+        "objective_text": null,
+        "dialogue_rows": [
+          25,
+          26,
+          27,
+          28
+        ],
+        "source_outcome": null,
+        "remaining": "Dispatch location, call trigger and exact objective"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M03-E01",
+        "action": "Recover source approval and implement only confirmed behavior: Hospital departure and dispatch request",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M03-E01",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: Hospital departure. When: Trigger dispatch call on departure. Then: Crossing-unit issue is communicated before service task begins. Negative control: Do not trigger before hospital departure; preserve source wording status.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M03-E02",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "Sticking sensor, driver exchange, repair; stand behind maintenance truck, mast loses then regains contact; HW-1047 Watcher.",
+      "source_reference": "master PDF p7; campaign v1.37 p2; dialogue v1.37",
+      "mission": 3,
+      "scene_evidence_id": "M03-E02",
+      "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-HAVEN-FLEET-01",
+        "DS-PLAY-01"
+      ],
+      "status": "blocked",
+      "blocker": "Repair interactions, mast/vehicle geometry, tracking parameters; historical approval and runtime verification pending",
+      "feature": "Crossing repair and object-tracking check",
+      "acceptance": "Given: Crossing maintenance in progress. When: Inspect sensor, perform repair and test tracking behind maintenance truck. Then: Watcher loses then regains contact; driver exchange and repair accounted for. Negative control: Test tracking before/after repair; no Responder substitution or phantom contact.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "Crossing maintenance in progress",
+        "when": "Inspect sensor, perform repair and test tracking behind maintenance truck",
+        "then": "Watcher loses then regains contact; driver exchange and repair accounted for",
+        "negative_control": "Test tracking before/after repair; no Responder substitution or phantom contact",
+        "source_boundary_status": "recovered event/cue; final scene boundary unverified",
+        "objective_text": null,
+        "dialogue_rows": [
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ],
+        "source_outcome": null,
+        "remaining": "Repair interactions, mast/vehicle geometry, tracking parameters"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M03-E02",
+        "action": "Recover source approval and implement only confirmed behavior: Crossing repair and object-tracking check",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M03-E02",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: Crossing maintenance in progress. When: Inspect sensor, perform repair and test tracking behind maintenance truck. Then: Watcher loses then regains contact; driver exchange and repair accounted for. Negative control: Test tracking before/after repair; no Responder substitution or phantom contact.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M03-E03",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "Dispatch sign-off before M04 service route; exact transition and HUD unverified.",
+      "source_reference": "master PDF p7; campaign v1.37 p2; dialogue v1.37",
+      "mission": 3,
+      "scene_evidence_id": "M03-E03",
+      "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-HAVEN-FLEET-01",
+        "DS-PLAY-01"
+      ],
+      "status": "blocked",
+      "blocker": "Exact sign-off, mission transition and HUD; historical approval and runtime verification pending",
+      "feature": "Return to work route",
+      "acceptance": "Given: Repair and tracking check complete. When: Complete dispatch sign-off. Then: Sign-off precedes M04 service route. Negative control: Attempt handoff before sign-off; no invented objective.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "Repair and tracking check complete",
+        "when": "Complete dispatch sign-off",
+        "then": "Sign-off precedes M04 service route",
+        "negative_control": "Attempt handoff before sign-off; no invented objective",
+        "source_boundary_status": "recovered event/cue; final scene boundary unverified",
+        "objective_text": null,
+        "dialogue_rows": [
+          35,
+          36,
+          37
+        ],
+        "source_outcome": null,
+        "remaining": "Exact sign-off, mission transition and HUD"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M03-E03",
+        "action": "Recover source approval and implement only confirmed behavior: Return to work route",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M03-E03",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: Repair and tracking check complete. When: Complete dispatch sign-off. Then: Sign-off precedes M04 service route. Negative control: Attempt handoff before sign-off; no invented objective.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M04-E01",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "Successful override/sign-off; stow tools and drive service route; elapsed day via work orders.",
+      "source_reference": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B139",
+      "mission": 4,
+      "scene_evidence_id": "M04-E01",
+      "source_approval_status": "source-recovered; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-CAMPAIGN-001",
+        "DS-ATLAS-02"
+      ],
+      "status": "blocked",
+      "blocker": "Work-order routes, cinematic boundaries, elapsed-time staging; historical approval and runtime verification pending",
+      "feature": "Leaving the crossing",
+      "acceptance": "Given: M03 completed. When: Stow tools and follow service work orders. Then: Approved recovered service-route objective and elapsed work day represented. Negative control: No premature blackout or skipped sign-off.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "M03 completed",
+        "when": "Stow tools and follow service work orders",
+        "then": "Approved recovered service-route objective and elapsed work day represented",
+        "negative_control": "No premature blackout or skipped sign-off",
+        "source_boundary_status": "original numbered source section; final authored boundary unverified",
+        "objective_text": "Finish the service route",
+        "dialogue_rows": [],
+        "source_outcome": null,
+        "remaining": "Work-order routes, cinematic boundaries, elapsed-time staging"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M04-E01",
+        "action": "Recover source approval and implement only confirmed behavior: Leaving the crossing",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M04-E01",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: M03 completed. When: Stow tools and follow service work orders. Then: Approved recovered service-route objective and elapsed work day represented. Negative control: No premature blackout or skipped sign-off.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M04-E02",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "Last cabinet; truck departure; dispatch reports systems failures; Claire call follows.",
+      "source_reference": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B139",
+      "mission": 4,
+      "scene_evidence_id": "M04-E02",
+      "source_approval_status": "source-recovered; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-CAMPAIGN-001",
+        "DS-ATLAS-02"
+      ],
+      "status": "blocked",
+      "blocker": "Last cabinet geometry, call sequence and trigger; historical approval and runtime verification pending",
+      "feature": "Last call",
+      "acceptance": "Given: Last service cabinet reached. When: Finish cabinet, depart, observe dispatch and Claire calls. Then: Dispatch failure report occurs before Claire call. Negative control: Do not conflate the two calls or reveal diversion.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "Last service cabinet reached",
+        "when": "Finish cabinet, depart, observe dispatch and Claire calls",
+        "then": "Dispatch failure report occurs before Claire call",
+        "negative_control": "Do not conflate the two calls or reveal diversion",
+        "source_boundary_status": "original numbered source section; final authored boundary unverified",
+        "objective_text": null,
+        "dialogue_rows": [],
+        "source_outcome": null,
+        "remaining": "Last cabinet geometry, call sequence and trigger"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M04-E02",
+        "action": "Recover source approval and implement only confirmed behavior: Last call",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M04-E02",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: Last service cabinet reached. When: Finish cabinet, depart, observe dispatch and Claire calls. Then: Dispatch failure report occurs before Claire call. Negative control: Do not conflate the two calls or reveal diversion.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M04-E03",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "Claire reports changed destination from hospital bus; one failed redial; Route 12 already across; hide diversion/containment.",
+      "source_reference": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B139",
+      "mission": 4,
+      "scene_evidence_id": "M04-E03",
+      "source_approval_status": "source-recovered; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-CAMPAIGN-001",
+        "DS-ATLAS-02"
+      ],
+      "status": "blocked",
+      "blocker": "Exact call dialogue and transition; historical approval and runtime verification pending",
+      "feature": "18:48 | Still connected",
+      "acceptance": "Given: Claire call active. When: Receive changed-destination report and retry connection. Then: One failed redial; Route 12 already crossed; diversion/containment remains hidden. Negative control: No repeated redial or disclosure of destination or perpetrators.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "Claire call active",
+        "when": "Receive changed-destination report and retry connection",
+        "then": "One failed redial; Route 12 already crossed; diversion/containment remains hidden",
+        "negative_control": "No repeated redial or disclosure of destination or perpetrators",
+        "source_boundary_status": "original numbered source section; final authored boundary unverified",
+        "objective_text": null,
+        "dialogue_rows": [],
+        "source_outcome": null,
+        "remaining": "Exact call dialogue and transition"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M04-E03",
+        "action": "Recover source approval and implement only confirmed behavior: 18:48 | Still connected",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M04-E03",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: Claire call active. When: Receive changed-destination report and retry connection. Then: One failed redial; Route 12 already crossed; diversion/containment remains hidden. Negative control: No repeated redial or disclosure of destination or perpetrators.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M04-E04",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "Player frees grocery cart wheel; no timer; tower collapse and dam equipment blast from Jack's viewpoint; dam structure and flow intact.",
+      "source_reference": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B139",
+      "mission": 4,
+      "scene_evidence_id": "M04-E04",
+      "source_approval_status": "source-recovered; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-CAMPAIGN-001",
+        "DS-ATLAS-02"
+      ],
+      "status": "blocked",
+      "blocker": "Exact cart interactions, curb, camera sightline and dam asset; historical approval and runtime verification pending",
+      "feature": "18:50–18:51 | The view north",
+      "acceptance": "Given: Woman and trapped cart encountered. When: Free cart wheel and observe failure from Jack viewpoint. Then: Woman safe; no timer; tower collapse and dam equipment blast; dam structure and water flow intact; control returns on foot. Negative control: No timed failure, destroyed dam or invented alternate view.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "Woman and trapped cart encountered",
+        "when": "Free cart wheel and observe failure from Jack viewpoint",
+        "then": "Woman safe; no timer; tower collapse and dam equipment blast; dam structure and water flow intact; control returns on foot",
+        "negative_control": "No timed failure, destroyed dam or invented alternate view",
+        "source_boundary_status": "original numbered source section; final authored boundary unverified",
+        "objective_text": null,
+        "dialogue_rows": [],
+        "source_outcome": "Woman reaches safety; return control on foot.",
+        "remaining": "Exact cart interactions, curb, camera sightline and dam asset"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M04-E04",
+        "action": "Recover source approval and implement only confirmed behavior: 18:50–18:51 | The view north",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M04-E04",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: Woman and trapped cart encountered. When: Free cart wheel and observe failure from Jack viewpoint. Then: Woman safe; no timer; tower collapse and dam equipment blast; dam structure and water flow intact; control returns on foot. Negative control: No timed failure, destroyed dam or invented alternate view.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M04-E05",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "Return to truck; drive to existing CPA bay; park; closure and HW-1047 Watcher recognition.",
+      "source_reference": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B139",
+      "mission": 4,
+      "scene_evidence_id": "M04-E05",
+      "source_approval_status": "source-recovered; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-CAMPAIGN-001",
+        "DS-ATLAS-02"
+      ],
+      "status": "blocked",
+      "blocker": "CPA bay placement, driving/parking and transition; historical approval and runtime verification pending",
+      "feature": "Before 18:54 | Back in the truck",
+      "acceptance": "Given: Cart sequence complete. When: Return to truck, reach CPA bay and park. Then: Watcher recognition and closure precede M05; truck remains for cover. Negative control: No active Responder substitution or truck teleport.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "Cart sequence complete",
+        "when": "Return to truck, reach CPA bay and park",
+        "then": "Watcher recognition and closure precede M05; truck remains for cover",
+        "negative_control": "No active Responder substitution or truck teleport",
+        "source_boundary_status": "original numbered source section; final authored boundary unverified",
+        "objective_text": null,
+        "dialogue_rows": [],
+        "source_outcome": "Direct transfer to M05; truck remains for cover.",
+        "remaining": "CPA bay placement, driving/parking and transition"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M04-E05",
+        "action": "Recover source approval and implement only confirmed behavior: Before 18:54 | Back in the truck",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M04-E05",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: Cart sequence complete. When: Return to truck, reach CPA bay and park. Then: Watcher recognition and closure precede M05; truck remains for cover. Negative control: No active Responder substitution or truck teleport.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M05-E01",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "Watcher recognizes Jack; maintenance override denied; barrier remains closed.",
+      "source_reference": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B141",
+      "mission": 5,
+      "scene_evidence_id": "M05-E01",
+      "source_approval_status": "source-recovered; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-HAVEN-FLEET-01",
+        "BASE-TRV-02"
+      ],
+      "status": "blocked",
+      "blocker": "Exact barrier/override choreography, dialogue and checkpoint; historical approval and runtime verification pending",
+      "feature": "Crossing containment and denied override",
+      "acceptance": "Given: Containment crossing approached. When: Attempt maintenance override. Then: Watcher recognizes Jack but denies override; barrier remains shut. Negative control: Override must not open barrier; no class substitution.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "Containment crossing approached",
+        "when": "Attempt maintenance override",
+        "then": "Watcher recognizes Jack but denies override; barrier remains shut",
+        "negative_control": "Override must not open barrier; no class substitution",
+        "source_boundary_status": "direction anchor only",
+        "objective_text": null,
+        "dialogue_rows": [],
+        "source_outcome": null,
+        "remaining": "Exact barrier/override choreography, dialogue and checkpoint"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M05-E01",
+        "action": "Recover source approval and implement only confirmed behavior: Crossing containment and denied override",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M05-E01",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: Containment crossing approached. When: Attempt maintenance override. Then: Watcher recognizes Jack but denies override; barrier remains shut. Negative control: Override must not open barrier; no class substitution.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M05-E02",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "Compress forty story minutes through checks; traffic retreats and exposes entry.",
+      "source_reference": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B141",
+      "mission": 5,
+      "scene_evidence_id": "M05-E02",
+      "source_approval_status": "source-recovered; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-HAVEN-FLEET-01",
+        "BASE-TRV-02"
+      ],
+      "status": "blocked",
+      "blocker": "Exact diagnostic interactions and elapsed-time staging; historical approval and runtime verification pending",
+      "feature": "Diagnostic, dispatch attempt and release check",
+      "acceptance": "Given: Override denied. When: Complete diagnostic and dispatch checks. Then: Recovered forty story minutes compressed via checks; retreating traffic exposes entry. Negative control: Do not enforce forty real-time minutes or invent a new timer.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "Override denied",
+        "when": "Complete diagnostic and dispatch checks",
+        "then": "Recovered forty story minutes compressed via checks; retreating traffic exposes entry",
+        "negative_control": "Do not enforce forty real-time minutes or invent a new timer",
+        "source_boundary_status": "direction anchor only",
+        "objective_text": null,
+        "dialogue_rows": [],
+        "source_outcome": null,
+        "remaining": "Exact diagnostic interactions and elapsed-time staging"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M05-E02",
+        "action": "Recover source approval and implement only confirmed behavior: Diagnostic, dispatch attempt and release check",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M05-E02",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: Override denied. When: Complete diagnostic and dispatch checks. Then: Recovered forty story minutes compressed via checks; retreating traffic exposes entry. Negative control: Do not enforce forty real-time minutes or invent a new timer.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M05-E03",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "Repeat morning blind spot; warning and possible Guardian response; no mandatory fire.",
+      "source_reference": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B141",
+      "mission": 5,
+      "scene_evidence_id": "M05-E03",
+      "source_approval_status": "source-recovered; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-HAVEN-FLEET-01",
+        "BASE-TRV-02"
+      ],
+      "status": "blocked",
+      "blocker": "Sightline/cover geometry, response triggers and finite roster; historical approval and runtime verification pending",
+      "feature": "Credible no-shot route via maintenance access",
+      "acceptance": "Given: Maintenance entry exposed. When: Use blind spot and navigate warning/possible Guardian response. Then: Credible route with no mandatory shot. Negative control: Attempt no-fire route; no required kill quota or forced combat.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "Maintenance entry exposed",
+        "when": "Use blind spot and navigate warning/possible Guardian response",
+        "then": "Credible route with no mandatory shot",
+        "negative_control": "Attempt no-fire route; no required kill quota or forced combat",
+        "source_boundary_status": "direction anchor only",
+        "objective_text": null,
+        "dialogue_rows": [],
+        "source_outcome": null,
+        "remaining": "Sightline/cover geometry, response triggers and finite roster"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M05-E03",
+        "action": "Recover source approval and implement only confirmed behavior: Credible no-shot route via maintenance access",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M05-E03",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: Maintenance entry exposed. When: Use blind spot and navigate warning/possible Guardian response. Then: Credible route with no mandatory shot. Negative control: Attempt no-fire route; no required kill quota or forced combat.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M05-E04",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "Reach driveway after 19:34; truck remains at crossing.",
+      "source_reference": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B141",
+      "mission": 5,
+      "scene_evidence_id": "M05-E04",
+      "source_approval_status": "source-recovered; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-HAVEN-FLEET-01",
+        "BASE-TRV-02"
+      ],
+      "status": "blocked",
+      "blocker": "Residence path, exact timing and handoff; historical approval and runtime verification pending",
+      "feature": "Return to empty driveway; Rosco safe inside",
+      "acceptance": "Given: Crossing route completed. When: Reach driveway on foot. Then: Truck remains at crossing; source time after 19:34; Rosco safe; M06 handoff. Negative control: No truck appearing at residence or contradiction with neighbor care.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "Crossing route completed",
+        "when": "Reach driveway on foot",
+        "then": "Truck remains at crossing; source time after 19:34; Rosco safe; M06 handoff",
+        "negative_control": "No truck appearing at residence or contradiction with neighbor care",
+        "source_boundary_status": "direction anchor only",
+        "objective_text": null,
+        "dialogue_rows": [],
+        "source_outcome": "Handoff M06; Rosco safe inside; approved neighbor care remains in force.",
+        "remaining": "Residence path, exact timing and handoff"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M05-E04",
+        "action": "Recover source approval and implement only confirmed behavior: Return to empty driveway; Rosco safe inside",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M05-E04",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: Crossing route completed. When: Reach driveway on foot. Then: Truck remains at crossing; source time after 19:34; Rosco safe; M06 handoff. Negative control: No truck appearing at residence or contradiction with neighbor care.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M06-E01",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "Dark house; optional petting and upstairs check; no mandatory sweep; empty key hook; Rosco remains safe.",
+      "source_reference": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B146",
+      "mission": 6,
+      "scene_evidence_id": "M06-E01",
+      "source_approval_status": "source-recovered; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-PLAY-03",
+        "DS-PLAY-06"
+      ],
+      "status": "blocked",
+      "blocker": "Residence interaction anchors and HUD; historical approval and runtime verification pending",
+      "feature": "The third set of footsteps",
+      "acceptance": "Given: M06 home arrival. When: Inspect empty key hook, optionally pet Rosco or check upstairs. Then: Dark house; empty hook; Rosco safe, optional tasks do not gate investigation. Negative control: Skip optional checks and still progress; no invented care task.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "M06 home arrival",
+        "when": "Inspect empty key hook, optionally pet Rosco or check upstairs",
+        "then": "Dark house; empty hook; Rosco safe, optional tasks do not gate investigation",
+        "negative_control": "Skip optional checks and still progress; no invented care task",
+        "source_boundary_status": "original numbered source section; final authored boundary unverified",
+        "objective_text": null,
+        "dialogue_rows": [],
+        "source_outcome": null,
+        "remaining": "Residence interaction anchors and HUD"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M06-E01",
+        "action": "Recover source approval and implement only confirmed behavior: The third set of footsteps",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M06-E01",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: M06 home arrival. When: Inspect empty key hook, optionally pet Rosco or check upstairs. Then: Dark house; empty hook; Rosco safe, optional tasks do not gate investigation. Negative control: Skip optional checks and still progress; no invented care task.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M06-E02",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "17:30 evacuation circular; neighbor confirms west bay, lift and Emma; preserve early inspection and replayable witness entry.",
+      "source_reference": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B146",
+      "mission": 6,
+      "scene_evidence_id": "M06-E02",
+      "source_approval_status": "source-recovered; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-PLAY-03",
+        "DS-PLAY-06"
+      ],
+      "status": "blocked",
+      "blocker": "Exact witness dialogue, circular and journal schema; historical approval and runtime verification pending",
+      "feature": "The notice",
+      "acceptance": "Given: Evacuation circular/neighbor available. When: Inspect circular and hear witness in alternate orders. Then: West bay, lift and Emma lead available; witness replayable. Negative control: Dialogue choices do not erase bay lead; no repeated mandatory conversation.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "Evacuation circular/neighbor available",
+        "when": "Inspect circular and hear witness in alternate orders",
+        "then": "West bay, lift and Emma lead available; witness replayable",
+        "negative_control": "Dialogue choices do not erase bay lead; no repeated mandatory conversation",
+        "source_boundary_status": "original numbered source section; final authored boundary unverified",
+        "objective_text": null,
+        "dialogue_rows": [],
+        "source_outcome": "Bay lead cannot be erased by dialogue choice.",
+        "remaining": "Exact witness dialogue, circular and journal schema"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M06-E02",
+        "action": "Recover source approval and implement only confirmed behavior: The notice",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M06-E02",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: Evacuation circular/neighbor available. When: Inspect circular and hear witness in alternate orders. Then: West bay, lift and Emma lead available; witness replayable. Negative control: Dialogue choices do not erase bay lead; no repeated mandatory conversation.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M06-E03",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "Walk from driveway; avoid unit by ambulance cover or covered walk; warning and safe retreat; find family car; no duplicate trip if rail found first.",
+      "source_reference": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B146",
+      "mission": 6,
+      "scene_evidence_id": "M06-E03",
+      "source_approval_status": "source-recovered; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-PLAY-03",
+        "DS-PLAY-06"
+      ],
+      "status": "blocked",
+      "blocker": "Hospital approach, family car canopy and rail geometry; historical approval and runtime verification pending",
+      "feature": "Hospital approach",
+      "acceptance": "Given: Hospital approach available. When: Travel from driveway via either covered route; inspect car/rail in alternate orders. Then: Avoid unit, receive warning and retreat safely; no redundant trip if rail found first. Negative control: Try alternate route and rail-first ordering; no forced repeat.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "Hospital approach available",
+        "when": "Travel from driveway via either covered route; inspect car/rail in alternate orders",
+        "then": "Avoid unit, receive warning and retreat safely; no redundant trip if rail found first",
+        "negative_control": "Try alternate route and rail-first ordering; no forced repeat",
+        "source_boundary_status": "original numbered source section; final authored boundary unverified",
+        "objective_text": null,
+        "dialogue_rows": [],
+        "source_outcome": null,
+        "remaining": "Hospital approach, family car canopy and rail geometry"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M06-E03",
+        "action": "Recover source approval and implement only confirmed behavior: Hospital approach",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M06-E03",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: Hospital approach available. When: Travel from driveway via either covered route; inspect car/rail in alternate orders. Then: Avoid unit, receive warning and retreat safely; no redundant trip if rail found first. Negative control: Try alternate route and rail-first ordering; no forced repeat.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M06-E04",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "Match west bay, lift and time to unique Route 12 stub; pocket copy; wrong matches inspectable; solved evidence retained.",
+      "source_reference": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B146",
+      "mission": 6,
+      "scene_evidence_id": "M06-E04",
+      "source_approval_status": "source-recovered; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-PLAY-03",
+        "DS-PLAY-06"
+      ],
+      "status": "blocked",
+      "blocker": "Actual document fixture, clue logic and persistence; historical approval and runtime verification pending",
+      "feature": "The empty rail",
+      "acceptance": "Given: West bay, lift and time clues acquired. When: Compare candidate stubs. Then: Unique Route 12 match; wrong stubs inspectable; copy and evidence retained; M07 handoff wording as source. Negative control: Incorrect match does not advance; reload after success does not lose clue.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "West bay, lift and time clues acquired",
+        "when": "Compare candidate stubs",
+        "then": "Unique Route 12 match; wrong stubs inspectable; copy and evidence retained; M07 handoff wording as source",
+        "negative_control": "Incorrect match does not advance; reload after success does not lose clue",
+        "source_boundary_status": "original numbered source section; final authored boundary unverified",
+        "objective_text": null,
+        "dialogue_rows": [],
+        "source_outcome": "Handoff to M07; exact next objective: Find the Route 12 dispatch record.",
+        "remaining": "Actual document fixture, clue logic and persistence"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M06-E04",
+        "action": "Recover source approval and implement only confirmed behavior: The empty rail",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M06-E04",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: West bay, lift and time clues acquired. When: Compare candidate stubs. Then: Unique Route 12 match; wrong stubs inspectable; copy and evidence retained; M07 handoff wording as source. Negative control: Incorrect match does not advance; reload after success does not lose clue.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M07-E01",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "Match depot stamp; break sight or divert patrol using cages; shutter can reopen after retreat.",
+      "source_reference": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B151",
+      "mission": 7,
+      "scene_evidence_id": "M07-E01",
+      "source_approval_status": "source-recovered; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-PLAY-03",
+        "DS-PLAY-04",
+        "DS-PLAY-06"
+      ],
+      "status": "blocked",
+      "blocker": "Depot fixture, patrol geometry and checkpoint; historical approval and runtime verification pending",
+      "feature": "22:00 | Get inside dispatch",
+      "acceptance": "Given: Route 12 lead and depot stamp available. When: Approach depot, divert/break sight and retreat/retry shutter. Then: Shutter can reopen; save inside. Negative control: Wrong stamp does not qualify; retreat does not permanently block route.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "Route 12 lead and depot stamp available",
+        "when": "Approach depot, divert/break sight and retreat/retry shutter",
+        "then": "Shutter can reopen; save inside",
+        "negative_control": "Wrong stamp does not qualify; retreat does not permanently block route",
+        "source_boundary_status": "original numbered source section; final authored boundary unverified",
+        "objective_text": null,
+        "dialogue_rows": [],
+        "source_outcome": "Save inside.",
+        "remaining": "Depot fixture, patrol geometry and checkpoint"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M07-E01",
+        "action": "Recover source approval and implement only confirmed behavior: 22:00 | Get inside dispatch",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M07-E01",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: Route 12 lead and depot stamp available. When: Approach depot, divert/break sight and retreat/retry shutter. Then: Shutter can reopen; save inside. Negative control: Wrong stamp does not qualify; retreat does not permanently block route.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M07-E02",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "Trace feed, isolate branch, route to standby, test lamp; wrong selection resets without losing protected power.",
+      "source_reference": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B151",
+      "mission": 7,
+      "scene_evidence_id": "M07-E02",
+      "source_approval_status": "source-recovered; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-PLAY-03",
+        "DS-PLAY-04",
+        "DS-PLAY-06"
+      ],
+      "status": "blocked",
+      "blocker": "Puzzle wiring, interactable asset and state machine; historical approval and runtime verification pending",
+      "feature": "Restore local dispatch",
+      "acceptance": "Given: Inside depot; protected power intact. When: Trace feed, isolate branch, route standby and test lamp. Then: Local relay/printer restored; regional link remains dark. Negative control: Wrong selection resets puzzle without losing protected power.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "Inside depot; protected power intact",
+        "when": "Trace feed, isolate branch, route standby and test lamp",
+        "then": "Local relay/printer restored; regional link remains dark",
+        "negative_control": "Wrong selection resets puzzle without losing protected power",
+        "source_boundary_status": "original numbered source section; final authored boundary unverified",
+        "objective_text": null,
+        "dialogue_rows": [],
+        "source_outcome": "Local relay and printer restored; regional link remains dark.",
+        "remaining": "Puzzle wiring, interactable asset and state machine"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M07-E02",
+        "action": "Recover source approval and implement only confirmed behavior: Restore local dispatch",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M07-E02",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: Inside depot; protected power intact. When: Trace feed, isolate branch, route standby and test lamp. Then: Local relay/printer restored; regional link remains dark. Negative control: Wrong selection resets puzzle without losing protected power.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M07-E03",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "Optional 20:12 recording first heard at depot; reply once; interruptions resume; replay retains transcript without repeat reply; lost destination unrecoverable.",
+      "source_reference": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B151",
+      "mission": 7,
+      "scene_evidence_id": "M07-E03",
+      "source_approval_status": "source-recovered; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-PLAY-03",
+        "DS-PLAY-04",
+        "DS-PLAY-06"
+      ],
+      "status": "blocked",
+      "blocker": "Recording asset, dialogue approval and interruption persistence; historical approval and runtime verification pending",
+      "feature": "Before 02:00 | One radio",
+      "acceptance": "Given: Optional recording at depot. When: Start, interrupt, resume and replay recording. Then: First heard at depot; one reply; transcript retained; destination remains unrecoverable. Negative control: Skip audio and continue; replay does not duplicate reply or recover destination.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "Optional recording at depot",
+        "when": "Start, interrupt, resume and replay recording",
+        "then": "First heard at depot; one reply; transcript retained; destination remains unrecoverable",
+        "negative_control": "Skip audio and continue; replay does not duplicate reply or recover destination",
+        "source_boundary_status": "original numbered source section; final authored boundary unverified",
+        "objective_text": null,
+        "dialogue_rows": [],
+        "source_outcome": null,
+        "remaining": "Recording asset, dialogue approval and interruption persistence"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M07-E03",
+        "action": "Recover source approval and implement only confirmed behavior: Before 02:00 | One radio",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M07-E03",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: Optional recording at depot. When: Start, interrupt, resume and replay recording. Then: First heard at depot; one reply; transcript retained; destination remains unrecoverable. Negative control: Skip audio and continue; replay does not duplicate reply or recover destination.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M07-E04",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "Match route ID and service date; 16:10 amendment before 17:30 circular; fairgrounds count excludes Twelve; obtain Ashford prefix and receiving code.",
+      "source_reference": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B151",
+      "mission": 7,
+      "scene_evidence_id": "M07-E04",
+      "source_approval_status": "source-recovered; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-PLAY-03",
+        "DS-PLAY-04",
+        "DS-PLAY-06"
+      ],
+      "status": "blocked",
+      "blocker": "Document values, puzzle interface and journal; historical approval and runtime verification pending",
+      "feature": "02:00 | Follow the paper",
+      "acceptance": "Given: Dispatch printer/local relay available. When: Compare route ID/date and amendment/circular ordering. Then: Fairgrounds excludes Twelve; correct prefix/code retained in paper/reprint/journal. Negative control: Wrong record or chronology does not advance; optional audio not required.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "Dispatch printer/local relay available",
+        "when": "Compare route ID/date and amendment/circular ordering",
+        "then": "Fairgrounds excludes Twelve; correct prefix/code retained in paper/reprint/journal",
+        "negative_control": "Wrong record or chronology does not advance; optional audio not required",
+        "source_boundary_status": "original numbered source section; final authored boundary unverified",
+        "objective_text": null,
+        "dialogue_rows": [],
+        "source_outcome": "Keep paper/reprint/journal; no required audio.",
+        "remaining": "Document values, puzzle interface and journal"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M07-E04",
+        "action": "Recover source approval and implement only confirmed behavior: 02:00 | Follow the paper",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M07-E04",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: Dispatch printer/local relay available. When: Compare route ID/date and amendment/circular ordering. Then: Fairgrounds excludes Twelve; correct prefix/code retained in paper/reprint/journal. Negative control: Wrong record or chronology does not advance; optional audio not required.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M07-E05",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "Wrecks block both lanes and pedestrian access; crew exposes south service door; no invisible wall.",
+      "source_reference": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B151",
+      "mission": 7,
+      "scene_evidence_id": "M07-E05",
+      "source_approval_status": "source-recovered; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-PLAY-03",
+        "DS-PLAY-04",
+        "DS-PLAY-06"
+      ],
+      "status": "blocked",
+      "blocker": "Road/door coordinates, collision and crew animation; historical approval and runtime verification pending",
+      "feature": "The road is gone",
+      "acceptance": "Given: Road obstruction reached. When: Try both lanes and pedestrian route; observe crew expose south door. Then: Physical wrecks block route; new door exposed. Negative control: No invisible wall or pass-through wreckage.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "Road obstruction reached",
+        "when": "Try both lanes and pedestrian route; observe crew expose south door",
+        "then": "Physical wrecks block route; new door exposed",
+        "negative_control": "No invisible wall or pass-through wreckage",
+        "source_boundary_status": "original numbered source section; final authored boundary unverified",
+        "objective_text": null,
+        "dialogue_rows": [],
+        "source_outcome": null,
+        "remaining": "Road/door coordinates, collision and crew animation"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M07-E05",
+        "action": "Recover source approval and implement only confirmed behavior: The road is gone",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M07-E05",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: Road obstruction reached. When: Try both lanes and pedestrian route; observe crew expose south door. Then: Physical wrecks block route; new door exposed. Negative control: No invisible wall or pass-through wreckage.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M07-E06",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "Shelter beside dispatch; optional exploration before commitment; night recovery montage; door exposed at dawn, vehicle lanes still blocked.",
+      "source_reference": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B151",
+      "mission": 7,
+      "scene_evidence_id": "M07-E06",
+      "source_approval_status": "source-recovered; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-PLAY-03",
+        "DS-PLAY-04",
+        "DS-PLAY-06"
+      ],
+      "status": "blocked",
+      "blocker": "Shelter and transition staging, persistent save implementation; historical approval and runtime verification pending",
+      "feature": "02:00–06:51 | Stay close to the crews",
+      "acceptance": "Given: Road blocked and shelter available. When: Explore optionally, commit rest, then load pre-rest/dawn saves. Then: Dawn door exposed; vehicle lanes blocked; distinct saves; M08 without replay. Negative control: No forced early rest or repeated mandatory montage.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "Road blocked and shelter available",
+        "when": "Explore optionally, commit rest, then load pre-rest/dawn saves",
+        "then": "Dawn door exposed; vehicle lanes blocked; distinct saves; M08 without replay",
+        "negative_control": "No forced early rest or repeated mandatory montage",
+        "source_boundary_status": "original numbered source section; final authored boundary unverified",
+        "objective_text": null,
+        "dialogue_rows": [],
+        "source_outcome": "Distinct pre-rest and dawn saves; M08 begins without replay.",
+        "remaining": "Shelter and transition staging, persistent save implementation"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M07-E06",
+        "action": "Recover source approval and implement only confirmed behavior: 02:00–06:51 | Stay close to the crews",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M07-E06",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: Road blocked and shelter available. When: Explore optionally, commit rest, then load pre-rest/dawn saves. Then: Dawn door exposed; vehicle lanes blocked; distinct saves; M08 without replay. Negative control: No forced early rest or repeated mandatory montage.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M08-E01",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "CPA key; stabilized truck; officer genuinely saves Jack before combat choice; preserve same identity.",
+      "source_reference": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B152",
+      "mission": 8,
+      "scene_evidence_id": "M08-E01",
+      "source_approval_status": "source-recovered; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-HUNT-01",
+        "DS-PLAY-05",
+        "DS-PLAY-06"
+      ],
+      "status": "blocked",
+      "blocker": "Exact vehicle/key gameplay and cinematic; historical approval and runtime verification pending",
+      "feature": "Day two, 06:51 | The south door",
+      "acceptance": "Given: M08 south-door start. When: Use CPA key and observe stabilized truck/officer rescue. Then: Officer genuinely saves Jack before combat choice; same identity as recovered source. Negative control: No premature betrayal or substitute identity.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "M08 south-door start",
+        "when": "Use CPA key and observe stabilized truck/officer rescue",
+        "then": "Officer genuinely saves Jack before combat choice; same identity as recovered source",
+        "negative_control": "No premature betrayal or substitute identity",
+        "source_boundary_status": "original numbered source section; final authored boundary unverified",
+        "objective_text": null,
+        "dialogue_rows": [],
+        "source_outcome": null,
+        "remaining": "Exact vehicle/key gameplay and cinematic"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M08-E01",
+        "action": "Recover source approval and implement only confirmed behavior: Day two, 06:51 | The south door",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M08-E01",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: M08 south-door start. When: Use CPA key and observe stabilized truck/officer rescue. Then: Officer genuinely saves Jack before combat choice; same identity as recovered source. Negative control: No premature betrayal or substitute identity.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M08-E02",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "Unload jam, reseat guide and coordinate pull; wrong alignment catches safely; persistent pedestrian gate open; carbine optional.",
+      "source_reference": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B152",
+      "mission": 8,
+      "scene_evidence_id": "M08-E02",
+      "source_approval_status": "source-recovered; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-HUNT-01",
+        "DS-PLAY-05",
+        "DS-PLAY-06"
+      ],
+      "status": "blocked",
+      "blocker": "Mechanical puzzle geometry, checkpoint and collision; historical approval and runtime verification pending",
+      "feature": "Morning | Open the maintenance walk",
+      "acceptance": "Given: Jammed pedestrian gate. When: Unload jam, reseat guide, coordinate pull. Then: Gate opens persistently; carbine optional. Negative control: Wrong alignment catches safely; no mandatory carbine.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "Jammed pedestrian gate",
+        "when": "Unload jam, reseat guide, coordinate pull",
+        "then": "Gate opens persistently; carbine optional",
+        "negative_control": "Wrong alignment catches safely; no mandatory carbine",
+        "source_boundary_status": "original numbered source section; final authored boundary unverified",
+        "objective_text": null,
+        "dialogue_rows": [],
+        "source_outcome": null,
+        "remaining": "Mechanical puzzle geometry, checkpoint and collision"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M08-E02",
+        "action": "Recover source approval and implement only confirmed behavior: Morning | Open the maintenance walk",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M08-E02",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: Jammed pedestrian gate. When: Unload jam, reseat guide, coordinate pull. Then: Gate opens persistently; carbine optional. Negative control: Wrong alignment catches safely; no mandatory carbine.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M08-E03",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "Finite source encounter: Guardian, damaged military unit, two patrol personnel; fight, evade, observe or optional driver help; no automatic alliance.",
+      "source_reference": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B152",
+      "mission": 8,
+      "scene_evidence_id": "M08-E03",
+      "source_approval_status": "source-recovered; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-HUNT-01",
+        "DS-PLAY-05",
+        "DS-PLAY-06"
+      ],
+      "status": "blocked",
+      "blocker": "Authored roster and difficulty variants, checkpoint boundaries; historical approval and runtime verification pending",
+      "feature": "Morning | The fight below",
+      "acceptance": "Given: Gate opened; encounter armed. When: Fight, evade, observe or optional driver help; fail and retry then complete. Then: Finite recovered roster; no automatic alliance; retry at open door with pre-fight inventory; completed outcome/salvage persist. Negative control: No arbitrary extra forces, double salvage, or premature alliance.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "Gate opened; encounter armed",
+        "when": "Fight, evade, observe or optional driver help; fail and retry then complete",
+        "then": "Finite recovered roster; no automatic alliance; retry at open door with pre-fight inventory; completed outcome/salvage persist",
+        "negative_control": "No arbitrary extra forces, double salvage, or premature alliance",
+        "source_boundary_status": "original numbered source section; final authored boundary unverified",
+        "objective_text": null,
+        "dialogue_rows": [],
+        "source_outcome": "If killed restart at open door with pre-fight inventory; persist outcome and salvage on completion.",
+        "remaining": "Authored roster and difficulty variants, checkpoint boundaries"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M08-E03",
+        "action": "Recover source approval and implement only confirmed behavior: Morning | The fight below",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M08-E03",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: Gate opened; encounter armed. When: Fight, evade, observe or optional driver help; fail and retry then complete. Then: Finite recovered roster; no automatic alliance; retry at open door with pre-fight inventory; completed outcome/salvage persist. Negative control: No arbitrary extra forces, double salvage, or premature alliance.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M08-E04",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "Compare receiving code and district prefix with directory; sole Annex match; duplicate available; destination marked only after match.",
+      "source_reference": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B152",
+      "mission": 8,
+      "scene_evidence_id": "M08-E04",
+      "source_approval_status": "source-recovered; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-HUNT-01",
+        "DS-PLAY-05",
+        "DS-PLAY-06"
+      ],
+      "status": "blocked",
+      "blocker": "Exact directory fixture and mapped destination; historical approval and runtime verification pending",
+      "feature": "Late morning | Identify the stop",
+      "acceptance": "Given: Receiving code and district prefix available. When: Compare directory entries. Then: Sole Annex match; duplicate available; marker after match only. Negative control: Wrong code or undiscovered location not marked.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "Receiving code and district prefix available",
+        "when": "Compare directory entries",
+        "then": "Sole Annex match; duplicate available; marker after match only",
+        "negative_control": "Wrong code or undiscovered location not marked",
+        "source_boundary_status": "original numbered source section; final authored boundary unverified",
+        "objective_text": null,
+        "dialogue_rows": [],
+        "source_outcome": null,
+        "remaining": "Exact directory fixture and mapped destination"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M08-E04",
+        "action": "Recover source approval and implement only confirmed behavior: Late morning | Identify the stop",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M08-E04",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: Receiving code and district prefix available. When: Compare directory entries. Then: Sole Annex match; duplicate available; marker after match only. Negative control: Wrong code or undiscovered location not marked.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M08-E05",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "Claire signature proves overnight presence, not current whereabouts; request night papers; yard sheet points to driver; keep forced removal hidden.",
+      "source_reference": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B152",
+      "mission": 8,
+      "scene_evidence_id": "M08-E05",
+      "source_approval_status": "source-recovered; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-HUNT-01",
+        "DS-PLAY-05",
+        "DS-PLAY-06"
+      ],
+      "status": "blocked",
+      "blocker": "Document/dialogue fixtures and investigation gating; historical approval and runtime verification pending",
+      "feature": "Day two, 12:51–18:51 | The handoff",
+      "acceptance": "Given: Annex records found. When: Inspect Claire signature, request night papers and yard sheet. Then: Overnight presence only; sheet points to driver; forced removal hidden. Negative control: No confirmation of current family whereabouts or Voss responsibility.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "Annex records found",
+        "when": "Inspect Claire signature, request night papers and yard sheet",
+        "then": "Overnight presence only; sheet points to driver; forced removal hidden",
+        "negative_control": "No confirmation of current family whereabouts or Voss responsibility",
+        "source_boundary_status": "original numbered source section; final authored boundary unverified",
+        "objective_text": null,
+        "dialogue_rows": [],
+        "source_outcome": null,
+        "remaining": "Document/dialogue fixtures and investigation gating"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M08-E05",
+        "action": "Recover source approval and implement only confirmed behavior: Day two, 12:51–18:51 | The handoff",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M08-E05",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: Annex records found. When: Inspect Claire signature, request night papers and yard sheet. Then: Overnight presence only; sheet points to driver; forced removal hidden. Negative control: No confirmation of current family whereabouts or Voss responsibility.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M08-E06",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "Find bus via return lane; finite patrol or cover; early yard allowed, scheduled bus return; inspect lift and empty seats; driver lead and corrected papers.",
+      "source_reference": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B152",
+      "mission": 8,
+      "scene_evidence_id": "M08-E06",
+      "source_approval_status": "source-recovered; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-HUNT-01",
+        "DS-PLAY-05",
+        "DS-PLAY-06"
+      ],
+      "status": "blocked",
+      "blocker": "Yard/return lane geometry and finite roster; schedule; historical approval and runtime verification pending",
+      "feature": "Dusk into night | Find Twelve",
+      "acceptance": "Given: Yard lead available. When: Approach early and at scheduled return; use patrol/cover alternatives, inspect bus. Then: Finite patrol; early yard allowed; bus returns; lift/empty seats, driver lead and corrected papers. Negative control: No arbitrary spawn, mandatory kill, or premature family reveal.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "Yard lead available",
+        "when": "Approach early and at scheduled return; use patrol/cover alternatives, inspect bus",
+        "then": "Finite patrol; early yard allowed; bus returns; lift/empty seats, driver lead and corrected papers",
+        "negative_control": "No arbitrary spawn, mandatory kill, or premature family reveal",
+        "source_boundary_status": "original numbered source section; final authored boundary unverified",
+        "objective_text": null,
+        "dialogue_rows": [],
+        "source_outcome": null,
+        "remaining": "Yard/return lane geometry and finite roster; schedule"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M08-E06",
+        "action": "Recover source approval and implement only confirmed behavior: Dusk into night | Find Twelve",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M08-E06",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: Yard lead available. When: Approach early and at scheduled return; use patrol/cover alternatives, inspect bus. Then: Finite patrol; early yard allowed; bus returns; lift/empty seats, driver lead and corrected papers. Negative control: No arbitrary spawn, mandatory kill, or premature family reveal.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M08-E07",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "Save at yard exit; playable return belongs to M09; Emma correction first readable there.",
+      "source_reference": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B152",
+      "mission": 8,
+      "scene_evidence_id": "M08-E07",
+      "source_approval_status": "source-recovered; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-HUNT-01",
+        "DS-PLAY-05",
+        "DS-PLAY-06"
+      ],
+      "status": "blocked",
+      "blocker": "Handoff implementation and evidence access guard; historical approval and runtime verification pending",
+      "feature": "Day three, 06:51 | Handoff to Mission 09",
+      "acceptance": "Given: Yard evidence completed. When: Save at exit and transition to M09. Then: Playable return belongs to M09; correction first readable there; source handoff preserved. Negative control: No M08 early reading or duplicate return sequence.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "Yard evidence completed",
+        "when": "Save at exit and transition to M09",
+        "then": "Playable return belongs to M09; correction first readable there; source handoff preserved",
+        "negative_control": "No M08 early reading or duplicate return sequence",
+        "source_boundary_status": "original numbered source section; final authored boundary unverified",
+        "objective_text": null,
+        "dialogue_rows": [],
+        "source_outcome": "Exact return objective: Compare the corrected intake list with Claire’s handoff.",
+        "remaining": "Handoff implementation and evidence access guard"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M08-E07",
+        "action": "Recover source approval and implement only confirmed behavior: Day three, 06:51 | Handoff to Mission 09",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M08-E07",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: Yard evidence completed. When: Save at exit and transition to M09. Then: Playable return belongs to M09; correction first readable there; source handoff preserved. Negative control: No M08 early reading or duplicate return sequence.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M09-E01",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "Emma handwriting and volunteer evidence; van carried siblings, no confirmation family onboard or current whereabouts.",
+      "source_reference": "dialogue v1.37 cues (working); Story Lock B154–155; master PDF p7; campaign p5",
+      "mission": 9,
+      "scene_evidence_id": "M09-E01",
+      "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-DIALOGUE-004",
+        "DS-CAMPAIGN-010"
+      ],
+      "status": "blocked",
+      "blocker": "Exact dialogue/record and knowledge gate; historical approval and runtime verification pending",
+      "feature": "01 • 06:51 | The tray",
+      "acceptance": "Given: M09 return investigation. When: Inspect handwriting and volunteer evidence. Then: Van carried siblings; no confirmation Mercers onboard/current whereabouts. Negative control: No assertion unsupported by clue.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "M09 return investigation",
+        "when": "Inspect handwriting and volunteer evidence",
+        "then": "Van carried siblings; no confirmation Mercers onboard/current whereabouts",
+        "negative_control": "No assertion unsupported by clue",
+        "source_boundary_status": "recovered event/cue; final scene boundary unverified",
+        "objective_text": null,
+        "dialogue_rows": [
+          103,
+          104,
+          105,
+          106,
+          107
+        ],
+        "source_outcome": null,
+        "remaining": "Exact dialogue/record and knowledge gate"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M09-E01",
+        "action": "Recover source approval and implement only confirmed behavior: 01 • 06:51 | The tray",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M09-E01",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: M09 return investigation. When: Inspect handwriting and volunteer evidence. Then: Van carried siblings; no confirmation Mercers onboard/current whereabouts. Negative control: No assertion unsupported by clue.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M09-E02",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "CPA station cannot retrieve missing audio; officer returns; volunteer lead. Cue 02 absent from recovered dialogue; no invented scene.",
+      "source_reference": "dialogue v1.37 cues (working); Story Lock B154–155; master PDF p7; campaign p5",
+      "mission": 9,
+      "scene_evidence_id": "M09-E02",
+      "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-DIALOGUE-004",
+        "DS-CAMPAIGN-010"
+      ],
+      "status": "blocked",
+      "blocker": "Missing cue 02, exact objective and records interface; historical approval and runtime verification pending",
+      "feature": "03 • 18:51 | The record",
+      "acceptance": "Given: CPA station record review. When: Try missing audio and observe returning officer/volunteer lead. Then: Audio cannot be retrieved; officer returns; volunteer lead retained. Negative control: Do not fabricate cue 02 or recovered audio.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "CPA station record review",
+        "when": "Try missing audio and observe returning officer/volunteer lead",
+        "then": "Audio cannot be retrieved; officer returns; volunteer lead retained",
+        "negative_control": "Do not fabricate cue 02 or recovered audio",
+        "source_boundary_status": "recovered event/cue; final scene boundary unverified",
+        "objective_text": null,
+        "dialogue_rows": [
+          108,
+          109,
+          110,
+          111,
+          112,
+          113
+        ],
+        "source_outcome": null,
+        "remaining": "Missing cue 02, exact objective and records interface"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M09-E02",
+        "action": "Recover source approval and implement only confirmed behavior: 03 • 18:51 | The record",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M09-E02",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: CPA station record review. When: Try missing audio and observe returning officer/volunteer lead. Then: Audio cannot be retrieved; officer returns; volunteer lead retained. Negative control: Do not fabricate cue 02 or recovered audio.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M09-E03",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "Volunteer saw siblings board, not Mercers; ridge ride offered. Working names and times not locked.",
+      "source_reference": "dialogue v1.37 cues (working); Story Lock B154–155; master PDF p7; campaign p5",
+      "mission": 9,
+      "scene_evidence_id": "M09-E03",
+      "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-DIALOGUE-004",
+        "DS-CAMPAIGN-010"
+      ],
+      "status": "blocked",
+      "blocker": "Witness wording, names/times and route; historical approval and runtime verification pending",
+      "feature": "04 • Night to 06:51 | The ride",
+      "acceptance": "Given: Volunteer/ride lead available. When: Hear witness and observe ride offer. Then: Witness confirms siblings only, not Mercers; ridge ride offered. Negative control: No invented names, locked times or family location.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "Volunteer/ride lead available",
+        "when": "Hear witness and observe ride offer",
+        "then": "Witness confirms siblings only, not Mercers; ridge ride offered",
+        "negative_control": "No invented names, locked times or family location",
+        "source_boundary_status": "recovered event/cue; final scene boundary unverified",
+        "objective_text": null,
+        "dialogue_rows": [
+          114,
+          115,
+          116,
+          117
+        ],
+        "source_outcome": null,
+        "remaining": "Witness wording, names/times and route"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M09-E03",
+        "action": "Recover source approval and implement only confirmed behavior: 04 • Night to 06:51 | The ride",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M09-E03",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: Volunteer/ride lead available. When: Hear witness and observe ride offer. Then: Witness confirms siblings only, not Mercers; ridge ride offered. Negative control: No invented names, locked times or family location.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M09-E04",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "Civilian refusal honored by officer; action approved, exact working dialogue not individually approved.",
+      "source_reference": "dialogue v1.37 cues (working); Story Lock B154–155; master PDF p7; campaign p5",
+      "mission": 9,
+      "scene_evidence_id": "M09-E04",
+      "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-DIALOGUE-004",
+        "DS-CAMPAIGN-010"
+      ],
+      "status": "blocked",
+      "blocker": "Exact line approval and staging; historical approval and runtime verification pending",
+      "feature": "05 • Day four, midday | A seat on the truck",
+      "acceptance": "Given: Officer offers civilian a seat. When: Observe refusal. Then: Officer respects refusal; approved action preserved. Negative control: No forced boarding or invented exact dialogue.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "Officer offers civilian a seat",
+        "when": "Observe refusal",
+        "then": "Officer respects refusal; approved action preserved",
+        "negative_control": "No forced boarding or invented exact dialogue",
+        "source_boundary_status": "recovered event/cue; final scene boundary unverified",
+        "objective_text": null,
+        "dialogue_rows": [
+          118,
+          119
+        ],
+        "source_outcome": null,
+        "remaining": "Exact line approval and staging"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M09-E04",
+        "action": "Recover source approval and implement only confirmed behavior: 05 • Day four, midday | A seat on the truck",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M09-E04",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: Officer offers civilian a seat. When: Observe refusal. Then: Officer respects refusal; approved action preserved. Negative control: No forced boarding or invented exact dialogue.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M09-E05",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "Jack reciprocates M08 rescue through player action; no premature villain reveal. Working choreography remains unverified.",
+      "source_reference": "dialogue v1.37 cues (working); Story Lock B154–155; master PDF p7; campaign p5",
+      "mission": 9,
+      "scene_evidence_id": "M09-E05",
+      "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-DIALOGUE-004",
+        "DS-CAMPAIGN-010"
+      ],
+      "status": "blocked",
+      "blocker": "Exact player rescue choreography and encounter; historical approval and runtime verification pending",
+      "feature": "06 • Afternoon | Get the officer out",
+      "acceptance": "Given: Officer rescue opportunity. When: Perform player rescue action. Then: Jack reciprocates M08 rescue; no premature villain reveal. Negative control: Do not present as automatic cinematic or reveal betrayal.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "Officer rescue opportunity",
+        "when": "Perform player rescue action",
+        "then": "Jack reciprocates M08 rescue; no premature villain reveal",
+        "negative_control": "Do not present as automatic cinematic or reveal betrayal",
+        "source_boundary_status": "recovered event/cue; final scene boundary unverified",
+        "objective_text": null,
+        "dialogue_rows": [
+          120,
+          121,
+          122,
+          123
+        ],
+        "source_outcome": null,
+        "remaining": "Exact player rescue choreography and encounter"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M09-E05",
+        "action": "Recover source approval and implement only confirmed behavior: 06 • Afternoon | Get the officer out",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M09-E05",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: Officer rescue opportunity. When: Perform player rescue action. Then: Jack reciprocates M08 rescue; no premature villain reveal. Negative control: Do not present as automatic cinematic or reveal betrayal.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M09-E06",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "Outbound record and rail shelter lead; handoff to M10; no facility location established.",
+      "source_reference": "dialogue v1.37 cues (working); Story Lock B154–155; master PDF p7; campaign p5",
+      "mission": 9,
+      "scene_evidence_id": "M09-E06",
+      "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-DIALOGUE-004",
+        "DS-CAMPAIGN-010"
+      ],
+      "status": "blocked",
+      "blocker": "Source dialogue, route and exact handoff; historical approval and runtime verification pending",
+      "feature": "07 • 18:51 | Seventy-two hours",
+      "acceptance": "Given: Outbound record available. When: Inspect record and reach M10 handoff. Then: Rail shelter lead, not confirmed facility location. Negative control: No fabricated facility pin or family whereabouts.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "Outbound record available",
+        "when": "Inspect record and reach M10 handoff",
+        "then": "Rail shelter lead, not confirmed facility location",
+        "negative_control": "No fabricated facility pin or family whereabouts",
+        "source_boundary_status": "recovered event/cue; final scene boundary unverified",
+        "objective_text": null,
+        "dialogue_rows": [
+          124,
+          125
+        ],
+        "source_outcome": null,
+        "remaining": "Source dialogue, route and exact handoff"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M09-E06",
+        "action": "Recover source approval and implement only confirmed behavior: 07 • 18:51 | Seventy-two hours",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M09-E06",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: Outbound record available. When: Inspect record and reach M10 handoff. Then: Rail shelter lead, not confirmed facility location. Negative control: No fabricated facility pin or family whereabouts.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M10-E01",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "Officer still trustworthy; advance investigation without identifying Voss or family location.",
+      "source_reference": "development/CANON_RECOVERY_M10_M13.md; master supplement; dialogue v1.37 draft",
+      "mission": 10,
+      "scene_evidence_id": "M10-E01",
+      "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-DIALOGUE-004",
+        "DS-PLAY-03"
+      ],
+      "status": "blocked",
+      "blocker": "Exact dialogue, record interaction and route; historical approval and runtime verification pending",
+      "feature": "Transfer-index assistance",
+      "acceptance": "Given: Transfer index review. When: Investigate with officer assistance. Then: Officer still trustworthy; progress without naming Voss or family location. Negative control: No premature betrayal or confirmation.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "Transfer index review",
+        "when": "Investigate with officer assistance",
+        "then": "Officer still trustworthy; progress without naming Voss or family location",
+        "negative_control": "No premature betrayal or confirmation",
+        "source_boundary_status": "recovered event/cue; final scene boundary unverified",
+        "objective_text": null,
+        "dialogue_rows": [],
+        "source_outcome": null,
+        "remaining": "Exact dialogue, record interaction and route"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M10-E01",
+        "action": "Recover source approval and implement only confirmed behavior: Transfer-index assistance",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M10-E01",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: Transfer index review. When: Investigate with officer assistance. Then: Officer still trustworthy; progress without naming Voss or family location. Negative control: No premature betrayal or confirmation.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M10-E02",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "Maya confirms two children reached safety, not the Mercers; existing four lines draft only.",
+      "source_reference": "development/CANON_RECOVERY_M10_M13.md; master supplement; dialogue v1.37 draft",
+      "mission": 10,
+      "scene_evidence_id": "M10-E02",
+      "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-DIALOGUE-004",
+        "DS-PLAY-03"
+      ],
+      "status": "blocked",
+      "blocker": "Individual four dialogue approvals, exact scene boundary; historical approval and runtime verification pending",
+      "feature": "03 • Maya’s count",
+      "acceptance": "Given: Maya count scene. When: Inspect evidence and compare draft exchange. Then: Two children reached safety; not confirmed Mercers; four lines stay draft. Negative control: Do not treat draft lines as approved or confirm family location.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "Maya count scene",
+        "when": "Inspect evidence and compare draft exchange",
+        "then": "Two children reached safety; not confirmed Mercers; four lines stay draft",
+        "negative_control": "Do not treat draft lines as approved or confirm family location",
+        "source_boundary_status": "recovered event/cue; final scene boundary unverified",
+        "objective_text": null,
+        "dialogue_rows": [
+          126,
+          127,
+          128,
+          129
+        ],
+        "source_outcome": null,
+        "remaining": "Individual four dialogue approvals, exact scene boundary"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M10-E02",
+        "action": "Recover source approval and implement only confirmed behavior: 03 • Maya’s count",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M10-E02",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: Maya count scene. When: Inspect evidence and compare draft exchange. Then: Two children reached safety; not confirmed Mercers; four lines stay draft. Negative control: Do not treat draft lines as approved or confirm family location.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-SCENE-M10-E03",
+      "source": "mission_continuity.json recovered scene evidence",
+      "source_clause": "Day-five return after four nights away per recovered discussion; neighbor care approved; objective-gated wall; exact staging and wording pending.",
+      "source_reference": "development/CANON_RECOVERY_M10_M13.md; master supplement; dialogue v1.37 draft",
+      "mission": 10,
+      "scene_evidence_id": "M10-E03",
+      "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
+      "classification": "source_recovered_scene_review",
+      "parents": [
+        "DS-DIALOGUE-004",
+        "DS-PLAY-03"
+      ],
+      "status": "blocked",
+      "blocker": "Exact elapsed time/staging, wall state and checkpoint; historical approval and runtime verification pending",
+      "feature": "Home return and evidence wall",
+      "acceptance": "Given: M10 investigation concludes. When: Return home and review evidence wall. Then: Recovered day-five/four-nights staging subject to verification; approved neighbor care remains; wall gated by discoveries. Negative control: No invented exact elapsed time, home upkeep, or clues before discovery.",
+      "engineering_review": {
+        "status": "source_review_blocked",
+        "given": "M10 investigation concludes",
+        "when": "Return home and review evidence wall",
+        "then": "Recovered day-five/four-nights staging subject to verification; approved neighbor care remains; wall gated by discoveries",
+        "negative_control": "No invented exact elapsed time, home upkeep, or clues before discovery",
+        "source_boundary_status": "recovered event/cue; final scene boundary unverified",
+        "objective_text": null,
+        "dialogue_rows": [],
+        "source_outcome": null,
+        "remaining": "Exact elapsed time/staging, wall state and checkpoint"
+      },
+      "assignment": {
+        "id": "ENG-DS-SCENE-M10-E03",
+        "action": "Recover source approval and implement only confirmed behavior: Home return and evidence wall",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-SCENE-M10-E03",
+        "method": "planned scene scenario and negative control; not executable",
+        "expected": "Given: M10 investigation concludes. When: Return home and review evidence wall. Then: Recovered day-five/four-nights staging subject to verification; approved neighbor care remains; wall gated by discoveries. Negative control: No invented exact elapsed time, home upkeep, or clues before discovery.",
+        "state": "draft"
+      },
+      "evidence": []
     }
   ]
 }
