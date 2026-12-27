@@ -232,7 +232,7 @@
         "scope": "Existing prototype ground collision and depot access, BASE-TRV-02 and scoped BASE-REST-01 test addition; no production geographic change",
         "baseline_commit": "02aa62a5af69c7c2a605726b45cab9f012465058",
         "index_blob": "610a957de4670c48c9ca93fbf21a215a278ca849",
-        "state": "local_geometry_verified_browser_gate_failed_fixture_adjustment_pending",
+        "state": "scoped browser verified; overall requirement remains draft",
         "test": "testing/check_depot_route.cjs",
         "results": {
           "cabinet": true,
@@ -303,6 +303,16 @@
           "failure": "iphone-webkit-landscape BASE-TRV-02 test context teardown exceeded 45000ms; no assertion failure reported; portrait and Android passed; precollected repair passed all three browsers",
           "local_logic": "passed",
           "correction": "Stop continuous RAF and reduce framebuffer to 320x180 only for explicit fixture renders; retain all gate mesh, collision, power, component and recovery assertions; no timeout increase, skip, retry, or index change. Exact candidate rerun pending."
+        },
+        "verified_ci": {
+          "verified_commit": "10069f241aa2ee7d302c5bd548573eb13d1d458f",
+          "mobile_run_id": 52044830598,
+          "passed": 111,
+          "verification": "passed",
+          "scope": "Scoped prototype depot and precollected-component checks passed all three browser profiles; physical iPhone, campaign/geometry and release remain open",
+          "landscape_depot_ms": 896,
+          "portrait_depot_ms": 882,
+          "android_depot_ms": 945
         }
       }
     },
@@ -482,9 +492,19 @@
       ],
       "prototypeEvidence": {
         "scope": "Prototype salvage before shelter discovery; not quest acceptance or full mission semantics",
-        "state": "Three scoped browser cases passed in 52043992074; overall gate failed separately; not campaign acceptance",
+        "state": "scoped browser verified; overall requirement remains draft",
         "test": "BASE-REST-01 precollected machine component repairs newly discovered shelter",
-        "record": "development/P0_RECONCILIATION_BATCH_18.md"
+        "record": "development/P0_RECONCILIATION_BATCH_18.md",
+        "verified_ci": {
+          "verified_commit": "10069f241aa2ee7d302c5bd548573eb13d1d458f",
+          "mobile_run_id": 52044830598,
+          "passed": 111,
+          "verification": "passed",
+          "scope": "Scoped prototype depot and precollected-component checks passed all three browser profiles; physical iPhone, campaign/geometry and release remain open",
+          "landscape_depot_ms": 896,
+          "portrait_depot_ms": 882,
+          "android_depot_ms": 945
+        }
       }
     },
     {

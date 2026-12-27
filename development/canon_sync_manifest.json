@@ -615,6 +615,16 @@
           "failure": "iphone-webkit-landscape BASE-TRV-02 test context teardown exceeded 45000ms; no assertion failure reported; portrait and Android passed; precollected repair passed all three browsers",
           "local_logic": "passed",
           "correction": "Stop continuous RAF and reduce framebuffer to 320x180 only for explicit fixture renders; retain all gate mesh, collision, power, component and recovery assertions; no timeout increase, skip, retry, or index change. Exact candidate rerun pending."
+        },
+        "prototypeDepotRouteBrowserSuccess": {
+          "verified_commit": "10069f241aa2ee7d302c5bd548573eb13d1d458f",
+          "mobile_run_id": 52044830598,
+          "passed": 111,
+          "verification": "passed",
+          "scope": "Scoped prototype depot and precollected-component checks passed all three browser profiles; physical iPhone, campaign/geometry and release remain open",
+          "landscape_depot_ms": 896,
+          "portrait_depot_ms": 882,
+          "android_depot_ms": 945
         }
       }
     },
@@ -635,6 +645,31 @@
           "record": "development/P0_RECONCILIATION_BATCH_07.md",
           "trace": "development/asset_artifact_trace.json",
           "status": "Exact emblem sources visually verified; historical forms and media labeled; production application, rights, rendered verification and external release pending"
+        },
+        "sponsorshipMotionFeasibilityV3": {
+          "scope": "Private 12-second rendered concept proxy; not gameplay, approved final artwork, or photorealistic trailer",
+          "video": "DEAD-SIGNAL-Searchlight-Study-v3.mp4",
+          "video_sha256": "7666ee1c9f46a7b54dba3d5393fc53a5ef5a71427b0ba164a9e573ff67de43d6",
+          "bytes": 3497950,
+          "blend_sha256": "d843e37eadbd12b42c6350357e070d36a214519cad4f376bbcf5f39beb2db69d",
+          "seconds": 12.0,
+          "actual_frames": 144,
+          "native_resolution": [
+            640,
+            360
+          ],
+          "display_resolution": [
+            960,
+            540
+          ],
+          "fps": 12,
+          "mean_dbfs": -26.9,
+          "peak_dbfs": -2.9,
+          "packed_emblem_sha256": "d89321de2f8deffcf0ac8ed030c22a3bab293237fa67c36448fdb6618835aea8",
+          "source_reference_sha256": "cb53c77a24d1925ae06b7be260c868ae3f2a4a91e595a822aeadbc5ff62a25f2",
+          "verification": "144 distinct PNG renders; H264/AAC decode passed, five sampled video frames visually inspected; source scene 4 wheel assemblies, packed exact emblem; audio level/duration checked; listening unavailable, physical phone and final quality open",
+          "record": "sponsorship/MOTION_FEASIBILITY.md",
+          "status": "partial evidence; E16 remains open; no external release"
         }
       }
     },
@@ -667,6 +702,31 @@
         "proposalReviewBatch19": {
           "record": "development/P0_RECONCILIATION_BATCH_19.md",
           "status": "Private proposal review draft prepared; source PDFs retained, distribution hold; no exposure of private draft in public repo"
+        },
+        "sponsorshipMotionFeasibilityV3": {
+          "scope": "Private 12-second rendered concept proxy; not gameplay, approved final artwork, or photorealistic trailer",
+          "video": "DEAD-SIGNAL-Searchlight-Study-v3.mp4",
+          "video_sha256": "7666ee1c9f46a7b54dba3d5393fc53a5ef5a71427b0ba164a9e573ff67de43d6",
+          "bytes": 3497950,
+          "blend_sha256": "d843e37eadbd12b42c6350357e070d36a214519cad4f376bbcf5f39beb2db69d",
+          "seconds": 12.0,
+          "actual_frames": 144,
+          "native_resolution": [
+            640,
+            360
+          ],
+          "display_resolution": [
+            960,
+            540
+          ],
+          "fps": 12,
+          "mean_dbfs": -26.9,
+          "peak_dbfs": -2.9,
+          "packed_emblem_sha256": "d89321de2f8deffcf0ac8ed030c22a3bab293237fa67c36448fdb6618835aea8",
+          "source_reference_sha256": "cb53c77a24d1925ae06b7be260c868ae3f2a4a91e595a822aeadbc5ff62a25f2",
+          "verification": "144 distinct PNG renders; H264/AAC decode passed, five sampled video frames visually inspected; source scene 4 wheel assemblies, packed exact emblem; audio level/duration checked; listening unavailable, physical phone and final quality open",
+          "record": "sponsorship/MOTION_FEASIBILITY.md",
+          "status": "partial evidence; E16 remains open; no external release"
         }
       }
     },
@@ -704,6 +764,31 @@
         "proposalReviewBatch19": {
           "record": "development/P0_RECONCILIATION_BATCH_19.md",
           "status": "Private proposal review draft prepared; source PDFs retained, distribution hold; no exposure of private draft in public repo"
+        },
+        "sponsorshipMotionFeasibilityV3": {
+          "scope": "Private 12-second rendered concept proxy; not gameplay, approved final artwork, or photorealistic trailer",
+          "video": "DEAD-SIGNAL-Searchlight-Study-v3.mp4",
+          "video_sha256": "7666ee1c9f46a7b54dba3d5393fc53a5ef5a71427b0ba164a9e573ff67de43d6",
+          "bytes": 3497950,
+          "blend_sha256": "d843e37eadbd12b42c6350357e070d36a214519cad4f376bbcf5f39beb2db69d",
+          "seconds": 12.0,
+          "actual_frames": 144,
+          "native_resolution": [
+            640,
+            360
+          ],
+          "display_resolution": [
+            960,
+            540
+          ],
+          "fps": 12,
+          "mean_dbfs": -26.9,
+          "peak_dbfs": -2.9,
+          "packed_emblem_sha256": "d89321de2f8deffcf0ac8ed030c22a3bab293237fa67c36448fdb6618835aea8",
+          "source_reference_sha256": "cb53c77a24d1925ae06b7be260c868ae3f2a4a91e595a822aeadbc5ff62a25f2",
+          "verification": "144 distinct PNG renders; H264/AAC decode passed, five sampled video frames visually inspected; source scene 4 wheel assemblies, packed exact emblem; audio level/duration checked; listening unavailable, physical phone and final quality open",
+          "record": "sponsorship/MOTION_FEASIBILITY.md",
+          "status": "partial evidence; E16 remains open; no external release"
         }
       }
     },
@@ -804,6 +889,16 @@
           "failure": "iphone-webkit-landscape BASE-TRV-02 test context teardown exceeded 45000ms; no assertion failure reported; portrait and Android passed; precollected repair passed all three browsers",
           "local_logic": "passed",
           "correction": "Stop continuous RAF and reduce framebuffer to 320x180 only for explicit fixture renders; retain all gate mesh, collision, power, component and recovery assertions; no timeout increase, skip, retry, or index change. Exact candidate rerun pending."
+        },
+        "prototypeDepotRouteBrowserSuccess": {
+          "verified_commit": "10069f241aa2ee7d302c5bd548573eb13d1d458f",
+          "mobile_run_id": 52044830598,
+          "passed": 111,
+          "verification": "passed",
+          "scope": "Scoped prototype depot and precollected-component checks passed all three browser profiles; physical iPhone, campaign/geometry and release remain open",
+          "landscape_depot_ms": 896,
+          "portrait_depot_ms": 882,
+          "android_depot_ms": 945
         }
       }
     },
@@ -917,6 +1012,16 @@
           "failure": "iphone-webkit-landscape BASE-TRV-02 test context teardown exceeded 45000ms; no assertion failure reported; portrait and Android passed; precollected repair passed all three browsers",
           "local_logic": "passed",
           "correction": "Stop continuous RAF and reduce framebuffer to 320x180 only for explicit fixture renders; retain all gate mesh, collision, power, component and recovery assertions; no timeout increase, skip, retry, or index change. Exact candidate rerun pending."
+        },
+        "prototypeDepotRouteBrowserSuccess": {
+          "verified_commit": "10069f241aa2ee7d302c5bd548573eb13d1d458f",
+          "mobile_run_id": 52044830598,
+          "passed": 111,
+          "verification": "passed",
+          "scope": "Scoped prototype depot and precollected-component checks passed all three browser profiles; physical iPhone, campaign/geometry and release remain open",
+          "landscape_depot_ms": 896,
+          "portrait_depot_ms": 882,
+          "android_depot_ms": 945
         }
       }
     },
@@ -1068,6 +1173,41 @@
           "failure": "iphone-webkit-landscape BASE-TRV-02 test context teardown exceeded 45000ms; no assertion failure reported; portrait and Android passed; precollected repair passed all three browsers",
           "local_logic": "passed",
           "correction": "Stop continuous RAF and reduce framebuffer to 320x180 only for explicit fixture renders; retain all gate mesh, collision, power, component and recovery assertions; no timeout increase, skip, retry, or index change. Exact candidate rerun pending."
+        },
+        "prototypeDepotRouteBrowserSuccess": {
+          "verified_commit": "10069f241aa2ee7d302c5bd548573eb13d1d458f",
+          "mobile_run_id": 52044830598,
+          "passed": 111,
+          "verification": "passed",
+          "scope": "Scoped prototype depot and precollected-component checks passed all three browser profiles; physical iPhone, campaign/geometry and release remain open",
+          "landscape_depot_ms": 896,
+          "portrait_depot_ms": 882,
+          "android_depot_ms": 945
+        },
+        "sponsorshipMotionFeasibilityV3": {
+          "scope": "Private 12-second rendered concept proxy; not gameplay, approved final artwork, or photorealistic trailer",
+          "video": "DEAD-SIGNAL-Searchlight-Study-v3.mp4",
+          "video_sha256": "7666ee1c9f46a7b54dba3d5393fc53a5ef5a71427b0ba164a9e573ff67de43d6",
+          "bytes": 3497950,
+          "blend_sha256": "d843e37eadbd12b42c6350357e070d36a214519cad4f376bbcf5f39beb2db69d",
+          "seconds": 12.0,
+          "actual_frames": 144,
+          "native_resolution": [
+            640,
+            360
+          ],
+          "display_resolution": [
+            960,
+            540
+          ],
+          "fps": 12,
+          "mean_dbfs": -26.9,
+          "peak_dbfs": -2.9,
+          "packed_emblem_sha256": "d89321de2f8deffcf0ac8ed030c22a3bab293237fa67c36448fdb6618835aea8",
+          "source_reference_sha256": "cb53c77a24d1925ae06b7be260c868ae3f2a4a91e595a822aeadbc5ff62a25f2",
+          "verification": "144 distinct PNG renders; H264/AAC decode passed, five sampled video frames visually inspected; source scene 4 wheel assemblies, packed exact emblem; audio level/duration checked; listening unavailable, physical phone and final quality open",
+          "record": "sponsorship/MOTION_FEASIBILITY.md",
+          "status": "partial evidence; E16 remains open; no external release"
         }
       }
     }

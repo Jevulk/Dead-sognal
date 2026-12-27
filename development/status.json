@@ -51,10 +51,10 @@
     "detail": "Batch 16 exact CI verified. BASE-REST-03 scoped repair and independent tests complete; candidate browser gate pending. Sponsorship proxy v2 and private drafts saved; no outreach."
   },
   "candidate": {
-    "sha": "02aa62a5af69c7c2a605726b45cab9f012465058",
+    "sha": "10069f241aa2ee7d302c5bd548573eb13d1d458f",
     "verification": "passed",
-    "runId": "52042781450",
-    "gate": "Exact develop mobile browser quality gate; scoped prototype visible shelter repair"
+    "runId": "52044830598",
+    "gate": "Exact develop mobile browser quality gate; fixture correction verified, game source unchanged"
   },
   "runner": {
     "state": "batch_validated",
@@ -62,15 +62,15 @@
     "detail": "All queued assignments passed mobile tests; integration attempted by fast-forward push."
   },
   "previousCandidate": {
-    "sha": "c469e97f50fa1e3aa54fff1cc3b291d092942408",
-    "verification": "passed",
-    "runId": "52041580457",
-    "gate": "Exact develop mobile browser quality gate (batch 16 records; unchanged prototype)"
-  },
-  "verifiedDevelopHead": {
     "sha": "02aa62a5af69c7c2a605726b45cab9f012465058",
     "verification": "passed",
     "runId": "52042781450",
+    "gate": "Exact develop mobile browser quality gate; scoped prototype visible shelter repair"
+  },
+  "verifiedDevelopHead": {
+    "sha": "10069f241aa2ee7d302c5bd548573eb13d1d458f",
+    "verification": "passed",
+    "runId": "52044830598",
     "metadataOnlySinceCandidate": false
   },
   "automationAudit": {
@@ -175,7 +175,7 @@
   "milestoneExecutionPlan": {
     "source": "development/MILESTONE_EXECUTION_PLAN.md",
     "scope": "9 provisional M1 IDs mapped to scoped browser evidence and gaps",
-    "state": "M1 remains incomplete; scoped BASE-REST-03 browser passed; BASE-TRV-02 ground geometry checked, hard boundary gap open; targeted browser regression pending"
+    "state": "M1 incomplete; depot and precollected component scoped browser checks passed, four world-edge gaps and campaign acceptance open"
   },
   "prototypeShelterVisualFix": {
     "scope": "BASE-REST-03 scoped prototype visible repair component, existing shelter location/body/collision unchanged; no campaign acceptance or final artwork.",
@@ -197,7 +197,7 @@
     "scope": "Existing prototype ground collision and depot access, BASE-TRV-02 and scoped BASE-REST-01 test addition; no production geographic change",
     "baseline_commit": "02aa62a5af69c7c2a605726b45cab9f012465058",
     "index_blob": "610a957de4670c48c9ca93fbf21a215a278ca849",
-    "state": "local_geometry_verified_browser_gate_failed_fixture_adjustment_pending",
+    "state": "scoped_browser_verified_hard_boundary_and_campaign_gaps_open",
     "test": "testing/check_depot_route.cjs",
     "results": {
       "cabinet": true,
@@ -269,6 +269,16 @@
       "failure": "iphone-webkit-landscape BASE-TRV-02 test context teardown exceeded 45000ms; no assertion failure reported; portrait and Android passed; precollected repair passed all three browsers",
       "local_logic": "passed",
       "correction": "Stop continuous RAF and reduce framebuffer to 320x180 only for explicit fixture renders; retain all gate mesh, collision, power, component and recovery assertions; no timeout increase, skip, retry, or index change. Exact candidate rerun pending."
+    },
+    "verified_ci": {
+      "verified_commit": "10069f241aa2ee7d302c5bd548573eb13d1d458f",
+      "mobile_run_id": 52044830598,
+      "passed": 111,
+      "verification": "passed",
+      "scope": "Scoped prototype depot and precollected-component checks passed all three browser profiles; physical iPhone, campaign/geometry and release remain open",
+      "landscape_depot_ms": 896,
+      "portrait_depot_ms": 882,
+      "android_depot_ms": 945
     }
   },
   "commandCenterLiveSync": {

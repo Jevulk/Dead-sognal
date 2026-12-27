@@ -660,6 +660,11 @@
           "source": "development/asset_artifact_trace.json",
           "finding": "Asset trace records exact emblem fingerprints and candidate reference hashes; rights and derivative checks pending.",
           "stage": "partial source review; not task completion"
+        },
+        {
+          "source": "sponsorship/MOTION_FEASIBILITY.md",
+          "finding": "Exact same original approved emblem packed, no substitute design; private render and source hashed; no new external assets. Sound original environmental cue is not approved soundtrack or rights clearance.",
+          "stage": "partial technical evidence; task remains open"
         }
       ],
       "approval_required": false,
@@ -727,6 +732,11 @@
           "source": "sponsorship/MOTION_FEASIBILITY.md",
           "finding": "Offline Blender Cycles CPU and FFmpeg actual 12-second animated export verified; no paid provider. Quality/sound limitations remain.",
           "stage": "scoped technical feasibility verified"
+        },
+        {
+          "source": "sponsorship/MOTION_FEASIBILITY.md",
+          "finding": "Rendered 144 actual frames at 640×360 on Blender CPU; editable private source retained; no paid services.",
+          "stage": "partial technical evidence; task remains open"
         }
       ],
       "approval_required": false,
@@ -748,6 +758,11 @@
           "source": "sponsorship/MOTION_FEASIBILITY.md",
           "finding": "Historical Watcher sheet fingerprint matched and exact approved emblem source packed privately; no approved 3D model or character likeness.",
           "stage": "partial reference evidence"
+        },
+        {
+          "source": "sponsorship/MOTION_FEASIBILITY.md",
+          "finding": "Exact historical Watcher source and exact packed approved HAVEN emblem verified; detail remains reference-conforming provisional interpretation, no approved 3D machine or character model.",
+          "stage": "partial technical evidence; task remains open"
         }
       ],
       "approval_required": false,
@@ -942,6 +957,11 @@
           "source": "sponsorship/MOTION_FEASIBILITY.md",
           "finding": "12s V2 actual animation, original requested environmental sound mix, exact emblem packed and historical Watcher silhouette referenced. Still proxy, audio listening unavailable, quality/rights/phone pending.",
           "stage": "partial technical evidence; remains open"
+        },
+        {
+          "source": "sponsorship/MOTION_FEASIBILITY.md",
+          "finding": "Version 3 private actual animation: revised provisional Watcher geometry, wheel motion, street setting, practical lighting and timed environmental effect. Technical export verified; visual realism, phone/audio listening, approved model, rights and release clearance open.",
+          "stage": "partial technical evidence; task remains open"
         }
       ],
       "approval_required": false,
