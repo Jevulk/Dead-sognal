@@ -159,16 +159,17 @@
       "mission": 10,
       "requirement_ids": [
         "DS-DIALOGUE-004",
-        "DS-PLAY-03",
-        "DS-CANON-DELTA-15"
+        "DS-PLAY-03"
       ],
       "test_ids": [
         "TEST-DS-DIALOGUE-004",
-        "TEST-DS-PLAY-03",
-        "TEST-DS-CANON-DELTA-15"
+        "TEST-DS-PLAY-03"
       ],
       "gap": "Maya draft wording, homecoming/wall checkpoint and elapsed time remain open.",
-      "execution": "not verified"
+      "execution": "not verified",
+      "continuity_dependencies": [
+        "DS-CANON-DELTA-15"
+      ]
     },
     {
       "mission": 11,
@@ -304,5 +305,31 @@
     "DS-MISSION-M18-04",
     "DS-MISSION-M18-05",
     "DS-MISSION-M18-06"
-  ]
+  ],
+  "engineering_review": {
+    "scope": "12 M01 acceptance clauses, 7 shared gameplay clauses and 1 shared geography clause; all blocked; M03–M12 broad source linkage remains incomplete",
+    "requirement_ids": [
+      "DS-CANON-DELTA-08",
+      "DS-CANON-DELTA-09",
+      "DS-CANON-DELTA-10",
+      "DS-CANON-DELTA-11",
+      "DS-CANON-DELTA-12",
+      "DS-CANON-DELTA-13",
+      "DS-CANON-DELTA-14",
+      "DS-CANON-DELTA-15",
+      "DS-CANON-DELTA-16",
+      "DS-CANON-DELTA-17",
+      "DS-CANON-DELTA-18",
+      "DS-CANON-DELTA-19",
+      "DS-PLAY-01",
+      "DS-PLAY-02",
+      "DS-PLAY-03",
+      "DS-PLAY-04",
+      "DS-PLAY-05",
+      "DS-PLAY-06",
+      "DS-PLAY-07",
+      "DS-ATLAS-03"
+    ],
+    "runtime_verified": false
+  }
 }

@@ -10750,20 +10750,33 @@
       "source_clause": "Main objective remains visible during gameplay, advances automatically and cannot be untracked; hide HUD during cinematics.",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "Original approval provenance, detailed scene/configuration review and implementation verification pending",
+      "blocker": "Scene state, HUD and objective strings pending",
       "assignment": {
         "id": "ENG-DS-PLAY-01",
-        "action": "Implement scene objective state transitions and cinematic HUD visibility.",
+        "action": "Implement and validate: Main objective ownership",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-PLAY-01",
-        "method": "planned scenario regression",
-        "expected": "Scenario test: activate scene, attempt untrack, complete scene, enter cinematic, regain control; verify exactly one current main objective, automatic next guidance and hidden cinematic HUD.",
+        "method": "planned scenario acceptance and negative control; not executable at campaign scope",
+        "expected": "Given: Active gameplay and cinematic. When: Complete a scene, attempt to untrack, enter/leave cinematic. Then: Exactly one visible main objective in gameplay; advances once; hidden in cinematic. Negative control: Attempt untrack; no disappearing main or duplicate transition.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "feature": "Main objective ownership",
+      "acceptance": "Given: Active gameplay and cinematic. When: Complete a scene, attempt to untrack, enter/leave cinematic. Then: Exactly one visible main objective in gameplay; advances once; hidden in cinematic. Negative control: Attempt untrack; no disappearing main or duplicate transition.",
+      "engineering_review": {
+        "status": "specified_blocked",
+        "scope": "approved behavior only; test detail is engineering specification, not runtime evidence",
+        "source_reference": "MASTER_DESIGN_V4_SUPPLEMENT.md; approved HUD/journal/difficulty/respawn decisions recovered in continuity and decision records",
+        "given": "Active gameplay and cinematic",
+        "when": "Complete a scene, attempt to untrack, enter/leave cinematic",
+        "then": "Exactly one visible main objective in gameplay; advances once; hidden in cinematic",
+        "negative_control": "Attempt untrack; no disappearing main or duplicate transition",
+        "dependencies": [],
+        "remaining": "Scene state, HUD and objective strings pending"
+      }
     },
     {
       "id": "DS-PLAY-02",
@@ -10771,20 +10784,39 @@
       "source_clause": "One selected side objective appears below the main objective; journal permits selection or untracking and updates known map markers.",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "Original approval provenance, detailed scene/configuration review and implementation verification pending",
+      "blocker": "Journal, markers and campaign save runtime pending",
       "assignment": {
         "id": "ENG-DS-PLAY-02",
-        "action": "Implement single side-objective selection and discovered-marker synchronization.",
+        "action": "Implement and validate: Side tracking",
         "state": "draft",
-        "dependencies": []
+        "dependencies": [
+          "ENG-DS-PLAY-01",
+          "ENG-DS-ATLAS-03"
+        ]
       },
       "test": {
         "id": "TEST-DS-PLAY-02",
-        "method": "planned scenario regression",
-        "expected": "Select side A then B, untrack B, reload; verify at most one side objective below main and no undiscovered markers.",
+        "method": "planned scenario acceptance and negative control; not executable at campaign scope",
+        "expected": "Given: Accepted side missions and discovered/undiscovered markers. When: Select A then B, untrack, reload. Then: At most one side below main; known markers match current selection; main stays. Negative control: Select unknown destination; no revealed marker; untrack side only.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "feature": "Side tracking",
+      "acceptance": "Given: Accepted side missions and discovered/undiscovered markers. When: Select A then B, untrack, reload. Then: At most one side below main; known markers match current selection; main stays. Negative control: Select unknown destination; no revealed marker; untrack side only.",
+      "engineering_review": {
+        "status": "specified_blocked",
+        "scope": "approved behavior only; test detail is engineering specification, not runtime evidence",
+        "source_reference": "MASTER_DESIGN_V4_SUPPLEMENT.md; approved HUD/journal/difficulty/respawn decisions recovered in continuity and decision records",
+        "given": "Accepted side missions and discovered/undiscovered markers",
+        "when": "Select A then B, untrack, reload",
+        "then": "At most one side below main; known markers match current selection; main stays",
+        "negative_control": "Select unknown destination; no revealed marker; untrack side only",
+        "dependencies": [
+          "DS-PLAY-01",
+          "DS-ATLAS-03"
+        ],
+        "remaining": "Journal, markers and campaign save runtime pending"
+      }
     },
     {
       "id": "DS-PLAY-03",
@@ -10792,20 +10824,41 @@
       "source_clause": "Field journal records active main and accepted side missions, priority, completed history, notes and clues; preserve tracking across saves and seasons without revealing puzzle solutions.",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "Original approval provenance, detailed scene/configuration review and implementation verification pending",
+      "blocker": "Journal data model, authored clue rules and seasonal runtime pending",
       "assignment": {
         "id": "ENG-DS-PLAY-03",
-        "action": "Persist journal and objective state through save/load and seasonal transitions.",
+        "action": "Implement and validate: Journal persistence",
         "state": "draft",
-        "dependencies": []
+        "dependencies": [
+          "ENG-DS-PLAY-01",
+          "ENG-DS-PLAY-02",
+          "ENG-DS-PLAY-06"
+        ]
       },
       "test": {
         "id": "TEST-DS-PLAY-03",
-        "method": "planned scenario regression",
-        "expected": "Record accepted and completed missions, clues and priorities; save/load and transition season; compare retained state and verify no puzzle solutions.",
+        "method": "planned scenario acceptance and negative control; not executable at campaign scope",
+        "expected": "Given: Main/side missions at mixed statuses. When: Save, load, advance season, inspect journal. Then: Accepted, priority, completed, notes and clues retain state; no puzzle solutions. Negative control: Unaccepted mission and undiscovered clue absent; no duplicate history.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "feature": "Journal persistence",
+      "acceptance": "Given: Main/side missions at mixed statuses. When: Save, load, advance season, inspect journal. Then: Accepted, priority, completed, notes and clues retain state; no puzzle solutions. Negative control: Unaccepted mission and undiscovered clue absent; no duplicate history.",
+      "engineering_review": {
+        "status": "specified_blocked",
+        "scope": "approved behavior only; test detail is engineering specification, not runtime evidence",
+        "source_reference": "MASTER_DESIGN_V4_SUPPLEMENT.md; approved HUD/journal/difficulty/respawn decisions recovered in continuity and decision records",
+        "given": "Main/side missions at mixed statuses",
+        "when": "Save, load, advance season, inspect journal",
+        "then": "Accepted, priority, completed, notes and clues retain state; no puzzle solutions",
+        "negative_control": "Unaccepted mission and undiscovered clue absent; no duplicate history",
+        "dependencies": [
+          "DS-PLAY-01",
+          "DS-PLAY-02",
+          "DS-PLAY-06"
+        ],
+        "remaining": "Journal data model, authored clue rules and seasonal runtime pending"
+      }
     },
     {
       "id": "DS-PLAY-04",
@@ -10813,20 +10866,33 @@
       "source_clause": "Select Normal, Medium or Difficult at initial setup. Normal permits subtle hints and helper solutions; Medium reduces assistance; Difficult permits only subtle help. Scale enemy strength, numbers and mission requirements within approved finite encounter rules.",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "Original approval provenance, detailed scene/configuration review and implementation verification pending",
+      "blocker": "Exact per-encounter roster, hint/strength parameters and tuning pending",
       "assignment": {
         "id": "ENG-DS-PLAY-04",
-        "action": "Implement initial difficulty selection and finite encounter configuration.",
+        "action": "Implement and validate: Difficulty behavior",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-PLAY-04",
-        "method": "planned scenario regression",
-        "expected": "Run same designed encounter on all three difficulties; verify configured strength, numbers, requirements and assistance rules without arbitrary spawning; exact tuning pending.",
+        "method": "planned scenario acceptance and negative control; not executable at campaign scope",
+        "expected": "Given: All three difficulty selections. When: Run same authored encounter and puzzle. Then: Normal helper may solve; Medium fewer/reduced hints; Difficult subtle help only; finite scaled rosters and requirements. Negative control: No unauthorized waves or invented difficulty thresholds.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "feature": "Difficulty behavior",
+      "acceptance": "Given: All three difficulty selections. When: Run same authored encounter and puzzle. Then: Normal helper may solve; Medium fewer/reduced hints; Difficult subtle help only; finite scaled rosters and requirements. Negative control: No unauthorized waves or invented difficulty thresholds.",
+      "engineering_review": {
+        "status": "specified_blocked",
+        "scope": "approved behavior only; test detail is engineering specification, not runtime evidence",
+        "source_reference": "MASTER_DESIGN_V4_SUPPLEMENT.md; approved HUD/journal/difficulty/respawn decisions recovered in continuity and decision records",
+        "given": "All three difficulty selections",
+        "when": "Run same authored encounter and puzzle",
+        "then": "Normal helper may solve; Medium fewer/reduced hints; Difficult subtle help only; finite scaled rosters and requirements",
+        "negative_control": "No unauthorized waves or invented difficulty thresholds",
+        "dependencies": [],
+        "remaining": "Exact per-encounter roster, hint/strength parameters and tuning pending"
+      }
     },
     {
       "id": "DS-PLAY-05",
@@ -10834,20 +10900,33 @@
       "source_clause": "Free exploration, ordinary travel and unplanned battles use safe local respawn; active encounters use encounter-specific checkpoints; critical traversal may restart at mission start. Tracking a main objective alone does not create a checkpoint.",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "Original approval provenance, detailed scene/configuration review and implementation verification pending",
+      "blocker": "Safe location search, encounter boundaries and critical traversal fixtures pending",
       "assignment": {
         "id": "ENG-DS-PLAY-05",
-        "action": "Resolve respawn by active encounter context, not tracked objective.",
+        "action": "Implement and validate: Context-selective respawn",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-PLAY-05",
-        "method": "planned scenario regression",
-        "expected": "Die during free travel with tracked main objective, active encounter and critical traversal; verify safe local or designated checkpoint according to context.",
+        "method": "planned scenario acceptance and negative control; not executable at campaign scope",
+        "expected": "Given: Tracked main objective; free roam, encounter and critical traversal. When: Trigger death separately in each context. Then: Safe local respawn for free roam; designated encounter checkpoint; critical traversal may use mission start. Negative control: Tracking main alone never selects checkpoint; no unrelated rollback.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "feature": "Context-selective respawn",
+      "acceptance": "Given: Tracked main objective; free roam, encounter and critical traversal. When: Trigger death separately in each context. Then: Safe local respawn for free roam; designated encounter checkpoint; critical traversal may use mission start. Negative control: Tracking main alone never selects checkpoint; no unrelated rollback.",
+      "engineering_review": {
+        "status": "specified_blocked",
+        "scope": "approved behavior only; test detail is engineering specification, not runtime evidence",
+        "source_reference": "MASTER_DESIGN_V4_SUPPLEMENT.md; approved HUD/journal/difficulty/respawn decisions recovered in continuity and decision records",
+        "given": "Tracked main objective; free roam, encounter and critical traversal",
+        "when": "Trigger death separately in each context",
+        "then": "Safe local respawn for free roam; designated encounter checkpoint; critical traversal may use mission start",
+        "negative_control": "Tracking main alone never selects checkpoint; no unrelated rollback",
+        "dependencies": [],
+        "remaining": "Safe location search, encounter boundaries and critical traversal fixtures pending"
+      }
     },
     {
       "id": "DS-PLAY-06",
@@ -10855,20 +10934,43 @@
       "source_clause": "Retain equipment, ammunition, resources, independent secured clues, completed objectives and committed world progress. Mission-critical evidence commits on successful objective completion or extraction; unsecured evidence must be reacquired after death or capture.",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "Original approval provenance, detailed scene/configuration review and implementation verification pending",
+      "blocker": "Campaign evidence transactions and persistence runtime pending",
       "assignment": {
         "id": "ENG-DS-PLAY-06",
-        "action": "Separate secured evidence and committed progress from uncommitted mission evidence.",
+        "action": "Implement and validate: Committed-state retention",
         "state": "draft",
-        "dependencies": []
+        "dependencies": [
+          "ENG-DS-PLAY-05"
+        ]
       },
       "test": {
         "id": "TEST-DS-PLAY-06",
-        "method": "planned scenario regression",
-        "expected": "Snapshot inventory and committed progress; die or be captured before extraction, then retry and succeed; verify retention and reacquisition rules without duplication.",
-        "state": "draft"
+        "method": "planned scenario acceptance and negative control; not executable at campaign scope",
+        "expected": "Given: Secured inventory/progress and unsecured mission evidence. When: Die or be captured before extraction; retry; complete extraction. Then: Committed inventory/resources/clues/objectives/world persist; unsecured mission-critical evidence is reacquired; committed evidence never duplicates. Negative control: Compare committed and unsecured evidence across failure, retry and success.",
+        "state": "draft",
+        "prototype_partial_case": {
+          "id": "TEST-DS-PLAY-06-PROTOTYPE",
+          "path": "testing/mobile.spec.cjs",
+          "scope": "Repeated recovery of committed snapshot only; not full campaign evidence or persistent disk save",
+          "verification": "Node VM isolated source-function check passed; browser CI pending; local Chromium executable unavailable"
+        }
       },
-      "evidence": []
+      "evidence": [],
+      "feature": "Committed-state retention",
+      "acceptance": "Given: Secured inventory/progress and unsecured mission evidence. When: Die or be captured before extraction; retry; complete extraction. Then: Committed inventory/resources/clues/objectives/world persist; unsecured mission-critical evidence is reacquired; committed evidence never duplicates. Negative control: Compare committed and unsecured evidence across failure, retry and success.",
+      "engineering_review": {
+        "status": "specified_blocked",
+        "scope": "approved behavior only; test detail is engineering specification, not runtime evidence",
+        "source_reference": "MASTER_DESIGN_V4_SUPPLEMENT.md; approved HUD/journal/difficulty/respawn decisions recovered in continuity and decision records",
+        "given": "Secured inventory/progress and unsecured mission evidence",
+        "when": "Die or be captured before extraction; retry; complete extraction",
+        "then": "Committed inventory/resources/clues/objectives/world persist; unsecured mission-critical evidence is reacquired; committed evidence never duplicates",
+        "negative_control": "Compare committed and unsecured evidence across failure, retry and success",
+        "dependencies": [
+          "DS-PLAY-05"
+        ],
+        "remaining": "Campaign evidence transactions and persistence runtime pending"
+      }
     },
     {
       "id": "DS-PLAY-07",
@@ -10876,20 +10978,39 @@
       "source_clause": "Previously viewed cinematics are skippable on retry; preserve approved Nexus transaction rules and never reverse committed faction losses.",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "Original approval provenance, detailed scene/configuration review and implementation verification pending",
+      "blocker": "Cinematic state, Nexus lifecycle and region transaction runtime pending",
       "assignment": {
         "id": "ENG-DS-PLAY-07",
-        "action": "Support cinematic retry skipping and transactional Nexus completion.",
+        "action": "Implement and validate: Retry cinematic and Nexus persistence",
         "state": "draft",
-        "dependencies": []
+        "dependencies": [
+          "ENG-DS-PLAY-05",
+          "ENG-DS-PLAY-06"
+        ]
       },
       "test": {
         "id": "TEST-DS-PLAY-07",
-        "method": "planned scenario regression",
-        "expected": "Retry viewed cinematic and unfinished Nexus encounter; verify skip, unfinished reset, and persistence of completed destruction and committed faction losses.",
+        "method": "planned scenario acceptance and negative control; not executable at campaign scope",
+        "expected": "Given: Viewed/unviewed cinematics; unfinished and completed Nexus encounters. When: Retry, skip viewed cinematic, complete Nexus and revisit. Then: Viewed retry skip allowed; committed regional effects and faction losses persist; unfinished encounter follows approved transaction rules. Negative control: No skip claim for unviewed cinematic; no regeneration of destroyed Nexus or restored losses.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "feature": "Retry cinematic and Nexus persistence",
+      "acceptance": "Given: Viewed/unviewed cinematics; unfinished and completed Nexus encounters. When: Retry, skip viewed cinematic, complete Nexus and revisit. Then: Viewed retry skip allowed; committed regional effects and faction losses persist; unfinished encounter follows approved transaction rules. Negative control: No skip claim for unviewed cinematic; no regeneration of destroyed Nexus or restored losses.",
+      "engineering_review": {
+        "status": "specified_blocked",
+        "scope": "approved behavior only; test detail is engineering specification, not runtime evidence",
+        "source_reference": "MASTER_DESIGN_V4_SUPPLEMENT.md; approved HUD/journal/difficulty/respawn decisions recovered in continuity and decision records",
+        "given": "Viewed/unviewed cinematics; unfinished and completed Nexus encounters",
+        "when": "Retry, skip viewed cinematic, complete Nexus and revisit",
+        "then": "Viewed retry skip allowed; committed regional effects and faction losses persist; unfinished encounter follows approved transaction rules",
+        "negative_control": "No skip claim for unviewed cinematic; no regeneration of destroyed Nexus or restored losses",
+        "dependencies": [
+          "DS-PLAY-05",
+          "DS-PLAY-06"
+        ],
+        "remaining": "Cinematic state, Nexus lifecycle and region transaction runtime pending"
+      }
     },
     {
       "id": "DS-CANON-DELTA-01",
@@ -11044,20 +11165,33 @@
       "source_clause": "- M01-AC01: Keys at approved mudroom hooks",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "Detailed requirement decomposition and semantic/downstream verification pending",
+      "blocker": "Approved residence A1 asset transforms pending",
       "assignment": {
         "id": "ENG-DS-CANON-DELTA-08",
-        "action": "Review and decompose source clause; preserve existing approved behavior",
+        "action": "Implement and validate: Keys anchor",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-CANON-DELTA-08",
-        "method": "pending_review",
-        "expected": "- M01-AC01: Keys at approved mudroom hooks",
+        "method": "planned scenario acceptance and negative control; not executable at campaign scope",
+        "expected": "Given: M01 post-breakfast. When: Interact at existing mudroom hooks above bench. Then: Keys picked up once at approved hook; jacket still required. Negative control: Try other hooks/empty interaction; no progression or duplicate keys.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "feature": "Keys anchor",
+      "acceptance": "Given: M01 post-breakfast. When: Interact at existing mudroom hooks above bench. Then: Keys picked up once at approved hook; jacket still required. Negative control: Try other hooks/empty interaction; no progression or duplicate keys.",
+      "engineering_review": {
+        "status": "specified_blocked",
+        "scope": "approved behavior only; test detail is engineering specification, not runtime evidence",
+        "source_reference": "CANON_DECISION_M01.md subsequent user lock",
+        "given": "M01 post-breakfast",
+        "when": "Interact at existing mudroom hooks above bench",
+        "then": "Keys picked up once at approved hook; jacket still required",
+        "negative_control": "Try other hooks/empty interaction; no progression or duplicate keys",
+        "dependencies": [],
+        "remaining": "Approved residence A1 asset transforms pending"
+      }
     },
     {
       "id": "DS-CANON-DELTA-09",
@@ -11065,20 +11199,33 @@
       "source_clause": "- M01-AC02: Jacket at adjacent mudroom coat hook; clear garage path",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "Detailed requirement decomposition and semantic/downstream verification pending",
+      "blocker": "Approved A1 geometry and exact transform pending",
       "assignment": {
         "id": "ENG-DS-CANON-DELTA-09",
-        "action": "Review and decompose source clause; preserve existing approved behavior",
+        "action": "Implement and validate: Jacket anchor",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-CANON-DELTA-09",
-        "method": "pending_review",
-        "expected": "- M01-AC02: Jacket at adjacent mudroom coat hook; clear garage path",
+        "method": "planned scenario acceptance and negative control; not executable at campaign scope",
+        "expected": "Given: M01 post-breakfast. When: Interact at adjacent coat hook. Then: Jacket picked up once; garage path remains clear. Negative control: Attempt unrelated coat/object; no progress or blocking collision.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "feature": "Jacket anchor",
+      "acceptance": "Given: M01 post-breakfast. When: Interact at adjacent coat hook. Then: Jacket picked up once; garage path remains clear. Negative control: Attempt unrelated coat/object; no progress or blocking collision.",
+      "engineering_review": {
+        "status": "specified_blocked",
+        "scope": "approved behavior only; test detail is engineering specification, not runtime evidence",
+        "source_reference": "CANON_DECISION_M01.md subsequent user lock",
+        "given": "M01 post-breakfast",
+        "when": "Interact at adjacent coat hook",
+        "then": "Jacket picked up once; garage path remains clear",
+        "negative_control": "Attempt unrelated coat/object; no progress or blocking collision",
+        "dependencies": [],
+        "remaining": "Approved A1 geometry and exact transform pending"
+      }
     },
     {
       "id": "DS-CANON-DELTA-10",
@@ -11086,20 +11233,39 @@
       "source_clause": "- M01-AC03: Both pickups required before knock",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "Detailed requirement decomposition and semantic/downstream verification pending",
+      "blocker": "Mission event runtime and asset anchors pending",
       "assignment": {
         "id": "ENG-DS-CANON-DELTA-10",
-        "action": "Review and decompose source clause; preserve existing approved behavior",
+        "action": "Implement and validate: Both pickups gate",
         "state": "draft",
-        "dependencies": []
+        "dependencies": [
+          "ENG-DS-CANON-DELTA-08",
+          "ENG-DS-CANON-DELTA-09"
+        ]
       },
       "test": {
         "id": "TEST-DS-CANON-DELTA-10",
-        "method": "pending_review",
-        "expected": "- M01-AC03: Both pickups required before knock",
+        "method": "planned scenario acceptance and negative control; not executable at campaign scope",
+        "expected": "Given: M01 post-breakfast. When: Pick up keys and jacket in both orders. Then: No knock after either item alone; knock triggered only when both complete. Negative control: Repeat interaction and reverse order; no premature knock.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "feature": "Both pickups gate",
+      "acceptance": "Given: M01 post-breakfast. When: Pick up keys and jacket in both orders. Then: No knock after either item alone; knock triggered only when both complete. Negative control: Repeat interaction and reverse order; no premature knock.",
+      "engineering_review": {
+        "status": "specified_blocked",
+        "scope": "approved behavior only; test detail is engineering specification, not runtime evidence",
+        "source_reference": "CANON_DECISION_M01.md subsequent user lock",
+        "given": "M01 post-breakfast",
+        "when": "Pick up keys and jacket in both orders",
+        "then": "No knock after either item alone; knock triggered only when both complete",
+        "negative_control": "Repeat interaction and reverse order; no premature knock",
+        "dependencies": [
+          "DS-CANON-DELTA-08",
+          "DS-CANON-DELTA-09"
+        ],
+        "remaining": "Mission event runtime and asset anchors pending"
+      }
     },
     {
       "id": "DS-CANON-DELTA-11",
@@ -11107,20 +11273,37 @@
       "source_clause": "- M01-AC04: Knock occurs once",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "Detailed requirement decomposition and semantic/downstream verification pending",
+      "blocker": "Mission event persistence and exact cue integration pending",
       "assignment": {
         "id": "ENG-DS-CANON-DELTA-11",
-        "action": "Review and decompose source clause; preserve existing approved behavior",
+        "action": "Implement and validate: Knock once",
         "state": "draft",
-        "dependencies": []
+        "dependencies": [
+          "ENG-DS-CANON-DELTA-10"
+        ]
       },
       "test": {
         "id": "TEST-DS-CANON-DELTA-11",
-        "method": "pending_review",
-        "expected": "- M01-AC04: Knock occurs once",
+        "method": "planned scenario acceptance and negative control; not executable at campaign scope",
+        "expected": "Given: M01 both pickups completed. When: Continue, revisit and reload after knock. Then: Exactly one knock event; front-door objective becomes active. Negative control: Retry either pickup and re-enter room; no duplicated knock.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "feature": "Knock once",
+      "acceptance": "Given: M01 both pickups completed. When: Continue, revisit and reload after knock. Then: Exactly one knock event; front-door objective becomes active. Negative control: Retry either pickup and re-enter room; no duplicated knock.",
+      "engineering_review": {
+        "status": "specified_blocked",
+        "scope": "approved behavior only; test detail is engineering specification, not runtime evidence",
+        "source_reference": "CANON_DECISION_M01.md subsequent user lock",
+        "given": "M01 both pickups completed",
+        "when": "Continue, revisit and reload after knock",
+        "then": "Exactly one knock event; front-door objective becomes active",
+        "negative_control": "Retry either pickup and re-enter room; no duplicated knock",
+        "dependencies": [
+          "DS-CANON-DELTA-10"
+        ],
+        "remaining": "Mission event persistence and exact cue integration pending"
+      }
     },
     {
       "id": "DS-CANON-DELTA-12",
@@ -11128,20 +11311,37 @@
       "source_clause": "- M01-AC05: Optional exploration does not advance mission",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "Detailed requirement decomposition and semantic/downstream verification pending",
+      "blocker": "Optional interactions and mission runtime pending",
       "assignment": {
         "id": "ENG-DS-CANON-DELTA-12",
-        "action": "Review and decompose source clause; preserve existing approved behavior",
+        "action": "Implement and validate: Optional exploration",
         "state": "draft",
-        "dependencies": []
+        "dependencies": [
+          "ENG-DS-CANON-DELTA-10"
+        ]
       },
       "test": {
         "id": "TEST-DS-CANON-DELTA-12",
-        "method": "pending_review",
-        "expected": "- M01-AC05: Optional exploration does not advance mission",
+        "method": "planned scenario acceptance and negative control; not executable at campaign scope",
+        "expected": "Given: M01 before both pickups. When: Inspect photos, other rooms and Rosco. Then: Required pickup objective stays active; no advance caused by optional interactions. Negative control: Complete the two pickups separately; only those advance the gate.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "feature": "Optional exploration",
+      "acceptance": "Given: M01 before both pickups. When: Inspect photos, other rooms and Rosco. Then: Required pickup objective stays active; no advance caused by optional interactions. Negative control: Complete the two pickups separately; only those advance the gate.",
+      "engineering_review": {
+        "status": "specified_blocked",
+        "scope": "approved behavior only; test detail is engineering specification, not runtime evidence",
+        "source_reference": "CANON_DECISION_M01.md subsequent user lock",
+        "given": "M01 before both pickups",
+        "when": "Inspect photos, other rooms and Rosco",
+        "then": "Required pickup objective stays active; no advance caused by optional interactions",
+        "negative_control": "Complete the two pickups separately; only those advance the gate",
+        "dependencies": [
+          "DS-CANON-DELTA-10"
+        ],
+        "remaining": "Optional interactions and mission runtime pending"
+      }
     },
     {
       "id": "DS-CANON-DELTA-13",
@@ -11149,20 +11349,37 @@
       "source_clause": "- M01-AC06: Neighbor conversation stays on property",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "Detailed requirement decomposition and semantic/downstream verification pending",
+      "blocker": "Property geometry and conversation staging pending",
       "assignment": {
         "id": "ENG-DS-CANON-DELTA-13",
-        "action": "Review and decompose source clause; preserve existing approved behavior",
+        "action": "Implement and validate: Neighbor property boundary",
         "state": "draft",
-        "dependencies": []
+        "dependencies": [
+          "ENG-DS-CANON-DELTA-11"
+        ]
       },
       "test": {
         "id": "TEST-DS-CANON-DELTA-13",
-        "method": "pending_review",
-        "expected": "- M01-AC06: Neighbor conversation stays on property",
+        "method": "planned scenario acceptance and negative control; not executable at campaign scope",
+        "expected": "Given: M01 front-door objective active. When: Open door and attempt departure during exchange. Then: Conversation occurs on covered porch/property; no forced off-property travel. Negative control: Move toward property edge; preserve sequence without inventing a restriction mechanism.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "feature": "Neighbor property boundary",
+      "acceptance": "Given: M01 front-door objective active. When: Open door and attempt departure during exchange. Then: Conversation occurs on covered porch/property; no forced off-property travel. Negative control: Move toward property edge; preserve sequence without inventing a restriction mechanism.",
+      "engineering_review": {
+        "status": "specified_blocked",
+        "scope": "approved behavior only; test detail is engineering specification, not runtime evidence",
+        "source_reference": "CANON_DECISION_M01.md subsequent user lock",
+        "given": "M01 front-door objective active",
+        "when": "Open door and attempt departure during exchange",
+        "then": "Conversation occurs on covered porch/property; no forced off-property travel",
+        "negative_control": "Move toward property edge; preserve sequence without inventing a restriction mechanism",
+        "dependencies": [
+          "DS-CANON-DELTA-11"
+        ],
+        "remaining": "Property geometry and conversation staging pending"
+      }
     },
     {
       "id": "DS-CANON-DELTA-14",
@@ -11170,20 +11387,37 @@
       "source_clause": "- M01-AC07: Claire and Emma emerge after neighbor exchange",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "Detailed requirement decomposition and semantic/downstream verification pending",
+      "blocker": "Approved staging and actor behavior pending",
       "assignment": {
         "id": "ENG-DS-CANON-DELTA-14",
-        "action": "Review and decompose source clause; preserve existing approved behavior",
+        "action": "Implement and validate: Family emergence",
         "state": "draft",
-        "dependencies": []
+        "dependencies": [
+          "ENG-DS-CANON-DELTA-13"
+        ]
       },
       "test": {
         "id": "TEST-DS-CANON-DELTA-14",
-        "method": "pending_review",
-        "expected": "- M01-AC07: Claire and Emma emerge after neighbor exchange",
+        "method": "planned scenario acceptance and negative control; not executable at campaign scope",
+        "expected": "Given: M01 neighbor exchange. When: Observe before and after exchange. Then: Claire and Emma emerge after exchange, not before. Negative control: Delay interaction; no premature emergence; no duplicated exit.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "feature": "Family emergence",
+      "acceptance": "Given: M01 neighbor exchange. When: Observe before and after exchange. Then: Claire and Emma emerge after exchange, not before. Negative control: Delay interaction; no premature emergence; no duplicated exit.",
+      "engineering_review": {
+        "status": "specified_blocked",
+        "scope": "approved behavior only; test detail is engineering specification, not runtime evidence",
+        "source_reference": "CANON_DECISION_M01.md subsequent user lock",
+        "given": "M01 neighbor exchange",
+        "when": "Observe before and after exchange",
+        "then": "Claire and Emma emerge after exchange, not before",
+        "negative_control": "Delay interaction; no premature emergence; no duplicated exit",
+        "dependencies": [
+          "DS-CANON-DELTA-13"
+        ],
+        "remaining": "Approved staging and actor behavior pending"
+      }
     },
     {
       "id": "DS-CANON-DELTA-15",
@@ -11191,20 +11425,37 @@
       "source_clause": "- M01-AC08: Rosco remains safely home; neighbor care, no upkeep",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "Detailed requirement decomposition and semantic/downstream verification pending",
+      "blocker": "NPC/dog behavior and return scenes pending",
       "assignment": {
         "id": "ENG-DS-CANON-DELTA-15",
-        "action": "Review and decompose source clause; preserve existing approved behavior",
+        "action": "Implement and validate: Rosco care",
         "state": "draft",
-        "dependencies": []
+        "dependencies": [
+          "ENG-DS-CANON-DELTA-13"
+        ]
       },
       "test": {
         "id": "TEST-DS-CANON-DELTA-15",
-        "method": "pending_review",
-        "expected": "- M01-AC08: Rosco remains safely home; neighbor care, no upkeep",
+        "method": "planned scenario acceptance and negative control; not executable at campaign scope",
+        "expected": "Given: M01 departure / subsequent return. When: Observe dog location and neighbor exchange. Then: Rosco remains safely home; care arranged; no recurring upkeep objective. Negative control: Revisit home/advance mission; no invented care task or abandoned-dog state.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "feature": "Rosco care",
+      "acceptance": "Given: M01 departure / subsequent return. When: Observe dog location and neighbor exchange. Then: Rosco remains safely home; care arranged; no recurring upkeep objective. Negative control: Revisit home/advance mission; no invented care task or abandoned-dog state.",
+      "engineering_review": {
+        "status": "specified_blocked",
+        "scope": "approved behavior only; test detail is engineering specification, not runtime evidence",
+        "source_reference": "CANON_DECISION_M01.md subsequent user lock",
+        "given": "M01 departure / subsequent return",
+        "when": "Observe dog location and neighbor exchange",
+        "then": "Rosco remains safely home; care arranged; no recurring upkeep objective",
+        "negative_control": "Revisit home/advance mission; no invented care task or abandoned-dog state",
+        "dependencies": [
+          "DS-CANON-DELTA-13"
+        ],
+        "remaining": "NPC/dog behavior and return scenes pending"
+      }
     },
     {
       "id": "DS-CANON-DELTA-16",
@@ -11212,20 +11463,39 @@
       "source_clause": "- M01-AC09: Separate family car and work truck departures",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "Detailed requirement decomposition and semantic/downstream verification pending",
+      "blocker": "Approved vehicle assets, parking and cinematic staging pending",
       "assignment": {
         "id": "ENG-DS-CANON-DELTA-16",
-        "action": "Review and decompose source clause; preserve existing approved behavior",
+        "action": "Implement and validate: Separate departures",
         "state": "draft",
-        "dependencies": []
+        "dependencies": [
+          "ENG-DS-CANON-DELTA-14",
+          "ENG-DS-CANON-DELTA-15"
+        ]
       },
       "test": {
         "id": "TEST-DS-CANON-DELTA-16",
-        "method": "pending_review",
-        "expected": "- M01-AC09: Separate family car and work truck departures",
+        "method": "planned scenario acceptance and negative control; not executable at campaign scope",
+        "expected": "Given: M01 exchange complete. When: Watch family leave, then approach work truck. Then: Family car leaves slightly ahead; Jack uses separate CPA truck. Negative control: No playable driving during departure; no simultaneous shared vehicle.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "feature": "Separate departures",
+      "acceptance": "Given: M01 exchange complete. When: Watch family leave, then approach work truck. Then: Family car leaves slightly ahead; Jack uses separate CPA truck. Negative control: No playable driving during departure; no simultaneous shared vehicle.",
+      "engineering_review": {
+        "status": "specified_blocked",
+        "scope": "approved behavior only; test detail is engineering specification, not runtime evidence",
+        "source_reference": "CANON_DECISION_M01.md subsequent user lock",
+        "given": "M01 exchange complete",
+        "when": "Watch family leave, then approach work truck",
+        "then": "Family car leaves slightly ahead; Jack uses separate CPA truck",
+        "negative_control": "No playable driving during departure; no simultaneous shared vehicle",
+        "dependencies": [
+          "DS-CANON-DELTA-14",
+          "DS-CANON-DELTA-15"
+        ],
+        "remaining": "Approved vehicle assets, parking and cinematic staging pending"
+      }
     },
     {
       "id": "DS-CANON-DELTA-17",
@@ -11233,20 +11503,39 @@
       "source_clause": "- M01-AC10: Truck door interaction initiates cinematic; HUD hidden",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "Detailed requirement decomposition and semantic/downstream verification pending",
+      "blocker": "Cinematic and HUD runtime pending",
       "assignment": {
         "id": "ENG-DS-CANON-DELTA-17",
-        "action": "Review and decompose source clause; preserve existing approved behavior",
+        "action": "Implement and validate: Truck door cinematic",
         "state": "draft",
-        "dependencies": []
+        "dependencies": [
+          "ENG-DS-CANON-DELTA-16",
+          "ENG-DS-PLAY-01"
+        ]
       },
       "test": {
         "id": "TEST-DS-CANON-DELTA-17",
-        "method": "pending_review",
-        "expected": "- M01-AC10: Truck door interaction initiates cinematic; HUD hidden",
+        "method": "planned scenario acceptance and negative control; not executable at campaign scope",
+        "expected": "Given: M01 truck objective active. When: Interact with driver door. Then: Departure cinematic starts once; gameplay HUD hidden. Negative control: Interact elsewhere; no cinematic; no playable driving, timer or combat.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "feature": "Truck door cinematic",
+      "acceptance": "Given: M01 truck objective active. When: Interact with driver door. Then: Departure cinematic starts once; gameplay HUD hidden. Negative control: Interact elsewhere; no cinematic; no playable driving, timer or combat.",
+      "engineering_review": {
+        "status": "specified_blocked",
+        "scope": "approved behavior only; test detail is engineering specification, not runtime evidence",
+        "source_reference": "CANON_DECISION_M01.md subsequent user lock",
+        "given": "M01 truck objective active",
+        "when": "Interact with driver door",
+        "then": "Departure cinematic starts once; gameplay HUD hidden",
+        "negative_control": "Interact elsewhere; no cinematic; no playable driving, timer or combat",
+        "dependencies": [
+          "DS-CANON-DELTA-16",
+          "DS-PLAY-01"
+        ],
+        "remaining": "Cinematic and HUD runtime pending"
+      }
     },
     {
       "id": "DS-CANON-DELTA-18",
@@ -11254,20 +11543,37 @@
       "source_clause": "- M01-AC11: Hospital arrival activates M02",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "Detailed requirement decomposition and semantic/downstream verification pending",
+      "blocker": "M02 arrival scene geometry, camera and handoff pending",
       "assignment": {
         "id": "ENG-DS-CANON-DELTA-18",
-        "action": "Review and decompose source clause; preserve existing approved behavior",
+        "action": "Implement and validate: Hospital arrival handoff",
         "state": "draft",
-        "dependencies": []
+        "dependencies": [
+          "ENG-DS-CANON-DELTA-17"
+        ]
       },
       "test": {
         "id": "TEST-DS-CANON-DELTA-18",
-        "method": "pending_review",
-        "expected": "- M01-AC11: Hospital arrival activates M02",
+        "method": "planned scenario acceptance and negative control; not executable at campaign scope",
+        "expected": "Given: M01 departure cinematic. When: Complete cinematic. Then: M02 activates at hospital arrival with correct objective ownership. Negative control: Do not activate M02 before arrival; repeat completion cannot duplicate transition.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "feature": "Hospital arrival handoff",
+      "acceptance": "Given: M01 departure cinematic. When: Complete cinematic. Then: M02 activates at hospital arrival with correct objective ownership. Negative control: Do not activate M02 before arrival; repeat completion cannot duplicate transition.",
+      "engineering_review": {
+        "status": "specified_blocked",
+        "scope": "approved behavior only; test detail is engineering specification, not runtime evidence",
+        "source_reference": "CANON_DECISION_M01.md subsequent user lock",
+        "given": "M01 departure cinematic",
+        "when": "Complete cinematic",
+        "then": "M02 activates at hospital arrival with correct objective ownership",
+        "negative_control": "Do not activate M02 before arrival; repeat completion cannot duplicate transition",
+        "dependencies": [
+          "DS-CANON-DELTA-17"
+        ],
+        "remaining": "M02 arrival scene geometry, camera and handoff pending"
+      }
     },
     {
       "id": "DS-CANON-DELTA-19",
@@ -11275,20 +11581,41 @@
       "source_clause": "- M01-AC12: Save reload preserves completed interactions",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "Detailed requirement decomposition and semantic/downstream verification pending",
+      "blocker": "Persistent campaign save runtime and checkpoint policy pending",
       "assignment": {
         "id": "ENG-DS-CANON-DELTA-19",
-        "action": "Review and decompose source clause; preserve existing approved behavior",
+        "action": "Implement and validate: Save / reload",
         "state": "draft",
-        "dependencies": []
+        "dependencies": [
+          "ENG-DS-CANON-DELTA-10",
+          "ENG-DS-CANON-DELTA-11",
+          "ENG-DS-PLAY-06"
+        ]
       },
       "test": {
         "id": "TEST-DS-CANON-DELTA-19",
-        "method": "pending_review",
-        "expected": "- M01-AC12: Save reload preserves completed interactions",
+        "method": "planned scenario acceptance and negative control; not executable at campaign scope",
+        "expected": "Given: M01 at each committed interaction boundary. When: Save, reload and continue. Then: Completed pickups/knock/exchange persist and do not replay; next required action remains available. Negative control: Compare saves before and after each completed action; no premature progress.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "feature": "Save / reload",
+      "acceptance": "Given: M01 at each committed interaction boundary. When: Save, reload and continue. Then: Completed pickups/knock/exchange persist and do not replay; next required action remains available. Negative control: Compare saves before and after each completed action; no premature progress.",
+      "engineering_review": {
+        "status": "specified_blocked",
+        "scope": "approved behavior only; test detail is engineering specification, not runtime evidence",
+        "source_reference": "CANON_DECISION_M01.md subsequent user lock",
+        "given": "M01 at each committed interaction boundary",
+        "when": "Save, reload and continue",
+        "then": "Completed pickups/knock/exchange persist and do not replay; next required action remains available",
+        "negative_control": "Compare saves before and after each completed action; no premature progress",
+        "dependencies": [
+          "DS-CANON-DELTA-10",
+          "DS-CANON-DELTA-11",
+          "DS-PLAY-06"
+        ],
+        "remaining": "Persistent campaign save runtime and checkpoint policy pending"
+      }
     },
     {
       "id": "DS-ATLAS-01",
@@ -11338,20 +11665,33 @@
       "source_clause": "Every geography update must update both map consumers from the same geographic revision and compare mission continuity, route topology, and terrain artwork before claiming synchronization. The recovered atlas scene numbering is historical; the current mission continuity register controls approved mission dates and IDs.",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "Detailed requirement decomposition and semantic/downstream verification pending",
+      "blocker": "Private published atlas revision verification, playable world-coordinate calibration and mission-specific map tests pending",
       "assignment": {
         "id": "ENG-DS-ATLAS-03",
-        "action": "Review and decompose source clause; preserve existing approved behavior",
+        "action": "Implement and validate: Shared geography synchronization",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-ATLAS-03",
-        "method": "pending_review",
-        "expected": "Every geography update must update both map consumers from the same geographic revision and compare mission continuity, route topology, and terrain artwork before claiming synchronization. The recovered atlas scene numbering is historical; the current mission continuity register controls approved mission dates and IDs.",
+        "method": "planned source and published consumer comparison; full campaign test not executable",
+        "expected": "Given: Approved geography revision and both existing map consumers. When: Compare the design atlas and Jack map against the same geographically changed fixture. Then: Same geography revision, routes and landmarks; unchanged approved art unless authorized; player visibility is discovery-gated. Negative control: Stale map revision or independently altered coordinates fails comparison; no future undiscovered locations exposed.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "feature": "Shared geography synchronization",
+      "acceptance": "Given: Approved geography revision and both existing map consumers. When: Compare the design atlas and Jack map against the same geographically changed fixture. Then: Same geography revision, routes and landmarks; unchanged approved art unless authorized; player visibility is discovery-gated. Negative control: Stale map revision or independently altered coordinates fails comparison; no future undiscovered locations exposed.",
+      "engineering_review": {
+        "status": "specified_blocked",
+        "scope": "approved geography synchronization; no runtime verification",
+        "source_reference": "MASTER_DESIGN_V4_SUPPLEMENT.md; ashford_geography.json",
+        "given": "Approved geography revision and both existing map consumers",
+        "when": "Compare the design atlas and Jack map against the same geographically changed fixture",
+        "then": "Same geography revision, routes and landmarks; unchanged approved art unless authorized; player visibility is discovery-gated",
+        "negative_control": "Stale map revision or independently altered coordinates fails comparison; no future undiscovered locations exposed",
+        "dependencies": [],
+        "remaining": "Private published atlas revision verification, playable world-coordinate calibration and mission-specific map tests pending"
+      }
     },
     {
       "id": "DS-HAVEN-FLEET-01",

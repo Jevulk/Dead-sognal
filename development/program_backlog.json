@@ -1002,6 +1002,363 @@
       "acceptance": "After successful battle, compare six exact lines and speaker order against approved CSV; verify lowered weapon, cinematic HUD hidden and restrained audio cue, relationship transitions once, never before M18 or conflated with M16 recognition.",
       "blocker": "Exact containment dialogue placement, cinematic production and runtime validation pending.",
       "coverage": "Draft acceptance; no executed gameplay test"
+    },
+    {
+      "id": "ENG-DS-CANON-DELTA-08",
+      "title": "Keys anchor",
+      "track": "A",
+      "priority": "P0",
+      "status": "blocked",
+      "requires": [],
+      "requirement": "DS-CANON-DELTA-08",
+      "test_id": "TEST-DS-CANON-DELTA-08",
+      "source": "development/CANON_DECISION_M01.md",
+      "code_target": "Campaign runtime target not yet implemented; no prototype equivalence",
+      "action": "Implement and validate: Keys anchor",
+      "acceptance": "Given: M01 post-breakfast. When: Interact at existing mudroom hooks above bench. Then: Keys picked up once at approved hook; jacket still required. Negative control: Try other hooks/empty interaction; no progression or duplicate keys.",
+      "blocker": "Approved residence A1 asset transforms pending",
+      "coverage": "Specified acceptance; campaign test not executable"
+    },
+    {
+      "id": "ENG-DS-CANON-DELTA-09",
+      "title": "Jacket anchor",
+      "track": "A",
+      "priority": "P0",
+      "status": "blocked",
+      "requires": [],
+      "requirement": "DS-CANON-DELTA-09",
+      "test_id": "TEST-DS-CANON-DELTA-09",
+      "source": "development/CANON_DECISION_M01.md",
+      "code_target": "Campaign runtime target not yet implemented; no prototype equivalence",
+      "action": "Implement and validate: Jacket anchor",
+      "acceptance": "Given: M01 post-breakfast. When: Interact at adjacent coat hook. Then: Jacket picked up once; garage path remains clear. Negative control: Attempt unrelated coat/object; no progress or blocking collision.",
+      "blocker": "Approved A1 geometry and exact transform pending",
+      "coverage": "Specified acceptance; campaign test not executable"
+    },
+    {
+      "id": "ENG-DS-CANON-DELTA-10",
+      "title": "Both pickups gate",
+      "track": "A",
+      "priority": "P0",
+      "status": "blocked",
+      "requires": [
+        "ENG-DS-CANON-DELTA-08",
+        "ENG-DS-CANON-DELTA-09"
+      ],
+      "requirement": "DS-CANON-DELTA-10",
+      "test_id": "TEST-DS-CANON-DELTA-10",
+      "source": "development/CANON_DECISION_M01.md",
+      "code_target": "Campaign runtime target not yet implemented; no prototype equivalence",
+      "action": "Implement and validate: Both pickups gate",
+      "acceptance": "Given: M01 post-breakfast. When: Pick up keys and jacket in both orders. Then: No knock after either item alone; knock triggered only when both complete. Negative control: Repeat interaction and reverse order; no premature knock.",
+      "blocker": "Mission event runtime and asset anchors pending",
+      "coverage": "Specified acceptance; campaign test not executable"
+    },
+    {
+      "id": "ENG-DS-CANON-DELTA-11",
+      "title": "Knock once",
+      "track": "A",
+      "priority": "P0",
+      "status": "blocked",
+      "requires": [
+        "ENG-DS-CANON-DELTA-10"
+      ],
+      "requirement": "DS-CANON-DELTA-11",
+      "test_id": "TEST-DS-CANON-DELTA-11",
+      "source": "development/CANON_DECISION_M01.md",
+      "code_target": "Campaign runtime target not yet implemented; no prototype equivalence",
+      "action": "Implement and validate: Knock once",
+      "acceptance": "Given: M01 both pickups completed. When: Continue, revisit and reload after knock. Then: Exactly one knock event; front-door objective becomes active. Negative control: Retry either pickup and re-enter room; no duplicated knock.",
+      "blocker": "Mission event persistence and exact cue integration pending",
+      "coverage": "Specified acceptance; campaign test not executable"
+    },
+    {
+      "id": "ENG-DS-CANON-DELTA-12",
+      "title": "Optional exploration",
+      "track": "A",
+      "priority": "P0",
+      "status": "blocked",
+      "requires": [
+        "ENG-DS-CANON-DELTA-10"
+      ],
+      "requirement": "DS-CANON-DELTA-12",
+      "test_id": "TEST-DS-CANON-DELTA-12",
+      "source": "development/CANON_DECISION_M01.md",
+      "code_target": "Campaign runtime target not yet implemented; no prototype equivalence",
+      "action": "Implement and validate: Optional exploration",
+      "acceptance": "Given: M01 before both pickups. When: Inspect photos, other rooms and Rosco. Then: Required pickup objective stays active; no advance caused by optional interactions. Negative control: Complete the two pickups separately; only those advance the gate.",
+      "blocker": "Optional interactions and mission runtime pending",
+      "coverage": "Specified acceptance; campaign test not executable"
+    },
+    {
+      "id": "ENG-DS-CANON-DELTA-13",
+      "title": "Neighbor property boundary",
+      "track": "A",
+      "priority": "P0",
+      "status": "blocked",
+      "requires": [
+        "ENG-DS-CANON-DELTA-11"
+      ],
+      "requirement": "DS-CANON-DELTA-13",
+      "test_id": "TEST-DS-CANON-DELTA-13",
+      "source": "development/CANON_DECISION_M01.md",
+      "code_target": "Campaign runtime target not yet implemented; no prototype equivalence",
+      "action": "Implement and validate: Neighbor property boundary",
+      "acceptance": "Given: M01 front-door objective active. When: Open door and attempt departure during exchange. Then: Conversation occurs on covered porch/property; no forced off-property travel. Negative control: Move toward property edge; preserve sequence without inventing a restriction mechanism.",
+      "blocker": "Property geometry and conversation staging pending",
+      "coverage": "Specified acceptance; campaign test not executable"
+    },
+    {
+      "id": "ENG-DS-CANON-DELTA-14",
+      "title": "Family emergence",
+      "track": "A",
+      "priority": "P0",
+      "status": "blocked",
+      "requires": [
+        "ENG-DS-CANON-DELTA-13"
+      ],
+      "requirement": "DS-CANON-DELTA-14",
+      "test_id": "TEST-DS-CANON-DELTA-14",
+      "source": "development/CANON_DECISION_M01.md",
+      "code_target": "Campaign runtime target not yet implemented; no prototype equivalence",
+      "action": "Implement and validate: Family emergence",
+      "acceptance": "Given: M01 neighbor exchange. When: Observe before and after exchange. Then: Claire and Emma emerge after exchange, not before. Negative control: Delay interaction; no premature emergence; no duplicated exit.",
+      "blocker": "Approved staging and actor behavior pending",
+      "coverage": "Specified acceptance; campaign test not executable"
+    },
+    {
+      "id": "ENG-DS-CANON-DELTA-15",
+      "title": "Rosco care",
+      "track": "A",
+      "priority": "P0",
+      "status": "blocked",
+      "requires": [
+        "ENG-DS-CANON-DELTA-13"
+      ],
+      "requirement": "DS-CANON-DELTA-15",
+      "test_id": "TEST-DS-CANON-DELTA-15",
+      "source": "development/CANON_DECISION_M01.md",
+      "code_target": "Campaign runtime target not yet implemented; no prototype equivalence",
+      "action": "Implement and validate: Rosco care",
+      "acceptance": "Given: M01 departure / subsequent return. When: Observe dog location and neighbor exchange. Then: Rosco remains safely home; care arranged; no recurring upkeep objective. Negative control: Revisit home/advance mission; no invented care task or abandoned-dog state.",
+      "blocker": "NPC/dog behavior and return scenes pending",
+      "coverage": "Specified acceptance; campaign test not executable"
+    },
+    {
+      "id": "ENG-DS-CANON-DELTA-16",
+      "title": "Separate departures",
+      "track": "A",
+      "priority": "P0",
+      "status": "blocked",
+      "requires": [
+        "ENG-DS-CANON-DELTA-14",
+        "ENG-DS-CANON-DELTA-15"
+      ],
+      "requirement": "DS-CANON-DELTA-16",
+      "test_id": "TEST-DS-CANON-DELTA-16",
+      "source": "development/CANON_DECISION_M01.md",
+      "code_target": "Campaign runtime target not yet implemented; no prototype equivalence",
+      "action": "Implement and validate: Separate departures",
+      "acceptance": "Given: M01 exchange complete. When: Watch family leave, then approach work truck. Then: Family car leaves slightly ahead; Jack uses separate CPA truck. Negative control: No playable driving during departure; no simultaneous shared vehicle.",
+      "blocker": "Approved vehicle assets, parking and cinematic staging pending",
+      "coverage": "Specified acceptance; campaign test not executable"
+    },
+    {
+      "id": "ENG-DS-CANON-DELTA-17",
+      "title": "Truck door cinematic",
+      "track": "A",
+      "priority": "P0",
+      "status": "blocked",
+      "requires": [
+        "ENG-DS-CANON-DELTA-16",
+        "ENG-DS-PLAY-01"
+      ],
+      "requirement": "DS-CANON-DELTA-17",
+      "test_id": "TEST-DS-CANON-DELTA-17",
+      "source": "development/CANON_DECISION_M01.md",
+      "code_target": "Campaign runtime target not yet implemented; no prototype equivalence",
+      "action": "Implement and validate: Truck door cinematic",
+      "acceptance": "Given: M01 truck objective active. When: Interact with driver door. Then: Departure cinematic starts once; gameplay HUD hidden. Negative control: Interact elsewhere; no cinematic; no playable driving, timer or combat.",
+      "blocker": "Cinematic and HUD runtime pending",
+      "coverage": "Specified acceptance; campaign test not executable"
+    },
+    {
+      "id": "ENG-DS-CANON-DELTA-18",
+      "title": "Hospital arrival handoff",
+      "track": "A",
+      "priority": "P0",
+      "status": "blocked",
+      "requires": [
+        "ENG-DS-CANON-DELTA-17"
+      ],
+      "requirement": "DS-CANON-DELTA-18",
+      "test_id": "TEST-DS-CANON-DELTA-18",
+      "source": "development/CANON_DECISION_M01.md",
+      "code_target": "Campaign runtime target not yet implemented; no prototype equivalence",
+      "action": "Implement and validate: Hospital arrival handoff",
+      "acceptance": "Given: M01 departure cinematic. When: Complete cinematic. Then: M02 activates at hospital arrival with correct objective ownership. Negative control: Do not activate M02 before arrival; repeat completion cannot duplicate transition.",
+      "blocker": "M02 arrival scene geometry, camera and handoff pending",
+      "coverage": "Specified acceptance; campaign test not executable"
+    },
+    {
+      "id": "ENG-DS-CANON-DELTA-19",
+      "title": "Save / reload",
+      "track": "A",
+      "priority": "P0",
+      "status": "blocked",
+      "requires": [
+        "ENG-DS-CANON-DELTA-10",
+        "ENG-DS-CANON-DELTA-11",
+        "ENG-DS-PLAY-06"
+      ],
+      "requirement": "DS-CANON-DELTA-19",
+      "test_id": "TEST-DS-CANON-DELTA-19",
+      "source": "development/CANON_DECISION_M01.md",
+      "code_target": "Campaign runtime target not yet implemented; no prototype equivalence",
+      "action": "Implement and validate: Save / reload",
+      "acceptance": "Given: M01 at each committed interaction boundary. When: Save, reload and continue. Then: Completed pickups/knock/exchange persist and do not replay; next required action remains available. Negative control: Compare saves before and after each completed action; no premature progress.",
+      "blocker": "Persistent campaign save runtime and checkpoint policy pending",
+      "coverage": "Specified acceptance; campaign test not executable"
+    },
+    {
+      "id": "ENG-DS-PLAY-01",
+      "title": "Main objective ownership",
+      "track": "A",
+      "priority": "P0",
+      "status": "blocked",
+      "requires": [],
+      "requirement": "DS-PLAY-01",
+      "test_id": "TEST-DS-PLAY-01",
+      "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+      "code_target": "Campaign runtime target not yet implemented; no prototype equivalence",
+      "action": "Implement and validate: Main objective ownership",
+      "acceptance": "Given: Active gameplay and cinematic. When: Complete a scene, attempt to untrack, enter/leave cinematic. Then: Exactly one visible main objective in gameplay; advances once; hidden in cinematic. Negative control: Attempt untrack; no disappearing main or duplicate transition.",
+      "blocker": "Scene state, HUD and objective strings pending",
+      "coverage": "Specified acceptance; campaign test not executable"
+    },
+    {
+      "id": "ENG-DS-PLAY-02",
+      "title": "Side tracking",
+      "track": "A",
+      "priority": "P0",
+      "status": "blocked",
+      "requires": [
+        "ENG-DS-PLAY-01",
+        "ENG-DS-ATLAS-03"
+      ],
+      "requirement": "DS-PLAY-02",
+      "test_id": "TEST-DS-PLAY-02",
+      "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+      "code_target": "Campaign runtime target not yet implemented; no prototype equivalence",
+      "action": "Implement and validate: Side tracking",
+      "acceptance": "Given: Accepted side missions and discovered/undiscovered markers. When: Select A then B, untrack, reload. Then: At most one side below main; known markers match current selection; main stays. Negative control: Select unknown destination; no revealed marker; untrack side only.",
+      "blocker": "Journal, markers and campaign save runtime pending",
+      "coverage": "Specified acceptance; campaign test not executable"
+    },
+    {
+      "id": "ENG-DS-PLAY-03",
+      "title": "Journal persistence",
+      "track": "A",
+      "priority": "P0",
+      "status": "blocked",
+      "requires": [
+        "ENG-DS-PLAY-01",
+        "ENG-DS-PLAY-02",
+        "ENG-DS-PLAY-06"
+      ],
+      "requirement": "DS-PLAY-03",
+      "test_id": "TEST-DS-PLAY-03",
+      "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+      "code_target": "Campaign runtime target not yet implemented; no prototype equivalence",
+      "action": "Implement and validate: Journal persistence",
+      "acceptance": "Given: Main/side missions at mixed statuses. When: Save, load, advance season, inspect journal. Then: Accepted, priority, completed, notes and clues retain state; no puzzle solutions. Negative control: Unaccepted mission and undiscovered clue absent; no duplicate history.",
+      "blocker": "Journal data model, authored clue rules and seasonal runtime pending",
+      "coverage": "Specified acceptance; campaign test not executable"
+    },
+    {
+      "id": "ENG-DS-PLAY-04",
+      "title": "Difficulty behavior",
+      "track": "A",
+      "priority": "P0",
+      "status": "blocked",
+      "requires": [],
+      "requirement": "DS-PLAY-04",
+      "test_id": "TEST-DS-PLAY-04",
+      "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+      "code_target": "Campaign runtime target not yet implemented; no prototype equivalence",
+      "action": "Implement and validate: Difficulty behavior",
+      "acceptance": "Given: All three difficulty selections. When: Run same authored encounter and puzzle. Then: Normal helper may solve; Medium fewer/reduced hints; Difficult subtle help only; finite scaled rosters and requirements. Negative control: No unauthorized waves or invented difficulty thresholds.",
+      "blocker": "Exact per-encounter roster, hint/strength parameters and tuning pending",
+      "coverage": "Specified acceptance; campaign test not executable"
+    },
+    {
+      "id": "ENG-DS-PLAY-05",
+      "title": "Context-selective respawn",
+      "track": "A",
+      "priority": "P0",
+      "status": "blocked",
+      "requires": [],
+      "requirement": "DS-PLAY-05",
+      "test_id": "TEST-DS-PLAY-05",
+      "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+      "code_target": "Campaign runtime target not yet implemented; no prototype equivalence",
+      "action": "Implement and validate: Context-selective respawn",
+      "acceptance": "Given: Tracked main objective; free roam, encounter and critical traversal. When: Trigger death separately in each context. Then: Safe local respawn for free roam; designated encounter checkpoint; critical traversal may use mission start. Negative control: Tracking main alone never selects checkpoint; no unrelated rollback.",
+      "blocker": "Safe location search, encounter boundaries and critical traversal fixtures pending",
+      "coverage": "Specified acceptance; campaign test not executable"
+    },
+    {
+      "id": "ENG-DS-PLAY-06",
+      "title": "Committed-state retention",
+      "track": "A",
+      "priority": "P0",
+      "status": "blocked",
+      "requires": [
+        "ENG-DS-PLAY-05"
+      ],
+      "requirement": "DS-PLAY-06",
+      "test_id": "TEST-DS-PLAY-06",
+      "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+      "code_target": "Campaign runtime target not yet implemented; no prototype equivalence",
+      "action": "Implement and validate: Committed-state retention",
+      "acceptance": "Given: Secured inventory/progress and unsecured mission evidence. When: Die or be captured before extraction; retry; complete extraction. Then: Committed inventory/resources/clues/objectives/world persist; unsecured mission-critical evidence is reacquired; committed evidence never duplicates. Negative control: Compare committed and unsecured evidence across failure, retry and success.",
+      "blocker": "Campaign evidence transactions and persistence runtime pending",
+      "coverage": "Specified acceptance; campaign test not executable"
+    },
+    {
+      "id": "ENG-DS-PLAY-07",
+      "title": "Retry cinematic and Nexus persistence",
+      "track": "A",
+      "priority": "P0",
+      "status": "blocked",
+      "requires": [
+        "ENG-DS-PLAY-05",
+        "ENG-DS-PLAY-06"
+      ],
+      "requirement": "DS-PLAY-07",
+      "test_id": "TEST-DS-PLAY-07",
+      "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+      "code_target": "Campaign runtime target not yet implemented; no prototype equivalence",
+      "action": "Implement and validate: Retry cinematic and Nexus persistence",
+      "acceptance": "Given: Viewed/unviewed cinematics; unfinished and completed Nexus encounters. When: Retry, skip viewed cinematic, complete Nexus and revisit. Then: Viewed retry skip allowed; committed regional effects and faction losses persist; unfinished encounter follows approved transaction rules. Negative control: No skip claim for unviewed cinematic; no regeneration of destroyed Nexus or restored losses.",
+      "blocker": "Cinematic state, Nexus lifecycle and region transaction runtime pending",
+      "coverage": "Specified acceptance; campaign test not executable"
+    },
+    {
+      "id": "ENG-DS-ATLAS-03",
+      "title": "Shared geography synchronization",
+      "track": "A",
+      "priority": "P0",
+      "status": "blocked",
+      "requires": [],
+      "requirement": "DS-ATLAS-03",
+      "test_id": "TEST-DS-ATLAS-03",
+      "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+      "code_target": "Existing atlas/player map; shared geography source; no new map",
+      "action": "Implement and validate: Shared geography synchronization",
+      "acceptance": "Given: Approved geography revision and both existing map consumers. When: Compare the design atlas and Jack map against the same geographically changed fixture. Then: Same geography revision, routes and landmarks; unchanged approved art unless authorized; player visibility is discovery-gated. Negative control: Stale map revision or independently altered coordinates fails comparison; no future undiscovered locations exposed.",
+      "blocker": "Private published atlas revision verification, playable world-coordinate calibration and mission-specific map tests pending",
+      "coverage": "Specified acceptance; full geographic/runtime verification pending"
     }
   ],
   "automation": {

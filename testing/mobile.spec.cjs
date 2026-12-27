@@ -89,3 +89,18 @@ test('existing private atlas is the sole atlas and recovered coordinates are sha
 });
 
 test('active machine cannot be salvaged',async({page})=>{const r=await page.evaluate(()=>{px=bot.x;pz=bot.z;py=floor=0;bot.active=true;bot.salvaged=false;reserve=10;salvage=0;use();return [reserve,salvage,bot.salvaged]});expect(r).toEqual([10,0,false])});
+
+// Scoped prototype evidence only: not campaign-level DS-PLAY-06 acceptance.
+test('TEST-DS-PLAY-06-PROTOTYPE committed checkpoint snapshot survives repeated recovery',async({page})=>{
+ const r=await page.evaluate(()=>{
+  armed=true;ammo=4;reserve=18;parts=2;salvage=3;clue=true;cacheFound=true;shelterFound=true;shelterReady=true;found=true;
+  saveCheckpoint();
+  const snapshot=()=>({armed,ammo,reserve,parts,salvage,clue,cacheFound,shelterFound,shelterReady,found});
+  const committed=snapshot();
+  armed=false;ammo=0;reserve=0;parts=0;salvage=0;clue=false;cacheFound=false;shelterReady=false;found=false;
+  recover();const first=snapshot();
+  reserve=99;salvage=99;recover();const second=snapshot();
+  return {committed,first,second};
+ });
+ expect(r.first).toEqual(r.committed);expect(r.second).toEqual(r.committed);
+});
