@@ -16,7 +16,9 @@ jobs:
         with:
           node-version: '22'
       - name: Independent game-logic regression
-        run: node testing/check_radio_checkpoint.cjs
+        run: |
+          node testing/check_radio_checkpoint.cjs
+          node testing/check_fire_reset.cjs
       - run: npm install --no-save --no-package-lock @playwright/test@1.56.1
       - run: npx playwright install --with-deps webkit chromium
       - run: npx playwright test --config=testing/playwright.config.cjs

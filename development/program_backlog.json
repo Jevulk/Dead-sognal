@@ -1706,8 +1706,14 @@
         "implementation": "index.html use(): saveCheckpoint on initial successful radio completion only",
         "local_test": "testing/check_radio_checkpoint.cjs",
         "browser_test": "TEST-DS-PLAY-06-RADIO in testing/mobile.spec.cjs",
-        "evidence": "Reproduced failure before fix; 2 isolated actual-function scenarios pass after fix; DOM and geometry visibility stubbed; exact mobile browser CI pending",
-        "state": "implemented_local_logic_tested_pending_ci"
+        "evidence": "Exact commit integrated mobile browser quality gate and independent Node logic step passed; prototype radio recovery only, no campaign or physical iPhone acceptance.",
+        "state": "verified_exact_candidate_browser",
+        "verified_commit": "1649103440d70b2afce1159bbe374b03ab70754b",
+        "mobile_run_id": 52039195337,
+        "mobile_conclusion": "success",
+        "workflow_preflight_run_id": 52039195388,
+        "canon_run_id": 52039195389,
+        "command_center_run_id": 52039195454
       }
     },
     {
@@ -2830,7 +2836,7 @@
       "title": "Preserve completed radio objective on recovery",
       "track": "A",
       "priority": "P0",
-      "status": "ongoing",
+      "status": "verified",
       "requires": [],
       "requirement": "DS-PLAY-06",
       "test_id": "TEST-DS-PLAY-06-RADIO",
@@ -2845,8 +2851,42 @@
         "implementation": "index.html use(): saveCheckpoint on initial successful radio completion only",
         "local_test": "testing/check_radio_checkpoint.cjs",
         "browser_test": "TEST-DS-PLAY-06-RADIO in testing/mobile.spec.cjs",
-        "evidence": "Reproduced failure before fix; 2 isolated actual-function scenarios pass after fix; DOM and geometry visibility stubbed; exact mobile browser CI pending",
-        "state": "implemented_local_logic_tested_pending_ci"
+        "evidence": "Exact commit integrated mobile browser quality gate and independent Node logic step passed; prototype radio recovery only, no campaign or physical iPhone acceptance.",
+        "state": "verified_exact_candidate_browser",
+        "verified_commit": "1649103440d70b2afce1159bbe374b03ab70754b",
+        "mobile_run_id": 52039195337,
+        "mobile_conclusion": "success",
+        "workflow_preflight_run_id": 52039195388,
+        "canon_run_id": 52039195389,
+        "command_center_run_id": 52039195454
+      },
+      "verification": "Exact develop candidate verified: 1649103440d70b2afce1159bbe374b03ab70754b mobile run 52039195337; not production release.",
+      "release": "not published"
+    },
+    {
+      "id": "FIX-PROTOTYPE-FIRE-RESET",
+      "title": "Discard stale fire gesture at input reset",
+      "track": "A",
+      "priority": "P0",
+      "status": "ongoing",
+      "requires": [
+        "FIX-PROTOTYPE-RADIO-COMMIT"
+      ],
+      "source": "development/QUALITY_STANDARD.md; existing prototype resetInputs and fire handlers",
+      "test_id": "TEST-PROTOTYPE-FIRE-RESET",
+      "code_target": "index.html resetInputs()",
+      "acceptance": "First tap after pause/recovery/focus reset is fresh, no reload inherited from prior tap; normal uninterrupted double-tap reload remains; new double-tap after reset works.",
+      "coverage": {
+        "scope": "Existing touch input reset cancels outstanding fire tap/hold/drag history; normal uninterrupted double tap retains existing reload behavior. No new weapon, reload timing, input mapping, or campaign design.",
+        "baseline_sha": "1649103440d70b2afce1159bbe374b03ab70754b",
+        "baseline_index_blob": "7fb5fffa923cc5b4ac1e1bea1d31ec5c12d6eae4",
+        "candidate_index_blob": "3b9f7372070a86267d2c45288d3ceb677d132e3c",
+        "implementation": "index.html resetInputs(): reset fireTap, fireHeld, fireDragged after stopFire; preserve pointer handlers and normal stopFire",
+        "local_test": "testing/check_fire_reset.cjs",
+        "browser_test": "fire tap after input reset is fresh and uninterrupted double tap still reloads",
+        "evidence": "Exact prior source failed interrupted-tap case; 3 isolated actual-handler scenarios pass on candidate, radio 2 scenarios pass; effects and DOM stubbed; full browser gate pending",
+        "state": "implemented_local_logic_tested_pending_ci",
+        "quality_reference": "development/QUALITY_STANDARD.md: no input drift or broken controls; preserve responsive controls"
       },
       "verification": "pending exact candidate GitHub mobile tests",
       "release": "not published"

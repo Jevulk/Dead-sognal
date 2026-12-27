@@ -126,3 +126,24 @@ test('TEST-DS-PLAY-06-RADIO completed radio objective persists without repeat ch
  expect(r.second).toEqual(r.first);
  await expect(page.locator('#objective')).toHaveText('Radio recovered — demo objective complete');
 });
+
+// Existing touch gesture behavior: panel reset must discard pre-panel tap history.
+test('fire tap after input reset is fresh and uninterrupted double tap still reloads',async({page})=>{
+ const result=await page.evaluate(()=>{
+  armed=true;ammo=4;reserve=12;dead=false;climb=null;bot.active=false;gameTime=100;shotAt=-1000;resetInputs();
+  const tap=id=>{
+   const event={pointerId:id,clientX:0,clientY:0,preventDefault(){},currentTarget:{setPointerCapture(){}}};
+   $('fire').onpointerdown(event);$('fire').onpointerup(event);
+  };
+  tap(1);const first=[ammo,reserve];
+  openPanel('bag');$('closepanel').onclick({detail:0});
+  const resetState={fireId,aiming,fireTap};
+  gameTime=101;tap(2);const afterReset=[ammo,reserve];
+  gameTime=102;tap(3);const doubleTap=[ammo,reserve];
+  return {first,resetState,afterReset,doubleTap};
+ });
+ expect(result.first).toEqual([3,12]);
+ expect(result.resetState).toEqual({fireId:null,aiming:false,fireTap:-1000});
+ expect(result.afterReset).toEqual([2,12]);
+ expect(result.doubleTap).toEqual([6,8]);
+});

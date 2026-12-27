@@ -104,7 +104,9 @@
         },
         "prototypeRadioFix": {
           "record": "development/P0_RECONCILIATION_BATCH_12.md",
-          "status": "prototype implementation; isolated source-function regression passed; exact candidate mobile CI pending; no full requirement closure"
+          "status": "Exact prototype radio candidate mobile CI passed; no full requirement closure",
+          "verified_commit": "1649103440d70b2afce1159bbe374b03ab70754b",
+          "mobile_run_id": 52039195337
         }
       }
     },
@@ -452,7 +454,13 @@
         },
         "prototypeRadioFix": {
           "record": "development/P0_RECONCILIATION_BATCH_12.md",
-          "status": "prototype implementation; isolated source-function regression passed; exact candidate mobile CI pending; no full requirement closure"
+          "status": "Exact prototype radio candidate mobile CI passed; no full requirement closure",
+          "verified_commit": "1649103440d70b2afce1159bbe374b03ab70754b",
+          "mobile_run_id": 52039195337
+        },
+        "prototypeInputFix": {
+          "record": "development/P0_RECONCILIATION_BATCH_13.md",
+          "status": "prototype implementation; isolated handler tests passed; exact candidate mobile gate pending; no full campaign acceptance"
         }
       }
     },
@@ -555,7 +563,13 @@
         },
         "prototypeRadioFix": {
           "record": "development/P0_RECONCILIATION_BATCH_12.md",
-          "status": "prototype implementation; isolated source-function regression passed; exact candidate mobile CI pending; no full requirement closure"
+          "status": "Exact prototype radio candidate mobile CI passed; no full requirement closure",
+          "verified_commit": "1649103440d70b2afce1159bbe374b03ab70754b",
+          "mobile_run_id": 52039195337
+        },
+        "prototypeInputFix": {
+          "record": "development/P0_RECONCILIATION_BATCH_13.md",
+          "status": "prototype implementation; isolated handler tests passed; exact candidate mobile gate pending; no full campaign acceptance"
         }
       }
     },
@@ -610,7 +624,13 @@
         },
         "prototypeRadioFix": {
           "record": "development/P0_RECONCILIATION_BATCH_12.md",
-          "status": "prototype implementation; isolated source-function regression passed; exact candidate mobile CI pending; no full requirement closure"
+          "status": "Exact prototype radio candidate mobile CI passed; no full requirement closure",
+          "verified_commit": "1649103440d70b2afce1159bbe374b03ab70754b",
+          "mobile_run_id": 52039195337
+        },
+        "prototypeInputFix": {
+          "record": "development/P0_RECONCILIATION_BATCH_13.md",
+          "status": "prototype implementation; isolated handler tests passed; exact candidate mobile gate pending; no full campaign acceptance"
         }
       }
     },
@@ -705,7 +725,13 @@
         },
         "prototypeRadioFix": {
           "record": "development/P0_RECONCILIATION_BATCH_12.md",
-          "status": "prototype implementation; isolated source-function regression passed; exact candidate mobile CI pending; no full requirement closure"
+          "status": "Exact prototype radio candidate mobile CI passed; no full requirement closure",
+          "verified_commit": "1649103440d70b2afce1159bbe374b03ab70754b",
+          "mobile_run_id": 52039195337
+        },
+        "prototypeInputFix": {
+          "record": "development/P0_RECONCILIATION_BATCH_13.md",
+          "status": "prototype implementation; isolated handler tests passed; exact candidate mobile gate pending; no full campaign acceptance"
         }
       }
     }

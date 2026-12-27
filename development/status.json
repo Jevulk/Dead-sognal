@@ -1,6 +1,6 @@
 {
   "phase": "World interaction",
-  "activity": "Prototype radio completion checkpoint fixed; isolated logic regression passed; exact GitHub mobile gate required",
+  "activity": "Prototype input reset defect fixed; prior radio completion exact CI passed; new browser verification required",
   "tasks": [
     {
       "name": "Gameplay stability",
@@ -47,14 +47,14 @@
   "execution": {
     "state": "idle",
     "startedAt": "2026-12-27T01:37:32.336354+00:00",
-    "heartbeatAt": "2026-12-27T01:37:32.336354+00:00",
-    "detail": "Local scoped defect repair and independent precommit checks complete; exact candidate CI requires verification. Historical candidate/runner evidence remains scoped to its recorded SHA."
+    "heartbeatAt": "2026-12-27T01:42:42.075142+00:00",
+    "detail": "Local input reset repair and independent precommit checks complete; verify exact candidate CI. Prior radio candidate verified; historical bounded runner exhausted."
   },
   "candidate": {
-    "sha": "24b6e609e226973915985fc488c5b379bec88a5a",
+    "sha": "1649103440d70b2afce1159bbe374b03ab70754b",
     "verification": "passed",
-    "runId": "51645229230",
-    "gate": "Independent integrated-candidate mobile regression"
+    "runId": "52039195337",
+    "gate": "Exact develop mobile browser quality gate (prototype defect repair)"
   },
   "runner": {
     "state": "batch_validated",
@@ -62,16 +62,16 @@
     "detail": "All queued assignments passed mobile tests; integration attempted by fast-forward push."
   },
   "previousCandidate": {
-    "sha": "92a2caafc06b86ea852a9351c22b3359cbc7ac83",
+    "sha": "24b6e609e226973915985fc488c5b379bec88a5a",
     "verification": "passed",
-    "runId": "50521473642",
+    "runId": "51645229230",
     "gate": "Independent integrated-candidate mobile regression"
   },
   "verifiedDevelopHead": {
-    "sha": "6b87e58e9293f7c7b0b7592fa58321fb107d1f27",
-    "runId": "50648563727",
+    "sha": "1649103440d70b2afce1159bbe374b03ab70754b",
     "verification": "passed",
-    "metadataOnlySinceCandidate": true
+    "runId": "52039195337",
+    "metadataOnlySinceCandidate": false
   },
   "automationAudit": {
     "asOf": "2026-12-26",
@@ -93,8 +93,30 @@
     "implementation": "index.html use(): saveCheckpoint on initial successful radio completion only",
     "local_test": "testing/check_radio_checkpoint.cjs",
     "browser_test": "TEST-DS-PLAY-06-RADIO in testing/mobile.spec.cjs",
-    "evidence": "Reproduced failure before fix; 2 isolated actual-function scenarios pass after fix; DOM and geometry visibility stubbed; exact mobile browser CI pending",
+    "evidence": "Exact commit integrated mobile browser quality gate and independent Node logic step passed; prototype radio recovery only, no campaign or physical iPhone acceptance.",
+    "state": "verified_exact_candidate_browser",
+    "requirements_draft": 589,
+    "release": "not published",
+    "runner_admission": "not enqueued; scoped authorized defect repair",
+    "milestone": "not ready",
+    "verified_commit": "1649103440d70b2afce1159bbe374b03ab70754b",
+    "mobile_run_id": 52039195337,
+    "mobile_conclusion": "success",
+    "workflow_preflight_run_id": 52039195388,
+    "canon_run_id": 52039195389,
+    "command_center_run_id": 52039195454
+  },
+  "prototypeInputFix": {
+    "scope": "Existing touch input reset cancels outstanding fire tap/hold/drag history; normal uninterrupted double tap retains existing reload behavior. No new weapon, reload timing, input mapping, or campaign design.",
+    "baseline_sha": "1649103440d70b2afce1159bbe374b03ab70754b",
+    "baseline_index_blob": "7fb5fffa923cc5b4ac1e1bea1d31ec5c12d6eae4",
+    "candidate_index_blob": "3b9f7372070a86267d2c45288d3ceb677d132e3c",
+    "implementation": "index.html resetInputs(): reset fireTap, fireHeld, fireDragged after stopFire; preserve pointer handlers and normal stopFire",
+    "local_test": "testing/check_fire_reset.cjs",
+    "browser_test": "fire tap after input reset is fresh and uninterrupted double tap still reloads",
+    "evidence": "Exact prior source failed interrupted-tap case; 3 isolated actual-handler scenarios pass on candidate, radio 2 scenarios pass; effects and DOM stubbed; full browser gate pending",
     "state": "implemented_local_logic_tested_pending_ci",
+    "quality_reference": "development/QUALITY_STANDARD.md: no input drift or broken controls; preserve responsive controls",
     "requirements_draft": 589,
     "release": "not published",
     "runner_admission": "not enqueued; scoped authorized defect repair",

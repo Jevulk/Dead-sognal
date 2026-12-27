@@ -10995,8 +10995,14 @@
           "implementation": "index.html use(): saveCheckpoint on initial successful radio completion only",
           "local_test": "testing/check_radio_checkpoint.cjs",
           "browser_test": "TEST-DS-PLAY-06-RADIO in testing/mobile.spec.cjs",
-          "evidence": "Reproduced failure before fix; 2 isolated actual-function scenarios pass after fix; DOM and geometry visibility stubbed; exact mobile browser CI pending",
-          "state": "implemented_local_logic_tested_pending_ci"
+          "evidence": "Exact commit integrated mobile browser quality gate and independent Node logic step passed; prototype radio recovery only, no campaign or physical iPhone acceptance.",
+          "state": "verified_exact_candidate_browser",
+          "verified_commit": "1649103440d70b2afce1159bbe374b03ab70754b",
+          "mobile_run_id": 52039195337,
+          "mobile_conclusion": "success",
+          "workflow_preflight_run_id": 52039195388,
+          "canon_run_id": 52039195389,
+          "command_center_run_id": 52039195454
         }
       },
       "evidence": [],
