@@ -8,7 +8,7 @@ Scope: existing approvals only. Preserve original assets and historical versions
 | Ascended emblem | IMG_0218.jpeg: approved muted gold/bronze on near-black, ascending triangle, geometric wings, DNA helix, heartbeat waveform and ASCENDED wordmark | Approval recovered; exact source bytes and deployment unverified |
 | Legacy Quiet Extinction Dossier | Library file Dead Signal: The Quiet Extinction Dossier.png; search evidence describes red triangular Ascended emblem | Historical only; exclude from active references until corrected |
 | Ascended military appearance | Dark gunmetal, steel, graphite; context-specific medical attire | Master, requirements and sponsorship aligned; actual artwork pending audit |
-| HAVEN machines | Approved distinct rescue-derived silhouettes; Breaker larger, Guardian slightly taller with shield | Exact approved images and variants pending recovery |
+| HAVEN machines | Approved distinct silhouettes; HW-1047 Watcher reconnaissance, HR-3121 Responder rescue/interception (replaces Tracker), HB-7780 Breaker larger, HG-4168 Guardian slightly taller with shield | Exact approved images and variants pending recovery |
 | Dominion | K-56 approved proportions; distant unnamed first-contact marketing | Exact approved image pending recovery |
 | Character references | Preserve approved identities, age progression from 2042, Jack canvas jacket | Exact image inventory pending |
 | Music | Original acoustic guitar family/humanity motif; piano, cello, strings; deeper faster battle cues; no Emma-specific guitar association | Direction recovered; exact recordings, rights and approvals pending |

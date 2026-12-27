@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "27c35019fdadb6e876241d41fe7c400959544917",
+  "source_blob": "e58be89983e0a62dcae55416f938b721593c2419",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -11349,6 +11349,69 @@
         "id": "TEST-DS-ATLAS-03",
         "method": "pending_review",
         "expected": "Every geography update must update both map consumers from the same geographic revision and compare mission continuity, route topology, and terrain artwork before claiming synchronization. The recovered atlas scene numbering is historical; the current mission continuity register controls approved mission dates and IDs.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-HAVEN-FLEET-01",
+      "source": "DS-HAVEN-FLEET",
+      "source_clause": "HW-1047 Watcher remains the distinct HAVEN reconnaissance, precise detection, and dispatch class; preserve its approved machine identity and reconnaissance role.",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Detailed acceptance specification and cross-artifact visual/gameplay verification pending",
+      "assignment": {
+        "id": "ENG-DS-HAVEN-FLEET-01",
+        "action": "Preserve approved machine identity and verify downstream artifacts: HW-1047 Watcher remains the distinct HAVEN reconnaissance, precise detection, and dispatch class; preserve its approved machine identity and reconnaissance role.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-HAVEN-FLEET-01",
+        "method": "pending_review",
+        "expected": "HW-1047 Watcher remains the distinct HAVEN reconnaissance, precise detection, and dispatch class; preserve its approved machine identity and reconnaissance role.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-HAVEN-FLEET-02",
+      "source": "DS-HAVEN-FLEET",
+      "source_clause": "HR-3121 Responder replaces the retired Tracker class name; its distinct function is rescue, assistance and interception with less-precise local tracking than Watcher.",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Detailed acceptance specification and cross-artifact visual/gameplay verification pending",
+      "assignment": {
+        "id": "ENG-DS-HAVEN-FLEET-02",
+        "action": "Preserve approved machine identity and verify downstream artifacts: HR-3121 Responder replaces the retired Tracker class name; its distinct function is rescue, assistance and interception with less-precise local tracking than Watcher.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-HAVEN-FLEET-02",
+        "method": "pending_review",
+        "expected": "HR-3121 Responder replaces the retired Tracker class name; its distinct function is rescue, assistance and interception with less-precise local tracking than Watcher.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-HAVEN-FLEET-03",
+      "source": "DS-HAVEN-FLEET",
+      "source_clause": "Keep Watcher and Responder distinct in dialogue, mission assignments, artwork, engineering, tests, marketing and Command Center. Preserve Breaker and Guardian identities and existing approved artwork; do not introduce a separate active Tracker class or rename Watcher to Responder.",
+      "classification": "pending_semantic_review",
+      "status": "blocked",
+      "blocker": "Detailed acceptance specification and cross-artifact visual/gameplay verification pending",
+      "assignment": {
+        "id": "ENG-DS-HAVEN-FLEET-03",
+        "action": "Preserve approved machine identity and verify downstream artifacts: Keep Watcher and Responder distinct in dialogue, mission assignments, artwork, engineering, tests, marketing and Command Center. Preserve Breaker and Guardian identities and existing approved artwork; do not introduce a separate active Tracker class or rename Watcher to Responder.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-HAVEN-FLEET-03",
+        "method": "pending_review",
+        "expected": "Keep Watcher and Responder distinct in dialogue, mission assignments, artwork, engineering, tests, marketing and Command Center. Preserve Breaker and Guardian identities and existing approved artwork; do not introduce a separate active Tracker class or rename Watcher to Responder.",
         "state": "draft"
       },
       "evidence": []

@@ -1,6 +1,6 @@
 # Dialogue reconciliation
 
-Source: DEAD-SIGNAL-Dialogue-v1.37.csv, 2026-12-22T00:41:12Z. Original preserved. Active CSV has 131 records after removing source row 130, whose performance instruction explicitly says Remove the line. Leave her note. Seven Watcher speaker labels corrected to Responder; Walter row 131 moved from M17 to M19. No spoken text rewritten.
+Source: DEAD-SIGNAL-Dialogue-v1.37.csv, 2026-12-22T00:41:12Z. Original preserved. Active CSV has 131 records after removing source row 130, whose performance instruction explicitly says Remove the line. Leave her note. Seven Watcher speaker labels were previously incorrectly changed to Responder; restored to Watcher on 2026-12-26 following the explicit fleet clarification (rows 33, 34, 49, 50, 52, 54, 56; M3–M5); Walter row 131 moved from M17 to M19. No spoken text rewritten.
 
 ## Recovered approval scope
 - 2026-12-22T00:32:47Z: M9 reciprocal rescue and officer respecting civilian refusal approved. Exact working lines remain unverified individually.
@@ -34,3 +34,6 @@ Downstream coverage checklist: M11 institutional betrayal without officer betray
 - 2026-12-22T01:27:42Z: user approved M10 direction and raised home absence and neighbor assistance; subsequent assistant specified four nights/day-five return. Exact individual draft lines not authenticated.
 - M13 proposed dialogue “Take him,” “That machine saved us,” “Yeah. I saw.” recovered from assistant output at 2026-12-22T05:10:06Z; no direct approval of exact wording recovered. Keep outside active approved CSV.
 No full original M11–M18 scripts recovered. Preserve direct decisions separately from proposed wording; no new creative work.
+
+## HAVEN fleet clarification — 2026-12-26
+Direct user clarification 2026-12-26: "Responder replaces tracker as tracker and watcher were too similar in role." M3–M5 speaker metadata restored from the historical v1.37 CSV to HW-1047 Watcher. All other fields, lines and approval statuses unchanged. HR-3121 Responder is the replacement for Tracker, not Watcher. Exact dialogue and playback verification remains pending.

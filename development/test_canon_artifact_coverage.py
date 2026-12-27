@@ -66,3 +66,26 @@ class MissionInventoryTests(unittest.TestCase):
         self.assertEqual(by_id[11]["season"], "fall")
         self.assertFalse(by_id[11]["homeReturnAfter"])
         self.assertIn("neighbor care approved", by_id[10]["verification"])
+
+class HavenFleetNamingTests(unittest.TestCase):
+    def test_approved_fleet_identity_and_original_dialogue_speakers(self):
+        import json, csv
+        from pathlib import Path
+        root = Path(__file__).resolve().parent
+        manifest = json.loads((root / "canon_sync_manifest.json").read_text())
+        fleet = manifest["havenFleet"]
+        names = {m["id"]: m["name"] for m in fleet["machines"]}
+        self.assertEqual(names, {"HW-1047":"Watcher","HR-3121":"Responder","HB-7780":"Breaker","HG-4168":"Guardian"})
+        self.assertEqual(len(set(names.values())), len(names))
+        self.assertNotIn("Tracker", names.values())
+        self.assertEqual(next(m for m in fleet["machines"] if m["id"]=="HR-3121")["replaces"], "Tracker")
+        with (root / "dialogue_reconciled.csv").open(newline="", encoding="utf-8") as f:
+            rows = {r["index"]: r for r in csv.DictReader(f)}
+        for idx in ["33","34","49","50","52","54","56"]:
+            self.assertEqual(rows[idx]["Speaker"], "Watcher")
+            self.assertEqual(rows[idx]["Approval"], "Approved")
+        trace = json.loads((root / "decision_traceability.json").read_text())
+        decisions = {d["id"]:d for d in trace["decisions"]}
+        self.assertEqual(decisions["DEC-014"]["superseded_by"], fleet["decision"])
+        self.assertEqual(decisions[fleet["decision"]]["supersedes"], "DEC-014")
+        self.assertEqual(set(decisions[fleet["decision"]]["requirement_ids"]), {"DS-HAVEN-FLEET-01","DS-HAVEN-FLEET-02","DS-HAVEN-FLEET-03"})

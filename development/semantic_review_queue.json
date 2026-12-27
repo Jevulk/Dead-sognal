@@ -1,6 +1,6 @@
 {
-  "registryBlob": "fc8be7627f4ea019bbe9dc9b88675b1c23f8544d",
-  "scope": "523 inventory rows; newly captured delta pending semantic review",
+  "registryBlob": "c628be2b548abede5f47f03f5bf5d6ac06ae1474",
+  "scope": "526 inventory rows; fleet naming delta recorded; semantic closure remains pending",
   "policy": "Triage only; no semantic approval or engineering readiness inferred. Existing approval contradictions and omissions block creative closure; future decomposition does not.",
   "items": [
     {
@@ -4742,6 +4742,33 @@
       "canonDisposition": "pending",
       "engineeringDisposition": "blocked_pending_specification",
       "reviewNote": "Newly captured source clause; not semantically closed or implemented."
+    },
+    {
+      "id": "DS-HAVEN-FLEET-01",
+      "source": "DS-HAVEN-FLEET",
+      "priority": "P0",
+      "reviewLane": "source_delta",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Explicit user naming clarification recorded; source and downstream verification still distinct from implementation."
+    },
+    {
+      "id": "DS-HAVEN-FLEET-02",
+      "source": "DS-HAVEN-FLEET",
+      "priority": "P0",
+      "reviewLane": "source_delta",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Explicit user naming clarification recorded; source and downstream verification still distinct from implementation."
+    },
+    {
+      "id": "DS-HAVEN-FLEET-03",
+      "source": "DS-HAVEN-FLEET",
+      "priority": "P0",
+      "reviewLane": "source_delta",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Explicit user naming clarification recorded; source and downstream verification still distinct from implementation."
     }
   ],
   "initialCriticalReview": {

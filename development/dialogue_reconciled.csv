@@ -48,8 +48,8 @@ index,Mission,Cue,Speaker,Performance,Line,Approval
 30,3,Opening,Jack,,Depends. You in a hurry?,Approved
 31,3,Opening,Driver,,I'm already late.,Approved
 32,3,Opening,Jack,,"Well, that takes some pressure off.",Approved
-33,3,Opening,Responder,,Maintenance complete. Object tracking verification required.,Approved
-34,3,Opening,Responder,,Visual contact established.,Approved
+33,3,Opening,Watcher,,Maintenance complete. Object tracking verification required.,Approved
+34,3,Opening,Watcher,,Visual contact established.,Approved
 35,3,Opening,Dispatch,,How's it looking?,Approved
 36,3,Opening,Jack,,It can see me again.,Approved
 37,3,Opening,Dispatch,,Good. Let's keep it that way.,Approved
@@ -64,14 +64,14 @@ index,Mission,Cue,Speaker,Performance,Line,Approval
 46,4,04  18:50–18:51 | The view north,Woman,,Hang on. I’ve almost got it.,Approved
 47,4,04  18:50–18:51 | The view north,Jack,,You pull. I’ll lift.,Approved
 48,4,05  Before 18:54 | Back in the truck,Civilian,,Get out of here!,Approved
-49,4,05  Before 18:54 | Back in the truck,Responder,,Visual contact established.,Approved
-50,4,05  Before 18:54 | Back in the truck,Responder,,Jack Mercer. Remain where you are.,Approved
+49,4,05  Before 18:54 | Back in the truck,Watcher,,Visual contact established.,Approved
+50,4,05  Before 18:54 | Back in the truck,Watcher,,Jack Mercer. Remain where you are.,Approved
 51,4,05  Before 18:54 | Back in the truck,Jack,,What the hell?,Approved
-52,5,Opening,Responder,,Identity confirmed. Crossing restricted.,Approved
+52,5,Opening,Watcher,,Identity confirmed. Crossing restricted.,Approved
 53,5,Opening,Jack,,Run the maintenance override.,Approved
-54,5,Opening,Responder,,Override denied.,Approved
+54,5,Opening,Watcher,,Override denied.,Approved
 55,5,Opening,Jack,"(quietly, behind the truck) ",Still can’t see through a truck.,Approved
-56,5,Opening,Responder,(if detected) ,Step back. Enforcement will be dispatched.,Approved
+56,5,Opening,Watcher,(if detected) ,Step back. Enforcement will be dispatched.,Approved
 57,6,01 • The third set of footsteps,Jack,,Claire? Em?,Approved
 58,6,01 • The third set of footsteps,Jack,,"Yeah. I thought they might be here, too.",Approved
 59,6,02 • The notice,Neighbor,,Jack? I saw them get on.,Approved

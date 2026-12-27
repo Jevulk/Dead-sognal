@@ -26,6 +26,11 @@
         "p0Batch01": {
           "record": "development/P0_RECONCILIATION_BATCH_01.md",
           "status": "source correction and mission inventory; full artifact closure not claimed"
+        },
+        "fleetNamingClarification": {
+          "decision": "DEC-HAVEN-FLEET-20261226",
+          "source": "development/decision_traceability.json",
+          "status": "approved naming and source reconciliation; applicable downstream verification pending"
         }
       }
     },
@@ -52,6 +57,11 @@
         "p0Batch01": {
           "record": "development/P0_RECONCILIATION_BATCH_01.md",
           "status": "source correction and mission inventory; full artifact closure not claimed"
+        },
+        "fleetNamingClarification": {
+          "decision": "DEC-HAVEN-FLEET-20261226",
+          "source": "development/decision_traceability.json",
+          "status": "approved naming and source reconciliation; applicable downstream verification pending"
         }
       }
     },
@@ -92,6 +102,11 @@
         "p0Batch01": {
           "record": "development/P0_RECONCILIATION_BATCH_01.md",
           "status": "source correction and mission inventory; full artifact closure not claimed"
+        },
+        "fleetNamingClarification": {
+          "decision": "DEC-HAVEN-FLEET-20261226",
+          "source": "development/decision_traceability.json",
+          "status": "approved naming and source reconciliation; applicable downstream verification pending"
         }
       }
     },
@@ -106,6 +121,11 @@
         "p0Batch01": {
           "record": "development/P0_RECONCILIATION_BATCH_01.md",
           "status": "source correction and mission inventory; full artifact closure not claimed"
+        },
+        "fleetNamingClarification": {
+          "decision": "DEC-HAVEN-FLEET-20261226",
+          "source": "development/decision_traceability.json",
+          "status": "approved naming and source reconciliation; applicable downstream verification pending"
         }
       }
     },
@@ -122,6 +142,11 @@
         "p0Batch01": {
           "record": "development/P0_RECONCILIATION_BATCH_01.md",
           "status": "source correction and mission inventory; full artifact closure not claimed"
+        },
+        "fleetNamingClarification": {
+          "decision": "DEC-HAVEN-FLEET-20261226",
+          "source": "development/decision_traceability.json",
+          "status": "approved naming and source reconciliation; applicable downstream verification pending"
         }
       }
     },
@@ -246,7 +271,12 @@
         "validationRun": 51535135111,
         "remaining": [
           "Original approval provenance"
-        ]
+        ],
+        "fleetNamingClarification": {
+          "decision": "DEC-HAVEN-FLEET-20261226",
+          "source": "development/decision_traceability.json",
+          "status": "approved naming and source reconciliation; applicable downstream verification pending"
+        }
       }
     },
     {
@@ -256,7 +286,12 @@
         "source": "development/ASSET_CANON_REGISTER.md",
         "remaining": [
           "Exact approved artwork and audio references"
-        ]
+        ],
+        "fleetNamingClarification": {
+          "decision": "DEC-HAVEN-FLEET-20261226",
+          "source": "development/decision_traceability.json",
+          "status": "approved naming and source reconciliation; applicable downstream verification pending"
+        }
       }
     },
     {
@@ -266,7 +301,12 @@
         "source": "sponsorship/CREATIVE_LOCK.md",
         "remaining": [
           "Existing pitch and marketing asset inventory"
-        ]
+        ],
+        "fleetNamingClarification": {
+          "decision": "DEC-HAVEN-FLEET-20261226",
+          "source": "development/decision_traceability.json",
+          "status": "approved naming and source reconciliation; applicable downstream verification pending"
+        }
       }
     },
     {
@@ -277,7 +317,12 @@
         "commit": "ed69cc19d2149814cbf636893c79ab37e35e4065",
         "remaining": [
           "Asset library and published view verification"
-        ]
+        ],
+        "fleetNamingClarification": {
+          "decision": "DEC-HAVEN-FLEET-20261226",
+          "source": "development/decision_traceability.json",
+          "status": "approved naming and source reconciliation; applicable downstream verification pending"
+        }
       }
     },
     {
@@ -291,6 +336,11 @@
         "p0Batch01": {
           "record": "development/P0_RECONCILIATION_BATCH_01.md",
           "status": "source correction and mission inventory; full artifact closure not claimed"
+        },
+        "fleetNamingClarification": {
+          "decision": "DEC-HAVEN-FLEET-20261226",
+          "source": "development/decision_traceability.json",
+          "status": "approved naming and source reconciliation; applicable downstream verification pending"
         }
       }
     },
@@ -306,6 +356,11 @@
         "p0Batch01": {
           "record": "development/P0_RECONCILIATION_BATCH_01.md",
           "status": "source correction and mission inventory; full artifact closure not claimed"
+        },
+        "fleetNamingClarification": {
+          "decision": "DEC-HAVEN-FLEET-20261226",
+          "source": "development/decision_traceability.json",
+          "status": "approved naming and source reconciliation; applicable downstream verification pending"
         }
       }
     },
@@ -356,6 +411,11 @@
         "p0Batch01": {
           "record": "development/P0_RECONCILIATION_BATCH_01.md",
           "status": "source correction and mission inventory; full artifact closure not claimed"
+        },
+        "fleetNamingClarification": {
+          "decision": "DEC-HAVEN-FLEET-20261226",
+          "source": "development/decision_traceability.json",
+          "status": "approved naming and source reconciliation; applicable downstream verification pending"
         }
       }
     }
@@ -433,5 +493,35 @@
     "Future asset production",
     "Implementation and physical acceptance of not-yet-built features",
     "Final map scale selection and detailed simulation design where not previously approved"
-  ]
+  ],
+  "havenFleet": {
+    "decision": "DEC-HAVEN-FLEET-20261226",
+    "status": "approved naming; implementation and publication verification pending",
+    "machines": [
+      {
+        "id": "HW-1047",
+        "name": "Watcher",
+        "role": "reconnaissance, precise detection and dispatch"
+      },
+      {
+        "id": "HR-3121",
+        "name": "Responder",
+        "role": "rescue, assistance, interception, less-precise local tracking",
+        "replaces": "Tracker"
+      },
+      {
+        "id": "HB-7780",
+        "name": "Breaker",
+        "role": "heavy utility; approved identity retained"
+      },
+      {
+        "id": "HG-4168",
+        "name": "Guardian",
+        "role": "shielded protection; approved identity retained"
+      }
+    ],
+    "retiredClassNames": [
+      "Tracker"
+    ]
+  }
 }

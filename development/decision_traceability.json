@@ -545,9 +545,10 @@
           "status": "pending"
         }
       ],
-      "verification": "partial",
+      "verification": "superseded by explicit later user clarification; retained as historical evidence",
       "implementation": "unverified",
-      "tests": []
+      "tests": [],
+      "superseded_by": "DEC-HAVEN-FLEET-20261226"
     },
     {
       "id": "DEC-20261223-WP",
@@ -957,6 +958,74 @@
       "verification": "partial",
       "implementation": "unverified",
       "tests": []
+    },
+    {
+      "id": "DEC-HAVEN-FLEET-20261226",
+      "decision": "Responder replaces Tracker, not Watcher; preserve distinct HAVEN machine identities and roles",
+      "supersedes": "DEC-014",
+      "revision_approval": {
+        "status": "approved",
+        "reference": "Direct user clarification 2026-12-26: \"Responder replaces tracker as tracker and watcher were too similar in role.\"",
+        "approved_by_user": true
+      },
+      "approval_evidence": {
+        "reference": "Direct user clarification 2026-12-26: \"Responder replaces tracker as tracker and watcher were too similar in role.\"",
+        "historical_corroboration": "Story Lock B53/B55/B71; original v1.37 dialogue CSV"
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#approved-haven-fleet-naming-clarification--2026-12-26",
+      "mission_scene_links": [
+        "M3",
+        "M4",
+        "M5"
+      ],
+      "requirement_ids": [
+        "DS-HAVEN-FLEET-01",
+        "DS-HAVEN-FLEET-02",
+        "DS-HAVEN-FLEET-03"
+      ],
+      "impact_assessment": "Restore seven original dialogue speaker labels. No changed speech, designs, coordinates, mission progression or equipment. Audit existing model/asset assignments and all published media before closure.",
+      "affected_artifacts": [
+        "master",
+        "requirements",
+        "storyline",
+        "missions",
+        "dialogue",
+        "gameplay_controls",
+        "art_audio",
+        "marketing_pitch",
+        "sponsorship",
+        "engineering",
+        "tests",
+        "command_center"
+      ],
+      "artifact_links": [
+        {
+          "component": "dialogue",
+          "location": "development/dialogue_reconciled.csv",
+          "status": "speaker labels restored; playback pending"
+        },
+        {
+          "component": "asset register",
+          "location": "development/ASSET_CANON_REGISTER.md",
+          "status": "identities recorded; exact imagery verification pending"
+        },
+        {
+          "component": "command_center",
+          "location": "development/unified_command_center.html",
+          "status": "derived tracker refreshed; live/static verification pending"
+        }
+      ],
+      "contradictions": [
+        "DEC-014 superseded; Tracker is retired public class name, not reconnaissance Watcher"
+      ],
+      "verification": "approved and recorded; full source/downstream, implementation and publication verification pending",
+      "implementation": "unverified",
+      "tests": [
+        {
+          "id": "TEST-DS-HAVEN-FLEET-03",
+          "status": "source metadata regression only; gameplay and visual verification pending"
+        }
+      ]
     }
   ],
   "dialogue_audit": {
@@ -976,7 +1045,7 @@
     "mission9": "Working line",
     "mission10": "Draft",
     "flags": [
-      "Watcher speaker naming M3–5",
+      "M3–M5 Watcher speaker naming rectified by DEC-HAVEN-FLEET-20261226; playback pending",
       "M17 Walter water/banks line entry 131 may belong to M19; verify original approval before moving",
       "M9/M10 dialogue status differs from later mission approval; recover exact final wording"
     ]

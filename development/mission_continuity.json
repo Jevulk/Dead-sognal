@@ -230,7 +230,7 @@
       "year": 2042,
       "season": "late summer",
       "source": "Library DEAD_SIGNAL_Master_Game_Design.pdf; DEAD-SIGNAL-Dialogue-v1.37.csv",
-      "verification": "Morning CPA crossing repair and tracking tutorial corroborated by historical master and dialogue. Exact scene boundaries and canonical machine ID nomenclature pending.",
+      "verification": "Morning CPA crossing repair and tracking tutorial corroborated by historical master and dialogue. Exact scene boundaries and HW-1047 Watcher identity clarified; implementation and exact scenes pending.",
       "historicalAtlasReference": {
         "atlasScene": 3,
         "pins": [
@@ -265,6 +265,14 @@
             }
           ]
         }
+      },
+      "machineIdentity": {
+        "id": "HW-1047",
+        "name": "Watcher",
+        "role": "reconnaissance, precise detection and dispatch",
+        "approval": "DEC-HAVEN-FLEET-20261226",
+        "dialogueSource": "development/dialogue_reconciled.csv",
+        "verification": "speaker labels corrected; gameplay/staging pending"
       }
     },
     {
@@ -318,6 +326,14 @@
             }
           ]
         }
+      },
+      "machineIdentity": {
+        "id": "HW-1047",
+        "name": "Watcher",
+        "role": "reconnaissance, precise detection and dispatch",
+        "approval": "DEC-HAVEN-FLEET-20261226",
+        "dialogueSource": "development/dialogue_reconciled.csv",
+        "verification": "speaker labels corrected; gameplay/staging pending"
       }
     },
     {
@@ -365,6 +381,14 @@
             }
           ]
         }
+      },
+      "machineIdentity": {
+        "id": "HW-1047",
+        "name": "Watcher",
+        "role": "reconnaissance, precise detection and dispatch",
+        "approval": "DEC-HAVEN-FLEET-20261226",
+        "dialogueSource": "development/dialogue_reconciled.csv",
+        "verification": "speaker labels corrected; gameplay/staging pending"
       }
     },
     {

@@ -11,11 +11,11 @@ Recover original approvals and compare every scene, dialogue line, mission objec
 ## Initial register (not exhaustive)
 - R001: 2052 versus 2053 campaign ending: verify chronology before requesting decision.
 - R002: obsolete Mercer family artwork in Command Center; user supplied updated breakfast image with Jack, Claire, Emma and Rosco. Recover exact approved asset, do not regenerate.
-- R003: Watcher versus approved Responder terminology; audit context and replace obsolete references.
+- R003: naming decision resolved by explicit user clarification 2026-12-26: Watcher remains reconnaissance; Responder replaces Tracker. Active CSV speaker correction recorded; downstream rendered/art/implementation checks remain pending.
 - R004: mission approvals through M18; recover full scene and dialogue evidence, M19 Both Banks remains next mission review.
 - R005: recover M10–12 details; do not fabricate dialogue.
 - R006: reconcile original master design v3.0 and requirements registry.
-- R007: Ascended commander and Tracker naming conflicts: recover latest approvals.
+- R007: Ascended commander naming remains open; Tracker naming resolved by the December 26 fleet clarification (Responder replaces Tracker, not Watcher).
 - R008: atlas and game map parity; verify Fort Resolute, Hawthorne Dam, Blackwood Service Bridge (approx 222,332), Pine Creek, County Route 6 Refuge–Interchange–Cedar Crossing–Brookhaven.
 - R009: verify HUD, journal, checkpoint, difficulty and seasonal transition rules.
 - R010: verify Dominion sightings and Nexus deployment after Ascended enemy recognition.
