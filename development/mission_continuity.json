@@ -69,49 +69,57 @@
           "id": "M01-I01",
           "name": "Work keys",
           "anchor": "A1 mudroom hooks",
-          "status": "approved"
+          "status": "approved",
+          "source_review": "A1 text/render corroborated; exact transform pending"
         },
         {
           "id": "M01-I02",
           "name": "Work jacket",
           "anchor": "Adjacent mudroom hook",
-          "status": "approved"
+          "status": "approved",
+          "source_review": "Approved direction, physical placement pending"
         },
         {
           "id": "M01-I03",
           "name": "Family keys",
           "anchor": "A1 mudroom hooks",
-          "status": "approved"
+          "status": "approved",
+          "source_review": "A1 text/render corroborated; exact transform pending"
         },
         {
           "id": "M01-I04",
           "name": "Photo",
           "anchor": "A1 kitchen face of mudroom partition",
-          "status": "approved"
+          "status": "approved",
+          "source_review": "A1 text/render corroborated; exact transform pending"
         },
         {
           "id": "M01-I05",
           "name": "Dog bed",
           "anchor": "A1 beneath hooks",
-          "status": "approved"
+          "status": "approved",
+          "source_review": "A1 text/render corroborated; exact transform pending"
         },
         {
           "id": "M01-I06",
           "name": "Porch switch",
           "anchor": "A1 latch side",
-          "status": "approved"
+          "status": "approved",
+          "source_review": "A1 text/render corroborated; exact transform pending"
         },
         {
           "id": "M01-I07",
           "name": "Front door",
           "anchor": "A1 foyer",
-          "status": "approved"
+          "status": "approved",
+          "source_review": "A1 text/render corroborated; exact transform pending"
         },
         {
           "id": "M01-I08",
           "name": "Truck door",
           "anchor": "Driver side; parking position unverified",
-          "status": "approved interaction"
+          "status": "approved interaction",
+          "source_review": "Approved direction, physical placement pending"
         }
       ],
       "roscoCare": "Neighbor care approved; no upkeep objectives; later scene reconciliation deferred",
@@ -178,7 +186,25 @@
           "expected": "Save reload preserves completed interactions",
           "status": "approved design; test execution pending"
         }
-      ]
+      ],
+      "sourceAnchorVerification": {
+        "scope": "Source-plan anchor evidence only; no game transforms, geographic edits or executable mission acceptance",
+        "source": "development/M01_SOURCE_ANCHORS.md",
+        "source_sha256": "7b8a831a2465959733bb45e89321dbdf5d8eb14d1fc1c486208b6ca39d00d355",
+        "source_verified": [
+          "M01-I01",
+          "M01-I03",
+          "M01-I04",
+          "M01-I05",
+          "M01-I06",
+          "M01-I07"
+        ],
+        "placement_pending": [
+          "M01-I02",
+          "M01-I08"
+        ],
+        "all_campaign_acceptance_unexecuted": true
+      }
     },
     {
       "id": 2,

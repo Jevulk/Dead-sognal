@@ -112,14 +112,16 @@
       "sha256": "c9671851b02cf338bc8556dcdff3f042ca6fbbc3ba09b8c0b100c80a940d7481",
       "bytes": 323107,
       "status": "private draft; hold distribution",
-      "notes": "One page; confirmed written terms no cash/equity/exclusivity/mandatory deadlines, sponsor-paid insured return, retains IP/control; proposal approval and visual/rights review pending."
+      "notes": "One page; confirmed written terms no cash/equity/exclusivity/mandatory deadlines, sponsor-paid insured return, retains IP/control; proposal approval and visual/rights review pending.",
+      "review_batch_19": "Exact source PDF bytes rechecked; historical 25–30-minute opening/no firing wording must not be represented as verified gameplay. Current private proposed wording and undated roadmap prepared; source preserved, artwork/provenance and owner release review pending."
     },
     {
       "file": "proposal.pdf",
       "sha256": "3b83cb70668135d582b28d0409f2fd115d4a4db483f435b4388e2aba8c3ea506",
       "bytes": 663952,
       "status": "private draft; hold distribution",
-      "notes": "Three pages; hardware values match project tracker; no guarantee; current art, rights and terms approval pending."
+      "notes": "Three pages; hardware values match project tracker; no guarantee; current art, rights and terms approval pending.",
+      "review_batch_19": "Exact source PDF bytes rechecked; historical 25–30-minute opening/no firing wording must not be represented as verified gameplay. Current private proposed wording and undated roadmap prepared; source preserved, artwork/provenance and owner release review pending."
     },
     {
       "file": "Fleet.pdf",

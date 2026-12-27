@@ -197,7 +197,7 @@
     "scope": "Existing prototype ground collision and depot access, BASE-TRV-02 and scoped BASE-REST-01 test addition; no production geographic change",
     "baseline_commit": "02aa62a5af69c7c2a605726b45cab9f012465058",
     "index_blob": "610a957de4670c48c9ca93fbf21a215a278ca849",
-    "state": "local_geometry_verified_browser_pending",
+    "state": "local_geometry_verified_browser_gate_failed_fixture_adjustment_pending",
     "test": "testing/check_depot_route.cjs",
     "results": {
       "cabinet": true,
@@ -256,8 +256,45 @@
     "remaining": [
       "Four sampled invisible hard world edges lack corresponding physical obstruction; resolve against authoritative atlas and terrain before edit",
       "Contextual traversal, physical iPhone and campaign acceptance not established",
-      "New browser gate/restoration and precollected part cases pending exact CI"
+      "New browser gate/restoration and precollected part cases pending exact CI",
+      "Exact landscape browser gate rerun after scoped fixture workload adjustment. No acceptance claimed."
     ],
-    "record": "development/P0_RECONCILIATION_BATCH_18.md"
+    "record": "development/P0_RECONCILIATION_BATCH_18.md",
+    "latest_ci": {
+      "run_id": 52043992074,
+      "commit": "26143a100ca0d9acf87a31858bd45d5bc8f6c8cf",
+      "result": "failed",
+      "passed": 110,
+      "failed": 1,
+      "failure": "iphone-webkit-landscape BASE-TRV-02 test context teardown exceeded 45000ms; no assertion failure reported; portrait and Android passed; precollected repair passed all three browsers",
+      "local_logic": "passed",
+      "correction": "Stop continuous RAF and reduce framebuffer to 320x180 only for explicit fixture renders; retain all gate mesh, collision, power, component and recovery assertions; no timeout increase, skip, retry, or index change. Exact candidate rerun pending."
+    }
+  },
+  "commandCenterLiveSync": {
+    "state": "verified_live_tracker_sync",
+    "verified_revision": "26143a100ca0d9acf87a31858bd45d5bc8f6c8cf",
+    "browser_evidence": "Live status Synced; revision 26143a10; four tabs present",
+    "owner_only": true,
+    "version": 30,
+    "scope": "Live tracker JSON revision only; static bundle and historical assets have separate verification; no iPhone physical test"
+  },
+  "mission01SourceAnchorReview": {
+    "scope": "Source-plan anchor evidence only; no game transforms, geographic edits or executable mission acceptance",
+    "source": "development/M01_SOURCE_ANCHORS.md",
+    "source_sha256": "7b8a831a2465959733bb45e89321dbdf5d8eb14d1fc1c486208b6ca39d00d355",
+    "source_verified": [
+      "M01-I01",
+      "M01-I03",
+      "M01-I04",
+      "M01-I05",
+      "M01-I06",
+      "M01-I07"
+    ],
+    "placement_pending": [
+      "M01-I02",
+      "M01-I08"
+    ],
+    "all_campaign_acceptance_unexecuted": true
   }
 }

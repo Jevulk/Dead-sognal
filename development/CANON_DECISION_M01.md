@@ -20,3 +20,6 @@ Adjacent mudroom jacket hook and the twelve acceptance criteria are approved. Th
 - M01-AC10: Truck door interaction initiates cinematic; HUD hidden
 - M01-AC11: Hospital arrival activates M02
 - M01-AC12: Save reload preserves completed interactions
+
+### Source verification — batch 19
+Existing owner-private A1 text and rendered plan corroborate M01-I01, I03, I04, I05, I06 and I07. I02 and I08 have approved direction but unresolved physical placement. See M01_SOURCE_ANCHORS.md for exact source hash and scope. No new geometry, approval, campaign execution or scene closure.

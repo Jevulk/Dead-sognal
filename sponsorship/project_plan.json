@@ -212,7 +212,13 @@
         "A01"
       ],
       "status": "open",
-      "evidence": [],
+      "evidence": [
+        {
+          "source": "development/P0_RECONCILIATION_BATCH_19.md",
+          "finding": "Live owner-private four-tab view synchronized exact develop 26143a10; static attachments and physical phone still separate checks.",
+          "stage": "partial evidence; task remains open"
+        }
+      ],
       "approval_required": false
     },
     {
@@ -372,7 +378,13 @@
         "C04"
       ],
       "status": "open",
-      "evidence": [],
+      "evidence": [
+        {
+          "source": "development/P0_RECONCILIATION_BATCH_19.md",
+          "finding": "Owner-private undated outcome-based roadmap draft prepared; references approved M1/M2 and current hardware prerequisites; historical 25–30-minute wording held.",
+          "stage": "partial evidence; task remains open"
+        }
+      ],
       "approval_required": false,
       "design_refs": [
         "DS-HUNT-06"
@@ -385,7 +397,13 @@
       "priority": "P0",
       "dependencies": [],
       "status": "open",
-      "evidence": [],
+      "evidence": [
+        {
+          "source": "development/P0_RECONCILIATION_BATCH_19.md",
+          "finding": "Private draft uses general technology program management background; exact biography and employer references require owner review.",
+          "stage": "partial evidence; task remains open"
+        }
+      ],
       "approval_required": false
     },
     {
@@ -424,6 +442,11 @@
           "source": "DEAD-SIGNAL-Workstation-v1.37.pdf (private source; 2026-12-22)",
           "finding": "Text rechecked: in-kind donated/loaned workstation, sponsor paid insured delivery and return, no cash/equity/exclusivity/deadlines and IP retained. Final pack and user review pending.",
           "stage": "source text verified; no release authorization"
+        },
+        {
+          "source": "development/P0_RECONCILIATION_BATCH_19.md",
+          "finding": "Private one-page/FAQ and offer conditions reconciled to unchanged tracker; original historical PDFs preserved; no binding agreement or release.",
+          "stage": "partial evidence; task remains open"
         }
       ],
       "approval_required": false

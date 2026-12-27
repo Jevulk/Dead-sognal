@@ -232,7 +232,7 @@
         "scope": "Existing prototype ground collision and depot access, BASE-TRV-02 and scoped BASE-REST-01 test addition; no production geographic change",
         "baseline_commit": "02aa62a5af69c7c2a605726b45cab9f012465058",
         "index_blob": "610a957de4670c48c9ca93fbf21a215a278ca849",
-        "state": "local_geometry_verified_browser_pending",
+        "state": "local_geometry_verified_browser_gate_failed_fixture_adjustment_pending",
         "test": "testing/check_depot_route.cjs",
         "results": {
           "cabinet": true,
@@ -293,7 +293,17 @@
           "Contextual traversal, physical iPhone and campaign acceptance not established",
           "New browser gate/restoration and precollected part cases pending exact CI"
         ],
-        "record": "development/P0_RECONCILIATION_BATCH_18.md"
+        "record": "development/P0_RECONCILIATION_BATCH_18.md",
+        "latest_ci": {
+          "run_id": 52043992074,
+          "commit": "26143a100ca0d9acf87a31858bd45d5bc8f6c8cf",
+          "result": "failed",
+          "passed": 110,
+          "failed": 1,
+          "failure": "iphone-webkit-landscape BASE-TRV-02 test context teardown exceeded 45000ms; no assertion failure reported; portrait and Android passed; precollected repair passed all three browsers",
+          "local_logic": "passed",
+          "correction": "Stop continuous RAF and reduce framebuffer to 320x180 only for explicit fixture renders; retain all gate mesh, collision, power, component and recovery assertions; no timeout increase, skip, retry, or index change. Exact candidate rerun pending."
+        }
       }
     },
     {
@@ -472,7 +482,7 @@
       ],
       "prototypeEvidence": {
         "scope": "Prototype salvage before shelter discovery; not quest acceptance or full mission semantics",
-        "state": "browser regression added; exact CI pending",
+        "state": "Three scoped browser cases passed in 52043992074; overall gate failed separately; not campaign acceptance",
         "test": "BASE-REST-01 precollected machine component repairs newly discovered shelter",
         "record": "development/P0_RECONCILIATION_BATCH_18.md"
       }

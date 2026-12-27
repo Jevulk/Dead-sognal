@@ -40,6 +40,24 @@
         "p0Batch11": {
           "record": "development/P0_RECONCILIATION_BATCH_11.md",
           "status": "Recovered officer continuity and M16 automatic activation clarification; exact scenes and downstream implementation remain pending"
+        },
+        "m01SourceAnchors": {
+          "scope": "Source-plan anchor evidence only; no game transforms, geographic edits or executable mission acceptance",
+          "source": "development/M01_SOURCE_ANCHORS.md",
+          "source_sha256": "7b8a831a2465959733bb45e89321dbdf5d8eb14d1fc1c486208b6ca39d00d355",
+          "source_verified": [
+            "M01-I01",
+            "M01-I03",
+            "M01-I04",
+            "M01-I05",
+            "M01-I06",
+            "M01-I07"
+          ],
+          "placement_pending": [
+            "M01-I02",
+            "M01-I08"
+          ],
+          "all_campaign_acceptance_unexecuted": true
         }
       }
     },
@@ -111,6 +129,24 @@
         "p0Batch18": {
           "record": "development/P0_RECONCILIATION_BATCH_18.md",
           "status": "Scoped existing prototype route audit; four hard limits unresolved; no atlas/map edits or campaign closure"
+        },
+        "m01SourceAnchors": {
+          "scope": "Source-plan anchor evidence only; no game transforms, geographic edits or executable mission acceptance",
+          "source": "development/M01_SOURCE_ANCHORS.md",
+          "source_sha256": "7b8a831a2465959733bb45e89321dbdf5d8eb14d1fc1c486208b6ca39d00d355",
+          "source_verified": [
+            "M01-I01",
+            "M01-I03",
+            "M01-I04",
+            "M01-I05",
+            "M01-I06",
+            "M01-I07"
+          ],
+          "placement_pending": [
+            "M01-I02",
+            "M01-I08"
+          ],
+          "all_campaign_acceptance_unexecuted": true
         }
       }
     },
@@ -177,6 +213,24 @@
         "p0Batch11": {
           "record": "development/P0_RECONCILIATION_BATCH_11.md",
           "status": "Recovered officer continuity and M16 automatic activation clarification; exact scenes and downstream implementation remain pending"
+        },
+        "m01SourceAnchors": {
+          "scope": "Source-plan anchor evidence only; no game transforms, geographic edits or executable mission acceptance",
+          "source": "development/M01_SOURCE_ANCHORS.md",
+          "source_sha256": "7b8a831a2465959733bb45e89321dbdf5d8eb14d1fc1c486208b6ca39d00d355",
+          "source_verified": [
+            "M01-I01",
+            "M01-I03",
+            "M01-I04",
+            "M01-I05",
+            "M01-I06",
+            "M01-I07"
+          ],
+          "placement_pending": [
+            "M01-I02",
+            "M01-I08"
+          ],
+          "all_campaign_acceptance_unexecuted": true
         }
       }
     },
@@ -227,6 +281,24 @@
           "record": "development/P0_RECONCILIATION_BATCH_11.md",
           "status": "24 detailed late-mission/strategic requirement reviews plus source anchor links; no implementation or geographic change",
           "currentInventory": 589
+        },
+        "m01SourceAnchors": {
+          "scope": "Source-plan anchor evidence only; no game transforms, geographic edits or executable mission acceptance",
+          "source": "development/M01_SOURCE_ANCHORS.md",
+          "source_sha256": "7b8a831a2465959733bb45e89321dbdf5d8eb14d1fc1c486208b6ca39d00d355",
+          "source_verified": [
+            "M01-I01",
+            "M01-I03",
+            "M01-I04",
+            "M01-I05",
+            "M01-I06",
+            "M01-I07"
+          ],
+          "placement_pending": [
+            "M01-I02",
+            "M01-I08"
+          ],
+          "all_campaign_acceptance_unexecuted": true
         }
       }
     },
@@ -357,6 +429,24 @@
         "p0Batch18": {
           "record": "development/P0_RECONCILIATION_BATCH_18.md",
           "status": "Scoped existing prototype route audit; four hard limits unresolved; no atlas/map edits or campaign closure"
+        },
+        "m01SourceAnchors": {
+          "scope": "Source-plan anchor evidence only; no game transforms, geographic edits or executable mission acceptance",
+          "source": "development/M01_SOURCE_ANCHORS.md",
+          "source_sha256": "7b8a831a2465959733bb45e89321dbdf5d8eb14d1fc1c486208b6ca39d00d355",
+          "source_verified": [
+            "M01-I01",
+            "M01-I03",
+            "M01-I04",
+            "M01-I05",
+            "M01-I06",
+            "M01-I07"
+          ],
+          "placement_pending": [
+            "M01-I02",
+            "M01-I08"
+          ],
+          "all_campaign_acceptance_unexecuted": true
         }
       }
     },
@@ -429,6 +519,24 @@
         "p0Batch18": {
           "record": "development/P0_RECONCILIATION_BATCH_18.md",
           "status": "Scoped existing prototype route audit; four hard limits unresolved; no atlas/map edits or campaign closure"
+        },
+        "m01SourceAnchors": {
+          "scope": "Source-plan anchor evidence only; no game transforms, geographic edits or executable mission acceptance",
+          "source": "development/M01_SOURCE_ANCHORS.md",
+          "source_sha256": "7b8a831a2465959733bb45e89321dbdf5d8eb14d1fc1c486208b6ca39d00d355",
+          "source_verified": [
+            "M01-I01",
+            "M01-I03",
+            "M01-I04",
+            "M01-I05",
+            "M01-I06",
+            "M01-I07"
+          ],
+          "placement_pending": [
+            "M01-I02",
+            "M01-I08"
+          ],
+          "all_campaign_acceptance_unexecuted": true
         }
       }
     },
@@ -497,6 +605,16 @@
         "p0Batch18": {
           "record": "development/P0_RECONCILIATION_BATCH_18.md",
           "status": "Scoped existing prototype route audit; four hard limits unresolved; no atlas/map edits or campaign closure"
+        },
+        "prototypeDepotRouteBrowserFailure": {
+          "run_id": 52043992074,
+          "commit": "26143a100ca0d9acf87a31858bd45d5bc8f6c8cf",
+          "result": "failed",
+          "passed": 110,
+          "failed": 1,
+          "failure": "iphone-webkit-landscape BASE-TRV-02 test context teardown exceeded 45000ms; no assertion failure reported; portrait and Android passed; precollected repair passed all three browsers",
+          "local_logic": "passed",
+          "correction": "Stop continuous RAF and reduce framebuffer to 320x180 only for explicit fixture renders; retain all gate mesh, collision, power, component and recovery assertions; no timeout increase, skip, retry, or index change. Exact candidate rerun pending."
         }
       }
     },
@@ -545,6 +663,10 @@
         "sponsorshipMotionFeasibilityV2": {
           "record": "sponsorship/MOTION_FEASIBILITY.md",
           "status": "private proxy animation and technical audio evidence; final art, audio review and release held"
+        },
+        "proposalReviewBatch19": {
+          "record": "development/P0_RECONCILIATION_BATCH_19.md",
+          "status": "Private proposal review draft prepared; source PDFs retained, distribution hold; no exposure of private draft in public repo"
         }
       }
     },
@@ -578,6 +700,10 @@
         "workstationReadiness": {
           "source": "sponsorship/WORKSTATION_READINESS.md",
           "status": "Vendor baseline cross-check and local CPU sample measurements; no target acceptance or outreach"
+        },
+        "proposalReviewBatch19": {
+          "record": "development/P0_RECONCILIATION_BATCH_19.md",
+          "status": "Private proposal review draft prepared; source PDFs retained, distribution hold; no exposure of private draft in public repo"
         }
       }
     },
@@ -650,6 +776,34 @@
         "p0Batch18": {
           "record": "development/P0_RECONCILIATION_BATCH_18.md",
           "status": "Scoped existing prototype route audit; four hard limits unresolved; no atlas/map edits or campaign closure"
+        },
+        "m01SourceAnchors": {
+          "scope": "Source-plan anchor evidence only; no game transforms, geographic edits or executable mission acceptance",
+          "source": "development/M01_SOURCE_ANCHORS.md",
+          "source_sha256": "7b8a831a2465959733bb45e89321dbdf5d8eb14d1fc1c486208b6ca39d00d355",
+          "source_verified": [
+            "M01-I01",
+            "M01-I03",
+            "M01-I04",
+            "M01-I05",
+            "M01-I06",
+            "M01-I07"
+          ],
+          "placement_pending": [
+            "M01-I02",
+            "M01-I08"
+          ],
+          "all_campaign_acceptance_unexecuted": true
+        },
+        "prototypeDepotRouteBrowserFailure": {
+          "run_id": 52043992074,
+          "commit": "26143a100ca0d9acf87a31858bd45d5bc8f6c8cf",
+          "result": "failed",
+          "passed": 110,
+          "failed": 1,
+          "failure": "iphone-webkit-landscape BASE-TRV-02 test context teardown exceeded 45000ms; no assertion failure reported; portrait and Android passed; precollected repair passed all three browsers",
+          "local_logic": "passed",
+          "correction": "Stop continuous RAF and reduce framebuffer to 320x180 only for explicit fixture renders; retain all gate mesh, collision, power, component and recovery assertions; no timeout increase, skip, retry, or index change. Exact candidate rerun pending."
         }
       }
     },
@@ -735,6 +889,34 @@
         "p0Batch18": {
           "record": "development/P0_RECONCILIATION_BATCH_18.md",
           "status": "Scoped existing prototype route audit; four hard limits unresolved; no atlas/map edits or campaign closure"
+        },
+        "m01SourceAnchors": {
+          "scope": "Source-plan anchor evidence only; no game transforms, geographic edits or executable mission acceptance",
+          "source": "development/M01_SOURCE_ANCHORS.md",
+          "source_sha256": "7b8a831a2465959733bb45e89321dbdf5d8eb14d1fc1c486208b6ca39d00d355",
+          "source_verified": [
+            "M01-I01",
+            "M01-I03",
+            "M01-I04",
+            "M01-I05",
+            "M01-I06",
+            "M01-I07"
+          ],
+          "placement_pending": [
+            "M01-I02",
+            "M01-I08"
+          ],
+          "all_campaign_acceptance_unexecuted": true
+        },
+        "prototypeDepotRouteBrowserFailure": {
+          "run_id": 52043992074,
+          "commit": "26143a100ca0d9acf87a31858bd45d5bc8f6c8cf",
+          "result": "failed",
+          "passed": 110,
+          "failed": 1,
+          "failure": "iphone-webkit-landscape BASE-TRV-02 test context teardown exceeded 45000ms; no assertion failure reported; portrait and Android passed; precollected repair passed all three browsers",
+          "local_logic": "passed",
+          "correction": "Stop continuous RAF and reduce framebuffer to 320x180 only for explicit fixture renders; retain all gate mesh, collision, power, component and recovery assertions; no timeout increase, skip, retry, or index change. Exact candidate rerun pending."
         }
       }
     },
@@ -868,6 +1050,24 @@
         "p0Batch18": {
           "record": "development/P0_RECONCILIATION_BATCH_18.md",
           "status": "Scoped existing prototype route audit; four hard limits unresolved; no atlas/map edits or campaign closure"
+        },
+        "liveTrackerVerification": {
+          "state": "verified_live_tracker_sync",
+          "verified_revision": "26143a100ca0d9acf87a31858bd45d5bc8f6c8cf",
+          "browser_evidence": "Live status Synced; revision 26143a10; four tabs present",
+          "owner_only": true,
+          "version": 30,
+          "scope": "Live tracker JSON revision only; static bundle and historical assets have separate verification; no iPhone physical test"
+        },
+        "prototypeDepotRouteBrowserFailure": {
+          "run_id": 52043992074,
+          "commit": "26143a100ca0d9acf87a31858bd45d5bc8f6c8cf",
+          "result": "failed",
+          "passed": 110,
+          "failed": 1,
+          "failure": "iphone-webkit-landscape BASE-TRV-02 test context teardown exceeded 45000ms; no assertion failure reported; portrait and Android passed; precollected repair passed all three browsers",
+          "local_logic": "passed",
+          "correction": "Stop continuous RAF and reduce framebuffer to 320x180 only for explicit fixture renders; retain all gate mesh, collision, power, component and recovery assertions; no timeout increase, skip, retry, or index change. Exact candidate rerun pending."
         }
       }
     }

@@ -228,6 +228,11 @@ test('BASE-REST-03 prototype shelter visibly installs component and persists on 
 // Scope: actual existing prototype gate geometry and committed power; no world-boundary or campaign claim.
 test('BASE-TRV-02 depot restoration removes rendered obstruction and persists',async({page},info)=>{
  const r=await page.evaluate(()=>{
+  // Fixture-only: stop continuous frame submission and use a small framebuffer for
+  // three explicit real renders. This tests geometry selection, not frame rate.
+  // Prevent headless WebKit's software rendering queue from stalling context teardown.
+  window.requestAnimationFrame=()=>0;
+  W=canvas.width=320;H=canvas.height=180;
   resetInputs();armed=false;bot.active=false;bot.salvaged=true;clue=true;parts=1;power=false;syncDepotGate();
   stance=gait=landing=0;crouched=false;climb=null;py=floor=0;yaw=bodyYaw=0;pitch=.12;
   const atGate=()=>{px=11;pz=-57.9;py=floor=0;yaw=bodyYaw=0;pitch=.12};

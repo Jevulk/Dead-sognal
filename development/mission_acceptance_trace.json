@@ -32,8 +32,26 @@
         "TEST-DS-CANON-DELTA-18",
         "TEST-DS-CANON-DELTA-19"
       ],
-      "gap": "M01 twelve approved acceptance targets; exact transforms and executable scene tests pending.",
-      "execution": "not verified"
+      "gap": "12 approved acceptance targets, six source anchors corroborated; two placements, exact transforms, atlas linkage and executable campaign tests pending.",
+      "execution": "not verified",
+      "source_anchor_evidence": {
+        "scope": "Source-plan anchor evidence only; no game transforms, geographic edits or executable mission acceptance",
+        "source": "development/M01_SOURCE_ANCHORS.md",
+        "source_sha256": "7b8a831a2465959733bb45e89321dbdf5d8eb14d1fc1c486208b6ca39d00d355",
+        "source_verified": [
+          "M01-I01",
+          "M01-I03",
+          "M01-I04",
+          "M01-I05",
+          "M01-I06",
+          "M01-I07"
+        ],
+        "placement_pending": [
+          "M01-I02",
+          "M01-I08"
+        ],
+        "all_campaign_acceptance_unexecuted": true
+      }
     },
     {
       "mission": 2,
