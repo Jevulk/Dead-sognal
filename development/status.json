@@ -47,14 +47,14 @@
   "execution": {
     "state": "idle",
     "startedAt": "2026-12-27T01:37:32.336354+00:00",
-    "heartbeatAt": "2026-12-27T01:51:45.247033+00:00",
-    "detail": "Local paused-input repair and independent precommit tests complete; exact candidate CI pending. Prior recovery panel candidate verified; historical runner exhausted."
+    "heartbeatAt": "2026-12-27T02:00:45.281097+00:00",
+    "detail": "Exact paused input candidate verified; milestone scope audit and sponsorship deliverables advanced; no gameplay code change or runner admission."
   },
   "candidate": {
-    "sha": "119b4416ed49fe73bd2e36717bea8e7510d2b290",
+    "sha": "3f563e3324552cff4ebc54eb0d5ab3471494bab0",
     "verification": "passed",
-    "runId": "52040206420",
-    "gate": "Exact develop mobile browser quality gate (prototype recovery-panel repair)"
+    "runId": "52040634377",
+    "gate": "Exact develop mobile browser quality gate (prototype paused-input repair)"
   },
   "runner": {
     "state": "batch_validated",
@@ -62,16 +62,16 @@
     "detail": "All queued assignments passed mobile tests; integration attempted by fast-forward push."
   },
   "previousCandidate": {
-    "sha": "99b30efe5f14023b9a623f1839607768e528276f",
-    "verification": "passed",
-    "runId": "52039716929",
-    "gate": "Exact develop mobile browser quality gate (prototype input reset repair)"
-  },
-  "verifiedDevelopHead": {
     "sha": "119b4416ed49fe73bd2e36717bea8e7510d2b290",
     "verification": "passed",
     "runId": "52040206420",
-    "metadataOnlySinceCandidate": false
+    "gate": "Exact develop mobile browser quality gate (prototype recovery-panel repair)"
+  },
+  "verifiedDevelopHead": {
+    "sha": "3f563e3324552cff4ebc54eb0d5ab3471494bab0",
+    "verification": "passed",
+    "runId": "52040634377",
+    "metadataOnlySinceCandidate": true
   },
   "automationAudit": {
     "asOf": "2026-12-26",
@@ -158,12 +158,23 @@
     "implementation": "index.html stick/look/run pointerdown and keydown guards; closepanel resetInputs() before resuming.",
     "local_test": "testing/check_paused_input.cjs",
     "browser_test": "paused gameplay input is ignored and fresh active input still works",
-    "evidence": "Exact prior source failed paused input snapshot; fixed version passes paused, prelaunch, downed and fresh active input scenarios. Isolated actual handlers with stubs; full exact candidate browser gate pending.",
-    "state": "implemented_local_logic_tested_pending_ci",
+    "evidence": "Exact commit independent Node and integrated mobile browser quality gate passed; physical iPhone and campaign acceptance remain unverified.",
+    "state": "verified_exact_candidate_browser",
     "quality_reference": "development/QUALITY_STANDARD.md; existing paused gameplay and resetInputs controls",
     "requirements_draft": 589,
     "release": "not published",
     "runner_admission": "not enqueued; scoped authorized defect repair",
-    "milestone": "not ready"
+    "milestone": "not ready",
+    "verified_commit": "3f563e3324552cff4ebc54eb0d5ab3471494bab0",
+    "mobile_run_id": 52040634377,
+    "mobile_conclusion": "success",
+    "workflow_preflight_run_id": 52040634365,
+    "canon_run_id": 52040634346,
+    "command_center_run_id": 52040634363
+  },
+  "milestoneExecutionPlan": {
+    "source": "development/MILESTONE_EXECUTION_PLAN.md",
+    "scope": "9 provisional M1 IDs mapped to scoped browser evidence and gaps",
+    "state": "partial coverage; no full milestone scope or physical acceptance"
   }
 }

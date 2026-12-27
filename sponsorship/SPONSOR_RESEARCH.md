@@ -1,0 +1,12 @@
+# Sponsor research — first-pass qualified routing, December 26, 2026
+Private planning only. No lead has been contacted, agreed to donate or confirmed independent-game eligibility. Priority is an in-kind donated/loaned new, retired or refurbished development workstation with all shipping/return costs paid, no implied purchase.
+
+| Rank | Candidate and official route | Evidence and qualification |
+|---|---|---|
+| 1 | Puget Systems: https://www.pugetsystems.com/contact/ | Creative workstations and creator-oriented industry events; media/general contact is published. Consultation/sales is not a donation program. Request routing to partnerships only after approval. Workload fit: https://www.pugetsystems.com/solutions/media-and-entertainment-workstations ; event evidence: https://www.pugetsystems.com/landing/puget-systems-at-nab-2026/ |
+| 2 | BOXX Technologies: https://boxx.com/about/contact-us | Official sales, corporate communications and media relations routes. Professional creative workstations, technical fit; no loan/donation program verified. https://boxx.com/solutions |
+| 3 | Lenovo ThinkStation: https://www.lenovo.com/us/en/c/workstations/media-entertainment-industry/ | Official page explicitly lists video-game development as a workstation workload. Representative inquiry route: https://www.lenovo.com/us/en/thinkstations/ ; sponsorship or independent eligibility unconfirmed. |
+| Hold | NVIDIA Inception: https://perspectives.nvidia.com/nvidia-inception/faq/inception-eligibility-before-revenue-funding-or-deployment | Official eligibility requires incorporation, website, employed developer and company age under ten years; project eligibility unverified, member benefits do not imply free workstation. Do not incorporate or spend to qualify. |
+| Exclude for now | PCs for People / Human-I-T | Official pages describe eligibility-based or low-cost devices, not a confirmed in-kind professional development workstation: https://www.pcsforpeople.org/eligibility/ ; https://www.human-i-t.org/low-cost-devices/ . No assumption about personal eligibility; no cost exception. |
+
+Ranking is a qualitative judgment based on relevant workstation expertise and a verified official contact route, not a probability of sponsorship. Next: expand direct refurbished/retired engineering hardware leads, verify specific partnership routing, reconcile the proposal and current visual proof, and create sponsor-specific private drafts. No outreach without explicit approval.

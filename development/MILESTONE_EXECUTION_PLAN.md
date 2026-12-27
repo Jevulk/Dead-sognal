@@ -1,0 +1,25 @@
+# Core gameplay milestone: bounded delivery plan — December 26, 2026
+
+M1 remains in progress, scope incomplete, no approval or release change. The nine current provisional scope IDs below come from release_registry.json and baseline_priority_audit.json. Exact develop 3f563e3324552cff4ebc54eb0d5ab3471494bab0 passed mobile browser gate 52040634377; this establishes the current scoped browser suite only. It does not establish all campaign requirements, full quality or physical acceptance.
+
+| Existing scope ID | Current exact candidate evidence | Remaining milestone work |
+|---|---|---|
+| BASE-TRV-01 | Ladder pause/reverse/resume and full contextual descent in mobile.spec.cjs | Verify all supported ladder locations, collision/geometry and physical device, not only prototype fixture. |
+| BASE-TRV-02 | Depot gate blocks until powered and restores on checkpoint | Inspect all prototype blocked routes for visible obstacles and alternate route; actual geography semantics remain unresolved. |
+| BASE-MAP-01 | Undiscovered shelter markers/hints and regional-map future locations withheld | Add complete supported discovery/total negative cases; verify atlas-to-player map parity. |
+| BASE-MAP-02 | Discovered shelter and regional Brookhaven markers | Audit routes/landmarks and persistent rendered state; no new geographic data without approved source. |
+| BASE-SAVE-01 | Shelter restoration and gate checkpoint tests | Repaired routes and narrative transition persistence not yet implemented/verified. |
+| BASE-SAVE-02 | Shelter discovery survives checkpoint, unknown shelter not revealed | Broader location coverage and narrative transitions unverified. |
+| BASE-REST-01 | Shelter repair component, salvage and recovery checks | Explicit pre-collected component/accepted repair case and full mission semantics. |
+| BASE-REST-02 | Map discovery gating only | Settlement tracker known-only counts not verified. |
+| BASE-REST-03 | Shelter state and health recovery tests | Visible physical repair before/after and persistent geometry not verified. |
+
+Input, combat and exploration are already identified as incomplete scope in release_registry.json. Recent scoped prototype fixes (radio checkpoint, stale fire history, recovery panel and paused input) passed exact browser gates; do not equate those with M1 acceptance.
+
+## Sequence
+1. Finish source/approval reconciliation for earliest unresolved mission, and scope the actual M1 provisional requirements into independently verifiable prototype acceptance scenarios. Do not admit 589 blocked/draft requirements wholesale.
+2. Select approved, supported P0 gaps from the table (first BASE-TRV-02 route geometry inspection and BASE-REST-03 before/after evidence). Small defects should contribute to a named milestone capability rather than displace higher-value reconciliation.
+3. Maintain all existing tests, exact commit CI, and a manual iPhone acceptance checklist; production promotion still separately authorized. No physical device claim or hardware purchase.
+4. Keep M2 production-quality vertical slice subject to verified hardware/engine feasibility, a reconciled opening mission scope and user approval at the existing gates. No dates or feature scope invented.
+
+Sponsorship runs independently: see sponsorship/MILESTONE_ACCEPTANCE.md. Mission 19 remains held pending reconciliation.

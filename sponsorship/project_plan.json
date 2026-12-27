@@ -6,52 +6,72 @@
     {
       "id": "SP1",
       "title": "Foundation",
-      "status": "open"
+      "status": "open",
+      "acceptance": "Charter, separate workflow, gates, spend and risk controls, source tracker and verified live private view",
+      "acceptance_source": "sponsorship/MILESTONE_ACCEPTANCE.md"
     },
     {
       "id": "SP2",
       "title": "Workstation specifications",
-      "status": "open"
+      "status": "open",
+      "acceptance": "Hardware minimum/preferred workload fit, compatibility, licenses, storage and insured no-cost shipping/return",
+      "acceptance_source": "sponsorship/MILESTONE_ACCEPTANCE.md"
     },
     {
       "id": "SP3",
       "title": "Proposal",
-      "status": "open"
+      "status": "open",
+      "acceptance": "Controlled private proposal pack, factual bio, terms, source art and user review",
+      "acceptance_source": "sponsorship/MILESTONE_ACCEPTANCE.md"
     },
     {
       "id": "SP4",
       "title": "Artwork",
-      "status": "open"
+      "status": "open",
+      "acceptance": "Approved character/machine/faction/atlas artwork, exact source and rights evidence",
+      "acceptance_source": "sponsorship/MILESTONE_ACCEPTANCE.md"
     },
     {
       "id": "SP5",
       "title": "Trailer",
-      "status": "open"
+      "status": "open",
+      "acceptance": "Actual moving 10–15s quality proof, sequence reconciliation, original score, rights, final private rendered review",
+      "acceptance_source": "sponsorship/MILESTONE_ACCEPTANCE.md"
     },
     {
       "id": "SP6",
       "title": "Marketing",
-      "status": "open"
+      "status": "open",
+      "acceptance": "Private media kit, accurate claims, no spoilers, art/rights trace and separate release approval",
+      "acceptance_source": "sponsorship/MILESTONE_ACCEPTANCE.md"
     },
     {
       "id": "SP7",
       "title": "Sponsor research",
-      "status": "open"
+      "status": "open",
+      "acceptance": "Ranked qualified leads, authoritative routing, eligibility and private drafts; separate approval before outreach",
+      "acceptance_source": "sponsorship/MILESTONE_ACCEPTANCE.md"
     },
     {
       "id": "SP8",
       "title": "Acquisition",
-      "status": "open"
+      "status": "open",
+      "acceptance": "Written in-kind offer, fit and no-cost terms, explicit user agreement approval",
+      "acceptance_source": "sponsorship/MILESTONE_ACCEPTANCE.md"
     },
     {
       "id": "SP9",
       "title": "Delivery",
-      "status": "open"
+      "status": "open",
+      "acceptance": "Insured delivery, inspect/license/secure/backup and benchmark actual equipment",
+      "acceptance_source": "sponsorship/MILESTONE_ACCEPTANCE.md"
     },
     {
       "id": "SP10",
       "title": "Enablement",
-      "status": "open"
+      "status": "open",
+      "acceptance": "Verified free tooling, secure GitHub, engine workload proof and playable Brookhaven evaluation",
+      "acceptance_source": "sponsorship/MILESTONE_ACCEPTANCE.md"
     }
   ],
   "hardware": {
@@ -173,8 +193,14 @@
       "title": "Define milestone acceptance criteria",
       "priority": "P0",
       "dependencies": [],
-      "status": "open",
-      "evidence": [],
+      "status": "recorded",
+      "evidence": [
+        {
+          "source": "sponsorship/MILESTONE_ACCEPTANCE.md",
+          "finding": "All ten existing milestones have explicit operational closure criteria. No milestone closed.",
+          "stage": "documented"
+        }
+      ],
       "approval_required": false
     },
     {
@@ -195,8 +221,14 @@
       "title": "Define zero-spending controls",
       "priority": "P0",
       "dependencies": [],
-      "status": "open",
-      "evidence": [],
+      "status": "recorded",
+      "evidence": [
+        {
+          "source": "sponsorship/MILESTONE_ACCEPTANCE.md",
+          "finding": "Zero-cost and authorization rules documented; no spending or outreach.",
+          "stage": "documented"
+        }
+      ],
       "approval_required": false
     },
     {
@@ -205,8 +237,14 @@
       "title": "Establish risk and dependency register",
       "priority": "P1",
       "dependencies": [],
-      "status": "open",
-      "evidence": [],
+      "status": "recorded",
+      "evidence": [
+        {
+          "source": "sponsorship/MILESTONE_ACCEPTANCE.md",
+          "finding": "Risks, controls and owners identified.",
+          "stage": "documented"
+        }
+      ],
       "approval_required": false
     },
     {
@@ -357,6 +395,11 @@
           "source": "development/asset_artifact_trace.json",
           "finding": "Both proposal PDFs text checked: in-kind loan/donation, sponsor-paid insured shipping, no cash/equity/exclusivity/deadline/guarantee; review and approval pending.",
           "stage": "partial source review; not task completion"
+        },
+        {
+          "source": "DEAD-SIGNAL-Workstation-v1.37.pdf (private source; 2026-12-22)",
+          "finding": "Text rechecked: in-kind donated/loaned workstation, sponsor paid insured delivery and return, no cash/equity/exclusivity/deadlines and IP retained. Final pack and user review pending.",
+          "stage": "source text verified; no release authorization"
         }
       ],
       "approval_required": false
@@ -631,8 +674,14 @@
       "title": "Free video tool feasibility",
       "priority": "P0",
       "dependencies": [],
-      "status": "open",
-      "evidence": [],
+      "status": "verified",
+      "evidence": [
+        {
+          "source": "sponsorship/MOTION_FEASIBILITY.md",
+          "finding": "Offline Blender Cycles CPU and FFmpeg actual 12-second animated export verified; no paid provider. Quality/sound limitations remain.",
+          "stage": "scoped technical feasibility verified"
+        }
+      ],
       "approval_required": false,
       "canon_review": "Apply asset register and creative lock; actual deliverable verification pending."
     },
@@ -824,6 +873,11 @@
           "source": "development/asset_artifact_trace.json",
           "finding": "Existing historical 15.000-second still study verified duration only; genuine cinematic motion feasibility remains unverified.",
           "stage": "partial source review; not task completion"
+        },
+        {
+          "source": "sponsorship/MOTION_FEASIBILITY.md",
+          "finding": "12-second real motion proxy video and editable scene saved privately; 144 frames, visual sample and decode checked; no final art, sound or photorealistic proof.",
+          "stage": "partial technical evidence; dependencies E04/E11 open"
         }
       ],
       "approval_required": false,
@@ -1016,8 +1070,14 @@
       "title": "Verify eligibility and contacts",
       "priority": "P0",
       "dependencies": [],
-      "status": "open",
-      "evidence": [],
+      "status": "ongoing",
+      "evidence": [
+        {
+          "source": "sponsorship/SPONSOR_RESEARCH.md",
+          "finding": "Three official workstation routes, one ineligible-until-verified program and exclusions; actual sponsorship eligibility not confirmed. No outreach.",
+          "stage": "partial source verification"
+        }
+      ],
       "approval_required": false
     },
     {
@@ -1029,7 +1089,13 @@
         "G05"
       ],
       "status": "open",
-      "evidence": [],
+      "evidence": [
+        {
+          "source": "sponsorship/SPONSOR_RESEARCH.md",
+          "finding": "Provisional prioritization of three candidate routes; G05 remains open.",
+          "stage": "provisional shortlist"
+        }
+      ],
       "approval_required": false
     },
     {
@@ -1193,12 +1259,14 @@
     }
   ],
   "next": [
-    "A03",
-    "A06",
-    "E03",
+    "E16",
+    "E04",
+    "E11",
+    "G05",
     "B01",
-    "C04",
-    "G05"
+    "C01",
+    "A03",
+    "A06"
   ],
   "trailer": "90s cinematic concept. One rescue machine blocks the search for Claire and Emma. Show evasion and targeted damage, brief acoustic family memory, distant Dominion, then separate close combat. No hordes. Validate 10–15s first. Label concepts and actual prototype captures separately.",
   "creative_baseline": {
