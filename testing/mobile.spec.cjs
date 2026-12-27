@@ -172,3 +172,27 @@ test('checkpoint recovery remains available until Jack recovers',async({page})=>
  await page.locator('#closepanel').tap();
  await expect(page.locator('#panel')).toBeHidden();
 });
+
+// Paused controls must not queue locomotion, camera movement or crouch.
+test('paused gameplay input is ignored and fresh active input still works',async({page})=>{
+ const result=await page.evaluate(()=>{
+  resetInputs();crouched=false;const startYaw=yaw;openPanel('bag');
+  const key=(k,type='keydown')=>window.dispatchEvent(new KeyboardEvent(type,{key:k,code:k}));
+  const event=id=>({pointerId:id,clientX:40,clientY:40,buttons:1,preventDefault(){},currentTarget:{setPointerCapture(){}}});
+  const attempt=()=>{
+   key('w');key('c');
+   $('stick').onpointerdown(event(1));$('look').onpointerdown(event(2));
+   $('look').onpointermove({...event(2),clientX:60});$('run').onpointerdown(event(3));
+  };
+  const snapshot=()=>({sid,lid,runId,crouched,w:!!keys.w,yawChanged:yaw!==startYaw});
+  attempt();const paused=snapshot();
+  $('closepanel').onclick({detail:0});const closed=snapshot();
+  attempt();const active=snapshot();
+  key('w','keyup');const released=!keys.w;resetInputs();
+  return {paused,closed,active,released};
+ });
+ const idle={sid:null,lid:null,runId:null,crouched:false,w:false,yawChanged:false};
+ expect(result.paused).toEqual(idle);expect(result.closed).toEqual(idle);
+ expect(result.active).toEqual({sid:1,lid:2,runId:3,crouched:true,w:true,yawChanged:true});
+ expect(result.released).toBe(true);
+});

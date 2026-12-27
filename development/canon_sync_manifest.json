@@ -466,6 +466,12 @@
         },
         "prototypeRecoveryPanelFix": {
           "record": "development/P0_RECONCILIATION_BATCH_14.md",
+          "status": "Exact prior prototype candidate mobile CI passed; no full campaign or physical acceptance",
+          "verified_commit": "119b4416ed49fe73bd2e36717bea8e7510d2b290",
+          "mobile_run_id": 52040206420
+        },
+        "prototypePausedInputFix": {
+          "record": "development/P0_RECONCILIATION_BATCH_15.md",
           "status": "Prototype implementation and isolated logic test passed; exact browser gate pending; no full campaign acceptance"
         }
       }
@@ -581,6 +587,12 @@
         },
         "prototypeRecoveryPanelFix": {
           "record": "development/P0_RECONCILIATION_BATCH_14.md",
+          "status": "Exact prior prototype candidate mobile CI passed; no full campaign or physical acceptance",
+          "verified_commit": "119b4416ed49fe73bd2e36717bea8e7510d2b290",
+          "mobile_run_id": 52040206420
+        },
+        "prototypePausedInputFix": {
+          "record": "development/P0_RECONCILIATION_BATCH_15.md",
           "status": "Prototype implementation and isolated logic test passed; exact browser gate pending; no full campaign acceptance"
         }
       }
@@ -648,6 +660,12 @@
         },
         "prototypeRecoveryPanelFix": {
           "record": "development/P0_RECONCILIATION_BATCH_14.md",
+          "status": "Exact prior prototype candidate mobile CI passed; no full campaign or physical acceptance",
+          "verified_commit": "119b4416ed49fe73bd2e36717bea8e7510d2b290",
+          "mobile_run_id": 52040206420
+        },
+        "prototypePausedInputFix": {
+          "record": "development/P0_RECONCILIATION_BATCH_15.md",
           "status": "Prototype implementation and isolated logic test passed; exact browser gate pending; no full campaign acceptance"
         }
       }
@@ -755,6 +773,12 @@
         },
         "prototypeRecoveryPanelFix": {
           "record": "development/P0_RECONCILIATION_BATCH_14.md",
+          "status": "Exact prior prototype candidate mobile CI passed; no full campaign or physical acceptance",
+          "verified_commit": "119b4416ed49fe73bd2e36717bea8e7510d2b290",
+          "mobile_run_id": 52040206420
+        },
+        "prototypePausedInputFix": {
+          "record": "development/P0_RECONCILIATION_BATCH_15.md",
           "status": "Prototype implementation and isolated logic test passed; exact browser gate pending; no full campaign acceptance"
         }
       }
