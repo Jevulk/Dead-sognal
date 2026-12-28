@@ -1,0 +1,19 @@
+{
+  "status": "provisional technical evidence",
+  "owner_review": "Owner 2026-12-28 authorized continuation into vehicle interactions (\"Let’s proceed\"). V18 retained as reviewed candidate direction for continued work; no production or explicit visual sign-off inferred.",
+  "audit": "sponsorship/cinematic/jack/sedan-interaction-v19/vehicle-audit.json",
+  "previous_actions": 76,
+  "new_actions": 2,
+  "total_actions": 78,
+  "samples": 1922,
+  "video": {
+    "library_file_id": "libfile_31eeda584dfc81918c05803895d5f868",
+    "sha256": "bf8f234bd97ccc0f614fa8e7c1a48cc2498219ed2adf398599b0cb8bc4f33176"
+  },
+  "package": {
+    "library_file_id": "libfile_33dbbf0f58508191a873c90429b03aab",
+    "sha256": "0c5d9d3f8abc61d6041097aca8835d5020ea259746c0062fd8dfb9416f5353c2"
+  },
+  "audit_sha256": "b34bc64d83a09b95ea1eeb0a09ebf75b07d0b87c41755a3eab10a5c30b6785ac",
+  "limitations": "V19 adds two provisional sedan entry/exit actions, preserving all 76 prior action signatures (78 total). Shared rig angle property drives an illustrative hinge fixture. Contact sequence: approach, outer handle, open door, feet cross sill, duck, seat and pivot, inner handle, close; exit reuses reversed transfer as candidate geometry, not independently acted exit. Saved-file 1,922 samples; maximum contact and fixed-foot marker drift below 0.001 mm, exact evaluated hinge alignment and entry/exit join to test precision, lowest doorway centerline margin 62.155 mm and sampled door panel centerline distance 80.179 mm (excludes hand/forearm). Seat marker height verified. Not full body collision, pressure, grip, weight, suspension, final asset, photoreal likeness, walking transition or gameplay validation. Exact dimensions and timing provisional. Pickup and independently acted exit next; no change to approved driving systems, mission, geography, dialogue or release."
+}

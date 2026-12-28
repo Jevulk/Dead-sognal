@@ -1669,6 +1669,14 @@
         "total_actions": 76,
         "samples": 513,
         "status": "saved-file geometry checks passed; solid stylized proxy visual review and production open"
+      },
+      "sedan_interaction_v19": {
+        "evidence": "sponsorship/cinematic/jack/sedan-interaction-v19/technical-evidence-v19.json",
+        "retained_actions": 76,
+        "new_provisional_actions": 2,
+        "total_actions": 78,
+        "samples": 1922,
+        "status": "saved-file marker, hinge and geometry checks passed; reverse exit proxy and visual/production review open"
       }
     }
   }

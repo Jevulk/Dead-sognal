@@ -1,0 +1,96 @@
+{
+  "status": "PASS: reopened marker, hinge and sampled centerline tests only",
+  "existing_actions_unchanged": 76,
+  "new_provisional_actions": 2,
+  "total_actions": 78,
+  "entry_exit_join_error_m": 0.0,
+  "actions": {
+    "Entry": {
+      "samples": 961,
+      "duration_seconds": 4.8,
+      "max_pose_error_m": 0.00014588236504360893,
+      "max_contact_error_m": 3.793948011539583e-07,
+      "max_planted_foot_drift_m": 1.7881393432617188e-07,
+      "max_angle_error_rad": 5.8033478023133966e-08,
+      "max_hinge_driver_error_rad": 0.0,
+      "max_seat_marker_height_error_m": 4.768371586472142e-08,
+      "sampled_door_panel_centerline_margin_m": 0.08017861843109131,
+      "doorway_centerline_margins_m": {
+        "sill": 0.10383908271789549,
+        "roof": 0.08458003044128426,
+        "rear": 0.06215539216995236,
+        "front": 0.2890796005725861
+      },
+      "contact_intervals_normalized": {
+        "ground": [
+          0.0,
+          0.4791666666666667
+        ],
+        "outer_handle": [
+          0.140625,
+          0.31979166666666664
+        ],
+        "floor": [
+          0.55,
+          1.0
+        ],
+        "inner_handle": [
+          0.7604166666666666,
+          0.95
+        ]
+      },
+      "support_types": [
+        "floor",
+        "ground",
+        "inner_handle",
+        "outer_handle"
+      ]
+    },
+    "Exit": {
+      "samples": 961,
+      "duration_seconds": 4.8,
+      "max_pose_error_m": 0.00014588236504360893,
+      "max_contact_error_m": 3.793948011539583e-07,
+      "max_planted_foot_drift_m": 1.7881393432617188e-07,
+      "max_angle_error_rad": 5.8033478467223176e-08,
+      "max_hinge_driver_error_rad": 0.0,
+      "max_seat_marker_height_error_m": 4.768371586472142e-08,
+      "sampled_door_panel_centerline_margin_m": 0.08017861843109131,
+      "doorway_centerline_margins_m": {
+        "sill": 0.10383908271789549,
+        "roof": 0.08458003044128426,
+        "rear": 0.06215539216995236,
+        "front": 0.2890796005725861
+      },
+      "contact_intervals_normalized": {
+        "floor": [
+          0.0,
+          0.45
+        ],
+        "inner_handle": [
+          0.05,
+          0.23958333333333334
+        ],
+        "ground": [
+          0.5208333333333334,
+          1.0
+        ],
+        "outer_handle": [
+          0.6802083333333333,
+          0.859375
+        ]
+      },
+      "support_types": [
+        "floor",
+        "ground",
+        "inner_handle",
+        "outer_handle"
+      ]
+    }
+  },
+  "limitations": [
+    "illustrative sedan dimensions, no final vehicle asset",
+    "exit reuses reversed entry transfer; independent exit acting and locomotion blending open",
+    "hand markers are not skinned grips; no forces, seat/suspension compression, swept-volume mesh collision, photoreal likeness or gameplay verification"
+  ]
+}
