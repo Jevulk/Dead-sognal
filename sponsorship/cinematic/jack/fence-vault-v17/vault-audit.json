@@ -1,0 +1,69 @@
+{
+  "status": "PASS: saved marker and centerline plane tests only",
+  "existing_actions_unchanged": 73,
+  "new_provisional_actions": 2,
+  "total_actions": 75,
+  "actions": {
+    "Controlled": {
+      "samples": 689,
+      "duration_seconds": 1.72,
+      "fixture_height_m": 0.78,
+      "max_pose_error_m": 0.0017836646119400899,
+      "max_contact_error_m": 0.0011689784777743912,
+      "max_planted_drift_m": 0.0011689334954281822,
+      "min_non_hand_centerline_plane_clearance_m": 0.08624217033386228,
+      "min_sole_marker_near_plane_clearance_m": 0.24790749073028562,
+      "support_types": [
+        "ground",
+        "rail"
+      ],
+      "both_boots_airborne_seconds": 0.72,
+      "boot_crossing_delta_seconds": 0.01750000000000003,
+      "max_boot_separation_near_crossing_m": 0.26283332835690454,
+      "first_contact_normalized": {
+        "foot_L:ground": 0.0,
+        "foot_R:ground": 0.0,
+        "hand_L:rail": 0.24127906976744187,
+        "hand_R:rail": 0.2601744186046512
+      },
+      "last_contact_normalized": {
+        "foot_L:ground": 1.0,
+        "foot_R:ground": 1.0,
+        "hand_L:rail": 0.3793604651162791,
+        "hand_R:rail": 0.3793604651162791
+      }
+    },
+    "Running": {
+      "samples": 513,
+      "duration_seconds": 1.28,
+      "fixture_height_m": 0.72,
+      "max_pose_error_m": 0.0032363757118478954,
+      "max_contact_error_m": 0.0013097921181836683,
+      "max_planted_drift_m": 0.0013097463624940902,
+      "min_non_hand_centerline_plane_clearance_m": 0.10775276899337771,
+      "min_sole_marker_near_plane_clearance_m": 0.24880733966827395,
+      "support_types": [
+        "ground",
+        "rail"
+      ],
+      "both_boots_airborne_seconds": 0.535,
+      "boot_crossing_delta_seconds": 0.0125,
+      "max_boot_separation_near_crossing_m": 0.2628897484471415,
+      "first_contact_normalized": {
+        "foot_L:ground": 0.0,
+        "foot_R:ground": 0.0,
+        "hand_R:rail": 0.26171875
+      },
+      "last_contact_normalized": {
+        "foot_L:ground": 1.0,
+        "foot_R:ground": 1.0,
+        "hand_R:rail": 0.37890625
+      }
+    }
+  },
+  "limitations": [
+    "fixture dimensions and timing provisional",
+    "single ideal obstacle plane and marker checks, not physical or mesh collision or full body clearance",
+    "no skinned hand/boot, equipment, forces, cloth, locomotion blend, photoreal likeness or gameplay verification"
+  ]
+}

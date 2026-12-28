@@ -86,6 +86,10 @@
         "jackFenceV16": {
           "source": "sponsorship/cinematic/jack/fence-traversal/technical-evidence-v16.json",
           "status": "V15 motion reference accepted; V16 proxy tested; downstream production and semantic verification open"
+        },
+        "jackVaultV17": {
+          "source": "sponsorship/cinematic/jack/fence-vault-v17/technical-evidence-v17.json",
+          "status": "V16 vaults rejected visually, V17 provisional saved rig candidate, downstream visual/physical verification open"
         }
       }
     },
@@ -203,6 +207,10 @@
         "jackFenceV16": {
           "source": "sponsorship/cinematic/jack/fence-traversal/technical-evidence-v16.json",
           "status": "V15 motion reference accepted; V16 proxy tested; downstream production and semantic verification open"
+        },
+        "jackVaultV17": {
+          "source": "sponsorship/cinematic/jack/fence-vault-v17/technical-evidence-v17.json",
+          "status": "V16 vaults rejected visually, V17 provisional saved rig candidate, downstream visual/physical verification open"
         }
       }
     },
@@ -441,6 +449,10 @@
         "jackFenceV16": {
           "source": "sponsorship/cinematic/jack/fence-traversal/technical-evidence-v16.json",
           "status": "V15 motion reference accepted; V16 proxy tested; downstream production and semantic verification open"
+        },
+        "jackVaultV17": {
+          "source": "sponsorship/cinematic/jack/fence-vault-v17/technical-evidence-v17.json",
+          "status": "V16 vaults rejected visually, V17 provisional saved rig candidate, downstream visual/physical verification open"
         }
       }
     },
@@ -782,6 +794,10 @@
         "jackFenceV16": {
           "source": "sponsorship/cinematic/jack/fence-traversal/technical-evidence-v16.json",
           "status": "V15 motion reference accepted; V16 proxy tested; downstream production and semantic verification open"
+        },
+        "jackVaultV17": {
+          "source": "sponsorship/cinematic/jack/fence-vault-v17/technical-evidence-v17.json",
+          "status": "V16 vaults rejected visually, V17 provisional saved rig candidate, downstream visual/physical verification open"
         }
       }
     },
@@ -867,6 +883,10 @@
         "jackFenceV16": {
           "source": "sponsorship/cinematic/jack/fence-traversal/technical-evidence-v16.json",
           "status": "V15 motion reference accepted; V16 proxy tested; downstream production and semantic verification open"
+        },
+        "jackVaultV17": {
+          "source": "sponsorship/cinematic/jack/fence-vault-v17/technical-evidence-v17.json",
+          "status": "V16 vaults rejected visually, V17 provisional saved rig candidate, downstream visual/physical verification open"
         }
       }
     },
@@ -957,6 +977,10 @@
         "jackFenceV16": {
           "source": "sponsorship/cinematic/jack/fence-traversal/technical-evidence-v16.json",
           "status": "V15 motion reference accepted; V16 proxy tested; downstream production and semantic verification open"
+        },
+        "jackVaultV17": {
+          "source": "sponsorship/cinematic/jack/fence-vault-v17/technical-evidence-v17.json",
+          "status": "V16 vaults rejected visually, V17 provisional saved rig candidate, downstream visual/physical verification open"
         }
       }
     },
@@ -1095,6 +1119,10 @@
         "jackFenceV16": {
           "source": "sponsorship/cinematic/jack/fence-traversal/technical-evidence-v16.json",
           "status": "V15 motion reference accepted; V16 proxy tested; downstream production and semantic verification open"
+        },
+        "jackVaultV17": {
+          "source": "sponsorship/cinematic/jack/fence-vault-v17/technical-evidence-v17.json",
+          "status": "V16 vaults rejected visually, V17 provisional saved rig candidate, downstream visual/physical verification open"
         }
       }
     },
@@ -1246,6 +1274,10 @@
         "jackFenceV16": {
           "source": "sponsorship/cinematic/jack/fence-traversal/technical-evidence-v16.json",
           "status": "V15 motion reference accepted; V16 proxy tested; downstream production and semantic verification open"
+        },
+        "jackVaultV17": {
+          "source": "sponsorship/cinematic/jack/fence-vault-v17/technical-evidence-v17.json",
+          "status": "V16 vaults rejected visually, V17 provisional saved rig candidate, downstream visual/physical verification open"
         }
       }
     },
@@ -1460,6 +1492,10 @@
         "jackFenceV16": {
           "source": "sponsorship/cinematic/jack/fence-traversal/technical-evidence-v16.json",
           "status": "V15 motion reference accepted; V16 proxy tested; downstream production and semantic verification open"
+        },
+        "jackVaultV17": {
+          "source": "sponsorship/cinematic/jack/fence-vault-v17/technical-evidence-v17.json",
+          "status": "V16 vaults rejected visually, V17 provisional saved rig candidate, downstream visual/physical verification open"
         }
       }
     }

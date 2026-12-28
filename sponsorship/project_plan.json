@@ -1652,7 +1652,15 @@
         "new_provisional_actions": 3,
         "total_actions": 73,
         "samples": 3043,
-        "status": "saved-file marker and ideal plane tests passed; owner visual review and production open"
+        "status": "controlled and momentum vaults rejected visually; historical technical evidence; taller obstacle separate, visual review open"
+      },
+      "fence_vault_v17": {
+        "evidence": "sponsorship/cinematic/jack/fence-vault-v17/technical-evidence-v17.json",
+        "retained_actions": 73,
+        "new_provisional_actions": 2,
+        "total_actions": 75,
+        "samples": 1202,
+        "status": "saved-file marker and ideal plane checks passed; owner visual review pending"
       }
     }
   }

@@ -1,0 +1,19 @@
+{
+  "status": "provisional technical evidence",
+  "owner_review": "Owner 2026-12-28: fence traversal must use a natural leg jump and swing over; V16 looked like awkward fence climbing and requires revision. V16 controlled and running vaults rejected visually; retain historical actions and keep taller obstacle climb distinct (no new approval of that climb).",
+  "audit": "sponsorship/cinematic/jack/fence-vault-v17/vault-audit.json",
+  "previous_actions": 73,
+  "new_actions": 2,
+  "total_actions": 75,
+  "samples": 1202,
+  "video": {
+    "library_file_id": "libfile_de8669f065b08191b858f23b461b19f2",
+    "sha256": "d3f87326694cefa7c620c1f58c9ef69226c04ab669cc7333113a4563a444ecca"
+  },
+  "package": {
+    "library_file_id": "libfile_8ca76048bf408191ab1819c52c14c7f0",
+    "sha256": "22b5dc54fb6caf3adb8aa0e3e74ea8139c0de51c19e1154dd3dc5fa9164c6b31"
+  },
+  "audit_sha256": "b9507bae37f70add47d0cec42cdb075f51f5ad78c594b5bde1fd067cf9c09ed0",
+  "limitations": "V17 replaces the current vault candidates with two provisional jump-and-swing actions, preserving all 73 prior action signatures (75 total). Both boots airborne over the rail, no footholds, one forward crossing per boot; crossing interval 17.5 ms controlled and 12.5 ms momentum; saved-file tests 1,202 samples, maximum marker drift 1.310 mm, minimum non-hand bone centerline plane clearance 86.242 mm. Fixture heights/timings and side-swing style are provisional. Marker and ideal plane only, not force, full body collision, hand grip, naturalness, likeness, locomotion blending or gameplay validation. V17 visual review pending; vehicle interactions deferred to next iteration until vault direction accepted. No mission, map or dialogue change."
+}
