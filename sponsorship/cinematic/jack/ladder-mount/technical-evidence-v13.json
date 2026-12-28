@@ -1,0 +1,19 @@
+{
+  "decision": "JACK-ANIM-06",
+  "date": "2026-12-28",
+  "approval": "Owner 2026-12-28: Jack approaches the ladder purposefully and intentionally, makes a natural lunge and controlled hop onto it while making predetermined contacts; hands reach the ladder first, then feet land on the rungs. Retain prior centered alignment and realistic contact direction.",
+  "scope": "V13 technical proxy reuses 65 existing actions without modifying signatures and adds one provisional mount action (66 total). 481 saved-file samples; hand markers established at 1.04s and 1.20s, takeoff scheduled at 1.32s, boot markers at 1.56s and 1.80s. No pose jump at join to V12 ascent, two hand support markers during hop, near-zero ladder and ground marker drift at fixed contacts; maximum pose interpolation error 3.846 mm. Timings are provisional, not owner-approved exact timings. Marker geometry only; visual realism, hand/finger grip, boot and ladder collision, forces, equipment, dismount and runtime acceptance remain open.",
+  "audit": "sponsorship/cinematic/jack/ladder-mount/mount-audit.json",
+  "artifacts": [
+    {
+      "name": "DEAD-SIGNAL-Jack-Purposeful-Ladder-Mount-v13.mp4",
+      "sha256": "da54c70fa49e3fe3bcc425e30433e1a6cb0419c0d42799c467f126b4d60b3145"
+    },
+    {
+      "name": "DEAD-SIGNAL-Jack-Purposeful-Ladder-Mount-v13.zip",
+      "sha256": "7b427d3ffca90fb6b2972e2879239c9e10d63c98cf6fba20da12c6647b642c18"
+    }
+  ],
+  "owner_visual_acceptance": "pending",
+  "production": "pending"
+}

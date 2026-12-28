@@ -1344,7 +1344,7 @@
       "id": "JACK-ANIM-06",
       "decision": "Environmental interactions and centered ladder",
       "approval_evidence": {
-        "reference": "Owner 2026-12-28 directed environmental interaction continuation and rejected first ladder concept: Jack must be centered between the rails; left foot never touched a rung; hands must visibly grip the ladder.",
+        "reference": "Owner 2026-12-28 directed environmental interaction continuation and rejected first ladder concept: Jack must be centered between the rails; left foot never touched a rung; hands must visibly grip the ladder. Owner 2026-12-28: Jack approaches the ladder purposefully and intentionally, makes a natural lunge and controlled hop onto it while making predetermined contacts; hands reach the ladder first, then feet land on the rungs. Retain prior centered alignment and realistic contact direction.",
         "original_source_verification": "explicit owner messages"
       },
       "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
@@ -1384,13 +1384,18 @@
           "component": "technical contact",
           "location": "sponsorship/cinematic/jack/ladder-contact/technical-evidence-v12.json",
           "status": "saved rig geometry verified; production open"
+        },
+        {
+          "component": "mount contact",
+          "location": "sponsorship/cinematic/jack/ladder-mount/technical-evidence-v13.json",
+          "status": "saved rig sequence verified; production open"
         }
       ],
       "contradictions": [
         "V10 ladder visual rejected; separate from 53 retained actions and 10 provisional bridges"
       ],
       "verification": "explicit owner scope; new concepts and production not approved",
-      "implementation": "V12 contact-marker proxy implemented and tested; production pending",
+      "implementation": "V12 climb and V13 purposeful mount contact-marker proxies implemented and tested; production pending",
       "tests": [
         {
           "id": "JACK-ANIM-06",
@@ -1400,6 +1405,11 @@
           "id": "JACK-ANIM-06-V12-CONTACT",
           "status": "saved rig subframe geometry passed",
           "evidence": "sponsorship/cinematic/jack/ladder-contact/contact-audit.json"
+        },
+        {
+          "id": "JACK-ANIM-06-V13-MOUNT",
+          "status": "saved rig subframe contact order/transition passed",
+          "evidence": "sponsorship/cinematic/jack/ladder-mount/mount-audit.json"
         }
       ]
     }

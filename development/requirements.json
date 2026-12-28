@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "22056eecbe73a05b59d4842df5090545fae0dff2",
+  "source_blob": "3763d910af125ceaf10b669e89ab9f0e3f8f432a",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -15065,8 +15065,8 @@
       "title": "Environmental interactions and ladder contact",
       "status": "approved direction and correction; production pending",
       "source": "development/decisions/JACK-ANIM-06.md",
-      "reference_summary": "Owner 2026-12-28 directed environmental interaction continuation and rejected first ladder concept: Jack must be centered between the rails; left foot never touched a rung; hands must visibly grip the ladder.",
-      "implementation": "V12 geometric contact proxy tested; production and visual acceptance open; sponsorship/cinematic/jack/ladder-contact/technical-evidence-v12.json",
+      "reference_summary": "Owner 2026-12-28 directed environmental interaction continuation and rejected first ladder concept: Jack must be centered between the rails; left foot never touched a rung; hands must visibly grip the ladder. Owner 2026-12-28: Jack approaches the ladder purposefully and intentionally, makes a natural lunge and controlled hop onto it while making predetermined contacts; hands reach the ladder first, then feet land on the rungs. Retain prior centered alignment and realistic contact direction.",
+      "implementation": "V12 climb and V13 mount geometric proxies tested; production and visual acceptance open; sponsorship/cinematic/jack/ladder-mount/technical-evidence-v13.json",
       "requirement_ids": [
         "DS-ANIMATION-06-002",
         "DS-ANIMATION-06-003",

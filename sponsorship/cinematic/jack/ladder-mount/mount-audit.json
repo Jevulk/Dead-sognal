@@ -1,0 +1,35 @@
+{
+  "status": "PASS: saved rig marker geometry only",
+  "existing_actions_unchanged": 65,
+  "new_provisional_actions": 1,
+  "total_actions": 66,
+  "saved_file_samples": 481,
+  "event_times_seconds": {
+    "left_hand": 1.04,
+    "right_hand": 1.2,
+    "takeoff": 1.32,
+    "left_boot": 1.56,
+    "right_boot": 1.8,
+    "settled": 2.16
+  },
+  "first_scheduled_contacts_seconds": {
+    "hand_L": 1.04,
+    "hand_R": 1.2,
+    "foot_L": 1.56,
+    "foot_R": 1.8
+  },
+  "max_pose_error_m": 0.0038462816699010023,
+  "max_ladder_marker_error_m": 2.4620758953479386e-07,
+  "max_ladder_planted_drift_m": 1.2377834115800373e-07,
+  "max_ground_marker_error_m": 1.341104507446289e-07,
+  "max_ground_planted_drift_m": 8.940696716308594e-08,
+  "max_center_offset_m": 0,
+  "min_support_markers_total": 1,
+  "min_ladder_support_markers_after_both_hands": 2,
+  "join_to_existing_ascent_error_m": 0.0,
+  "limitations": [
+    "point marker contacts; no collision, physical force, skinned hands, boots, equipment or likeness",
+    "timings provisional; no photoreal or runtime acceptance",
+    "dismount remains open"
+  ]
+}
