@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "43bcd877ea5fd73ed850b9c6751c3875f161c5d9",
+  "source_blob": "22056eecbe73a05b59d4842df5090545fae0dff2",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -15066,7 +15066,7 @@
       "status": "approved direction and correction; production pending",
       "source": "development/decisions/JACK-ANIM-06.md",
       "reference_summary": "Owner 2026-12-28 directed environmental interaction continuation and rejected first ladder concept: Jack must be centered between the rails; left foot never touched a rung; hands must visibly grip the ladder.",
-      "implementation": "Concept/technical proxy only; existing requirements preserved",
+      "implementation": "V12 geometric contact proxy tested; production and visual acceptance open; sponsorship/cinematic/jack/ladder-contact/technical-evidence-v12.json",
       "requirement_ids": [
         "DS-ANIMATION-06-002",
         "DS-ANIMATION-06-003",

@@ -1,0 +1,22 @@
+{
+  "decision": "JACK-ANIM-06",
+  "date": "2026-12-28",
+  "scope": "V12 technical ladder contact foundation: 63 existing action signatures preserved (53 retained approved actions and 10 provisional bridges); two new provisional centered ascent/descent actions. Reopened saved rig tested at 673 subframe samples per action; maximum marker error and consecutive planted drift approximately 1.001 mm, max pose error 1.701 mm, minimum three support markers, zero lateral spine offset. Rigid palm-wrap and sole markers only; no skinned fingers, boot deformation, collision, load, gameplay, full mount/dismount, or owner visual acceptance verified. V11 photoreal review remains pending. No requirement, geography, mission or approval status change.",
+  "audit": "sponsorship/cinematic/jack/ladder-contact/contact-audit.json",
+  "artifacts": [
+    {
+      "name": "DEAD-SIGNAL-Jack-Ladder-Contact-Diagnostic-v12.mp4",
+      "sha256": "b43c78b6bbdedbc85a5c90e7ccdb2a184fae3d3574b7a738898be823cc5ac293"
+    },
+    {
+      "name": "DEAD-SIGNAL-Jack-Ladder-Contact-Foundation-v12.zip",
+      "sha256": "f6d2682ff25dffaa4da274e749bc813a6369faedeb1c64c4eaf6abd801856374"
+    }
+  ],
+  "max_marker_error_m": 0.0010010268098938633,
+  "max_consecutive_planted_drift_m": 0.0010010280807926481,
+  "minimum_support_markers": 3,
+  "samples_per_action": 673,
+  "owner_visual_acceptance": "pending",
+  "production": "pending"
+}

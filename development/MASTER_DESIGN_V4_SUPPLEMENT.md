@@ -558,3 +558,7 @@ Owner 2026-12-27 directed natural civilian/work clothes before the world is a wa
 
 ## JACK-ANIM-06 — interaction continuation and ladder contact gate
 Owner 2026-12-28 directed environmental interaction continuation and rejected first ladder concept: Jack must be centered between the rails; left foot never touched a rung; hands must visibly grip the ladder. Maintain centered climbing with alternating actual hand/boot contacts and grounded, collision-free transitions. 53 prior actions preserved, 10 provisional bridge actions tested locally; visual and production acceptance pending. See `development/decisions/JACK-ANIM-06.md`.
+
+### JACK-ANIM-06 — V12 technical evidence (2026-12-28)
+V12 technical ladder contact foundation: 63 existing action signatures preserved (53 retained approved actions and 10 provisional bridges); two new provisional centered ascent/descent actions. Reopened saved rig tested at 673 subframe samples per action; maximum marker error and consecutive planted drift approximately 1.001 mm, max pose error 1.701 mm, minimum three support markers, zero lateral spine offset. Rigid palm-wrap and sole markers only; no skinned fingers, boot deformation, collision, load, gameplay, full mount/dismount, or owner visual acceptance verified. V11 photoreal review remains pending. No requirement, geography, mission or approval status change.
+Evidence: `sponsorship/cinematic/jack/ladder-contact/technical-evidence-v12.json`.

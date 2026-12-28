@@ -1379,17 +1379,27 @@
           "component": "study",
           "location": "sponsorship/cinematic/jack/photoreal-study-v11.json",
           "status": "review and production pending"
+        },
+        {
+          "component": "technical contact",
+          "location": "sponsorship/cinematic/jack/ladder-contact/technical-evidence-v12.json",
+          "status": "saved rig geometry verified; production open"
         }
       ],
       "contradictions": [
         "V10 ladder visual rejected; separate from 53 retained actions and 10 provisional bridges"
       ],
       "verification": "explicit owner scope; new concepts and production not approved",
-      "implementation": "partial concept/technical proxy",
+      "implementation": "V12 contact-marker proxy implemented and tested; production pending",
       "tests": [
         {
           "id": "JACK-ANIM-06",
           "status": "production verification open"
+        },
+        {
+          "id": "JACK-ANIM-06-V12-CONTACT",
+          "status": "saved rig subframe geometry passed",
+          "evidence": "sponsorship/cinematic/jack/ladder-contact/contact-audit.json"
         }
       ]
     }
