@@ -74,6 +74,10 @@
         "jackMountV13": {
           "record": "sponsorship/cinematic/jack/ladder-mount/technical-evidence-v13.json",
           "status": "owner direction recorded; technical geometry verified; final physical, visual, runtime and publication verification open"
+        },
+        "jackDismountV14": {
+          "record": "sponsorship/cinematic/jack/ladder-dismount/technical-evidence-v14.json",
+          "status": "technical geometry verified; final physical visual runtime and publication verification open"
         }
       }
     },
@@ -179,6 +183,10 @@
         "jackMountV13": {
           "record": "sponsorship/cinematic/jack/ladder-mount/technical-evidence-v13.json",
           "status": "owner direction recorded; technical geometry verified; final physical, visual, runtime and publication verification open"
+        },
+        "jackDismountV14": {
+          "record": "sponsorship/cinematic/jack/ladder-dismount/technical-evidence-v14.json",
+          "status": "technical geometry verified; final physical visual runtime and publication verification open"
         }
       }
     },
@@ -405,6 +413,10 @@
         "jackMountV13": {
           "record": "sponsorship/cinematic/jack/ladder-mount/technical-evidence-v13.json",
           "status": "owner direction recorded; technical geometry verified; final physical, visual, runtime and publication verification open"
+        },
+        "jackDismountV14": {
+          "record": "sponsorship/cinematic/jack/ladder-dismount/technical-evidence-v14.json",
+          "status": "technical geometry verified; final physical visual runtime and publication verification open"
         }
       }
     },
@@ -734,6 +746,10 @@
         "jackMountV13": {
           "record": "sponsorship/cinematic/jack/ladder-mount/technical-evidence-v13.json",
           "status": "owner direction recorded; technical geometry verified; final physical, visual, runtime and publication verification open"
+        },
+        "jackDismountV14": {
+          "record": "sponsorship/cinematic/jack/ladder-dismount/technical-evidence-v14.json",
+          "status": "technical geometry verified; final physical visual runtime and publication verification open"
         }
       }
     },
@@ -807,6 +823,10 @@
         "jackMountV13": {
           "record": "sponsorship/cinematic/jack/ladder-mount/technical-evidence-v13.json",
           "status": "owner direction recorded; technical geometry verified; final physical, visual, runtime and publication verification open"
+        },
+        "jackDismountV14": {
+          "record": "sponsorship/cinematic/jack/ladder-dismount/technical-evidence-v14.json",
+          "status": "technical geometry verified; final physical visual runtime and publication verification open"
         }
       }
     },
@@ -885,6 +905,10 @@
         "jackMountV13": {
           "record": "sponsorship/cinematic/jack/ladder-mount/technical-evidence-v13.json",
           "status": "owner direction recorded; technical geometry verified; final physical, visual, runtime and publication verification open"
+        },
+        "jackDismountV14": {
+          "record": "sponsorship/cinematic/jack/ladder-dismount/technical-evidence-v14.json",
+          "status": "technical geometry verified; final physical visual runtime and publication verification open"
         }
       }
     },
@@ -1011,6 +1035,10 @@
         "jackMountV13": {
           "record": "sponsorship/cinematic/jack/ladder-mount/technical-evidence-v13.json",
           "status": "owner direction recorded; technical geometry verified; final physical, visual, runtime and publication verification open"
+        },
+        "jackDismountV14": {
+          "record": "sponsorship/cinematic/jack/ladder-dismount/technical-evidence-v14.json",
+          "status": "technical geometry verified; final physical visual runtime and publication verification open"
         }
       }
     },
@@ -1150,6 +1178,10 @@
         "jackMountV13": {
           "record": "sponsorship/cinematic/jack/ladder-mount/technical-evidence-v13.json",
           "status": "owner direction recorded; technical geometry verified; final physical, visual, runtime and publication verification open"
+        },
+        "jackDismountV14": {
+          "record": "sponsorship/cinematic/jack/ladder-dismount/technical-evidence-v14.json",
+          "status": "technical geometry verified; final physical visual runtime and publication verification open"
         }
       }
     },
@@ -1352,6 +1384,10 @@
         "jackMountV13": {
           "record": "sponsorship/cinematic/jack/ladder-mount/technical-evidence-v13.json",
           "status": "owner direction recorded; technical geometry verified; final physical, visual, runtime and publication verification open"
+        },
+        "jackDismountV14": {
+          "record": "sponsorship/cinematic/jack/ladder-dismount/technical-evidence-v14.json",
+          "status": "technical geometry verified; final physical visual runtime and publication verification open"
         }
       }
     }

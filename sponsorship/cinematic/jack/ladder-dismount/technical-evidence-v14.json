@@ -1,0 +1,18 @@
+{
+  "decision": "JACK-ANIM-06",
+  "date": "2026-12-28",
+  "scope": "V14 authorized technical continuation: separate top and bottom dismounts, preserve all 66 prior actions and add two provisional actions (68 total). Both feet establish surface markers before hands release; at least two support markers throughout. Saved-file 1,121 subframe samples per action, maximum pose interpolation error 0.819 mm, maximum planted marker drift below 0.001 mm, join to prior saved climb below 0.001 mm after top fixture offset. Marker placement and order only; fixture size and timing illustrative, no new creative approval. Physical weight transfer, mesh collisions, hand grip, boots, equipment, photoreal likeness, terrain locomotion blending and runtime acceptance remain open. Fence vaulting next; no mission, atlas, dialogue or approval status change.",
+  "audit": "sponsorship/cinematic/jack/ladder-dismount/dismount-audit.json",
+  "artifacts": [
+    {
+      "name": "DEAD-SIGNAL-Jack-Ladder-Dismounts-v14.mp4",
+      "sha256": "43161f74ce9bccf3850df1b9854ded32fc326a34e5c86aef93ec4cb671dc8438"
+    },
+    {
+      "name": "DEAD-SIGNAL-Jack-Ladder-Dismounts-v14.zip",
+      "sha256": "bd6a3a677e8697da1a399f661b6d4ab5e54630e85307ad38f568ea801b1f4ad2"
+    }
+  ],
+  "owner_visual_acceptance": "pending",
+  "production": "pending"
+}

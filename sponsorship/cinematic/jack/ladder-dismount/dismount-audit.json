@@ -1,0 +1,59 @@
+{
+  "status": "PASS: saved rig geometry only",
+  "existing_actions_unchanged": 66,
+  "new_provisional_actions": 2,
+  "total_actions": 68,
+  "fixture": {
+    "top_platform_height_m": 1.3975,
+    "top_platform_edge_y_m": 0.55,
+    "top_climb_fixture_offset_m": 0.6
+  },
+  "actions": {
+    "BODY_Ladder_Top_Dismount_v14": {
+      "samples": 1121,
+      "max_pose_error_m": 0.0008185630062298305,
+      "max_contact_error_m": 2.585254843964796e-07,
+      "max_planted_drift_m": 2.457562461863554e-07,
+      "max_surface_error_m": 1.573562622425584e-07,
+      "max_center_offset_m": 0,
+      "min_support_markers": 2,
+      "join_error_m": 3.579381748874281e-07,
+      "first_surface_contact_seconds": {
+        "foot_L": 0.94,
+        "foot_R": 1.72
+      },
+      "last_ladder_contact_seconds": {
+        "foot_L": 0.22,
+        "hand_L": 1.8,
+        "foot_R": 1.12,
+        "hand_R": 1.94
+      },
+      "platform_marker_min_clearance_m": -8.106231685900411e-08
+    },
+    "BODY_Ladder_Bottom_Dismount_v14": {
+      "samples": 1121,
+      "max_pose_error_m": 0.00036686397997217674,
+      "max_contact_error_m": 2.5636927089222153e-07,
+      "max_planted_drift_m": 1.341104507446289e-07,
+      "max_surface_error_m": 1.341104507446289e-07,
+      "max_center_offset_m": 0,
+      "min_support_markers": 2,
+      "join_error_m": 0.0,
+      "first_surface_contact_seconds": {
+        "foot_L": 0.74,
+        "foot_R": 1.49
+      },
+      "last_ladder_contact_seconds": {
+        "foot_L": 0.18,
+        "hand_L": 1.56,
+        "foot_R": 0.87,
+        "hand_R": 1.77
+      },
+      "platform_marker_min_clearance_m": null
+    }
+  },
+  "limitations": [
+    "marker support is not physical weight transfer; collisions, skin, finger wrap, cloth, equipment, likeness, engine and ground locomotion blend unverified",
+    "fixture size and timing illustrative only; no new creative approval"
+  ]
+}

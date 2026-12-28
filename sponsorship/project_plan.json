@@ -1633,6 +1633,12 @@
         "retained_actions": 65,
         "new_provisional_mount_actions": 1,
         "status": "approved movement direction; saved-file contact order and continuity passed; production and photoreal acceptance open"
+      },
+      "ladder_dismount_v14": {
+        "evidence": "sponsorship/cinematic/jack/ladder-dismount/technical-evidence-v14.json",
+        "retained_actions": 66,
+        "new_provisional_dismount_actions": 2,
+        "status": "saved-file top/bottom marker order and continuity passed; production and photoreal acceptance open"
       }
     }
   }

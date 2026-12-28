@@ -1389,13 +1389,18 @@
           "component": "mount contact",
           "location": "sponsorship/cinematic/jack/ladder-mount/technical-evidence-v13.json",
           "status": "saved rig sequence verified; production open"
+        },
+        {
+          "component": "dismount contact",
+          "location": "sponsorship/cinematic/jack/ladder-dismount/technical-evidence-v14.json",
+          "status": "saved rig sequence verified; production open"
         }
       ],
       "contradictions": [
         "V10 ladder visual rejected; separate from 53 retained actions and 10 provisional bridges"
       ],
       "verification": "explicit owner scope; new concepts and production not approved",
-      "implementation": "V12 climb and V13 purposeful mount contact-marker proxies implemented and tested; production pending",
+      "implementation": "V12 climb, V13 mount, V14 top/bottom dismount marker proxies implemented and tested; production pending",
       "tests": [
         {
           "id": "JACK-ANIM-06",
@@ -1410,6 +1415,11 @@
           "id": "JACK-ANIM-06-V13-MOUNT",
           "status": "saved rig subframe contact order/transition passed",
           "evidence": "sponsorship/cinematic/jack/ladder-mount/mount-audit.json"
+        },
+        {
+          "id": "JACK-ANIM-06-V14-DISMOUNT",
+          "status": "saved rig subframe contact order/transition passed",
+          "evidence": "sponsorship/cinematic/jack/ladder-dismount/dismount-audit.json"
         }
       ]
     }

@@ -1,0 +1,5 @@
+# V14 top and bottom dismounts
+
+V14 authorized technical continuation: separate top and bottom dismounts, preserve all 66 prior actions and add two provisional actions (68 total). Both feet establish surface markers before hands release; at least two support markers throughout. Saved-file 1,121 subframe samples per action, maximum pose interpolation error 0.819 mm, maximum planted marker drift below 0.001 mm, join to prior saved climb below 0.001 mm after top fixture offset. Marker placement and order only; fixture size and timing illustrative, no new creative approval. Physical weight transfer, mesh collisions, hand grip, boots, equipment, photoreal likeness, terrain locomotion blending and runtime acceptance remain open. Fence vaulting next; no mission, atlas, dialogue or approval status change.
+
+Copy motion_library.py, ladder_contact.py, and mount.py from prior Jack sources next to these scripts. Run Blender with the V13 .blend and build.py, reopen V14 .blend with verify.py, then render.py using saved-preview.json and Pillow/FFmpeg. Private diagnostic and editable rig retained in Library.
