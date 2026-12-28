@@ -1,0 +1,7 @@
+# V15 corrected top and bottom dismounts
+
+Owner 2026-12-28: when descending, Jack jumps off the ladder while maintaining balance; when ascending, Jack maintains a forward balanced dismount. Supersedes V14's step-down direction for bottom exit; V14 retained as historical proxy, not approved animation. Preserve the centered ladder and purposeful mount.
+
+V15 technical proxies preserve 68 prior action signatures and add two provisional revised actions (70 total). Bottom: loaded knee bend, coordinated push-off and hand release at 0.60s, airborne marker interval about 0.40s, left boot lands 1.00s, right boot 1.08s, knee compression and recover. Top: forward trunk progression, both surface markers before hand release, at least two support markers. 1,121 samples each; trunk midpoint projection after release remains within provisional longitudinal boot support marker interval (minimum margins 20.2 mm bottom, 80.3 mm top). This is not a center-of-mass or physics proof. No new exact timing or fixture approval; physical balance, mesh collision, grip, boots, equipment, likeness, locomotion blend and engine remain open. Fence vault variations pending.
+
+Copy motion_library.py, ladder_contact.py, and mount.py from prior Jack sources next to these scripts. Run Blender with V14 .blend and build.py, reopen V15 .blend with verify.py, then render.py using saved-preview.json and Pillow/FFmpeg. Private diagnostic and editable rig retained in Library.

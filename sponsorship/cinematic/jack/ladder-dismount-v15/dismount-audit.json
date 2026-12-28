@@ -1,0 +1,152 @@
+{
+  "status": "PASS: geometry only",
+  "existing_actions_unchanged": 68,
+  "new_provisional_actions": 2,
+  "total_actions": 70,
+  "fixture": {
+    "top_platform_height_m": 1.3975,
+    "top_platform_edge_y_m": 0.55,
+    "top_climb_fixture_offset_m": 0.6
+  },
+  "actions": {
+    "BODY_Ladder_Top_Forward_Dismount_v15": {
+      "samples": 1121,
+      "max_pose_error_m": 0.00017840076996259726,
+      "max_contact_error_m": 2.585254843964796e-07,
+      "max_planted_drift_m": 2.457562461863554e-07,
+      "max_surface_error_m": 1.573562622425584e-07,
+      "max_center_offset_m": 0,
+      "min_support_markers": 2,
+      "join_error_m": 3.579381748874281e-07,
+      "first_surface_contact_seconds": {
+        "foot_L": 0.94,
+        "foot_R": 1.72
+      },
+      "last_ladder_contact_seconds": {
+        "foot_L": 0.22,
+        "hand_L": 1.96,
+        "foot_R": 1.12,
+        "hand_R": 2.16
+      },
+      "platform_marker_min_clearance_m": -8.106231685900411e-08,
+      "min_trunk_projection_margin_m_after_release": 0.0802761125564575,
+      "airborne_interval_sample_seconds": null,
+      "min_airborne_boot_marker_clearance_m": null,
+      "root_motion_samples": {
+        "0.0": [
+          0.0,
+          0.0,
+          1.7799999713897705
+        ],
+        "0.6": [
+          0.0,
+          0.0439019538462162,
+          2.0105717182159424
+        ],
+        "0.76": [
+          0.0,
+          0.10026610642671585,
+          2.0296428203582764
+        ],
+        "1.0": [
+          0.0,
+          0.1842358261346817,
+          2.0539815425872803
+        ],
+        "1.08": [
+          0.0,
+          0.20055419206619263,
+          2.0627195835113525
+        ],
+        "1.25": [
+          0.0,
+          0.2464972734451294,
+          2.085531234741211
+        ],
+        "2.16": [
+          0.0,
+          0.5600000023841858,
+          2.2104690074920654
+        ],
+        "2.8": [
+          0.0,
+          0.7099999785423279,
+          2.247499942779541
+        ]
+      }
+    },
+    "BODY_Ladder_Bottom_Hop_Dismount_v15": {
+      "samples": 1121,
+      "max_pose_error_m": 0.0012104697725848546,
+      "max_contact_error_m": 2.4620758953479386e-07,
+      "max_planted_drift_m": 1.2377834115800373e-07,
+      "max_surface_error_m": 1.341104507446289e-07,
+      "max_center_offset_m": 0,
+      "min_support_markers": 0,
+      "join_error_m": 0.0,
+      "first_surface_contact_seconds": {
+        "foot_L": 1.0,
+        "foot_R": 1.08
+      },
+      "last_ladder_contact_seconds": {
+        "foot_L": 0.6,
+        "hand_L": 0.6,
+        "foot_R": 0.6,
+        "hand_R": 0.6
+      },
+      "platform_marker_min_clearance_m": null,
+      "min_trunk_projection_margin_m_after_release": 0.02024264216423033,
+      "airborne_interval_sample_seconds": [
+        0.6025,
+        0.9975
+      ],
+      "min_airborne_boot_marker_clearance_m": 0.002401486039161682,
+      "root_motion_samples": {
+        "0.0": [
+          0.0,
+          0.0,
+          0.8799999952316284
+        ],
+        "0.6": [
+          0.0,
+          -0.07000000029802322,
+          0.8600000143051147
+        ],
+        "0.76": [
+          0.0,
+          -0.2228062003850937,
+          0.9399999976158142
+        ],
+        "1.0": [
+          0.0,
+          -0.3799999952316284,
+          0.7900000214576721
+        ],
+        "1.08": [
+          0.0,
+          -0.4300000071525574,
+          0.7200000286102295
+        ],
+        "1.25": [
+          0.0,
+          -0.45750364661216736,
+          0.6700000166893005
+        ],
+        "2.16": [
+          0.0,
+          -0.49000000953674316,
+          0.8446080684661865
+        ],
+        "2.8": [
+          0.0,
+          -0.49000000953674316,
+          0.8500000238418579
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "trunk midpoint is not physical center of mass; no physical force, collisions, skin, grip, equipment, likeness, engine or locomotion blend validation",
+    "fixture size and exact timings illustrative; directional corrections owner requested"
+  ]
+}

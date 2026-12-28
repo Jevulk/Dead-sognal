@@ -1638,7 +1638,13 @@
         "evidence": "sponsorship/cinematic/jack/ladder-dismount/technical-evidence-v14.json",
         "retained_actions": 66,
         "new_provisional_dismount_actions": 2,
-        "status": "saved-file top/bottom marker order and continuity passed; production and photoreal acceptance open"
+        "status": "historical proxy; bottom step-down superseded by owner hop direction; V15 current candidate"
+      },
+      "ladder_dismount_v15": {
+        "evidence": "sponsorship/cinematic/jack/ladder-dismount-v15/technical-evidence-v15.json",
+        "retained_actions": 68,
+        "new_provisional_dismount_actions": 2,
+        "status": "approved direction; saved-file hop/forward-exit marker and balance proxy passed; production and photoreal acceptance open"
       }
     }
   }

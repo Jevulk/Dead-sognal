@@ -1344,7 +1344,7 @@
       "id": "JACK-ANIM-06",
       "decision": "Environmental interactions and centered ladder",
       "approval_evidence": {
-        "reference": "Owner 2026-12-28 directed environmental interaction continuation and rejected first ladder concept: Jack must be centered between the rails; left foot never touched a rung; hands must visibly grip the ladder. Owner 2026-12-28: Jack approaches the ladder purposefully and intentionally, makes a natural lunge and controlled hop onto it while making predetermined contacts; hands reach the ladder first, then feet land on the rungs. Retain prior centered alignment and realistic contact direction.",
+        "reference": "Owner 2026-12-28 directed environmental interaction continuation and rejected first ladder concept: Jack must be centered between the rails; left foot never touched a rung; hands must visibly grip the ladder. Owner 2026-12-28: Jack approaches the ladder purposefully and intentionally, makes a natural lunge and controlled hop onto it while making predetermined contacts; hands reach the ladder first, then feet land on the rungs. Retain prior centered alignment and realistic contact direction. Owner 2026-12-28: when descending, Jack jumps off the ladder while maintaining balance; when ascending, Jack maintains a forward balanced dismount. Supersedes V14's step-down direction for bottom exit; V14 retained as historical proxy, not approved animation. Preserve the centered ladder and purposeful mount.",
         "original_source_verification": "explicit owner messages"
       },
       "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
@@ -1394,13 +1394,18 @@
           "component": "dismount contact",
           "location": "sponsorship/cinematic/jack/ladder-dismount/technical-evidence-v14.json",
           "status": "saved rig sequence verified; production open"
+        },
+        {
+          "component": "revised dismount",
+          "location": "sponsorship/cinematic/jack/ladder-dismount-v15/technical-evidence-v15.json",
+          "status": "saved rig sequence and balance proxy verified; production open"
         }
       ],
       "contradictions": [
         "V10 ladder visual rejected; separate from 53 retained actions and 10 provisional bridges"
       ],
       "verification": "explicit owner scope; new concepts and production not approved",
-      "implementation": "V12 climb, V13 mount, V14 top/bottom dismount marker proxies implemented and tested; production pending",
+      "implementation": "V12 climb, V13 mount, V15 revised top/bottom dismount marker proxies tested; V14 historical, production pending",
       "tests": [
         {
           "id": "JACK-ANIM-06",
@@ -1420,6 +1425,11 @@
           "id": "JACK-ANIM-06-V14-DISMOUNT",
           "status": "saved rig subframe contact order/transition passed",
           "evidence": "sponsorship/cinematic/jack/ladder-dismount/dismount-audit.json"
+        },
+        {
+          "id": "JACK-ANIM-06-V15-DISMOUNT",
+          "status": "saved rig subframe contact sequence and trunk projection proxy passed",
+          "evidence": "sponsorship/cinematic/jack/ladder-dismount-v15/dismount-audit.json"
         }
       ]
     }

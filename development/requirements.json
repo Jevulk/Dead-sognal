@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "32706d93912960e89631734b91be39eec68de6b5",
+  "source_blob": "f565099ced9206e93016bb158a824673a204a084",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -15065,8 +15065,8 @@
       "title": "Environmental interactions and ladder contact",
       "status": "approved direction and correction; production pending",
       "source": "development/decisions/JACK-ANIM-06.md",
-      "reference_summary": "Owner 2026-12-28 directed environmental interaction continuation and rejected first ladder concept: Jack must be centered between the rails; left foot never touched a rung; hands must visibly grip the ladder. Owner 2026-12-28: Jack approaches the ladder purposefully and intentionally, makes a natural lunge and controlled hop onto it while making predetermined contacts; hands reach the ladder first, then feet land on the rungs. Retain prior centered alignment and realistic contact direction.",
-      "implementation": "V12 climb, V13 mount and V14 top/bottom dismount proxy geometry tested; production and visual acceptance open; sponsorship/cinematic/jack/ladder-dismount/technical-evidence-v14.json",
+      "reference_summary": "Owner 2026-12-28 directed environmental interaction continuation and rejected first ladder concept: Jack must be centered between the rails; left foot never touched a rung; hands must visibly grip the ladder. Owner 2026-12-28: Jack approaches the ladder purposefully and intentionally, makes a natural lunge and controlled hop onto it while making predetermined contacts; hands reach the ladder first, then feet land on the rungs. Retain prior centered alignment and realistic contact direction. Owner 2026-12-28: when descending, Jack jumps off the ladder while maintaining balance; when ascending, Jack maintains a forward balanced dismount. Supersedes V14's step-down direction for bottom exit; V14 retained as historical proxy, not approved animation. Preserve the centered ladder and purposeful mount.",
+      "implementation": "V12 climb, V13 mount and revised V15 top/bottom dismount proxy geometry tested; V14 historical; production and visual acceptance open; sponsorship/cinematic/jack/ladder-dismount-v15/technical-evidence-v15.json",
       "requirement_ids": [
         "DS-ANIMATION-06-002",
         "DS-ANIMATION-06-003",
