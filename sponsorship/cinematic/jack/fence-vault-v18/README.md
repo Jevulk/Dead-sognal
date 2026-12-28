@@ -1,0 +1,5 @@
+# V18 momentum vault polish
+
+V18 adds one provisional momentum vault polish, preserving all 75 previous saved action signatures (76 total). Adds hip yaw, upper-body counter-rotation, foot pitch, and landing knee flexion; fuller stylized diagnostic at real and half speed. Saved-file 513 samples, both boot markers airborne together 0.535 s, crossing separation 17.5 ms, maximum contact drift 1.310 mm, minimum bone centerline rail plane clearance 90.086 mm, approximately 45 mm illustrative radius subtraction at centerline crossings only; not a swept-volume collision proof. Exact timing, pose and fixture provisional; physical weight and collisions, skin, grips, clothing, likeness, blend and gameplay remain unverified. V17 controlled vault remains candidate; V18 momentum visual review open. No mission, geography, dialogue or release changes.
+
+Use V17 saved rig and existing helpers motion_library.py, mount.py, ladder_contact.py. Library ZIP includes saved rig, scripts, audit; build.py then verify.py in Blender; render.py makes the stylized replay.

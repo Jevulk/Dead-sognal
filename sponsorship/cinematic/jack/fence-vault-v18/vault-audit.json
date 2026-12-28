@@ -1,0 +1,47 @@
+{
+  "status": "PASS: saved marker and centerline plane tests only",
+  "existing_actions_unchanged": 75,
+  "new_provisional_actions": 1,
+  "total_actions": 76,
+  "actions": {
+    "Running": {
+      "samples": 513,
+      "duration_seconds": 1.28,
+      "fixture_height_m": 0.72,
+      "max_pose_error_m": 0.00336106591937392,
+      "max_contact_error_m": 0.0013097921181836683,
+      "max_planted_drift_m": 0.0013097463624940902,
+      "min_non_hand_centerline_plane_clearance_m": 0.09008642911911013,
+      "min_sole_marker_near_plane_clearance_m": 0.22470405578613284,
+      "support_types": [
+        "ground",
+        "rail"
+      ],
+      "pelvis_yaw_min_deg": -38.961146781372165,
+      "foot_pitch_range_deg": [
+        -31.506515757442926,
+        12.604981298234891
+      ],
+      "max_landing_knee_flex_deg": 73.84853806093312,
+      "min_illustrative_radius_plane_margin_m": 0.045086429119110136,
+      "both_boots_airborne_seconds": 0.535,
+      "boot_crossing_delta_seconds": 0.0175,
+      "max_boot_separation_near_crossing_m": 0.2503986922575888,
+      "first_contact_normalized": {
+        "foot_L:ground": 0.0,
+        "foot_R:ground": 0.0,
+        "hand_R:rail": 0.26171875
+      },
+      "last_contact_normalized": {
+        "foot_L:ground": 1.0,
+        "foot_R:ground": 1.0,
+        "hand_R:rail": 0.37890625
+      }
+    }
+  },
+  "limitations": [
+    "fixture dimensions and timing provisional",
+    "single ideal obstacle plane and marker checks, not physical or mesh collision or full body clearance",
+    "no skinned hand/boot, equipment, forces, cloth, locomotion blend, photoreal likeness or gameplay verification"
+  ]
+}

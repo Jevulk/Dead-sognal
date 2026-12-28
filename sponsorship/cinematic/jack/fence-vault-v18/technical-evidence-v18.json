@@ -1,0 +1,19 @@
+{
+  "status": "provisional technical evidence",
+  "owner_review": "Owner 2026-12-28 authorized continuation (\"Let’s proceed\") of the proposed vault polish before moving to vehicles. No explicit V17 or V18 visual sign-off inferred.",
+  "audit": "sponsorship/cinematic/jack/fence-vault-v18/vault-audit.json",
+  "previous_actions": 75,
+  "new_actions": 1,
+  "total_actions": 76,
+  "samples": 513,
+  "video": {
+    "library_file_id": "libfile_5ee709261ccc81918995f3243f65f0f7",
+    "sha256": "e17b1adef3dc21c34c82970c2c337a711021eec565544e9bfe0bb4013c1910af"
+  },
+  "package": {
+    "library_file_id": "libfile_f1a56945fefc8191a3529d8c7b11884f",
+    "sha256": "006a633ad6a60fe9b38334d491c438aa4cf04953b549d4a946c3694ff118343d"
+  },
+  "audit_sha256": "af2fb666e6059d673590703c21ca4fd67cf247ecf5876280c6ef9c3b5e5b5f72",
+  "limitations": "V18 adds one provisional momentum vault polish, preserving all 75 previous saved action signatures (76 total). Adds hip yaw, upper-body counter-rotation, foot pitch, and landing knee flexion; fuller stylized diagnostic at real and half speed. Saved-file 513 samples, both boot markers airborne together 0.535 s, crossing separation 17.5 ms, maximum contact drift 1.310 mm, minimum bone centerline rail plane clearance 90.086 mm, approximately 45 mm illustrative radius subtraction at centerline crossings only; not a swept-volume collision proof. Exact timing, pose and fixture provisional; physical weight and collisions, skin, grips, clothing, likeness, blend and gameplay remain unverified. V17 controlled vault remains candidate; V18 momentum visual review open. No mission, geography, dialogue or release changes."
+}
