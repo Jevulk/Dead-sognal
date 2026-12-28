@@ -82,6 +82,10 @@
         "jackDismountV15": {
           "record": "sponsorship/cinematic/jack/ladder-dismount-v15/technical-evidence-v15.json",
           "status": "owner directional correction recorded; marker geometry verified; physical visual runtime and publication verification open"
+        },
+        "jackFenceV16": {
+          "source": "sponsorship/cinematic/jack/fence-traversal/technical-evidence-v16.json",
+          "status": "V15 motion reference accepted; V16 proxy tested; downstream production and semantic verification open"
         }
       }
     },
@@ -195,6 +199,10 @@
         "jackDismountV15": {
           "record": "sponsorship/cinematic/jack/ladder-dismount-v15/technical-evidence-v15.json",
           "status": "owner directional correction recorded; marker geometry verified; physical visual runtime and publication verification open"
+        },
+        "jackFenceV16": {
+          "source": "sponsorship/cinematic/jack/fence-traversal/technical-evidence-v16.json",
+          "status": "V15 motion reference accepted; V16 proxy tested; downstream production and semantic verification open"
         }
       }
     },
@@ -429,6 +437,10 @@
         "jackDismountV15": {
           "record": "sponsorship/cinematic/jack/ladder-dismount-v15/technical-evidence-v15.json",
           "status": "owner directional correction recorded; marker geometry verified; physical visual runtime and publication verification open"
+        },
+        "jackFenceV16": {
+          "source": "sponsorship/cinematic/jack/fence-traversal/technical-evidence-v16.json",
+          "status": "V15 motion reference accepted; V16 proxy tested; downstream production and semantic verification open"
         }
       }
     },
@@ -766,6 +778,10 @@
         "jackDismountV15": {
           "record": "sponsorship/cinematic/jack/ladder-dismount-v15/technical-evidence-v15.json",
           "status": "owner directional correction recorded; marker geometry verified; physical visual runtime and publication verification open"
+        },
+        "jackFenceV16": {
+          "source": "sponsorship/cinematic/jack/fence-traversal/technical-evidence-v16.json",
+          "status": "V15 motion reference accepted; V16 proxy tested; downstream production and semantic verification open"
         }
       }
     },
@@ -847,6 +863,10 @@
         "jackDismountV15": {
           "record": "sponsorship/cinematic/jack/ladder-dismount-v15/technical-evidence-v15.json",
           "status": "owner directional correction recorded; marker geometry verified; physical visual runtime and publication verification open"
+        },
+        "jackFenceV16": {
+          "source": "sponsorship/cinematic/jack/fence-traversal/technical-evidence-v16.json",
+          "status": "V15 motion reference accepted; V16 proxy tested; downstream production and semantic verification open"
         }
       }
     },
@@ -933,6 +953,10 @@
         "jackDismountV15": {
           "record": "sponsorship/cinematic/jack/ladder-dismount-v15/technical-evidence-v15.json",
           "status": "owner directional correction recorded; marker geometry verified; physical visual runtime and publication verification open"
+        },
+        "jackFenceV16": {
+          "source": "sponsorship/cinematic/jack/fence-traversal/technical-evidence-v16.json",
+          "status": "V15 motion reference accepted; V16 proxy tested; downstream production and semantic verification open"
         }
       }
     },
@@ -1067,6 +1091,10 @@
         "jackDismountV15": {
           "record": "sponsorship/cinematic/jack/ladder-dismount-v15/technical-evidence-v15.json",
           "status": "owner directional correction recorded; marker geometry verified; physical visual runtime and publication verification open"
+        },
+        "jackFenceV16": {
+          "source": "sponsorship/cinematic/jack/fence-traversal/technical-evidence-v16.json",
+          "status": "V15 motion reference accepted; V16 proxy tested; downstream production and semantic verification open"
         }
       }
     },
@@ -1214,6 +1242,10 @@
         "jackDismountV15": {
           "record": "sponsorship/cinematic/jack/ladder-dismount-v15/technical-evidence-v15.json",
           "status": "owner directional correction recorded; marker geometry verified; physical visual runtime and publication verification open"
+        },
+        "jackFenceV16": {
+          "source": "sponsorship/cinematic/jack/fence-traversal/technical-evidence-v16.json",
+          "status": "V15 motion reference accepted; V16 proxy tested; downstream production and semantic verification open"
         }
       }
     },
@@ -1424,6 +1456,10 @@
         "jackDismountV15": {
           "record": "sponsorship/cinematic/jack/ladder-dismount-v15/technical-evidence-v15.json",
           "status": "owner directional correction recorded; marker geometry verified; physical visual runtime and publication verification open"
+        },
+        "jackFenceV16": {
+          "source": "sponsorship/cinematic/jack/fence-traversal/technical-evidence-v16.json",
+          "status": "V15 motion reference accepted; V16 proxy tested; downstream production and semantic verification open"
         }
       }
     }

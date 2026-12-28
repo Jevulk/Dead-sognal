@@ -1644,7 +1644,15 @@
         "evidence": "sponsorship/cinematic/jack/ladder-dismount-v15/technical-evidence-v15.json",
         "retained_actions": 68,
         "new_provisional_dismount_actions": 2,
-        "status": "approved direction; saved-file hop/forward-exit marker and balance proxy passed; production and photoreal acceptance open"
+        "status": "owner accepted motion reference; saved-file hop/forward-exit marker and balance proxy passed; production and photoreal acceptance open"
+      },
+      "fence_traversal_v16": {
+        "evidence": "sponsorship/cinematic/jack/fence-traversal/technical-evidence-v16.json",
+        "retained_actions": 70,
+        "new_provisional_actions": 3,
+        "total_actions": 73,
+        "samples": 3043,
+        "status": "saved-file marker and ideal plane tests passed; owner visual review and production open"
       }
     }
   }

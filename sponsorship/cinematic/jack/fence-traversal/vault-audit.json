@@ -1,0 +1,95 @@
+{
+  "status": "PASS: saved marker and centerline plane tests only",
+  "existing_actions_unchanged": 70,
+  "new_provisional_actions": 3,
+  "total_actions": 73,
+  "actions": {
+    "Controlled": {
+      "samples": 1041,
+      "duration_seconds": 2.6,
+      "fixture_height_m": 0.78,
+      "max_pose_error_m": 0.0013664586630635952,
+      "max_contact_error_m": 5.843654276441394e-06,
+      "max_planted_drift_m": 5.815902406509655e-06,
+      "min_non_hand_centerline_plane_clearance_m": 0.059229941368103,
+      "min_sole_marker_near_plane_clearance_m": 0.12829300880432126,
+      "support_types": [
+        "ground",
+        "rail"
+      ],
+      "first_contact_normalized": {
+        "foot_L:ground": 0.0,
+        "foot_R:ground": 0.0,
+        "hand_L:rail": 0.2701923076923077,
+        "hand_R:rail": 0.2903846153846154
+      },
+      "last_contact_normalized": {
+        "foot_L:ground": 1.0,
+        "foot_R:ground": 1.0,
+        "hand_L:rail": 0.4,
+        "hand_R:rail": 0.4
+      }
+    },
+    "Running": {
+      "samples": 593,
+      "duration_seconds": 1.48,
+      "fixture_height_m": 0.72,
+      "max_pose_error_m": 0.0045987913952455035,
+      "max_contact_error_m": 0.0008492713423526785,
+      "max_planted_drift_m": 0.0008492577069423912,
+      "min_non_hand_centerline_plane_clearance_m": 0.02382674694061282,
+      "min_sole_marker_near_plane_clearance_m": 0.1282802510261536,
+      "support_types": [
+        "ground",
+        "rail"
+      ],
+      "first_contact_normalized": {
+        "foot_L:ground": 0.0,
+        "foot_R:ground": 0.0,
+        "hand_R:rail": 0.30067567567567566
+      },
+      "last_contact_normalized": {
+        "foot_L:ground": 1.0,
+        "foot_R:ground": 1.0,
+        "hand_R:rail": 0.36993243243243246
+      }
+    },
+    "Tall": {
+      "samples": 1409,
+      "duration_seconds": 3.52,
+      "fixture_height_m": 1.08,
+      "max_pose_error_m": 0.001231599258144605,
+      "max_contact_error_m": 0.0005355375536522737,
+      "max_planted_drift_m": 0.0005354928391598451,
+      "min_non_hand_centerline_plane_clearance_m": 0.07040600299835198,
+      "min_sole_marker_near_plane_clearance_m": 4.2915344167226976e-08,
+      "support_types": [
+        "cap",
+        "foothold",
+        "ground",
+        "rail"
+      ],
+      "first_contact_normalized": {
+        "foot_L:ground": 0.0,
+        "foot_R:ground": 0.0,
+        "hand_L:rail": 0.23011363636363635,
+        "hand_R:rail": 0.25,
+        "foot_L:foothold": 0.3600852272727273,
+        "foot_L:cap": 0.5802556818181818
+      },
+      "last_contact_normalized": {
+        "foot_L:ground": 1.0,
+        "foot_R:ground": 1.0,
+        "hand_L:rail": 0.44957386363636365,
+        "hand_R:rail": 0.44957386363636365,
+        "foot_L:foothold": 0.4694602272727273,
+        "foot_L:cap": 0.6399147727272727
+      }
+    }
+  },
+  "limitations": [
+    "fixture dimensions and timing provisional",
+    "single ideal obstacle plane and marker checks, not physical or mesh collision or full body clearance",
+    "no skinned hand/boot, equipment, forces, cloth, locomotion blend, photoreal likeness or gameplay verification"
+  ]
+}
