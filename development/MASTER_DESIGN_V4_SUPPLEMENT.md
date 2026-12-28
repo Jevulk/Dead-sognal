@@ -551,3 +551,10 @@ Owner authorized seven additional private facial references and continued locomo
 
 ## JACK-ANIM-04 — V7 visual reference lock and movement continuation (2026-12-27)
 Owner replied “Lock it in and let’s proceed” on 2026-12-27 to the V7 facial triptych and locomotion review. V7 facial design and concept movement direction accepted; not final 3D model, physics, engine or release acceptance. Preserve original identity, approved field outfit, age progression, all 53 technical actions and all existing gameplay/chronology decisions. V8 isolated walk/jog/deceleration/turn concept is for review, not production. See `development/decisions/JACK-ANIM-04.md`.
+
+
+## JACK-ANIM-05 — approved era wardrobe, living environment and likeness corrections
+Owner 2026-12-27 directed natural civilian/work clothes before the world is a warzone, independent natural environmental motion and closer original-photo facial likeness. Lock V8 movement direction only, not environmental or facial defects. Later field cap/outfit retained; civilian/work wardrobe pre-crisis. No arbitrary costume/date changes. See `development/decisions/JACK-ANIM-05.md`.
+
+## JACK-ANIM-06 — interaction continuation and ladder contact gate
+Owner 2026-12-28 directed environmental interaction continuation and rejected first ladder concept: Jack must be centered between the rails; left foot never touched a rung; hands must visibly grip the ladder. Maintain centered climbing with alternating actual hand/boot contacts and grounded, collision-free transitions. 53 prior actions preserved, 10 provisional bridge actions tested locally; visual and production acceptance pending. See `development/decisions/JACK-ANIM-06.md`.

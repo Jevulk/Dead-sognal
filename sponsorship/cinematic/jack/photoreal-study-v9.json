@@ -1,0 +1,14 @@
+{
+  "id": "JACK-PHOTO-09",
+  "decision": "JACK-ANIM-05",
+  "status": "recovered private concept; visual review pending",
+  "source_gif_sha256": "e19b1866c6dee7c201adc969a95c6aa62f257f383fb70e7a38c5342646d0f4ba",
+  "mobile_mp4_sha256": "cd8598c560d6ef80208fa65b89e7cf0558b9c4c91fb35f7558007e88cfbbb95d",
+  "source_frames": 16,
+  "source_resolution": [
+    312,
+    312
+  ],
+  "export_duration_seconds": 3.208333,
+  "review": "Sampled frames show civilian brown jacket and jeans, intact driveway, shrub changes, moving leaf and dappled light; no physical wind simulation, exact likeness or mission/outfit acceptance."
+}

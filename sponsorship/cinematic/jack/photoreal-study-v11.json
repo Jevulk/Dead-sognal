@@ -1,0 +1,17 @@
+{
+  "id": "JACK-PHOTO-11",
+  "decision": "JACK-ANIM-06",
+  "status": "corrected review candidate; production contact unverified",
+  "source_gif_sha256": "3c27ac500a296039825dd073c2db6021b73a5810b4e6f6351be42ef49f5b2182",
+  "mobile_mp4_sha256": "6e3ad13c038eeb5e5831f635e566ae85ccf4a575ed90cefd1684e5ba08adc40f",
+  "source_resolution": [
+    312,
+    312
+  ],
+  "source_frames": 16,
+  "source_frame_duration_ms": 220,
+  "export_duration_seconds": 3.5,
+  "export_frames": 84,
+  "visual_review": "Six sampled rear views show alignment centered within both rails, both boots initially and finally on visible rungs, individual arm reaches, then foot transfer. Better framing and contact visibility than rejected V10; finger wrap is not discernible at 312px, some hand contact obscured, continuous support, exact foot-rung contact, wind and likeness cannot be verified. Not a pass for production.",
+  "remaining": "Explicit owner review; high resolution hand-grip/boot contact, full ladder access and dismount, physics/mesh, environmental continuity. Silent repeated-frame concept, not rig-driven."
+}

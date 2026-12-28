@@ -809,6 +809,11 @@
           "source": "sponsorship/cinematic/jack/photoreal-study-v8.json",
           "finding": "V7 reference locked. Five sampled frames show walking, short jog with arm swing, deceleration and standing stop. Both boots in view in sampled frames; background and outfit broadly consistent, cap retained. Direction change modest; not a full running cycle. Ground contacts, facial identity, true physics and gameplay not verified.",
           "stage": "V7 approved reference; V8 concept and production tasks remain open"
+        },
+        {
+          "source": "sponsorship/cinematic/jack/photoreal-study-v11.json",
+          "finding": "Six sampled rear views show alignment centered within both rails, both boots initially and finally on visible rungs, individual arm reaches, then foot transfer. Better framing and contact visibility than rejected V10; finger wrap is not discernible at 312px, some hand contact obscured, continuous support, exact foot-rung contact, wind and likeness cannot be verified. Not a pass for production. 53 legacy actions preserved; ten provisional bridges saved/reopened, no contact validation.",
+          "stage": "partial concept and technical evidence; task remains open"
         }
       ],
       "approval_required": false,
@@ -1033,6 +1038,11 @@
           "source": "sponsorship/cinematic/jack/photoreal-study-v8.json",
           "finding": "V7 reference locked. Five sampled frames show walking, short jog with arm swing, deceleration and standing stop. Both boots in view in sampled frames; background and outfit broadly consistent, cap retained. Direction change modest; not a full running cycle. Ground contacts, facial identity, true physics and gameplay not verified.",
           "stage": "V7 approved reference; V8 concept and production tasks remain open"
+        },
+        {
+          "source": "sponsorship/cinematic/jack/photoreal-study-v11.json",
+          "finding": "Six sampled rear views show alignment centered within both rails, both boots initially and finally on visible rungs, individual arm reaches, then foot transfer. Better framing and contact visibility than rejected V10; finger wrap is not discernible at 312px, some hand contact obscured, continuous support, exact foot-rung contact, wind and likeness cannot be verified. Not a pass for production. 53 legacy actions preserved; ten provisional bridges saved/reopened, no contact validation.",
+          "stage": "partial concept and technical evidence; task remains open"
         }
       ],
       "approval_required": false,
@@ -1487,6 +1497,11 @@
           "source": "sponsorship/cinematic/jack/photoreal-study-v8.json",
           "finding": "V7 reference locked. Five sampled frames show walking, short jog with arm swing, deceleration and standing stop. Both boots in view in sampled frames; background and outfit broadly consistent, cap retained. Direction change modest; not a full running cycle. Ground contacts, facial identity, true physics and gameplay not verified.",
           "stage": "V7 approved reference; V8 concept and production tasks remain open"
+        },
+        {
+          "source": "sponsorship/cinematic/jack/photoreal-study-v11.json",
+          "finding": "Six sampled rear views show alignment centered within both rails, both boots initially and finally on visible rungs, individual arm reaches, then foot transfer. Better framing and contact visibility than rejected V10; finger wrap is not discernible at 312px, some hand contact obscured, continuous support, exact foot-rung contact, wind and likeness cannot be verified. Not a pass for production. 53 legacy actions preserved; ten provisional bridges saved/reopened, no contact validation.",
+          "stage": "partial concept and technical evidence; task remains open"
         }
       ],
       "approval_required": false
@@ -1583,9 +1598,9 @@
       "production": "not verified"
     },
     "jack_photoreal_study": {
-      "status": "private generated movement concept; owner review pending; not production",
-      "source": "sponsorship/cinematic/jack/photoreal-study-v8.json",
-      "duration_s": 2.875,
+      "status": "corrected ladder concept review pending",
+      "source": "sponsorship/cinematic/jack/photoreal-study-v11.json",
+      "duration_s": 3.5,
       "production": "not rig-driven or gameplay"
     },
     "jack_facial_refinement": {
@@ -1593,6 +1608,19 @@
       "source": "development/decisions/JACK-ANIM-03.md",
       "study": "sponsorship/cinematic/jack/photoreal-study-v7.json",
       "privacy": "raw photographs remain private Library only"
+    },
+    "jack_stage_and_environment": {
+      "source": "development/decisions/JACK-ANIM-05.md",
+      "status": "approved correction direction; V9 concept review pending"
+    },
+    "jack_interactions": {
+      "source": "development/decisions/JACK-ANIM-06.md",
+      "technical_bridge_evidence": "sponsorship/cinematic/jack/interaction-transitions/interaction-transition-audit.json",
+      "legacy_actions": 53,
+      "new_provisional_bridges": 10,
+      "status": "saved file verification passed; contact/mesh/engine and owner acceptance open",
+      "rejected_study": "sponsorship/cinematic/jack/photoreal-study-v10.json",
+      "corrected_study": "sponsorship/cinematic/jack/photoreal-study-v11.json"
     }
   }
 }

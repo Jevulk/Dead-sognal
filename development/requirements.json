@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "7adde16f8db80c682981026e310353b3742a7df3",
+  "source_blob": "43bcd877ea5fd73ed850b9c6751c3875f161c5d9",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -3055,7 +3055,8 @@
         "JACK-ANIM-01",
         "JACK-ANIM-02",
         "JACK-ANIM-03",
-        "JACK-ANIM-04"
+        "JACK-ANIM-04",
+        "JACK-ANIM-05"
       ]
     },
     {
@@ -5143,7 +5144,8 @@
         "JACK-ANIM-01",
         "JACK-ANIM-02",
         "JACK-ANIM-03",
-        "JACK-ANIM-04"
+        "JACK-ANIM-04",
+        "JACK-ANIM-05"
       ]
     },
     {
@@ -5423,7 +5425,10 @@
         "expected": "Clothing reflects occupation, resources, season and recovery: civilian early, patched survival layers, appropriate winter clothing, maintained rebuilding attire.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "design_decision_refs": [
+        "JACK-ANIM-05"
+      ]
     },
     {
       "id": "DS-CHARACTER-05-015",
@@ -5465,7 +5470,10 @@
         "expected": "Dynamic rain/wetness, swimming/drying, mud, snow/breath, combat wear/injuries, climbing exertion, wind, rest and recovery without tedious hygiene management.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "design_decision_refs": [
+        "JACK-ANIM-05"
+      ]
     },
     {
       "id": "DS-CHARACTER-05-017",
@@ -5570,7 +5578,10 @@
         "expected": "Preserve appearance, equipment, injuries and clothing state across gameplay/cinematics where appropriate.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "design_decision_refs": [
+        "JACK-ANIM-05"
+      ]
     },
     {
       "id": "DS-CHARACTER-05-022",
@@ -5612,7 +5623,10 @@
         "expected": "Establish approved character reference library: front/side/rear, facial close-ups, full-body proportions, clothing/equipment, campaign ages, expressions and distinguishing traits",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "design_decision_refs": [
+        "JACK-ANIM-05"
+      ]
     },
     {
       "id": "DS-CHARACTER-05-024",
@@ -5654,7 +5668,10 @@
         "expected": "Acceptance: documented ages, approved stage references, recognizable identity, believable maturation, contextual clothing and effects, cinematic continuity, emotional realism, faction canon, unchanged storyline and target-platform performance.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "design_decision_refs": [
+        "JACK-ANIM-05"
+      ]
     },
     {
       "id": "DS-CHARACTER-05-026",
@@ -5801,7 +5818,10 @@
         "expected": "Distinguish persistent decade-scale destruction, vegetation succession and restoration from recurring seasonal states and local weather.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "design_decision_refs": [
+        "JACK-ANIM-05"
+      ]
     },
     {
       "id": "DS-WORLD-16-SEASONAL-004",
@@ -5843,7 +5863,10 @@
         "expected": "summer: dense green foliage, warm light, storms, sparse habitat-appropriate fireflies",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "design_decision_refs": [
+        "JACK-ANIM-05"
+      ]
     },
     {
       "id": "DS-WORLD-16-SEASONAL-006",
@@ -5906,7 +5929,10 @@
         "expected": "Integrate elevation, river flow, mountain passes, forest visibility, roads, tunnels, traversal, wildlife, agriculture, NPC clothing/routines, heating, celebrations, seasonal sound, daylight and lighting.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "design_decision_refs": [
+        "JACK-ANIM-05"
+      ]
     },
     {
       "id": "DS-WORLD-16-SEASONAL-009",
@@ -6544,7 +6570,8 @@
         "JACK-ANIM-01",
         "JACK-ANIM-02",
         "JACK-ANIM-03",
-        "JACK-ANIM-04"
+        "JACK-ANIM-04",
+        "JACK-ANIM-06"
       ]
     },
     {
@@ -6568,7 +6595,8 @@
       },
       "evidence": [],
       "design_decision_refs": [
-        "JACK-ANIM-01"
+        "JACK-ANIM-01",
+        "JACK-ANIM-06"
       ]
     },
     {
@@ -6613,7 +6641,8 @@
       },
       "evidence": [],
       "design_decision_refs": [
-        "JACK-ANIM-01"
+        "JACK-ANIM-01",
+        "JACK-ANIM-06"
       ]
     },
     {
@@ -6793,7 +6822,8 @@
         "JACK-ANIM-01",
         "JACK-ANIM-02",
         "JACK-ANIM-03",
-        "JACK-ANIM-04"
+        "JACK-ANIM-04",
+        "JACK-ANIM-06"
       ]
     },
     {
@@ -6820,7 +6850,9 @@
         "JACK-ANIM-01",
         "JACK-ANIM-02",
         "JACK-ANIM-03",
-        "JACK-ANIM-04"
+        "JACK-ANIM-04",
+        "JACK-ANIM-05",
+        "JACK-ANIM-06"
       ]
     },
     {
@@ -6865,7 +6897,8 @@
       },
       "evidence": [],
       "design_decision_refs": [
-        "JACK-ANIM-01"
+        "JACK-ANIM-01",
+        "JACK-ANIM-06"
       ]
     },
     {
@@ -14963,7 +14996,7 @@
       "title": "Jack Mercer · governing outdoor appearance",
       "status": "approved reference direction; production unverified",
       "source": "development/decisions/JACK-ANIM-02.md",
-      "reference_summary": "IMG_0305.jpeg governs cap and outdoor field appearance; preserve family identity and prior motion approvals.",
+      "reference_summary": "IMG_0305.jpeg governs cap and outdoor field appearance; preserve family identity and prior motion approvals. JACK-ANIM-05 clarifies later field only; civilian/work clothing before crisis.",
       "implementation": "V6 private generated locomotion concept only; no rig or gameplay integration.",
       "requirement_ids": [
         "DS-CHARACTER-05-001",
@@ -15004,6 +15037,43 @@
         "DS-ANIMATION-06-013",
         "DS-ANIMATION-06-014",
         "DS-EMOTION-EXPRESSION-004"
+      ]
+    },
+    {
+      "id": "JACK-ANIM-05",
+      "title": "Era wardrobe, living environment and likeness",
+      "status": "approved direction and correction; production pending",
+      "source": "development/decisions/JACK-ANIM-05.md",
+      "reference_summary": "Owner 2026-12-27 directed natural civilian/work clothes before the world is a warzone, independent natural environmental motion and closer original-photo facial likeness. Lock V8 movement direction only, not environmental or facial defects.",
+      "implementation": "Concept/technical proxy only; existing requirements preserved",
+      "requirement_ids": [
+        "DS-CHARACTER-05-001",
+        "DS-CHARACTER-05-014",
+        "DS-CHARACTER-05-016",
+        "DS-CHARACTER-05-021",
+        "DS-CHARACTER-05-023",
+        "DS-CHARACTER-05-025",
+        "DS-WORLD-16-SEASONAL-003",
+        "DS-WORLD-16-SEASONAL-005",
+        "DS-WORLD-16-SEASONAL-008",
+        "DS-ANIMATION-06-014",
+        "DS-EMOTION-EXPRESSION-004"
+      ]
+    },
+    {
+      "id": "JACK-ANIM-06",
+      "title": "Environmental interactions and ladder contact",
+      "status": "approved direction and correction; production pending",
+      "source": "development/decisions/JACK-ANIM-06.md",
+      "reference_summary": "Owner 2026-12-28 directed environmental interaction continuation and rejected first ladder concept: Jack must be centered between the rails; left foot never touched a rung; hands must visibly grip the ladder.",
+      "implementation": "Concept/technical proxy only; existing requirements preserved",
+      "requirement_ids": [
+        "DS-ANIMATION-06-002",
+        "DS-ANIMATION-06-003",
+        "DS-ANIMATION-06-005",
+        "DS-ANIMATION-06-013",
+        "DS-ANIMATION-06-014",
+        "DS-ANIMATION-06-016"
       ]
     }
   ]

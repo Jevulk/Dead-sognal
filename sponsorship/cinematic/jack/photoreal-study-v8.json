@@ -1,7 +1,7 @@
 {
   "id": "JACK-PHOTO-08",
   "decision": "JACK-ANIM-04",
-  "status": "private generated movement concept; owner review pending; not production",
+  "status": "owner accepted continuation with environmental and likeness corrections; not final visual or production approval",
   "source_references": [
     "V7 approved triptych",
     "IMG_6979.webp",
@@ -19,5 +19,6 @@
   "export_frames": 69,
   "export_note": "Silent 24fps presentation repeats generated frames; not native motion.",
   "visual_review": "Five sampled frames show walking, short jog with arm swing, deceleration and standing stop. Both boots in view in sampled frames; background and outfit broadly consistent, cap retained. Direction change modest; not a full running cycle. Ground contacts, facial identity, true physics and gameplay not verified.",
-  "remaining": "Owner review; full gait cycle, sharper direction change, contact and physics, production mesh/rig, facial consistency and engine validation."
+  "remaining": "Owner review; full gait cycle, sharper direction change, contact and physics, production mesh/rig, facial consistency and engine validation.",
+  "owner_feedback": "Owner 2026-12-27 directed natural civilian/work clothes before the world is a warzone, independent natural environmental motion and closer original-photo facial likeness. Lock V8 movement direction only, not environmental or facial defects."
 }

@@ -1,0 +1,16 @@
+{
+  "id": "JACK-PHOTO-10",
+  "decision": "JACK-ANIM-06",
+  "status": "rejected ladder visual; archive only",
+  "source_gif_sha256": "10eb19edfb73435ce17055138564b30da8584043fff72350d0c1194388e9ea91",
+  "mobile_mp4_sha256": "184d5a01fed19d6f15098c2a6fce2731440b93c9f51c29e2427319d617fc1164",
+  "source_frames": 16,
+  "source_resolution": [
+    312,
+    312
+  ],
+  "export_duration_seconds": 3.5,
+  "owner_feedback": "Owner 2026-12-28 directed environmental interaction continuation and rejected first ladder concept: Jack must be centered between the rails; left foot never touched a rung; hands must visibly grip the ladder.",
+  "technical_evidence": "sponsorship/cinematic/jack/interaction-transitions/interaction-transition-audit.json",
+  "review": "Initial side approach failed owner contact and alignment criteria. Do not present as approved."
+}
