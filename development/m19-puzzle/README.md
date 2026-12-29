@@ -19,3 +19,6 @@ Normal max 3, Medium max 2, Difficult max 1, never solves, places, rotates, conf
 ## Implementation evidence
 build.py inlines board.json, puzzle-engine.js and authoritative overlay from geography into isolated HTML based on V2 (both earlier prototypes unchanged). make_board.py constructs/verifies unique board; node test.cjs tests actual inline logic: 127 assertions passed including 9 placements/rotation, invalid assembly and retry, objective/ring gating, hint limits, no early link, supply or carrier, checkpoints, both site exits and required actor deaths. Mock DOM not browser, physical iPhone, actual controls, audio or calibrated placement verification. No production game runtime changed; private Command Center republish not claimed. No new paid service or external hosting.
 Next: use human playtests to tune difficulty, optional hints, board usability and latency, then integrate into walkable 3D interior and shared live atlas/player-map renderers; resolve boy name, exact marker and dialogue approval, radio channel, final placements and M19 acceptance before M20.
+
+
+**R8 supersession:** Physical terminal design and hidden token locations now specified in [R8 terminal study](../m19-terminal/README.md). V3 remains historical objective/map/failure evidence, not the current fixture design.

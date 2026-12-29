@@ -2202,6 +2202,62 @@
         "TEST-DS-M19-OBJECTIVE-02",
         "TEST-DS-M19-PUZZLE-02"
       ]
+    },
+    {
+      "id": "DEC-M19-TERMINAL-R8-20261229",
+      "decision": "The Hawthorne Dam communications repair uses nine located metal tokens on a physical fictional communications terminal. The player must collect and precisely order, insert and orient the tokens against both station identifiers and engraved constraints, then power on to receive only global green (correct) or red (incorrect/incomplete) feedback. Power off to retry without penalty; success requires two-way acknowledgement. The boy provides starting clues and optional difficulty-appropriate nudges, never solves or places tokens.",
+      "approval_evidence": {
+        "reference": "2026-12-29 explicit user instruction: physical metal tokens, terminal correct order and orientation, final power-on and green/red, map each component; other recommendations reaffirmed."
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md (M19 R8)",
+      "mission_scene_links": [
+        "development/m19-terminal/README.md",
+        "development/M19_PLAYABLE_SCENE_R6.md"
+      ],
+      "requirement_ids": [
+        "DS-M19-PUZZLE-02"
+      ],
+      "impact_assessment": "Supersedes abstract R7 board appearance only; nine tokens and prior mission, objective, plaques, map and hint constraints retained. Candidate local props no atlas edits. Eli working name inferred from broad assent, exact name confirmation pending.",
+      "affected_artifacts": [
+        "master",
+        "requirements",
+        "storyline",
+        "missions",
+        "dialogue",
+        "atlas",
+        "game_map",
+        "storyboard",
+        "art",
+        "engineering",
+        "tests",
+        "command_center",
+        "marketing_pitch"
+      ],
+      "artifact_links": [
+        {
+          "component": "terminal prototype",
+          "location": "development/m19-terminal/index.html",
+          "status": "isolated logic tested"
+        },
+        {
+          "component": "local prop layout",
+          "location": "development/m19-terminal/terminal.json",
+          "status": "candidate local coordinates verified against room bounds"
+        },
+        {
+          "component": "shared atlas/player map",
+          "location": "development/ashford_geography.json",
+          "status": "unchanged; production consumers pending"
+        }
+      ],
+      "contradictions": [
+        "R7 3x3 presentation superseded; archived prototype retained."
+      ],
+      "verification": "87 isolated logic assertions passed, unique arrangement and all nine prop centers inside existing local room bounds. Browser test could not run (Chromium binary absent); no live game, device or site verification.",
+      "implementation": "isolated scope only",
+      "tests": [
+        "TEST-DS-M19-PUZZLE-02"
+      ]
     }
   ],
   "dialogue_audit": {

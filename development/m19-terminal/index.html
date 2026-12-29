@@ -1,0 +1,331 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Hawthorne Dam | R8 terminal study</title>
+<style>
+*{box-sizing:border-box}body{background:#101615;color:#e7e5d9;font:16px system-ui;margin:0;padding:20px}main{max-width:1100px;margin:auto}h1{font-size:clamp(22px,4vw,35px);margin:0}h2{font-size:18px}small{color:#b9c3b7}button,select{font:inherit;color:#e5e5d9;background:#343c36;border:1px solid #879084;border-radius:5px;padding:10px;min-height:44px;cursor:pointer}button:disabled{opacity:.45;cursor:default}button[aria-pressed=true]{outline:3px solid #d6ae6c}article{padding:15px;border:1px solid #49534c;background:#242b26;border-radius:8px;margin:14px 0}.map{display:grid;grid-template-columns:1fr 1fr;gap:10px}.map svg{width:100%;height:auto;background:#18221e}.panel{width:100%;aspect-ratio:1.5;position:relative;background:linear-gradient(120deg,#767b71,#3c443e 60%,#515952);border:9px ridge #82867b;border-radius:8px;box-shadow:inset 0 0 28px #171d18}.panel .slot{position:absolute;transform:translate(-50%,-50%);width:clamp(43px,9%,85px);height:auto;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#161d1a,#272e29 59%,#899087 61%,#444c46 77%);padding:0;min-height:0;box-shadow:0 3px 5px #111;display:grid;place-items:center}.slot.filled{background:radial-gradient(circle at 30% 30%,#c0c3b6,#747e75 52%,#a4a99d 75%,#3d4840);color:#121b15}.coin{width:95%;height:95%;position:relative;display:grid;place-items:center;font-weight:bold;font-size:clamp(10px,2.2vw,20px);transform:rotate(var(--turn))}.coin span{position:absolute}.coin .n{top:0;left:42%}.coin .e{top:36%;right:0}.coin .s{bottom:0;left:42%}.coin .w{top:36%;left:0}.notch{position:absolute;width:14%;height:14%;border:2px solid #1d261f;background:#c9a968;left:43%;top:1%}.slot::after{content:"";position:absolute;top:-5px;left:46%;width:8%;height:5px;background:#d9bd7e}.lamp{position:absolute;transform:translate(-50%,-50%);width:6%;aspect-ratio:1;border:4px ridge #a3a59a;border-radius:50%;background:#26342c;box-shadow:0 2px 3px #161a18}.red{background:#462d29}.lamp.on.green{background:#83fc92;box-shadow:0 0 17px #82ed89}.lamp.on.red{background:#ff5747;box-shadow:0 0 17px #ff5747}.label{position:absolute;font:700 clamp(8px,1.5vw,14px) system-ui;letter-spacing:.08em;color:#f3e8cb;text-shadow:0 1px #222;white-space:nowrap}.power{position:absolute;left:88%;top:83%;transform:translate(-50%,-50%);font-size:clamp(10px,1.7vw,16px);min-height:35px;padding:6px;white-space:nowrap}.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.inventory button{min-width:64px}.inventory button span{display:block;color:#c0c7b9;font-size:12px}.prop{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:8px 0}.prop button{flex-shrink:0}.status{padding:12px;background:#111a14;border:1px solid #657667;min-height:50px}.status strong{color:#dfbd77}@media(max-width:600px){body{padding:10px}.map{grid-template-columns:1fr}.panel{border-width:5px}.label{letter-spacing:0}.panel .slot{width:12%;max-width:55px}.power{left:87%}.prop{font-size:14px}}</style>
+<main><small>DEAD SIGNAL / M19 BOTH BANKS / isolated design study</small><h1>Hawthorne Dam — communications terminal</h1><p>Recover the nine service tokens, engage the cabinet, and restore the fictional bank-to-bank link. This study starts after the approved postbattle handoff.</p>
+<article><h2>Token search — developer location study</h2><div class="map" id="maps"></div><p><small>Existing 200 m crest connects both banks; maps are separate local views, not atlas edits. Exact token positions shown here for design review only.</small></p><div id="props"></div></article>
+<article><h2>Far-bank relay • room D</h2><p><small>Inspect BANK A and BANK B plaques; select an acquired token, then select a socket. Rotate using the controls below. Switch power on only when ready.</small></p>
+<div class="row"><button id="plaques">Inspect both plaque clues (study)</button></div>
+<div class="panel" id="panel"><svg viewBox="0 0 100 100" preserveAspectRatio="none" style="position:absolute;width:100%;height:100%;pointer-events:none"><path d="M 3 23 H 68 V 69 H 3" fill="none" stroke="#252d28" stroke-width="3"/><path d="M 3 23 H 68 V 69 H 3" fill="none" stroke="#b9a46b" stroke-width=".9"/><path d="M 55 20 v6 M 55 66 v6" stroke="#ebc783" stroke-width=".8"/></svg>
+<span class="label" style="left:2%;top:6%">HAWTHORNE / LINK RELAY</span><span class="label" style="left:2%;top:33%">BANK A ○ ═</span><span class="label" style="left:2%;top:85%">BANK B △ ≡</span><span class="label" style="left:80%;top:5%">LINK STATUS</span><span class="label" style="left:81%;top:25%">OK</span><span class="label" style="left:91%;top:25%">ERR</span><span class="label" style="left:57%;top:17%">△</span><span class="label" style="left:58%;top:72%">□</span><div id="green" class="lamp green" style="left:86%;top:18%"></div><div id="red" class="lamp red" style="left:93%;top:18%"></div><button class="power" id="switch">POWER OFF</button><div id="slots"></div></div>
+<div class="row inventory" id="inventory"></div><div class="row"><button id="rot">Rotate selected 90°</button><button id="remove">Remove selected</button><select id="mode" aria-label="Difficulty"><option value="normal">Normal</option><option value="medium">Medium</option><option value="difficult">Difficult</option></select><button id="hint">Read boy’s note</button><button id="ack">Confirm both banks</button><button id="reset">Reset study</button></div><p class="status" id="status" role="status">Awaiting token recovery.</p></article><small>Technical prototype only — no actual dam operations, no production map or game runtime changes.</small></main>
+<script>
+const data={
+  "status": "authored candidate local placement design; no atlas geometry changes",
+  "terminal": {
+    "room": "D",
+    "xy": [
+      219,
+      -12
+    ],
+    "face": "toward I3 approach",
+    "bankB": "I3 entry plaque",
+    "lamps": {
+      "green": [
+        86,
+        18
+      ],
+      "red": [
+        93,
+        18
+      ]
+    },
+    "power": [
+      88,
+      83
+    ],
+    "units": "panel percent"
+  },
+  "slots": [
+    {
+      "id": 1,
+      "xy": [
+        14,
+        23
+      ],
+      "entry": 3,
+      "exit": 1,
+      "notch": 0
+    },
+    {
+      "id": 2,
+      "xy": [
+        32,
+        23
+      ],
+      "entry": 3,
+      "exit": 1,
+      "notch": 0
+    },
+    {
+      "id": 3,
+      "xy": [
+        50,
+        23
+      ],
+      "entry": 3,
+      "exit": 1,
+      "notch": 0,
+      "boundaryOut": "triangle"
+    },
+    {
+      "id": 4,
+      "xy": [
+        68,
+        23
+      ],
+      "entry": 3,
+      "exit": 2,
+      "notch": 0
+    },
+    {
+      "id": 5,
+      "xy": [
+        68,
+        46
+      ],
+      "entry": 0,
+      "exit": 2,
+      "notch": 0
+    },
+    {
+      "id": 6,
+      "xy": [
+        68,
+        69
+      ],
+      "entry": 0,
+      "exit": 3,
+      "notch": 0,
+      "boundaryOut": "square"
+    },
+    {
+      "id": 7,
+      "xy": [
+        50,
+        69
+      ],
+      "entry": 1,
+      "exit": 3,
+      "notch": 0
+    },
+    {
+      "id": 8,
+      "xy": [
+        32,
+        69
+      ],
+      "entry": 1,
+      "exit": 3,
+      "notch": 0
+    },
+    {
+      "id": 9,
+      "xy": [
+        14,
+        69
+      ],
+      "entry": 1,
+      "exit": 3,
+      "notch": 0
+    }
+  ],
+  "tokens": [
+    {
+      "id": "A",
+      "entry": 1,
+      "exit": 0,
+      "inGlyph": "triangle",
+      "outGlyph": "ring",
+      "notch": 2,
+      "location": {
+        "room": "P",
+        "xy": [
+          -10,
+          -14
+        ],
+        "prop": "Idle supply trolley tray",
+        "clue": "Loose token-shaped recess in tray; after battle only."
+      }
+    },
+    {
+      "id": "B",
+      "entry": 3,
+      "exit": 1,
+      "inGlyph": "wave",
+      "outGlyph": "star",
+      "notch": 2,
+      "location": {
+        "room": "D",
+        "xy": [
+          221,
+          -15
+        ],
+        "prop": "Spare-parts drawer below counter",
+        "clue": "Empty circular impression inside drawer."
+      }
+    },
+    {
+      "id": "C",
+      "entry": 3,
+      "exit": 1,
+      "inGlyph": "wave",
+      "outGlyph": "ring",
+      "notch": 0,
+      "location": {
+        "room": "B",
+        "xy": [
+          -35,
+          -11
+        ],
+        "prop": "Shallow drawer of labelled spares",
+        "clue": "Faded spare-parts label."
+      }
+    },
+    {
+      "id": "D",
+      "entry": 0,
+      "exit": 3,
+      "inGlyph": "cross",
+      "outGlyph": "square",
+      "notch": 0,
+      "location": {
+        "room": "DE",
+        "xy": [
+          211,
+          -16
+        ],
+        "prop": "Small wall parts cabinet",
+        "clue": "Worn communications inventory label."
+      }
+    },
+    {
+      "id": "E",
+      "entry": 0,
+      "exit": 2,
+      "inGlyph": "star",
+      "outGlyph": "B",
+      "notch": 3,
+      "location": {
+        "room": "DV",
+        "xy": [
+          227,
+          -15
+        ],
+        "prop": "Worker B\u2019s parts case",
+        "clue": "Worker B identifies the case; Jack retrieves token."
+      }
+    },
+    {
+      "id": "F",
+      "entry": 0,
+      "exit": 2,
+      "inGlyph": "ring",
+      "outGlyph": "triangle",
+      "notch": 1,
+      "location": {
+        "room": "H",
+        "xy": [
+          -29,
+          -20
+        ],
+        "prop": "Canvas tool pouch on shelf",
+        "clue": "Discarded communications service tag."
+      }
+    },
+    {
+      "id": "G",
+      "entry": 2,
+      "exit": 0,
+      "inGlyph": "square",
+      "outGlyph": "wave",
+      "notch": 1,
+      "location": {
+        "room": "D",
+        "xy": [
+          215,
+          -15
+        ],
+        "prop": "Worktable beneath folded rag",
+        "clue": "Metal edge catches light."
+      }
+    },
+    {
+      "id": "H",
+      "entry": 2,
+      "exit": 0,
+      "inGlyph": "A",
+      "outGlyph": "wave",
+      "notch": 3,
+      "location": {
+        "room": "B",
+        "xy": [
+          -42,
+          -15
+        ],
+        "prop": "Bench parts tin",
+        "clue": "Boy points to the tin; Jack retrieves it."
+      }
+    },
+    {
+      "id": "I",
+      "entry": 3,
+      "exit": 1,
+      "inGlyph": "ring",
+      "outGlyph": "cross",
+      "notch": 3,
+      "location": {
+        "room": "DE",
+        "xy": [
+          209,
+          -9
+        ],
+        "prop": "Inspection desk document tray",
+        "clue": "Old relay inspection sheet."
+      }
+    }
+  ],
+  "endpoints": [
+    "A",
+    "B"
+  ],
+  "legend": {
+    "A": "\u25cb \u2550",
+    "B": "\u25b3 \u2261",
+    "wave": "\u2248",
+    "ring": "\u25cb",
+    "triangle": "\u25b3",
+    "cross": "\u271a",
+    "square": "\u25a1",
+    "star": "\u2726"
+  }
+}
+;const layout={"status": "provisional local metric blockout; not surveyed geometry or an atlas revision", "source": "M19_PLAYABLE_SCENE_R6.md, M19_HAWTHORNE_DAM_DESIGN.md, m19-floorplan/draw_floorplan_r3.py", "units": "metres", "coordinate_system": "relative x near to far, y upstream positive, z crest level 0; no geographic coordinates", "crest_span": 200, "crest_width": 9, "visible_height": 50, "human_proxy_height": 1.8, "human_proxy_note": "unapproved generic scale reference, not Jack's measured height", "rooms": [{"id": "A", "name": "Supply forecourt", "rect": [-66, -25, -48, 6], "height": 0.1, "color": "#697c65"}, {"id": "B", "name": "Workshop", "rect": [-48, -23, -33, -9], "height": 4, "color": "#7193a0"}, {"id": "E2", "name": "Safe room", "rect": [-48, -36, -33, -25], "height": 3.4, "color": "#7fa68a"}, {"id": "H", "name": "Service hall", "rect": [-33, -36, -25, -9], "height": 4, "color": "#92a5aa"}, {"id": "P", "name": "Powerhouse", "rect": [-25, -36, -3, -9], "height": 8, "color": "#a98e75"}, {"id": "L", "name": "Near crest landing", "rect": [-3, -18, 0, 5], "height": 0.1, "color": "#86928d"}, {"id": "C", "name": "Crest", "rect": [0, -4.5, 200, 4.5], "height": 0.1, "color": "#98a0a1"}, {"id": "F", "name": "Far crest road", "rect": [200, -6, 240, 6], "height": 0.1, "color": "#86928d"}, {"id": "DE", "name": "Relay inspection", "rect": [207, -18, 213, -6], "height": 3.5, "color": "#b1a486"}, {"id": "D", "name": "Relay communications", "rect": [213, -18, 224, -6], "height": 3.5, "color": "#b3a17c"}, {"id": "DV", "name": "Receiving vestibule", "rect": [224, -18, 230, -6], "height": 3.5, "color": "#9daa8c"}, {"id": "R", "name": "Near-bank road", "rect": [-66, -4.5, 0, 4.5], "height": 0.1, "color": "#86928d"}, {"id": "NA", "name": "Inspection apron", "rect": [-48, -9, -25, -4.5], "height": 0.1, "color": "#87928d"}, {"id": "NE", "name": "Near service path", "rect": [-53, -36, -48, -25], "height": 0.1, "color": "#87928d"}, {"id": "FE", "name": "Far service path", "rect": [230, -18, 235, -6], "height": 0.1, "color": "#87928d"}], "opening_candidates": {"E1": {"at": [-48, -15], "clear_width": 2.4, "connects": ["A", "B"]}, "I1": {"at": [-33, -15], "clear_width": 2, "connects": ["B", "H"]}, "E2": {"at": [-33, -30], "clear_width": 1.8, "connects": ["H", "E2"]}, "E4": {"at": [-48, -30], "clear_width": 1.8, "connects": ["E2", "outside near service path"]}, "I2": {"at": [-25, -17], "clear_width": 2.5, "connects": ["H", "P"]}, "E3": {"at": [-3, -15], "clear_width": 3, "connects": ["P", "L"]}, "E5": {"at": [200, 0], "clear_width": 9, "connects": ["C", "F"]}, "E6": {"at": [240, 0], "clear_width": 9, "connects": ["F", "existing road"]}, "E7": {"at": [210, -6], "clear_width": 2, "connects": ["F", "DE"]}, "I3": {"at": [213, -12], "clear_width": 1.5, "connects": ["DE", "D"]}, "I4": {"at": [224, -12], "clear_width": 1.5, "connects": ["D", "DV"]}, "E8": {"at": [230, -12], "clear_width": 1.8, "connects": ["DV", "outside far service path"]}, "I5": {"at": [-30, -9], "clear_width": 2, "connects": ["H", "inspection apron (candidate only)"], "status": "new candidate opening, not approved; if rejected reroute via E1"}}, "anchors": {"worker_A": [-55, -15], "workshop_bench": [-42, -15], "inspection_point": [-36, -8], "shelter": [-40, -30], "powerhouse": [-14, -17], "watcher": [5, 0], "near_crest": [0, 0], "far_crest": [200, 0], "relay_terminal": [219, -12], "worker_B": [227, -12], "farewell": [-55, -15]}, "candidate_paths": {"arrival_to_bench": [[-55, -15], [-48, -15], [-42, -15]], "bench_to_inspection": [[-42, -15], [-33, -15], [-30, -15], [-30, -9], [-36, -8]], "protected_withdrawal": [[-36, -8], [-30, -9], [-30, -15], [-30, -30], [-33, -30], [-40, -30]], "shelter_to_bench": [[-40, -30], [-33, -30], [-30, -30], [-30, -15], [-33, -15], [-42, -15]], "bench_to_relay": [[-42, -15], [-33, -15], [-30, -15], [-30, -17], [-25, -17], [-14, -17], [-3, -15], [-1, -15], [-1, 0], [0, 0], [200, 0], [210, 0], [210, -6], [210, -12], [213, -12], [219, -12]], "relay_to_farewell": [[219, -12], [213, -12], [210, -12], [210, -6], [210, 0], [200, 0], [0, 0], [-55, 0], [-55, -15]]}, "notes": ["Openings and proxy human scale are candidate design values, not approved engineering dimensions.", "Inspection point is just outside the workshop/hall, protected people remain adult supervised; real warning range/occlusion pending.", "E4 and E8 remain candidate secondary personnel egress paths; no actual geographic route or new bridge is established.", "Water and dam body are visual-only; no water control/power operation or functional facility engineering.", "Enemy navigation and combat routes not optimized here; only civilian/player story adjacency and scale.", "I5 is an unapproved candidate hall-to-inspection opening, a local alternative to using E1. Do not merge into canonical geometry until reviewed."]};
+// Fictional token system; no real communications or dam controls.
+function terminalEngine(data){
+ const byId = Object.fromEntries(data.tokens.map(t=>[t.id,t]));
+ const fresh=()=>({found:[],cells:Array(9).fill(null),turns:{},power:false,result:'off',ack:false,hints:0});
+ const find=(s,id)=>{if(s.power||!byId[id]||s.found.includes(id))return false;s.found.push(id);s.turns[id]=0;return true};
+ const place=(s,i,id)=>{if(s.power||!Number.isInteger(i)||i<0||i>=9||!s.found.includes(id))return false;let old=s.cells.indexOf(id);if(old>=0)s.cells[old]=s.cells[i];s.cells[i]=id;return true};
+ const remove=(s,i)=>{if(s.power||!Number.isInteger(i)||i<0||i>=9)return false;s.cells[i]=null;return true};
+ const rotate=(s,id)=>{if(s.power||!s.found.includes(id))return false;s.turns[id]=(s.turns[id]+1)%4;return true};
+ function matches(t,slot,r,prev){return t.inGlyph===prev&&(t.entry+r)%4===slot.entry&&(t.exit+r)%4===slot.exit&&(t.notch+r)%4===slot.notch&&(!slot.boundaryOut||t.outGlyph===slot.boundaryOut)}
+ function valid(s){let prev=data.endpoints[0];if(new Set(s.cells).size!==9)return false;for(let i=0;i<9;i++){let t=byId[s.cells[i]];if(!t||!s.found.includes(t.id)||!matches(t,data.slots[i],s.turns[t.id],prev))return false;prev=t.outGlyph}return prev===data.endpoints[1]}
+ function toggle(s){if(s.ack)return false;if(s.power){s.power=false;s.result='off'}else{s.power=true;s.result=valid(s)?'green':'red'}return true}
+ function ack(s){if(s.result!=='green'||!s.power)return false;s.ack=true;return true}
+ let notes=['Start with the two bank marks Walter showed us.','Follow the engraved line. The marks facing one another should agree.','Check the little index notch on each piece against its socket. A piece can fit but be turned wrong.'];
+ function hint(s,mode){let n=mode==='difficult'?1:mode==='medium'?2:3;return s.hints<n?notes[s.hints++]:null}
+ function solve(){let out=[];function walk(i,prev,used,arr){if(i===9){if(prev===data.endpoints[1])out.push(arr);return}for(let t of data.tokens){if(used.includes(t.id))continue;for(let r=0;r<4;r++)if(matches(t,data.slots[i],r,prev))walk(i+1,t.outGlyph,[...used,t.id],[...arr,[t.id,r]])}}walk(0,data.endpoints[0],[],[]);return out}
+ return {fresh,find,place,remove,rotate,valid,toggle,ack,hint,solve};
+}
+if(typeof module!=='undefined')module.exports=terminalEngine;
+
+const e=terminalEngine(data);let s=e.fresh(),selected=null,identified=false,msg='Awaiting token recovery.';
+const $=id=>document.getElementById(id),g=data.legend;
+function renderMaps(){for(let [name,bounds,rooms] of [['NEAR BANK',[-50,-37,48,31],['B','H','P','E2']],['FAR BANK',[206,-19,25,14],['DE','D','DV']]]){let [x,y,w,h]=bounds;let content=layout.rooms.filter(r=>rooms.includes(r.id)).map(r=>{let [a,b,c,d]=r.rect;return '<rect x="'+a+'" y="'+b+'" width="'+(c-a)+'" height="'+(d-b)+'" fill="#435348" stroke="#a0ae99" stroke-width=".12"/><text x="'+(a+.4)+'" y="'+(b+1.2)+'" font-size=".95" fill="#fff">'+r.id+'</text>'}).join('');for(let t of data.tokens.filter(t=>rooms.includes(t.location.room))){let [a,b]=t.location.xy;content+='<circle cx="'+a+'" cy="'+b+'" r=".65" fill="#d9b571"/><text x="'+a+'" y="'+(b+.3)+'" text-anchor="middle" font-size=".9" fill="#17201a">'+t.id+'</text>'}if(name==='FAR BANK')content+='<rect x="218" y="-12.7" width="2" height="1.4" fill="#e4edd2"/><text x="219" y="-10.5" text-anchor="middle" font-size=".8" fill="#fff">TERMINAL</text>';let div=document.createElement('div');div.innerHTML='<small>'+name+'</small><svg viewBox="'+bounds.join(' ')+'">'+content+'</svg>';$('maps').append(div)}}
+function coin(t,r){let side=['n','e','s','w'];return '<div class="coin" style="--turn:'+(r*90)+'deg"><i class="notch" style="transform:rotate('+(t.notch*90)+'deg);transform-origin:50% 350%"></i><span class="'+side[t.entry]+'">'+g[t.inGlyph]+'</span><span class="'+side[t.exit]+'">'+g[t.outGlyph]+'</span>'+t.id+'</div>'}
+function render(){ $('props').innerHTML=data.tokens.slice().sort((a,b)=>(['B','H','P','DE','D','DV'].indexOf(a.location.room)-['B','H','P','DE','D','DV'].indexOf(b.location.room))).map(t=>'<div class="prop"><span><b>'+t.location.room+' · '+t.location.prop+'</b><br><small>'+t.location.clue+'</small></span><button data-find="'+t.id+'" '+(s.found.includes(t.id)||s.power?'disabled':'')+'>'+(s.found.includes(t.id)?'Recovered':'Inspect')+'</button></div>').join('');
+$('inventory').innerHTML=s.found.map(id=>{let t=data.tokens.find(x=>x.id===id);return '<button data-select="'+id+'" aria-pressed="'+(selected===id)+'" '+(s.power?'disabled':'')+'>'+id+' <small>'+g[t.inGlyph]+' → '+g[t.outGlyph]+'</small><span>'+(s.turns[id]*90)+'°'+(s.cells.includes(id)?' · seated':'')+'</span></button>'}).join('');
+$('slots').innerHTML=data.slots.map((v,i)=>{let t=data.tokens.find(t=>t.id===s.cells[i]);return '<button class="slot '+(t?'filled':'')+'" data-slot="'+i+'" style="left:'+v.xy[0]+'%;top:'+v.xy[1]+'%" aria-label="Socket '+(i+1)+' '+(t?t.id:'empty')+'" '+(!identified||s.power?'disabled':'')+'>'+ (t?coin(t,s.turns[t.id]):'<span style="color:#c1c4b3">·</span>')+'</button>'}).join('');
+$('green').classList.toggle('on',s.result==='green');$('red').classList.toggle('on',s.result==='red');$('switch').textContent=s.power?'POWER ON':'POWER OFF';$('switch').disabled=!identified||s.ack;$('rot').disabled=!selected||s.power;$('remove').disabled=!selected||!s.cells.includes(selected)||s.power;$('ack').disabled=s.result!=='green'||s.ack;$('plaques').disabled=identified;$('mode').disabled=s.hints>0;$('status').textContent=s.found.length+'/9 recovered · '+(s.ack?'BOTH BANKS CONFIRMED':s.result==='green'?'GREEN — local link ready; confirm both banks':s.result==='red'?'RED — connection not established; power off to retry':msg)}
+document.addEventListener('click',ev=>{let b=ev.target.closest('button');if(!b||b.disabled)return;let d=b.dataset;if(d.find){e.find(s,d.find);msg='Token recovered.'}if(d.select){selected=d.select;msg='Select a socket.'}if(d.slot!=null){if(selected)e.place(s,+d.slot,selected);else selected=s.cells[+d.slot];msg='Align token with the engraved route.'}if(b.id==='plaques'){identified=true;msg='Bank A ○ ═ and Bank B △ ≡ recorded.'}if(b.id==='rot')e.rotate(s,selected);if(b.id==='remove')e.remove(s,s.cells.indexOf(selected));if(b.id==='switch'){e.toggle(s);msg='Power isolated; adjust tokens.'}if(b.id==='ack')e.ack(s);if(b.id==='hint')msg=e.hint(s,$('mode').value)||'No further hints.';if(b.id==='reset'){s=e.fresh();selected=null;identified=false;msg='Awaiting token recovery.'}render()});renderMaps();render();
+</script></html>

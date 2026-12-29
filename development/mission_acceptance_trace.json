@@ -999,8 +999,8 @@
       },
       {
         "id": "DS-M19-PUZZLE-02",
-        "case": "R7",
-        "expected": "Test clue gating, unique valid arrangement, rotations and placement, invalid/no completion, retry, no hint solution or auto-placement, optional Normal/Medium/Difficult limits, local-test and acknowledgment gating; human difficulty and production UI acceptance pending."
+        "case": "R8",
+        "expected": "Verify nine unique discoverable tokens in mapped props, precise sequence/orientation, no validation while off, red on incorrect/incomplete power-on, green only on valid power-on, manual retry, no auto-placement or hint solution, two-way acknowledgment, preserved checkpoint/mission/map gates; human difficulty, physical UI and production acceptance pending."
       }
     ],
     "remaining": "Graybox, runtime acceptance, source geometry, exact dialogue and marker approval, integration",
@@ -1041,6 +1041,16 @@
       "map": "development/ashford_geography.json objectiveOverlays.M19-REPAIR-COMMS",
       "verification": "127 assertions; one complete arrangement; no actual browser/physical iPhone or production integration",
       "remaining": "Human difficulty test, exact boy name and working hint/board dialogue review, actual map consumer synchronization, channel verification and 3D physical integration."
+    },
+    "terminal_r8": {
+      "status": "owner-approved physical terminal direction; authored placement study; logic tested",
+      "source": "development/m19-terminal/README.md",
+      "prototype": "development/m19-terminal/index.html",
+      "layout": "development/m19-terminal/terminal.json",
+      "test": "development/m19-terminal/test.cjs",
+      "map": "development/ashford_geography.json objectiveOverlays.M19-REPAIR-COMMS unchanged",
+      "verification": "87 isolated logic assertions passed, unique arrangement and all nine prop centers inside existing local room bounds. Browser test could not run (Chromium binary absent); no live game, device or site verification.",
+      "remaining": "Walkable scene, pickup/checkpoint integration, exact art/voice/character name, human/device acceptance, shared rendered map and Command Center republication."
     }
   }
 }

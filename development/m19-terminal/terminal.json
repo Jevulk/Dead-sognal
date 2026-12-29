@@ -1,0 +1,290 @@
+{
+  "status": "authored candidate local placement design; no atlas geometry changes",
+  "terminal": {
+    "room": "D",
+    "xy": [
+      219,
+      -12
+    ],
+    "face": "toward I3 approach",
+    "bankB": "I3 entry plaque",
+    "lamps": {
+      "green": [
+        86,
+        18
+      ],
+      "red": [
+        93,
+        18
+      ]
+    },
+    "power": [
+      88,
+      83
+    ],
+    "units": "panel percent"
+  },
+  "slots": [
+    {
+      "id": 1,
+      "xy": [
+        14,
+        23
+      ],
+      "entry": 3,
+      "exit": 1,
+      "notch": 0
+    },
+    {
+      "id": 2,
+      "xy": [
+        32,
+        23
+      ],
+      "entry": 3,
+      "exit": 1,
+      "notch": 0
+    },
+    {
+      "id": 3,
+      "xy": [
+        50,
+        23
+      ],
+      "entry": 3,
+      "exit": 1,
+      "notch": 0,
+      "boundaryOut": "triangle"
+    },
+    {
+      "id": 4,
+      "xy": [
+        68,
+        23
+      ],
+      "entry": 3,
+      "exit": 2,
+      "notch": 0
+    },
+    {
+      "id": 5,
+      "xy": [
+        68,
+        46
+      ],
+      "entry": 0,
+      "exit": 2,
+      "notch": 0
+    },
+    {
+      "id": 6,
+      "xy": [
+        68,
+        69
+      ],
+      "entry": 0,
+      "exit": 3,
+      "notch": 0,
+      "boundaryOut": "square"
+    },
+    {
+      "id": 7,
+      "xy": [
+        50,
+        69
+      ],
+      "entry": 1,
+      "exit": 3,
+      "notch": 0
+    },
+    {
+      "id": 8,
+      "xy": [
+        32,
+        69
+      ],
+      "entry": 1,
+      "exit": 3,
+      "notch": 0
+    },
+    {
+      "id": 9,
+      "xy": [
+        14,
+        69
+      ],
+      "entry": 1,
+      "exit": 3,
+      "notch": 0
+    }
+  ],
+  "tokens": [
+    {
+      "id": "A",
+      "entry": 1,
+      "exit": 0,
+      "inGlyph": "triangle",
+      "outGlyph": "ring",
+      "notch": 2,
+      "location": {
+        "room": "P",
+        "xy": [
+          -10,
+          -14
+        ],
+        "prop": "Idle supply trolley tray",
+        "clue": "Loose token-shaped recess in tray; after battle only."
+      }
+    },
+    {
+      "id": "B",
+      "entry": 3,
+      "exit": 1,
+      "inGlyph": "wave",
+      "outGlyph": "star",
+      "notch": 2,
+      "location": {
+        "room": "D",
+        "xy": [
+          221,
+          -15
+        ],
+        "prop": "Spare-parts drawer below counter",
+        "clue": "Empty circular impression inside drawer."
+      }
+    },
+    {
+      "id": "C",
+      "entry": 3,
+      "exit": 1,
+      "inGlyph": "wave",
+      "outGlyph": "ring",
+      "notch": 0,
+      "location": {
+        "room": "B",
+        "xy": [
+          -35,
+          -11
+        ],
+        "prop": "Shallow drawer of labelled spares",
+        "clue": "Faded spare-parts label."
+      }
+    },
+    {
+      "id": "D",
+      "entry": 0,
+      "exit": 3,
+      "inGlyph": "cross",
+      "outGlyph": "square",
+      "notch": 0,
+      "location": {
+        "room": "DE",
+        "xy": [
+          211,
+          -16
+        ],
+        "prop": "Small wall parts cabinet",
+        "clue": "Worn communications inventory label."
+      }
+    },
+    {
+      "id": "E",
+      "entry": 0,
+      "exit": 2,
+      "inGlyph": "star",
+      "outGlyph": "B",
+      "notch": 3,
+      "location": {
+        "room": "DV",
+        "xy": [
+          227,
+          -15
+        ],
+        "prop": "Worker B\u2019s parts case",
+        "clue": "Worker B identifies the case; Jack retrieves token."
+      }
+    },
+    {
+      "id": "F",
+      "entry": 0,
+      "exit": 2,
+      "inGlyph": "ring",
+      "outGlyph": "triangle",
+      "notch": 1,
+      "location": {
+        "room": "H",
+        "xy": [
+          -29,
+          -20
+        ],
+        "prop": "Canvas tool pouch on shelf",
+        "clue": "Discarded communications service tag."
+      }
+    },
+    {
+      "id": "G",
+      "entry": 2,
+      "exit": 0,
+      "inGlyph": "square",
+      "outGlyph": "wave",
+      "notch": 1,
+      "location": {
+        "room": "D",
+        "xy": [
+          215,
+          -15
+        ],
+        "prop": "Worktable beneath folded rag",
+        "clue": "Metal edge catches light."
+      }
+    },
+    {
+      "id": "H",
+      "entry": 2,
+      "exit": 0,
+      "inGlyph": "A",
+      "outGlyph": "wave",
+      "notch": 3,
+      "location": {
+        "room": "B",
+        "xy": [
+          -42,
+          -15
+        ],
+        "prop": "Bench parts tin",
+        "clue": "Boy points to the tin; Jack retrieves it."
+      }
+    },
+    {
+      "id": "I",
+      "entry": 3,
+      "exit": 1,
+      "inGlyph": "ring",
+      "outGlyph": "cross",
+      "notch": 3,
+      "location": {
+        "room": "DE",
+        "xy": [
+          209,
+          -9
+        ],
+        "prop": "Inspection desk document tray",
+        "clue": "Old relay inspection sheet."
+      }
+    }
+  ],
+  "endpoints": [
+    "A",
+    "B"
+  ],
+  "legend": {
+    "A": "\u25cb \u2550",
+    "B": "\u25b3 \u2261",
+    "wave": "\u2248",
+    "ring": "\u25cb",
+    "triangle": "\u25b3",
+    "cross": "\u271a",
+    "square": "\u25a1",
+    "star": "\u2726"
+  }
+}

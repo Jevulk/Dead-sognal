@@ -2009,6 +2009,16 @@
       "map": "development/ashford_geography.json objectiveOverlays.M19-REPAIR-COMMS",
       "verification": "127 assertions; one complete arrangement; no actual browser/physical iPhone or production integration",
       "remaining": "Human difficulty test, exact boy name and working hint/board dialogue review, actual map consumer synchronization, channel verification and 3D physical integration."
+    },
+    "terminal_r8": {
+      "status": "owner-approved physical terminal direction; authored placement study; logic tested",
+      "source": "development/m19-terminal/README.md",
+      "prototype": "development/m19-terminal/index.html",
+      "layout": "development/m19-terminal/terminal.json",
+      "test": "development/m19-terminal/test.cjs",
+      "map": "development/ashford_geography.json objectiveOverlays.M19-REPAIR-COMMS unchanged",
+      "verification": "87 isolated logic assertions passed, unique arrangement and all nine prop centers inside existing local room bounds. Browser test could not run (Chromium binary absent); no live game, device or site verification.",
+      "remaining": "Walkable scene, pickup/checkpoint integration, exact art/voice/character name, human/device acceptance, shared rendered map and Command Center republication."
     }
   }
 }
