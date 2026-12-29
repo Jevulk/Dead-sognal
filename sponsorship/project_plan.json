@@ -1707,6 +1707,12 @@
         "status": "image-generated concept only; hand contact, likeness, actual 4K, rig integration and production open",
         "existing_actions": 86,
         "new_actions": 0
+      },
+      "interaction_corrections_v25": {
+        "evidence": "sponsorship/cinematic/jack/interaction-corrections-v25/technical-evidence-v25.json",
+        "status": "provisional independent exit and visual grip correction; prior pickup exit and door grip rejected; chain rebuild and entry review pending",
+        "existing_actions": 86,
+        "new_actions": 1
       }
     }
   }

@@ -1,0 +1,88 @@
+{
+  "status": "PASS: reopened marker, hinge and sampled centerline tests only",
+  "existing_actions_unchanged": 86,
+  "new_provisional_actions": 1,
+  "total_actions": 87,
+  "actions": {
+    "Forward exit": {
+      "samples": 1121,
+      "head_foot_cross_seconds": {
+        "head": 2.105,
+        "left_foot": 2.185
+      },
+      "head_foot_cross_offset_seconds": 0.08000000000000007,
+      "minimum_forward_dot": 0.04997916519641876,
+      "max_forward_lean_degrees": 25.783018598009907,
+      "duration_seconds": 5.6,
+      "max_pose_error_m": 2.4437904357910156e-05,
+      "max_contact_error_m": 3.488272401904948e-07,
+      "max_planted_foot_drift_m": 1.788527352237374e-07,
+      "max_angle_error_rad": 5.829090943265669e-08,
+      "max_hinge_driver_error_rad": 0.0,
+      "max_seat_marker_height_error_m": 9.775161746716776e-08,
+      "max_board_marker_height_error_m": 1.1801719668191879e-07,
+      "max_floor_marker_height_error_m": 8.106231685900411e-08,
+      "max_chassis_driver_error_m": 9.300867125083823e-10,
+      "max_compression_m": 0.019999999552965164,
+      "sampled_door_panel_centerline_margin_m": 0.04346907138824463,
+      "doorway_centerline_margins_m": {
+        "sill": 0.02831549704074865,
+        "roof": 0.09091090247035027,
+        "rear": 0.24159463882446286,
+        "front": 0.31079586744308474
+      },
+      "contact_intervals_normalized": {
+        "floor": [
+          0.0,
+          0.48928571428571427
+        ],
+        "inner_handle": [
+          0.08035714285714286,
+          0.18928571428571428
+        ],
+        "board": [
+          0.5,
+          0.8196428571428571
+        ],
+        "ground": [
+          0.8107142857142857,
+          1.0
+        ]
+      },
+      "support_types": [
+        "board",
+        "floor",
+        "ground",
+        "inner_handle"
+      ]
+    }
+  },
+  "limitations": [
+    "illustrative fixture; independent exit, door remains open for isolated test; old entry unchanged",
+    "head tip and leading left foot marker cross side plane, not entire body volume",
+    "no skinned hand grip, mesh clearance, dynamic balance or photoreal gameplay verification"
+  ],
+  "review": "V25 independent pickup exit replaces the rejected reversed entry exit in V20 and V22; 87 saved actions, 86 unchanged. Head-tip and left boot marker cross aperture at 2.105 and 2.185 seconds (0.08 s offset), forward lean 25.8 degrees, sampled centerline clearances only. Truck entry remains historical and requires review; continuous chain not yet rebuilt. Door V24 close-up upside-down hand rejected. V25 image-generated door correction: hand approaches, fingers enclose knob while closed, then door opens; 12 native 352-square frames, 720-square mobile export; apparent grip more natural but not rigged or native 4K, exact likeness and motion physics unverified. No final visual acceptance.",
+  "door_visual": {
+    "source_dimensions": [
+      352,
+      352
+    ],
+    "native_frames": 12,
+    "review": "Contact-sheet visual: fingers wrap knob in frame 4, door gap first clearly visible frame 8; still no anatomical rig verification or exact likeness."
+  },
+  "owner_correction": "Owner 2026-12-28: truck exit should rotate toward door, lean forward and duck slightly given truck headroom; head and left exit together (interpreted as leading left leg). Door handle must be grasped before movement; prior close-up hand was upside down. Rejected prior pickup entry/exit model as shown, specifically reversed exit; prior door grip rejected. Approve design correction, not implementation.",
+  "pickup_preview": {
+    "filename": "DEAD-SIGNAL-Jack-Pickup-Forward-Exit-v25.mp4",
+    "sha256": "04e1a799f2bb25492640ac895acbca68d1337b099f136d2c41374de86bad3340"
+  },
+  "door_preview": {
+    "filename": "DEAD-SIGNAL-Jack-Door-Grip-Correction-v25.mp4",
+    "sha256": "ea7a3f183e8163139efbe8b59b167cdc2924444211b959febef3b5c0659af379"
+  },
+  "pickup_source": {
+    "filename": "DEAD-SIGNAL-Jack-Pickup-Forward-Exit-v25.zip",
+    "sha256": "3699808348c0b085718a07eb22dcb2528d5eb1cc4e7bb25920c057df9ff8e510"
+  },
+  "owner_review": "Owner 2026-12-28 requires forward-pivot pickup exit with head/leading left leg clearing together (interpretation), slight forward duck, and anatomically natural hand grasp before door movement. Prior pickup exit and V24 grip rejected; no visual or production sign-off inferred."
+}
