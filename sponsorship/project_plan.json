@@ -1701,6 +1701,12 @@
         "total_actions": 86,
         "samples": 4576,
         "status": "saved pose, fixture, bridge contact and geometric joins passed; velocity, visual and production open"
+      },
+      "photoreal_door_v23": {
+        "evidence": "sponsorship/cinematic/jack/photoreal-door-v23/technical-evidence-v23.json",
+        "status": "image-generated concept only; hand contact, likeness, actual 4K, rig integration and production open",
+        "existing_actions": 86,
+        "new_actions": 0
       }
     }
   }
