@@ -14971,10 +14971,23 @@
       "mission": null,
       "scene_evidence_id": null,
       "classification": "cinematic_infrastructure",
-      "status": "in_progress",
+      "status": "blocked",
       "blocker": "Production quality, continuous transitions, approved photoreal assets, audio and actual allowance measurement open",
       "feature": "Reusable cinematic production pipeline",
-      "acceptance": "Given an authorized library and scene recipe, assemble technical preview without source mutation; reuse verified cached shots when unchanged, reject blocked assets and premature production; final 4K only after approval and verification."
+      "acceptance": "Given an authorized library and scene recipe, assemble technical preview without source mutation; reuse verified cached shots when unchanged, reject blocked assets and premature production; final 4K only after approval and verification.",
+      "assignment": {
+        "id": "ENG-DS-CINEMATIC-PIPELINE-001",
+        "state": "draft",
+        "action": "Extend V1 technical preview prototype to approved production pipeline, including validated continuity, photoreal and audio gates.",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-CINEMATIC-PIPELINE-001",
+        "state": "draft",
+        "method": "V1 cache/recipe tests passed; production acceptance cases planned",
+        "expected": "Given an authorized library and scene recipe, assemble technical preview without source mutation; reuse verified cached shots when unchanged, reject blocked assets and premature production; final 4K only after approval and verification."
+      },
+      "evidence": []
     }
   ],
   "approved_decisions": [
