@@ -1,0 +1,26 @@
+{
+  "recipe": "interaction-pipeline-smoke-test",
+  "mode": "preview_only",
+  "production_eligible": false,
+  "frame_budget": 0,
+  "new_frames_required": 86,
+  "output_frames": 86,
+  "within_budget": false,
+  "shots": [
+    {
+      "id": "grip",
+      "clip": "left_palm_grip",
+      "cache_key": "f60f606a34ffd38e28fb764434911649289b83c96658dc15ab70d3f34f251f77",
+      "state": "render_required",
+      "frames": 30
+    },
+    {
+      "id": "pickup",
+      "clip": "pickup_forward_exit",
+      "cache_key": "ece6d4257f7515ac912eeb504b910198434c91b1cc9a621738289bcc93739718",
+      "state": "render_required",
+      "frames": 56
+    }
+  ],
+  "image_generations": 0
+}
