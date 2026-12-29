@@ -1716,9 +1716,16 @@
       },
       "left_hand_grip_v26": {
         "evidence": "sponsorship/cinematic/jack/left-hand-grip-v26/technical-evidence-v26.json",
-        "status": "provisional anatomy-focused visual review; V25 grip rejected; no rig or final approval",
+        "status": "owner reiterated rejection of flipped hand orientation; historical visual candidate only",
         "existing_actions": 87,
         "new_actions": 0
+      },
+      "anatomical_left_hand_v27": {
+        "evidence": "sponsorship/cinematic/jack/anatomical-left-hand-v27/technical-evidence-v27.json",
+        "status": "standalone rig proxy checks passed; owner visual, body retarget, photoreal and gameplay open",
+        "preserved_body_actions": 87,
+        "new_hand_actions": 1,
+        "new_fixture_actions": 1
       }
     }
   }

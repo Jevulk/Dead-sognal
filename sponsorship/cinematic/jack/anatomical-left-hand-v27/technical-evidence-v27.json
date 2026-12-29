@@ -1,0 +1,42 @@
+{
+  "status": "technical proxy checks passed; no final skin/photoreal approval",
+  "existing_actions_preserved": 87,
+  "new_hand_actions": 1,
+  "new_fixture_actions": 1,
+  "samples": 73,
+  "left_chirality_range": [
+    -0.763520449399948,
+    -0.7635200023651123
+  ],
+  "max_pose_error_m": 5.236153601434304e-08,
+  "max_hinge_error_rad": 2.6754384818694632e-08,
+  "min_palm_view_dot": 0.6358308792114258,
+  "min_thumb_foreground_depth_m": 0.02266542986035347,
+  "worst_sampled_digit_sphere_margin_m": -0.000267238186060996,
+  "locked_tip_clearance_abs_max_m": {
+    "index": 8.497094706183539e-07,
+    "middle": 0.0004097515510169264,
+    "ring": 0.0007686300335037824,
+    "little": 2.677958959446114e-08,
+    "thumb": 0.00019561439602336188
+  },
+  "grasp_frame": 29,
+  "door_motion_frame": 38,
+  "grasp_lead_seconds": 0.375,
+  "limitations": [
+    "standalone articulated rigid-volume proxy, new scene, not retargeted onto body mesh",
+    "sphere and centerline checks only; full skin deformation, finger self-contact, exact knob mechanics, photoreal fidelity and gameplay integration not verified"
+  ],
+  "owner_requirement": "Owner reiterates that Jack’s left-hand fingers are flipped; palm side must be visible, thumb in front, fingers naturally wrap the door handle, and grasp precedes door movement. V26 visual study remains unaccepted; no owner acceptance of V27 inferred.",
+  "review": "V27 adds an isolated, articulated left-hand skeletal proxy (15 digit joints plus palm) and door-fixture action; all 87 existing actions retain their saved signatures. Reopened 73 samples verify left chirality, camera-facing palm and foreground thumb during locked grasp, grip lead of 0.375 s before door movement, all five distal tip centerline clearances within 0.77 mm of nominal contact; sampled sphere proxy penetration 0.267 mm (tolerance 1 mm). Hand/fixture orientation retained throughout opening. Cutaway leaf and rigid proxy segments for visualization; no human skin, actual knob twist, wrist/forearm retarget, full surface collision, naturalness, photoreal or runtime validation. No V25 pickup, approved identity, geography, narrative, art or production changes.",
+  "video": {
+    "library_file_id": "libfile_f33cb9b9512481919718a09b259e2966",
+    "filename": "DEAD-SIGNAL-Jack-Anatomical-Left-Hand-v27.mp4",
+    "sha256": "7e271fbc63e7f2b97e59364bd6bf4114d0c30723d5ec413bdfe5dd8ed0f16a66"
+  },
+  "package": {
+    "library_file_id": "libfile_cc6d80509d1c8191a6bdb6f2fce9f58e",
+    "filename": "DEAD-SIGNAL-Jack-Anatomical-Left-Hand-v27.zip",
+    "sha256": "93ee58e4d33dc964bc333685080ecc7c3b2360d5698f37af60f83ded2c281fcb"
+  }
+}
