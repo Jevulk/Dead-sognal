@@ -949,5 +949,46 @@
       ],
       "constraint": "Preserve relief officer survival through M13 and return in M17 directing pursuit; exact credible survival/return choreography, final fate and motivation remain unresolved; do not fabricate scripts or outcomes."
     }
+  },
+  "m19_r6": {
+    "mission": 19,
+    "source": "development/M19_PLAYABLE_SCENE_R6.md",
+    "requirement_ids": [
+      "DS-M19-PLAYABLE-01",
+      "DS-M19-FAILURE-01",
+      "DS-M19-REPAIR-01",
+      "DS-M19-OPENING-01"
+    ],
+    "test_ids": [
+      "TEST-DS-M19-PLAYABLE-01",
+      "TEST-DS-M19-FAILURE-01",
+      "TEST-DS-M19-REPAIR-01",
+      "TEST-DS-M19-OPENING-01"
+    ],
+    "execution": "not verified",
+    "scope": "M19 draft scope separate from existing M01–18 coverage; no campaign readiness claimed",
+    "acceptance_cases": [
+      {
+        "id": "DS-M19-PLAYABLE-01",
+        "case": "M19-R6-02,03",
+        "expected": "Test warning and subtitle order, unrestricted camera/movement, finite roster, exterior origin, protected NPC withdrawal, interior and permitted exterior play, and cleared access."
+      },
+      {
+        "id": "DS-M19-FAILURE-01",
+        "case": "M19-R6-04,05,10",
+        "expected": "Test precommit free exploration, both-bank movement, all outer exits before and after completion, each actor death separately, checkpoint persistence, and nonlethal wrong puzzle retries."
+      },
+      {
+        "id": "DS-M19-REPAIR-01",
+        "case": "M19-R6-06,07,08,09",
+        "expected": "Test postcombat dialogue positions and state, distinct accessible clue marks for two banks, correct and wrong pairs, retries, difficulty hints, no premature link, supplies or carrier ID, and farewell completion."
+      },
+      {
+        "id": "DS-M19-OPENING-01",
+        "case": "M19-R6-01,12",
+        "expected": "Test available radio source, approved home sequence, objective creation after call, normal travel before commitment, and no unearned family lead."
+      }
+    ],
+    "remaining": "Graybox, runtime acceptance, source geometry, exact dialogue and marker approval, integration"
   }
 }

@@ -1848,7 +1848,7 @@
         "development/M19_DIALOGUE_AND_ENCOUNTER.md"
       ],
       "requirement_ids": [],
-      "impact_assessment": "Use previously approved role/types; do not infer additional machine name or art. M19 selected provisional 3 Sentinel/1 Observer authored roster; exact model and stats unknown.",
+      "impact_assessment": "Use previously approved role/types; do not infer additional machine name or art. M19 selected provisional 3 Sentinel/1 Observer authored roster; exact model and stats unknown. R6 recovered additional named machine approvals and armed Sentinel; supersedes incomplete R5 roster account.",
       "affected_artifacts": [
         "master",
         "requirements",
@@ -1869,7 +1869,7 @@
         }
       ],
       "contradictions": [],
-      "verification": "Prior conversation source recovery; exact asset, technical specifications, runtime and publication pending.",
+      "verification": "Prior conversation source recovery; exact asset, technical specifications, runtime and publication pending. See DEC-ASCENDED-ROSTER-R6-20261229.",
       "implementation": "None.",
       "tests": []
     },
@@ -1925,6 +1925,112 @@
       "verification": "Master and mission CSV knowledge gates checked; prior named machine approvals recovered; schematic visually checked. Physical, runtime, and publication checks pending.",
       "implementation": "No game or cinematic implementation.",
       "tests": []
+    },
+    {
+      "id": "DEC-ASCENDED-ROSTER-R6-20261229",
+      "decision": "Recover six named Ascended machine roles, including armed Sentinel, unarmed Observer, Bastion, Ravager, Nexus and K-56 Dominion; distinguish from HAVEN and enhanced humans.",
+      "approval_evidence": {
+        "reference": "Recovered 2026-12-22 user decisions at approximately 03:15, 03:18, 03:22, 03:34 UTC; master K-56 and Nexus records. Retrieval summaries not original verbatim messages."
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md (M19 Both Banks and Ascended machine recovery R6)",
+      "mission_scene_links": [
+        "development/M19_PLAYABLE_SCENE_R6.md"
+      ],
+      "requirement_ids": [],
+      "impact_assessment": "Correct incomplete R5 roster and armament; preserve approved artwork and exact variants; no new weapons or designs.",
+      "affected_artifacts": [
+        "master",
+        "requirements",
+        "storyline",
+        "missions",
+        "dialogue",
+        "characters",
+        "atlas",
+        "game_map",
+        "gameplay_controls",
+        "art_audio",
+        "marketing_pitch",
+        "sponsorship",
+        "engineering",
+        "tests",
+        "command_center"
+      ],
+      "artifact_links": [
+        {
+          "component": "master",
+          "location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+          "status": "recorded direction"
+        },
+        {
+          "component": "scene",
+          "location": "development/M19_PLAYABLE_SCENE_R6.md",
+          "status": "working dialogue and markers; implementation pending"
+        }
+      ],
+      "contradictions": [
+        "Original model bytes and exact source approval text pending; existing atlas Autumn label remains unresolved against approved summer 2048."
+      ],
+      "verification": "Retrieved prior conversation summaries and current R5/master reviewed; source and requirements synchronization attempted; no runtime tests or site publication.",
+      "implementation": "None; design records only.",
+      "tests": []
+    },
+    {
+      "id": "DEC-M19-PLAYABLE-20261229",
+      "decision": "Lock playable real-time warning direction, hybrid exterior/inside protection scene, full site commitment/failure rules, postbattle conversation, residence radio opening, boy's clue contribution and paired fictional terminal direction.",
+      "approval_evidence": {
+        "reference": "2026-12-29 user: 'if he leaves the area at any point before the full mission is complete, it is mission failure. If the boy, Walter, or Jack die, mission failure.' User also requests playable dialogue analysis, postbattle dialogue, home radio and recognizable puzzle markings; lock and proceed."
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md (M19 Both Banks and Ascended machine recovery R6)",
+      "mission_scene_links": [
+        "development/M19_PLAYABLE_SCENE_R6.md"
+      ],
+      "requirement_ids": [
+        "DS-M19-PLAYABLE-01",
+        "DS-M19-FAILURE-01",
+        "DS-M19-REPAIR-01",
+        "DS-M19-OPENING-01"
+      ],
+      "impact_assessment": "No forced cutscene, no early mission lock, approved R3 geography retained; exact lines, marker artwork and counts are selected working content, not explicit independent approvals. Preserve M18 recognition, B142, worker positions and carrier lead; no live family contact.",
+      "affected_artifacts": [
+        "master",
+        "requirements",
+        "storyline",
+        "missions",
+        "dialogue",
+        "characters",
+        "atlas",
+        "game_map",
+        "gameplay_controls",
+        "art_audio",
+        "marketing_pitch",
+        "sponsorship",
+        "engineering",
+        "tests",
+        "command_center"
+      ],
+      "artifact_links": [
+        {
+          "component": "master",
+          "location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+          "status": "recorded direction"
+        },
+        {
+          "component": "scene",
+          "location": "development/M19_PLAYABLE_SCENE_R6.md",
+          "status": "working dialogue and markers; implementation pending"
+        }
+      ],
+      "contradictions": [
+        "Original model bytes and exact source approval text pending; existing atlas Autumn label remains unresolved against approved summer 2048."
+      ],
+      "verification": "Retrieved prior conversation summaries and current R5/master reviewed; source and requirements synchronization attempted; no runtime tests or site publication.",
+      "implementation": "None; design records only.",
+      "tests": [
+        "TEST-DS-M19-PLAYABLE-01",
+        "TEST-DS-M19-FAILURE-01",
+        "TEST-DS-M19-REPAIR-01",
+        "TEST-DS-M19-OPENING-01"
+      ]
     }
   ],
   "dialogue_audit": {

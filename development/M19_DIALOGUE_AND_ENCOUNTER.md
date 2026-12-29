@@ -1,4 +1,6 @@
 # M19 Both Banks — R5 dialogue staging, selected roster and communication puzzle
+**Superseded in part by [R6 playable scene](M19_PLAYABLE_SCENE_R6.md):** real-time warning, confirmed armed Sentinel, six recovered Ascended machine roles, postbattle/home dialogue, site lock/failure and puzzle marker details. Preserve R5 elsewhere; R6 controls conflicts.
+
 2026-12-29. Source develop 512ca3d03d33ec576a542b896e910b5d846dbad8. Owner requests mechanical Watcher warning, validation of Jack's knowledge, exact attacking Ascended units, road entrance position, attack direction, puzzle location and dialogue/worker staging, lock and proceed. This is the working design refinement of M19_WATCHER_AND_HANDOFF.md, not a runtime build. User-directed road staging and prior approved scene direction locked. Exact new warning and selected authored details are documented working recommendations, not retroactive user approvals. Retain prior approved dialogue and narrative beats; exact new lines subject to owner review.
  
 ## Canon verified

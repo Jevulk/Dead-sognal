@@ -2051,14 +2051,55 @@
       "verification": "detailed mission review pending",
       "season": "summer",
       "approvedDesignDirection": {
-        "decision": "DEC-M19-ROAD-STAGING-20261229",
-        "scope": "Partly operational dam; reconnect both banks, visible coordinated essential supplies, persistent regional service; Walter and approximately 14-year-old student present on site; face-to-face memories honoring prior player actions; if combat occurs Jack protects them; five-scene emotional arc retained. HW-1047 Watcher detects approaching Ascended machines, warns, then is destroyed, triggering Jack's protection of Walter and boy. Natural farewell/meaningful handoff required; recovered B142 damaged relay and legacy verified carrier ID through Refuge preserve story continuity. Exact dialogue, layout, route, roster, M20 timing and runtime unverified. Watcher position near-bank crest road entry; Ascended approach from opposite bank road, exterior then powerhouse; selected Sentinel/Observer roster, repair at opposite-bank damaged relay, specific worker/dialogue staging per R5. Exact model/working script/geometry pending review.",
-        "source": "development/M19_DIALOGUE_AND_ENCOUNTER.md"
+        "decision": "DEC-M19-PLAYABLE-20261229",
+        "scope": "Partly operational dam; reconnect both banks, visible coordinated essential supplies, persistent regional service; Walter and approximately 14-year-old student present on site; face-to-face memories honoring prior player actions; if combat occurs Jack protects them; five-scene emotional arc retained. HW-1047 Watcher detects approaching Ascended machines, warns, then is destroyed, triggering Jack's protection of Walter and boy. Natural farewell/meaningful handoff required; recovered B142 damaged relay and legacy verified carrier ID through Refuge preserve story continuity. Exact dialogue, layout, route, roster, M20 timing and runtime unverified. Watcher position near-bank crest road entry; Ascended approach from opposite bank road, exterior then powerhouse; selected Sentinel/Observer roster, repair at opposite-bank damaged relay, specific worker/dialogue staging per R5. Exact model/working script/geometry pending review. R6 supersedes cutscene: real-time warning during playable dialogue, exterior approach/primary powerhouse battle with shelter; armed Sentinel and unarmed Observer; site lock from first in-person Walter conversation until completion; boundary departure or death of Jack/Walter/student fails. Residence radio initiates first objective. Postbattle discussion and supervised boy clue contribution to paired two-bank visual matching puzzle; working lines and markers not independently approved.",
+        "source": "development/M19_PLAYABLE_SCENE_R6.md"
       },
       "objectiveReview": {
         "status": "pending_scene_level_verification",
         "policy": "objectivePolicy",
-        "sceneCoverage": []
+        "sceneCoverage": [
+          {
+            "scene": "S01",
+            "objectiveText": "Meet Walter at Hawthorne Dam",
+            "approvalStatus": "direction recorded; wording draft",
+            "implementationStatus": "not implemented",
+            "testStatus": "not executed",
+            "source": "development/M19_PLAYABLE_SCENE_R6.md"
+          },
+          {
+            "scene": "S02",
+            "objectiveText": "Inspect the dam with Walter",
+            "approvalStatus": "direction recorded; wording draft",
+            "implementationStatus": "not implemented",
+            "testStatus": "not executed",
+            "source": "development/M19_PLAYABLE_SCENE_R6.md"
+          },
+          {
+            "scene": "S03",
+            "objectiveText": "Protect Walter and the boy",
+            "approvalStatus": "direction recorded; wording draft",
+            "implementationStatus": "not implemented",
+            "testStatus": "not executed",
+            "source": "development/M19_PLAYABLE_SCENE_R6.md"
+          },
+          {
+            "scene": "S04",
+            "objectiveText": "Inspect the far-bank relay; restore both-bank communications",
+            "approvalStatus": "direction recorded; wording draft",
+            "implementationStatus": "not implemented",
+            "testStatus": "not executed",
+            "source": "development/M19_PLAYABLE_SCENE_R6.md"
+          },
+          {
+            "scene": "S05",
+            "objectiveText": "Confirm supplies; speak with Walter; follow carrier lead",
+            "approvalStatus": "direction recorded; wording draft",
+            "implementationStatus": "not implemented",
+            "testStatus": "not executed",
+            "source": "development/M19_PLAYABLE_SCENE_R6.md"
+          }
+        ]
       }
     }
   ],

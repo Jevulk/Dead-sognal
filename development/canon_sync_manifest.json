@@ -1959,5 +1959,18 @@
     "retiredClassNames": [
       "Tracker"
     ]
+  },
+  "m19R6": {
+    "decision": "DEC-M19-PLAYABLE-20261229",
+    "source": "development/M19_PLAYABLE_SCENE_R6.md",
+    "status": "master, continuity, trace, draft requirements and asset register recorded; active dialogue CSV and game runtime unchanged; private site and atlas/player map parity review pending",
+    "remaining": [
+      "Original Ascended model and design approvals full-source verification",
+      "Exact working dialogue and marker review; storyboard and active dialogue CSV promotion",
+      "Graybox and runtime acceptance, local geometry, existing radio source",
+      "Legacy summer/Autumn label and live atlas/map parity",
+      "Command Center refresh and private publication verification",
+      "Marketing/sponsorship remain unchanged; no new media or disclosure"
+    ]
   }
 }

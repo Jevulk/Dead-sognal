@@ -637,3 +637,24 @@ Owner 2026-12-29: “Okay, lock it in and let’s proceed.” Approves parallel 
 Build a reusable cinematic production pipeline in parallel with storyline development, reuse approved assets and animation, validate technical and low-resolution previews before final photoreal/4K rendering, batch synchronization, and incur no additional expense.
 V1 noncanonical technical montage uses existing V27 hand/fixture and V25 forward pickup exit assets. Registry, recipe, deterministic Blender worker, verified shot cache, FFmpeg cut assembly, and seven recipe-policy tests. 89 source actions unchanged; 86 frames / 8.6 s at 640x360, 10 fps; cold 20.642 s, warm 1.077 s, reordered 1.245 s; two cache hits and zero rerendered frames on warm/reordered runs, identical output digest for identical recipe. Zero AI image generation. No measured ChatGPT allowance reduction; proxy geometry, hard cuts, silent, no production/photoreal eligibility. No story, dialogue, geography, art or game implementation changes.
 Evidence: `sponsorship/cinematic/pipeline/v1/technical-evidence.json`.
+
+## M19 Both Banks and Ascended machine recovery — 2026-12-29 R6
+Recovered December 22 conversation evidence: Sentinel (armed light ground patrol, four-legged), Observer (unarmed optical/thermal aerial reconnaissance), Bastion (armored security/transport, armed or unarmed variants), Ravager (heavy assault), Nexus (regional mobile command with limited defensive armament), K-56 Dominion (strategic siege). Exact original dialogue, visual assets and engineering specifications not fully verified. Preserve six roles; no new machines or equipment invented. In M19 retain selected working encounter 3 armed Sentinels and 1 unarmed Observer; Watcher destroyed by armed Sentinel. Preserve approved Nexus and Dominion progression.
+Summer 2048, Hawthorne Dam; no geographic changes. Jack already knows the Ascended are hostile (M16), understands HAVEN rationale and cooperates (M18), does not know family's location. Walter and approximately fourteen-year-old boy present, conditional past recognition, civilian supply/communications benefit and potential Ascended benefit preserved. Exterior approach from opposite road, Watcher on near crest entrance; battle primarily in powerhouse with shelter separated. Home call, postbattle dialogue and sign details in R6 working script, not individually final dialogue approval. Owner approves direction/failure rules and asks lock; exact markers, count, physical layout and tuning pending validation. Preserve B142 damaged relay, no live family contact, verified carrier ID through Refuge. Full mission not yet playable.
+### DS-M19-PLAYABLE-01
+During the Hawthorne Dam walk-and-talk, the road-origin Watcher warning and destruction occur in real time with continued player control; finite Ascended forces advance into the powerhouse while Walter and the boy take shelter.
+Draft acceptance: Test warning and subtitle order, unrestricted camera/movement, finite roster, exterior origin, protected NPC withdrawal, interior and permitted exterior play, and cleared access.
+
+### DS-M19-FAILURE-01
+From the first in-person Walter conversation until full mission completion, exiting the entire authorized dam site or the death of Jack, Walter or the boy fails the mission; restore the last valid checkpoint without reversing committed outcomes.
+Draft acceptance: Test precommit free exploration, both-bank movement, all outer exits before and after completion, each actor death separately, checkpoint persistence, and nonlethal wrong puzzle retries.
+
+### DS-M19-REPAIR-01
+After the protection encounter, Jack discusses the threat with Walter and the boy, obtains the supervised boy's station-tag clue, crosses to the damaged relay, and reconnects both banks through a fictional visual matching puzzle with two-way acknowledgment before supply coordination and carrier handoff.
+Draft acceptance: Test postcombat dialogue positions and state, distinct accessible clue marks for two banks, correct and wrong pairs, retries, difficulty hints, no premature link, supplies or carrier ID, and farewell completion.
+
+### DS-M19-OPENING-01
+An in-world Walter radio call at the Mercer residence initiates the first Hawthorne Dam objective; existing contact infrastructure must remain independent of the failed inter-bank link.
+Draft acceptance: Test available radio source, approved home sequence, objective creation after call, normal travel before commitment, and no unearned family lead.
+
+See development/M19_PLAYABLE_SCENE_R6.md. Existing exact approved dialogue and atlas artwork retained. Runtime, remaining downstream audit, Command Center publication and full verification pending.

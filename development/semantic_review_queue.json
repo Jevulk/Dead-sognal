@@ -1,6 +1,6 @@
 {
-  "registryBlob": "43e8744af3d3122bd83c983bfe6026566e5a501f",
-  "scope": "589 inventory rows; batch 11 specifies 24 late mission/strategic records (9 new, 15 existing); semantic closure pending",
+  "registryBlob": "1fe0f16d9c60f6e4c55b33aef0f32a171ef2e22a",
+  "scope": "589 inventory rows; batch 11 specifies 24 late mission/strategic records (9 new, 15 existing); semantic closure pending; M19 R6 adds 4 blocked design requirements.",
   "policy": "Triage only; no semantic approval or engineering readiness inferred. Existing approval contradictions and omissions block creative closure; future decomposition does not.",
   "items": [
     {
@@ -5345,6 +5345,42 @@
       "canonDisposition": "pending",
       "engineeringDisposition": "prototype_tested",
       "reviewNote": "V1 isolated preview verified; production and cross-track full semantic closure pending."
+    },
+    {
+      "id": "DS-M19-PLAYABLE-01",
+      "source": "M19 owner-approved playable scene R6",
+      "priority": "P0",
+      "reviewLane": "m19_playable_scene",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "specified_blocked",
+      "reviewNote": "Direction approved; exact authored details, radio path, geometry and runtime validation pending. M19-R6-02,03"
+    },
+    {
+      "id": "DS-M19-FAILURE-01",
+      "source": "M19 owner-approved playable scene R6",
+      "priority": "P0",
+      "reviewLane": "m19_playable_scene",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "specified_blocked",
+      "reviewNote": "Direction approved; exact authored details, radio path, geometry and runtime validation pending. M19-R6-04,05,10"
+    },
+    {
+      "id": "DS-M19-REPAIR-01",
+      "source": "M19 owner-approved playable scene R6",
+      "priority": "P0",
+      "reviewLane": "m19_playable_scene",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "specified_blocked",
+      "reviewNote": "Direction approved; exact authored details, radio path, geometry and runtime validation pending. M19-R6-06,07,08,09"
+    },
+    {
+      "id": "DS-M19-OPENING-01",
+      "source": "M19 owner-approved playable scene R6",
+      "priority": "P0",
+      "reviewLane": "m19_playable_scene",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "specified_blocked",
+      "reviewNote": "Direction approved; exact authored details, radio path, geometry and runtime validation pending. M19-R6-01,12"
     }
   ],
   "initialCriticalReview": {
