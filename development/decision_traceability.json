@@ -1628,6 +1628,57 @@
           "evidence": "sponsorship/cinematic/pipeline/v1/technical-evidence.json"
         }
       ]
+    },
+    {
+      "id": "DEC-M19-PURPOSE-20261229",
+      "decision": "M19 Both Banks: partly functional Hawthorne Dam; Walter and Jack reconnect the banks and restore reliable regional communication/coordinated services.",
+      "approval_evidence": {
+        "reference": "2026-12-29 owner: “I approve, let’s proceed. Should we also proceed with associated dialogue creation?” In reply to the proposed M19 high-level purpose."
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md (existing M19 restoration and chronology; detailed merge pending comprehensive scene approval)",
+      "mission_scene_links": [
+        "development/M19_BOTH_BANKS_REVIEW_DRAFT.md"
+      ],
+      "requirement_ids": [
+        "DS-CAMPAIGN-005",
+        "DS-REFUGE-08"
+      ],
+      "impact_assessment": "Preserve summer 2048, official Hawthorne Dam pin/artwork, pre-reunion knowledge, established M18 alliance and medical corridor. Draft scenes/dialogue only; no approved exact route, equipment, damage, combat or new clues. Walter row 131 unchanged.",
+      "affected_artifacts": [
+        "master",
+        "requirements",
+        "storyline",
+        "missions",
+        "dialogue",
+        "characters",
+        "atlas",
+        "game_map",
+        "gameplay_controls",
+        "art_audio",
+        "marketing_pitch",
+        "sponsorship",
+        "engineering",
+        "tests",
+        "command_center"
+      ],
+      "artifact_links": [
+        {
+          "component": "incremental approval and draft",
+          "location": "development/M19_BOTH_BANKS_REVIEW_DRAFT.md",
+          "status": "purpose approved; new scene and dialogue draft"
+        },
+        {
+          "component": "dialogue",
+          "location": "development/dialogue_reconciled.csv row 131",
+          "status": "approved verbatim text preserved, opening placement context pending"
+        }
+      ],
+      "contradictions": [
+        "Legacy atlas scene 17 Autumn versus approved M19 summer 2048; route provisional and active map consumer verification pending. No geometry edit."
+      ],
+      "verification": "Approval evidence and existing CSV row verified; scene detail, master merge, requirements, tests, publication and runtime pending.",
+      "implementation": "Not implemented; no new media or geometry.",
+      "tests": []
     }
   ],
   "dialogue_audit": {
