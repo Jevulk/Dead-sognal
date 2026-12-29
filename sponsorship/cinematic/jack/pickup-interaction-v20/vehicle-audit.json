@@ -1,0 +1,124 @@
+{
+  "status": "PASS: reopened marker, hinge and sampled centerline tests only",
+  "existing_actions_unchanged": 78,
+  "new_provisional_actions": 2,
+  "total_actions": 80,
+  "entry_exit_join_error_m": 0.0,
+  "actions": {
+    "Entry": {
+      "samples": 1121,
+      "duration_seconds": 5.6,
+      "max_pose_error_m": 0.0001817345643637805,
+      "max_contact_error_m": 4.94271763879716e-07,
+      "max_planted_foot_drift_m": 1.7881393432617188e-07,
+      "max_angle_error_rad": 5.792535873183624e-08,
+      "max_hinge_driver_error_rad": 0.0,
+      "max_seat_marker_height_error_m": 1.573562622425584e-07,
+      "max_board_marker_height_error_m": 1.5020370480733902e-07,
+      "max_floor_marker_height_error_m": 8.106231685900411e-08,
+      "max_chassis_driver_error_m": 9.307896571553176e-10,
+      "max_compression_m": 0.023999884724617004,
+      "sampled_door_panel_centerline_margin_m": 0.08017861843109131,
+      "doorway_centerline_margins_m": {
+        "sill": 0.05503713101148611,
+        "roof": 0.1259636788070202,
+        "rear": 0.14944073200225827,
+        "front": 0.29111050963401797
+      },
+      "contact_intervals_normalized": {
+        "ground": [
+          0.0,
+          0.35982142857142857
+        ],
+        "outer_handle": [
+          0.14017857142857143,
+          0.3196428571428571
+        ],
+        "frame_grip": [
+          0.38035714285714284,
+          0.5098214285714285
+        ],
+        "board": [
+          0.4,
+          0.5892857142857143
+        ],
+        "floor": [
+          0.6107142857142858,
+          1.0
+        ],
+        "inner_handle": [
+          0.7607142857142857,
+          0.95
+        ]
+      },
+      "support_types": [
+        "board",
+        "floor",
+        "frame_grip",
+        "ground",
+        "inner_handle",
+        "outer_handle"
+      ]
+    },
+    "Exit": {
+      "samples": 1041,
+      "duration_seconds": 5.2,
+      "max_pose_error_m": 6.479025572510923e-05,
+      "max_contact_error_m": 4.6932744228910274e-07,
+      "max_planted_foot_drift_m": 2.0889048402146185e-07,
+      "max_angle_error_rad": 5.9531233498333336e-08,
+      "max_hinge_driver_error_rad": 0.0,
+      "max_seat_marker_height_error_m": 1.573562622425584e-07,
+      "max_board_marker_height_error_m": 1.204013824196437e-07,
+      "max_floor_marker_height_error_m": 8.106231685900411e-08,
+      "max_chassis_driver_error_m": 9.309518260447458e-10,
+      "max_compression_m": 0.02399999275803566,
+      "sampled_door_panel_centerline_margin_m": 0.08014070987701416,
+      "doorway_centerline_margins_m": {
+        "sill": 0.06294175930321222,
+        "roof": 0.12816630885004998,
+        "rear": 0.16675796747207638,
+        "front": 0.2413749933242798
+      },
+      "contact_intervals_normalized": {
+        "floor": [
+          0.0,
+          0.39903846153846156
+        ],
+        "inner_handle": [
+          0.08076923076923077,
+          0.25
+        ],
+        "board": [
+          0.4201923076923077,
+          0.6134615384615385
+        ],
+        "frame_grip": [
+          0.5,
+          0.6346153846153846
+        ],
+        "ground": [
+          0.6567307692307692,
+          1.0
+        ],
+        "outer_handle": [
+          0.7,
+          0.9
+        ]
+      },
+      "support_types": [
+        "board",
+        "floor",
+        "frame_grip",
+        "ground",
+        "inner_handle",
+        "outer_handle"
+      ]
+    }
+  },
+  "limitations": [
+    "illustrative pickup dimensions, no final vehicle asset",
+    "exit retimes shared reversed transfer and adds outward hip shift; independent exit acting and locomotion blending open",
+    "hand markers are not skinned grips; no forces, physical suspension or seat compression, swept-volume mesh collision, photoreal likeness or gameplay verification"
+  ]
+}

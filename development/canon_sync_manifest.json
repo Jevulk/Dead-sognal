@@ -98,6 +98,10 @@
         "jackSedanV19": {
           "source": "sponsorship/cinematic/jack/sedan-interaction-v19/technical-evidence-v19.json",
           "status": "provisional sedan contact foundation; downstream physical and visual verification open"
+        },
+        "jackPickupV20": {
+          "source": "sponsorship/cinematic/jack/pickup-interaction-v20/technical-evidence-v20.json",
+          "status": "provisional pickup contact and chassis dip foundation; physical and visual verification open"
         }
       }
     },
@@ -227,6 +231,10 @@
         "jackSedanV19": {
           "source": "sponsorship/cinematic/jack/sedan-interaction-v19/technical-evidence-v19.json",
           "status": "provisional sedan contact foundation; downstream physical and visual verification open"
+        },
+        "jackPickupV20": {
+          "source": "sponsorship/cinematic/jack/pickup-interaction-v20/technical-evidence-v20.json",
+          "status": "provisional pickup contact and chassis dip foundation; physical and visual verification open"
         }
       }
     },
@@ -477,6 +485,10 @@
         "jackSedanV19": {
           "source": "sponsorship/cinematic/jack/sedan-interaction-v19/technical-evidence-v19.json",
           "status": "provisional sedan contact foundation; downstream physical and visual verification open"
+        },
+        "jackPickupV20": {
+          "source": "sponsorship/cinematic/jack/pickup-interaction-v20/technical-evidence-v20.json",
+          "status": "provisional pickup contact and chassis dip foundation; physical and visual verification open"
         }
       }
     },
@@ -830,6 +842,10 @@
         "jackSedanV19": {
           "source": "sponsorship/cinematic/jack/sedan-interaction-v19/technical-evidence-v19.json",
           "status": "provisional sedan contact foundation; downstream physical and visual verification open"
+        },
+        "jackPickupV20": {
+          "source": "sponsorship/cinematic/jack/pickup-interaction-v20/technical-evidence-v20.json",
+          "status": "provisional pickup contact and chassis dip foundation; physical and visual verification open"
         }
       }
     },
@@ -927,6 +943,10 @@
         "jackSedanV19": {
           "source": "sponsorship/cinematic/jack/sedan-interaction-v19/technical-evidence-v19.json",
           "status": "provisional sedan contact foundation; downstream physical and visual verification open"
+        },
+        "jackPickupV20": {
+          "source": "sponsorship/cinematic/jack/pickup-interaction-v20/technical-evidence-v20.json",
+          "status": "provisional pickup contact and chassis dip foundation; physical and visual verification open"
         }
       }
     },
@@ -1029,6 +1049,10 @@
         "jackSedanV19": {
           "source": "sponsorship/cinematic/jack/sedan-interaction-v19/technical-evidence-v19.json",
           "status": "provisional sedan contact foundation; downstream physical and visual verification open"
+        },
+        "jackPickupV20": {
+          "source": "sponsorship/cinematic/jack/pickup-interaction-v20/technical-evidence-v20.json",
+          "status": "provisional pickup contact and chassis dip foundation; physical and visual verification open"
         }
       }
     },
@@ -1179,6 +1203,10 @@
         "jackSedanV19": {
           "source": "sponsorship/cinematic/jack/sedan-interaction-v19/technical-evidence-v19.json",
           "status": "provisional sedan contact foundation; downstream physical and visual verification open"
+        },
+        "jackPickupV20": {
+          "source": "sponsorship/cinematic/jack/pickup-interaction-v20/technical-evidence-v20.json",
+          "status": "provisional pickup contact and chassis dip foundation; physical and visual verification open"
         }
       }
     },
@@ -1342,6 +1370,10 @@
         "jackSedanV19": {
           "source": "sponsorship/cinematic/jack/sedan-interaction-v19/technical-evidence-v19.json",
           "status": "provisional sedan contact foundation; downstream physical and visual verification open"
+        },
+        "jackPickupV20": {
+          "source": "sponsorship/cinematic/jack/pickup-interaction-v20/technical-evidence-v20.json",
+          "status": "provisional pickup contact and chassis dip foundation; physical and visual verification open"
         }
       }
     },
@@ -1568,6 +1600,10 @@
         "jackSedanV19": {
           "source": "sponsorship/cinematic/jack/sedan-interaction-v19/technical-evidence-v19.json",
           "status": "provisional sedan contact foundation; downstream physical and visual verification open"
+        },
+        "jackPickupV20": {
+          "source": "sponsorship/cinematic/jack/pickup-interaction-v20/technical-evidence-v20.json",
+          "status": "provisional pickup contact and chassis dip foundation; physical and visual verification open"
         }
       }
     }

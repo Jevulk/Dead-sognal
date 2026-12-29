@@ -1677,6 +1677,14 @@
         "total_actions": 78,
         "samples": 1922,
         "status": "saved-file marker, hinge and geometry checks passed; reverse exit proxy and visual/production review open"
+      },
+      "pickup_interaction_v20": {
+        "evidence": "sponsorship/cinematic/jack/pickup-interaction-v20/technical-evidence-v20.json",
+        "retained_actions": 78,
+        "new_provisional_actions": 2,
+        "total_actions": 80,
+        "samples": 2162,
+        "status": "saved-file marker, hinge, board, seat and prescribed chassis dip checks passed; shared reverse exit and visual/production review open"
       }
     }
   }
