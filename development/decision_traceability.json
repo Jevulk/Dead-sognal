@@ -1836,6 +1836,95 @@
       "verification": "Original private Story Lock B142/B155 and legacy Campaign Review row 17–19 read, atlas numbering mapping checked; diagram visually inspected; physical implementation/CI/private publication pending.",
       "implementation": "No runtime, atlas map, new media cinematic or game level implementation.",
       "tests": []
+    },
+    {
+      "id": "DEC-ASCENDED-STANDARD-20261222-RECOVERY",
+      "decision": "Recovered prior explicit approvals: Sentinel light ground patrol (dark-metal four-legged) and Observer unarmed aerial reconnaissance drone (angular armored sensor housing). Distinct from HAVEN machines, Ascended enhanced-human classes, and Dominion.",
+      "approval_evidence": {
+        "reference": "Project conversation recovery 2026-12-22 03:15 Sentinel, 03:18 Observer (user constraints); earlier 2026-12-20 category proposals remain distinct; 2026-12-24 recovery summary corroborates generic roles. No exact model asset bytes recovered."
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md (generic automated army and distinction; named roster merge pending)",
+      "mission_scene_links": [
+        "development/M19_DIALOGUE_AND_ENCOUNTER.md"
+      ],
+      "requirement_ids": [],
+      "impact_assessment": "Use previously approved role/types; do not infer additional machine name or art. M19 selected provisional 3 Sentinel/1 Observer authored roster; exact model and stats unknown.",
+      "affected_artifacts": [
+        "master",
+        "requirements",
+        "storyline",
+        "missions",
+        "dialogue",
+        "characters",
+        "art_audio",
+        "engineering",
+        "tests",
+        "command_center"
+      ],
+      "artifact_links": [
+        {
+          "component": "source recovery and selected roster",
+          "location": "development/M19_DIALOGUE_AND_ENCOUNTER.md",
+          "status": "prior approval recovered; M19 counts selected, asset verification pending"
+        }
+      ],
+      "contradictions": [],
+      "verification": "Prior conversation source recovery; exact asset, technical specifications, runtime and publication pending.",
+      "implementation": "None.",
+      "tests": []
+    },
+    {
+      "id": "DEC-M19-ROAD-STAGING-20261229",
+      "decision": "Owner direction: Watcher on near-bank crest road entrance, Ascended approaching from far-bank road; preserve prior mission and lock specific staging, repair location and dialogue/worker continuity. Selected working roster 3 Sentinels + 1 Observer, approach exterior then powerhouse, repair opposite-bank relay. Warning phrasing recommended; no false prior approval.",
+      "approval_evidence": {
+        "reference": "2026-12-29 owner: “the watcher should be on the dam (road) entrance and that is where the ascended is approaching from (other side of road on top of dam)... Review the for impact and continuity. Let’s lock it in and be specific about where each dialogue is happening and where the workers are (that you mention). Lock it in and let’s proceed with your recommended next steps.”"
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md (M16–18 knowledge gates, Ascended automated army, HW-1047 Watcher)",
+      "mission_scene_links": [
+        "development/M19_DIALOGUE_AND_ENCOUNTER.md",
+        "development/M19_WATCHER_AND_HANDOFF.md",
+        "development/m19-floorplan/hawthorne-dam-floorplan-r3.png"
+      ],
+      "requirement_ids": [
+        "DS-CAMPAIGN-005",
+        "DS-REFUGE-08"
+      ],
+      "impact_assessment": "Road-origin encounter and warning, named recovered types, workers A/B and F staging, repaired two-way fictional link at D; preserve B142, M18 alliance, 2049 family knowledge gate and prior lines. Exact new warning/other unapproved lines marked working script; dimensions/models/runtime pending.",
+      "affected_artifacts": [
+        "master",
+        "requirements",
+        "storyline",
+        "missions",
+        "dialogue",
+        "characters",
+        "atlas",
+        "game_map",
+        "gameplay_controls",
+        "art_audio",
+        "marketing_pitch",
+        "sponsorship",
+        "engineering",
+        "tests",
+        "command_center"
+      ],
+      "artifact_links": [
+        {
+          "component": "scene and puzzle",
+          "location": "development/M19_DIALOGUE_AND_ENCOUNTER.md",
+          "status": "direction recorded; working authored details"
+        },
+        {
+          "component": "diagram",
+          "location": "development/m19-floorplan/hawthorne-dam-floorplan-r3.png",
+          "status": "proposed schematic updated; no atlas geography change"
+        }
+      ],
+      "contradictions": [
+        "Legacy M19 Autumn versus approved summer 2048; physical route and M20 chronology remain pending."
+      ],
+      "verification": "Master and mission CSV knowledge gates checked; prior named machine approvals recovered; schematic visually checked. Physical, runtime, and publication checks pending.",
+      "implementation": "No game or cinematic implementation.",
+      "tests": []
     }
   ],
   "dialogue_audit": {
