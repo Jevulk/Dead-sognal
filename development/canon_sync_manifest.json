@@ -126,6 +126,10 @@
         "jackAnatomicalLeftHandV27": {
           "source": "sponsorship/cinematic/jack/anatomical-left-hand-v27/technical-evidence-v27.json",
           "status": "provisional rig proxy test pass, no photoreal or production acceptance"
+        },
+        "cinematicPipelineV1": {
+          "source": "sponsorship/cinematic/pipeline/v1/technical-evidence.json",
+          "status": "approved workflow; provisional technical test pass; full closure open"
         }
       }
     },
@@ -283,6 +287,10 @@
         "jackAnatomicalLeftHandV27": {
           "source": "sponsorship/cinematic/jack/anatomical-left-hand-v27/technical-evidence-v27.json",
           "status": "provisional rig proxy test pass, no photoreal or production acceptance"
+        },
+        "cinematicPipelineV1": {
+          "source": "sponsorship/cinematic/pipeline/v1/technical-evidence.json",
+          "status": "approved workflow; provisional technical test pass; full closure open"
         }
       }
     },
@@ -942,6 +950,10 @@
         "jackAnatomicalLeftHandV27": {
           "source": "sponsorship/cinematic/jack/anatomical-left-hand-v27/technical-evidence-v27.json",
           "status": "provisional rig proxy test pass, no photoreal or production acceptance"
+        },
+        "cinematicPipelineV1": {
+          "source": "sponsorship/cinematic/pipeline/v1/technical-evidence.json",
+          "status": "approved workflow; provisional technical test pass; full closure open"
         }
       }
     },
@@ -1067,6 +1079,10 @@
         "jackAnatomicalLeftHandV27": {
           "source": "sponsorship/cinematic/jack/anatomical-left-hand-v27/technical-evidence-v27.json",
           "status": "provisional rig proxy test pass, no photoreal or production acceptance"
+        },
+        "cinematicPipelineV1": {
+          "source": "sponsorship/cinematic/pipeline/v1/technical-evidence.json",
+          "status": "approved workflow; provisional technical test pass; full closure open"
         }
       }
     },
@@ -1197,6 +1213,10 @@
         "jackAnatomicalLeftHandV27": {
           "source": "sponsorship/cinematic/jack/anatomical-left-hand-v27/technical-evidence-v27.json",
           "status": "provisional rig proxy test pass, no photoreal or production acceptance"
+        },
+        "cinematicPipelineV1": {
+          "source": "sponsorship/cinematic/pipeline/v1/technical-evidence.json",
+          "status": "approved workflow; provisional technical test pass; full closure open"
         }
       }
     },
@@ -1375,6 +1395,10 @@
         "jackAnatomicalLeftHandV27": {
           "source": "sponsorship/cinematic/jack/anatomical-left-hand-v27/technical-evidence-v27.json",
           "status": "provisional rig proxy test pass, no photoreal or production acceptance"
+        },
+        "cinematicPipelineV1": {
+          "source": "sponsorship/cinematic/pipeline/v1/technical-evidence.json",
+          "status": "approved workflow; provisional technical test pass; full closure open"
         }
       }
     },
@@ -1566,6 +1590,10 @@
         "jackAnatomicalLeftHandV27": {
           "source": "sponsorship/cinematic/jack/anatomical-left-hand-v27/technical-evidence-v27.json",
           "status": "provisional rig proxy test pass, no photoreal or production acceptance"
+        },
+        "cinematicPipelineV1": {
+          "source": "sponsorship/cinematic/pipeline/v1/technical-evidence.json",
+          "status": "approved workflow; provisional technical test pass; full closure open"
         }
       }
     },
@@ -1820,6 +1848,10 @@
         "jackAnatomicalLeftHandV27": {
           "source": "sponsorship/cinematic/jack/anatomical-left-hand-v27/technical-evidence-v27.json",
           "status": "provisional rig proxy test pass, no photoreal or production acceptance"
+        },
+        "cinematicPipelineV1": {
+          "source": "sponsorship/cinematic/pipeline/v1/technical-evidence.json",
+          "status": "approved workflow; provisional technical test pass; full closure open"
         }
       }
     }

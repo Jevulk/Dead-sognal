@@ -1583,6 +1583,51 @@
           "evidence": "sponsorship/cinematic/jack/anatomical-left-hand-v27/technical-evidence-v27.json"
         }
       ]
+    },
+    {
+      "id": "CPS-002",
+      "decision": "Parallel cinematic pipeline and storyline development",
+      "approval_evidence": {
+        "reference": "Owner 2026-12-29: “Okay, lock it in and let’s proceed.” Approves parallel storyline development and reusable cinematic infrastructure; complete individual mission design before its final cinematics, use already approved scenes for integrated tests, keep sponsorship and game reporting separate, and spend no additional money."
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+      "mission_scene_links": [],
+      "requirement_ids": [
+        "DS-CINEMATIC-PIPELINE-001"
+      ],
+      "impact_assessment": "Infrastructure and sponsorship workflow; no narrative, atlas, mission, dialogue or approved art change. Exact approved scene prerequisites before production.",
+      "affected_artifacts": [
+        "master",
+        "requirements",
+        "art_audio",
+        "marketing_pitch",
+        "sponsorship",
+        "engineering",
+        "tests",
+        "command_center"
+      ],
+      "artifact_links": [
+        {
+          "component": "decision",
+          "location": "development/decisions/CPS-002.md",
+          "status": "approved direction"
+        },
+        {
+          "component": "prototype",
+          "location": "sponsorship/cinematic/pipeline/v1/technical-evidence.json",
+          "status": "technical verification only"
+        }
+      ],
+      "contradictions": [],
+      "verification": "V1 cold/warm/reordered tests and seven policy tests passed; production and user visual acceptance open",
+      "implementation": "V1 noncanonical technical montage uses existing V27 hand/fixture and V25 forward pickup exit assets. Registry, recipe, deterministic Blender worker, verified shot cache, FFmpeg cut assembly, and seven recipe-policy tests. 89 source actions unchanged; 86 frames / 8.6 s at 640x360, 10 fps; cold 20.642 s, warm 1.077 s, reordered 1.245 s; two cache hits and zero rerendered frames on warm/reordered runs, identical output digest for identical recipe. Zero AI image generation. No measured ChatGPT allowance reduction; proxy geometry, hard cuts, silent, no production/photoreal eligibility. No story, dialogue, geography, art or game implementation changes.",
+      "tests": [
+        {
+          "id": "CPS-002-V1",
+          "status": "technical preview/caching passed; final production blocked",
+          "evidence": "sponsorship/cinematic/pipeline/v1/technical-evidence.json"
+        }
+      ]
     }
   ],
   "dialogue_audit": {

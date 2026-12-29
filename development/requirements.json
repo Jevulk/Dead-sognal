@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "ecf278c3c2939437e7a10655056af7624500ead5",
+  "source_blob": "1987cc8738fb69cf0467d7e5d52e96e0108f85c0",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -14962,6 +14962,19 @@
         "state": "draft"
       },
       "evidence": []
+    },
+    {
+      "id": "DS-CINEMATIC-PIPELINE-001",
+      "source": "owner-approved cinematic production workflow",
+      "source_clause": "Build a reusable cinematic production pipeline in parallel with storyline development, reuse approved assets and animation, validate technical and low-resolution previews before final photoreal/4K rendering, batch synchronization, and incur no additional expense.",
+      "source_reference": "development/decisions/CPS-002.md",
+      "mission": null,
+      "scene_evidence_id": null,
+      "classification": "cinematic_infrastructure",
+      "status": "in_progress",
+      "blocker": "Production quality, continuous transitions, approved photoreal assets, audio and actual allowance measurement open",
+      "feature": "Reusable cinematic production pipeline",
+      "acceptance": "Given an authorized library and scene recipe, assemble technical preview without source mutation; reuse verified cached shots when unchanged, reject blocked assets and premature production; final 4K only after approval and verification."
     }
   ],
   "approved_decisions": [
@@ -15074,6 +15087,17 @@
         "DS-ANIMATION-06-013",
         "DS-ANIMATION-06-014",
         "DS-ANIMATION-06-016"
+      ]
+    },
+    {
+      "id": "CPS-002",
+      "title": "Parallel storyline and cinematic infrastructure",
+      "status": "approved direction; V1 technical prototype verified; production pending",
+      "source": "development/decisions/CPS-002.md",
+      "reference_summary": "Owner 2026-12-29: “Okay, lock it in and let’s proceed.” Approves parallel storyline development and reusable cinematic infrastructure; complete individual mission design before its final cinematics, use already approved scenes for integrated tests, keep sponsorship and game reporting separate, and spend no additional money.",
+      "implementation": "V1 noncanonical technical montage uses existing V27 hand/fixture and V25 forward pickup exit assets. Registry, recipe, deterministic Blender worker, verified shot cache, FFmpeg cut assembly, and seven recipe-policy tests. 89 source actions unchanged; 86 frames / 8.6 s at 640x360, 10 fps; cold 20.642 s, warm 1.077 s, reordered 1.245 s; two cache hits and zero rerendered frames on warm/reordered runs, identical output digest for identical recipe. Zero AI image generation. No measured ChatGPT allowance reduction; proxy geometry, hard cuts, silent, no production/photoreal eligibility. No story, dialogue, geography, art or game implementation changes.",
+      "requirement_ids": [
+        "DS-CINEMATIC-PIPELINE-001"
       ]
     }
   ]

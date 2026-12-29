@@ -1,0 +1,20 @@
+{
+  "decision": "CPS-002",
+  "owner_approval": "Owner 2026-12-29: “Okay, lock it in and let’s proceed.” Approves parallel storyline development and reusable cinematic infrastructure; complete individual mission design before its final cinematics, use already approved scenes for integrated tests, keep sponsorship and game reporting separate, and spend no additional money.",
+  "review": "V1 noncanonical technical montage uses existing V27 hand/fixture and V25 forward pickup exit assets. Registry, recipe, deterministic Blender worker, verified shot cache, FFmpeg cut assembly, and seven recipe-policy tests. 89 source actions unchanged; 86 frames / 8.6 s at 640x360, 10 fps; cold 20.642 s, warm 1.077 s, reordered 1.245 s; two cache hits and zero rerendered frames on warm/reordered runs, identical output digest for identical recipe. Zero AI image generation. No measured ChatGPT allowance reduction; proxy geometry, hard cuts, silent, no production/photoreal eligibility. No story, dialogue, geography, art or game implementation changes.",
+  "status": "approved direction; V1 prototype verified, production open",
+  "audits": [
+    "sponsorship/cinematic/pipeline/v1/cold-audit.json",
+    "sponsorship/cinematic/pipeline/v1/warm-audit.json",
+    "sponsorship/cinematic/pipeline/v1/reordered-audit.json"
+  ],
+  "preview": {
+    "filename": "DEAD-SIGNAL-Cinematic-Pipeline-v1.mp4",
+    "library_file_id": "libfile_15588de9fcc0819188e4e0e3743af668",
+    "sha256": "c4659c840282bd726506635fdc6040f1083a4f50223929efe315332b948109c5"
+  },
+  "prior_v28_visual": {
+    "library_file_id": "libfile_0b751b8c3fbc8191b04a288df3604df8",
+    "status": "historical provisional mirrored close-up, not approved; no new visual generation in V1"
+  }
+}

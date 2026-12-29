@@ -1,0 +1,43 @@
+{
+  "status": "PASS: deterministic technical preview only",
+  "recipe": "interaction-pipeline-smoke-test",
+  "source_sha256": "f55408079127b9886a60c9fe73a1534539fae4ca461e3b3f4f9e7dc288244373",
+  "source_unchanged": true,
+  "source_action_count": 89,
+  "shots": [
+    {
+      "shot": "grip",
+      "clip": "left_palm_grip",
+      "frames": 30,
+      "cache_hit": false,
+      "sha256": "39ffd3baadb91606db771e40c1c21c22f00e236d08aee9601711a7c604ef9f27",
+      "actions": {
+        "V27_Left_Hand_Rig": "HAND_Left_PalmThumb_DoorGrip_v27",
+        "V27 door hinge": "FIXTURE_LeftHand_Opening_v27"
+      }
+    },
+    {
+      "shot": "pickup",
+      "clip": "pickup_forward_exit",
+      "frames": 56,
+      "cache_hit": false,
+      "sha256": "f42c469e5cb5bfdb9440753d9dc5daa3b18a3c23d0cda06a523f4bd7142724ad",
+      "actions": {
+        "Jack_Motion_Proxy": "BODY_Pickup_Forward_Exit_v25"
+      }
+    }
+  ],
+  "frames_rendered": 86,
+  "cache_hits": 0,
+  "output_frames": 86,
+  "output_seconds": 8.6,
+  "output_sha256": "c4659c840282bd726506635fdc6040f1083a4f50223929efe315332b948109c5",
+  "wall_seconds": 20.642,
+  "image_generations": 0,
+  "production_eligible": false,
+  "limitations": [
+    "hard cuts only, no continuous transitions",
+    "technical proxy geometry, no approved photoreal assets or final audio",
+    "no actual ChatGPT usage meter; frame/cache counts are measured proxies"
+  ]
+}

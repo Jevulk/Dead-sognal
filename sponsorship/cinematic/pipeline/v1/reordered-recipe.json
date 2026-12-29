@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "reordered-pipeline-smoke-test",
+  "purpose": "noncanonical technical montage; not a continuous mission or production cinematic",
+  "mode": "preview",
+  "width": 640,
+  "height": 360,
+  "fps": 10,
+  "shots": [
+    {
+      "id": "pickup",
+      "clip": "pickup_forward_exit"
+    },
+    {
+      "id": "grip",
+      "clip": "left_palm_grip"
+    }
+  ],
+  "transition": "cut",
+  "audio": "none"
+}

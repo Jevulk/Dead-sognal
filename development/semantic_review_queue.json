@@ -1,5 +1,5 @@
 {
-  "registryBlob": "3d99af3d975eed45c81c34b1df0ffd1cb5ec081b",
+  "registryBlob": "15418ee6d07e06bd5664fa8c630f6e463abb5040",
   "scope": "589 inventory rows; batch 11 specifies 24 late mission/strategic records (9 new, 15 existing); semantic closure pending",
   "policy": "Triage only; no semantic approval or engineering readiness inferred. Existing approval contradictions and omissions block creative closure; future decomposition does not.",
   "items": [
@@ -5336,6 +5336,15 @@
       "canonDisposition": "pending",
       "engineeringDisposition": "specified_blocked",
       "reviewNote": "Approved direction and recovered source, exact scene/runtime verification pending."
+    },
+    {
+      "id": "DS-CINEMATIC-PIPELINE-001",
+      "source": "owner-approved cinematic production workflow",
+      "priority": "P1",
+      "reviewLane": "cinematic_infrastructure",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "prototype_tested",
+      "reviewNote": "V1 isolated preview verified; production and cross-track full semantic closure pending."
     }
   ],
   "initialCriticalReview": {

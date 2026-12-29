@@ -1727,6 +1727,14 @@
         "new_hand_actions": 1,
         "new_fixture_actions": 1
       }
+    },
+    "pipeline_v1": {
+      "decision": "CPS-002",
+      "evidence": "sponsorship/cinematic/pipeline/v1/technical-evidence.json",
+      "status": "V1 technical prototype verified; production pending",
+      "approval": "Owner 2026-12-29: “Okay, lock it in and let’s proceed.” Approves parallel storyline development and reusable cinematic infrastructure; complete individual mission design before its final cinematics, use already approved scenes for integrated tests, keep sponsorship and game reporting separate, and spend no additional money.",
+      "next": "Extend curated asset registry, retarget validated hand, continuity/camera/audio templates, then approved Golden Age integrated preview",
+      "expense_usd": 0
     }
   }
 }
