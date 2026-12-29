@@ -1,0 +1,261 @@
+{
+  "Door": {
+    "segments": [
+      {
+        "phase": "Approach",
+        "kind": "bridge",
+        "source": null,
+        "offset_z": 0,
+        "first_sample": 0,
+        "last_sample": 176
+      },
+      {
+        "phase": "Open / pass / close",
+        "kind": "source",
+        "source": "BODY_BuildingDoor_Push_Casual_v21",
+        "offset_z": 0,
+        "first_sample": 176,
+        "last_sample": 816
+      },
+      {
+        "phase": "Continue forward",
+        "kind": "bridge",
+        "source": null,
+        "offset_z": 0,
+        "first_sample": 816,
+        "last_sample": 992
+      }
+    ],
+    "joins": [
+      {
+        "sample": 176,
+        "from": "Approach",
+        "to": "Open / pass / close",
+        "source_endpoint_gap_m": 0.0,
+        "fixture_gap": 0.0
+      },
+      {
+        "sample": 816,
+        "from": "Open / pass / close",
+        "to": "Continue forward",
+        "source_endpoint_gap_m": 0.0,
+        "fixture_gap": 0.0
+      }
+    ],
+    "samples": 993,
+    "duration_seconds": 9.92
+  },
+  "Fence": {
+    "segments": [
+      {
+        "phase": "Approach",
+        "kind": "bridge",
+        "source": null,
+        "offset_z": 0,
+        "first_sample": 0,
+        "last_sample": 128
+      },
+      {
+        "phase": "Momentum vault",
+        "kind": "source",
+        "source": "BODY_Fence_Running_v18",
+        "offset_z": 0,
+        "first_sample": 128,
+        "last_sample": 256
+      },
+      {
+        "phase": "Continue forward",
+        "kind": "bridge",
+        "source": null,
+        "offset_z": 0,
+        "first_sample": 256,
+        "last_sample": 384
+      }
+    ],
+    "joins": [
+      {
+        "sample": 128,
+        "from": "Approach",
+        "to": "Momentum vault",
+        "source_endpoint_gap_m": 0.0,
+        "fixture_gap": 0.0
+      },
+      {
+        "sample": 256,
+        "from": "Momentum vault",
+        "to": "Continue forward",
+        "source_endpoint_gap_m": 0.0,
+        "fixture_gap": 0.0
+      }
+    ],
+    "samples": 385,
+    "duration_seconds": 3.84
+  },
+  "Ladder": {
+    "segments": [
+      {
+        "phase": "Approach",
+        "kind": "bridge",
+        "source": null,
+        "offset_z": 0,
+        "first_sample": 0,
+        "last_sample": 176
+      },
+      {
+        "phase": "Purposeful mount",
+        "kind": "source",
+        "source": "BODY_Ladder_Purposeful_Mount_v13",
+        "offset_z": 0,
+        "first_sample": 176,
+        "last_sample": 416
+      },
+      {
+        "phase": "Climb rung 1",
+        "kind": "source",
+        "source": "BODY_Ladder_Contact_Ascend_v12",
+        "offset_z": 0,
+        "first_sample": 416,
+        "last_sample": 752
+      },
+      {
+        "phase": "Climb rung 2",
+        "kind": "source",
+        "source": "BODY_Ladder_Contact_Ascend_v12",
+        "offset_z": 0.3,
+        "first_sample": 752,
+        "last_sample": 1088
+      },
+      {
+        "phase": "Climb rung 3",
+        "kind": "source",
+        "source": "BODY_Ladder_Contact_Ascend_v12",
+        "offset_z": 0.6,
+        "first_sample": 1088,
+        "last_sample": 1424
+      },
+      {
+        "phase": "Forward dismount",
+        "kind": "source",
+        "source": "BODY_Ladder_Top_Forward_Dismount_v15",
+        "offset_z": 0,
+        "first_sample": 1424,
+        "last_sample": 1704
+      },
+      {
+        "phase": "Continue forward",
+        "kind": "bridge",
+        "source": null,
+        "offset_z": 0,
+        "first_sample": 1704,
+        "last_sample": 1880
+      }
+    ],
+    "joins": [
+      {
+        "sample": 176,
+        "from": "Approach",
+        "to": "Purposeful mount",
+        "source_endpoint_gap_m": 0.0,
+        "fixture_gap": 0.0
+      },
+      {
+        "sample": 416,
+        "from": "Purposeful mount",
+        "to": "Climb rung 1",
+        "source_endpoint_gap_m": 0.0,
+        "fixture_gap": 0.0
+      },
+      {
+        "sample": 752,
+        "from": "Climb rung 1",
+        "to": "Climb rung 2",
+        "source_endpoint_gap_m": 3.6164108215306987e-07,
+        "fixture_gap": 0.0
+      },
+      {
+        "sample": 1088,
+        "from": "Climb rung 2",
+        "to": "Climb rung 3",
+        "source_endpoint_gap_m": 4.798544105322545e-07,
+        "fixture_gap": 0.0
+      },
+      {
+        "sample": 1424,
+        "from": "Climb rung 3",
+        "to": "Forward dismount",
+        "source_endpoint_gap_m": 4.770699320310986e-07,
+        "fixture_gap": 0.0
+      },
+      {
+        "sample": 1704,
+        "from": "Forward dismount",
+        "to": "Continue forward",
+        "source_endpoint_gap_m": 0.0,
+        "fixture_gap": 0.0
+      }
+    ],
+    "samples": 1881,
+    "duration_seconds": 18.8
+  },
+  "Pickup": {
+    "segments": [
+      {
+        "phase": "Approach",
+        "kind": "bridge",
+        "source": null,
+        "offset_z": 0,
+        "first_sample": 0,
+        "last_sample": 176
+      },
+      {
+        "phase": "Enter pickup",
+        "kind": "source",
+        "source": "BODY_Pickup_Entry_v20",
+        "offset_z": 0,
+        "first_sample": 176,
+        "last_sample": 736
+      },
+      {
+        "phase": "Seated pause",
+        "kind": "hold",
+        "source": null,
+        "offset_z": 0,
+        "first_sample": 736,
+        "last_sample": 796
+      },
+      {
+        "phase": "Exit pickup",
+        "kind": "source",
+        "source": "BODY_Pickup_Exit_v20",
+        "offset_z": 0,
+        "first_sample": 796,
+        "last_sample": 1316
+      }
+    ],
+    "joins": [
+      {
+        "sample": 176,
+        "from": "Approach",
+        "to": "Enter pickup",
+        "source_endpoint_gap_m": 0.0,
+        "fixture_gap": 0.0
+      },
+      {
+        "sample": 736,
+        "from": "Enter pickup",
+        "to": "Seated pause",
+        "source_endpoint_gap_m": 0.0,
+        "fixture_gap": 0.0
+      },
+      {
+        "sample": 796,
+        "from": "Seated pause",
+        "to": "Exit pickup",
+        "source_endpoint_gap_m": 0.0,
+        "fixture_gap": 0.0
+      }
+    ],
+    "samples": 1317,
+    "duration_seconds": 13.16
+  }
+}

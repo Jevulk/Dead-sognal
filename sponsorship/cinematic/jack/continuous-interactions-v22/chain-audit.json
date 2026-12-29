@@ -1,0 +1,185 @@
+{
+  "status": "PASS: source fingerprints, pose and fixture replay, grounded bridge markers and geometric joins; velocity measured not accepted",
+  "prior_actions_unchanged": 82,
+  "new_chain_actions": 4,
+  "total_actions": 86,
+  "samples": 4576,
+  "chains": {
+    "Door": {
+      "samples": 993,
+      "max_baked_pose_error_m": 1.0371208190917969e-05,
+      "max_fixture_channel_error": 0.0,
+      "max_bridge_sole_error_m": 9.248033165931702e-06,
+      "max_bridge_planted_drift_per_sample_m": 1.7881393432617188e-07,
+      "max_joint_step_per_10ms_m": 0.07156283975074346,
+      "joins": [
+        {
+          "sample": 176,
+          "from": "Approach",
+          "to": "Open / pass / close",
+          "source_endpoint_gap_m": 0.0,
+          "fixture_gap": 0.0,
+          "hip_speed_before_mps": 0.0328322663993211,
+          "hip_speed_after_mps": 0.029800026339775923,
+          "hip_velocity_delta_mps": 0.017929434671286763
+        },
+        {
+          "sample": 816,
+          "from": "Open / pass / close",
+          "to": "Continue forward",
+          "source_endpoint_gap_m": 0.0,
+          "fixture_gap": 0.0,
+          "hip_speed_before_mps": 0.06794978972137815,
+          "hip_speed_after_mps": 0.06293449489604673,
+          "hip_velocity_delta_mps": 0.07251173812056937
+        }
+      ]
+    },
+    "Fence": {
+      "samples": 385,
+      "max_baked_pose_error_m": 8.068672639537384e-07,
+      "max_fixture_channel_error": 0.0,
+      "max_bridge_sole_error_m": 1.3328003749250113e-07,
+      "max_bridge_planted_drift_per_sample_m": 1.7881393432617188e-07,
+      "max_joint_step_per_10ms_m": 0.14878977052325348,
+      "joins": [
+        {
+          "sample": 128,
+          "from": "Approach",
+          "to": "Momentum vault",
+          "source_endpoint_gap_m": 0.0,
+          "fixture_gap": 0.0,
+          "hip_speed_before_mps": 1.3239169024130664,
+          "hip_speed_after_mps": 1.3257015367561702,
+          "hip_velocity_delta_mps": 0.12474911011826376
+        },
+        {
+          "sample": 256,
+          "from": "Momentum vault",
+          "to": "Continue forward",
+          "source_endpoint_gap_m": 0.0,
+          "fixture_gap": 0.0,
+          "hip_speed_before_mps": 0.05863904990033179,
+          "hip_speed_after_mps": 0.0863044870589887,
+          "hip_velocity_delta_mps": 0.03192910133997619
+        }
+      ]
+    },
+    "Ladder": {
+      "samples": 1881,
+      "max_baked_pose_error_m": 0.00014846517761653565,
+      "max_fixture_channel_error": 0.0,
+      "max_bridge_sole_error_m": 2.384185791015625e-07,
+      "max_bridge_planted_drift_per_sample_m": 2.384185791015625e-07,
+      "max_joint_step_per_10ms_m": 0.049186233623557105,
+      "joins": [
+        {
+          "sample": 176,
+          "from": "Approach",
+          "to": "Purposeful mount",
+          "source_endpoint_gap_m": 0.0,
+          "fixture_gap": 0.0,
+          "hip_speed_before_mps": 0.7957146202133084,
+          "hip_speed_after_mps": 0.7950971317057606,
+          "hip_velocity_delta_mps": 0.05339443676797556
+        },
+        {
+          "sample": 416,
+          "from": "Purposeful mount",
+          "to": "Climb rung 1",
+          "source_endpoint_gap_m": 0.0,
+          "fixture_gap": 0.0,
+          "hip_speed_before_mps": 0.0,
+          "hip_speed_after_mps": 0.0007987022399902344,
+          "hip_velocity_delta_mps": 0.0007987022399902344
+        },
+        {
+          "sample": 752,
+          "from": "Climb rung 1",
+          "to": "Climb rung 2",
+          "source_endpoint_gap_m": 3.6164108215306987e-07,
+          "fixture_gap": 0.0,
+          "hip_speed_before_mps": 0.0007867813110351562,
+          "hip_speed_after_mps": 0.0007987022399902344,
+          "hip_velocity_delta_mps": 1.1920928955078125e-05
+        },
+        {
+          "sample": 1088,
+          "from": "Climb rung 2",
+          "to": "Climb rung 3",
+          "source_endpoint_gap_m": 4.798544105322545e-07,
+          "fixture_gap": 0.0,
+          "hip_speed_before_mps": 0.0007867813110351562,
+          "hip_speed_after_mps": 0.0007987022399902344,
+          "hip_velocity_delta_mps": 1.1920928955078125e-05
+        },
+        {
+          "sample": 1424,
+          "from": "Climb rung 3",
+          "to": "Forward dismount",
+          "source_endpoint_gap_m": 4.770699320310986e-07,
+          "fixture_gap": 0.0,
+          "hip_speed_before_mps": 0.0007867813110351562,
+          "hip_speed_after_mps": 0.5883932151479105,
+          "hip_velocity_delta_mps": 0.5876064183864269
+        },
+        {
+          "sample": 1704,
+          "from": "Forward dismount",
+          "to": "Continue forward",
+          "source_endpoint_gap_m": 0.0,
+          "fixture_gap": 0.0,
+          "hip_speed_before_mps": 0.0067621935604921775,
+          "hip_speed_after_mps": 0.02000920408056944,
+          "hip_velocity_delta_mps": 0.013975254197408651
+        }
+      ]
+    },
+    "Pickup": {
+      "samples": 1317,
+      "max_baked_pose_error_m": 0.0001952648162841797,
+      "max_fixture_channel_error": 0.0,
+      "max_bridge_sole_error_m": 2.388837865275353e-07,
+      "max_bridge_planted_drift_per_sample_m": 1.7881393432617188e-07,
+      "max_joint_step_per_10ms_m": 0.06268802361662468,
+      "joins": [
+        {
+          "sample": 176,
+          "from": "Approach",
+          "to": "Enter pickup",
+          "source_endpoint_gap_m": 0.0,
+          "fixture_gap": 0.0,
+          "hip_speed_before_mps": 0.4542403590880115,
+          "hip_speed_after_mps": 0.4943244174487852,
+          "hip_velocity_delta_mps": 0.2081843816078652
+        },
+        {
+          "sample": 736,
+          "from": "Enter pickup",
+          "to": "Seated pause",
+          "source_endpoint_gap_m": 0.0,
+          "fixture_gap": 0.0,
+          "hip_speed_before_mps": 0.0011265277610254033,
+          "hip_speed_after_mps": 0.0,
+          "hip_velocity_delta_mps": 0.0011265277610254033
+        },
+        {
+          "sample": 796,
+          "from": "Seated pause",
+          "to": "Exit pickup",
+          "source_endpoint_gap_m": 0.0,
+          "fixture_gap": 0.0,
+          "hip_speed_before_mps": 0.0,
+          "hip_speed_after_mps": 0.0005036592342444424,
+          "hip_velocity_delta_mps": 0.0005036592342444424
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "No runtime or motion matching, full mesh collision, force simulation, skin, facial likeness or cloth verification.",
+    "Fence approach/departure are fast grounded strides, not independently validated running gait; source motion has authored ease/holds.",
+    "Pickup shared reverse transfer retained; two localized elbow pole interpolations preserve wrist targets, deliberate seated pause. Ladder three translated cycles preserve original contact geometry.",
+    "Join speed changes measured, not proof of natural velocity continuity."
+  ]
+}

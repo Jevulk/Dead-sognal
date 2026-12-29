@@ -1,0 +1,19 @@
+{
+  "status": "provisional technical evidence",
+  "owner_review": "Owner 2026-12-28 authorized continuation into continuous interaction chains (\"Let’s proceed\"). No explicit V21 or V22 visual or production sign-off inferred.",
+  "audit": "sponsorship/cinematic/jack/continuous-interactions-v22/chain-audit.json",
+  "previous_actions": 82,
+  "new_actions": 4,
+  "total_actions": 86,
+  "samples": 4576,
+  "video": {
+    "library_file_id": "libfile_5c911992f4ec8191b1313fe44f751002",
+    "sha256": "2278253e309952ee9f2906614ef11088cb1529cc4cad914b498410dc014d1bb5"
+  },
+  "package": {
+    "library_file_id": "libfile_3c7f5bf50fe88191b7758076c043edbb",
+    "sha256": "17536820ae2166282e3a619db11126f36d82c188fdc4ef3a3793ca765e5dff57"
+  },
+  "audit_sha256": "b5aa1a703433187d0b177a73a4a85a81f2aa8228e8b5507950d77d412802e9f3",
+  "limitations": "V22 adds four provisional baked chains (door, fence, ladder, pickup), preserving all 82 prior action signatures (86 total). Approach and departure use grounded strides and speed-aware hip paths; ladder repeats three translated contact cycles before forward dismount; pickup entry and exit share seated pose plus deliberate pause, with localized elbow pole interpolation preserving wrist/hand targets in derived chain only. 4,576 saved-file samples, 13 geometric joins, largest source endpoint gap 0.000 mm and planted bridge marker drift 0.000 mm. Largest sampled hip velocity delta at joins 0.588 m/s; movement continuity remains provisional, especially true running and climb/dismount response. No full-body collision, physics, grasp, runtime, photoreal likeness or visual approval. No changes to approved story, geography, art, dialogue or driving. Next: targeted transition velocity/acting polish and photoreal character/environment pilot."
+}

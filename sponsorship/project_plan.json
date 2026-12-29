@@ -1693,6 +1693,14 @@
         "total_actions": 82,
         "samples": 2802,
         "status": "saved-file contact, hinge and sampled centerline checks passed; visual/production and continuous transitions open"
+      },
+      "continuous_interactions_v22": {
+        "evidence": "sponsorship/cinematic/jack/continuous-interactions-v22/technical-evidence-v22.json",
+        "retained_actions": 82,
+        "new_provisional_actions": 4,
+        "total_actions": 86,
+        "samples": 4576,
+        "status": "saved pose, fixture, bridge contact and geometric joins passed; velocity, visual and production open"
       }
     }
   }
