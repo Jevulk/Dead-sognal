@@ -3159,8 +3159,15 @@
       "code_target": "isolated M19 graybox and future authored mission runtime; no existing game edit",
       "acceptance": "Test warning and subtitle order, unrestricted camera/movement, finite roster, exterior origin, protected NPC withdrawal, interior and permitted exterior play, and cleared access.",
       "action": "During the Hawthorne Dam walk-and-talk, the road-origin Watcher warning and destruction occur in real time with continued player control; finite Ascended forces advance into the powerhouse while Walter and the boy take shelter.",
-      "verification": "Design acceptance cases drafted, not executable or passed",
-      "release": "not published"
+      "verification": "Isolated graybox logic tested; production implementation, executable runtime acceptance and source reviews pending.",
+      "release": "not published",
+      "prototype_evidence": {
+        "status": "isolated interaction prototype logic-tested; not game runtime",
+        "source": "development/m19-graybox/index.html",
+        "test": "development/m19-graybox/test.cjs",
+        "evidence": "63 state/route assertions passed using Node mock DOM, no browser executable available; no touch/audio/physical iPhone verification",
+        "limitations": "Schematic topology, abstract combat and NPC proxies; no production or complete mission acceptance."
+      }
     },
     {
       "id": "ENG-DS-M19-FAILURE-01",
@@ -3175,8 +3182,15 @@
       "code_target": "isolated M19 graybox and future authored mission runtime; no existing game edit",
       "acceptance": "Test precommit free exploration, both-bank movement, all outer exits before and after completion, each actor death separately, checkpoint persistence, and nonlethal wrong puzzle retries.",
       "action": "From the first in-person Walter conversation until full mission completion, exiting the entire authorized dam site or the death of Jack, Walter or the boy fails the mission; restore the last valid checkpoint without reversing committed outcomes.",
-      "verification": "Design acceptance cases drafted, not executable or passed",
-      "release": "not published"
+      "verification": "Isolated graybox logic tested; production implementation, executable runtime acceptance and source reviews pending.",
+      "release": "not published",
+      "prototype_evidence": {
+        "status": "isolated interaction prototype logic-tested; not game runtime",
+        "source": "development/m19-graybox/index.html",
+        "test": "development/m19-graybox/test.cjs",
+        "evidence": "63 state/route assertions passed using Node mock DOM, no browser executable available; no touch/audio/physical iPhone verification",
+        "limitations": "Schematic topology, abstract combat and NPC proxies; no production or complete mission acceptance."
+      }
     },
     {
       "id": "ENG-DS-M19-REPAIR-01",
@@ -3191,8 +3205,15 @@
       "code_target": "isolated M19 graybox and future authored mission runtime; no existing game edit",
       "acceptance": "Test postcombat dialogue positions and state, distinct accessible clue marks for two banks, correct and wrong pairs, retries, difficulty hints, no premature link, supplies or carrier ID, and farewell completion.",
       "action": "After the protection encounter, Jack discusses the threat with Walter and the boy, obtains the supervised boy's station-tag clue, crosses to the damaged relay, and reconnects both banks through a fictional visual matching puzzle with two-way acknowledgment before supply coordination and carrier handoff.",
-      "verification": "Design acceptance cases drafted, not executable or passed",
-      "release": "not published"
+      "verification": "Isolated graybox logic tested; production implementation, executable runtime acceptance and source reviews pending.",
+      "release": "not published",
+      "prototype_evidence": {
+        "status": "isolated interaction prototype logic-tested; not game runtime",
+        "source": "development/m19-graybox/index.html",
+        "test": "development/m19-graybox/test.cjs",
+        "evidence": "63 state/route assertions passed using Node mock DOM, no browser executable available; no touch/audio/physical iPhone verification",
+        "limitations": "Schematic topology, abstract combat and NPC proxies; no production or complete mission acceptance."
+      }
     },
     {
       "id": "ENG-DS-M19-OPENING-01",
@@ -3207,8 +3228,15 @@
       "code_target": "isolated M19 graybox and future authored mission runtime; no existing game edit",
       "acceptance": "Test available radio source, approved home sequence, objective creation after call, normal travel before commitment, and no unearned family lead.",
       "action": "An in-world Walter radio call at the Mercer residence initiates the first Hawthorne Dam objective; existing contact infrastructure must remain independent of the failed inter-bank link.",
-      "verification": "Design acceptance cases drafted, not executable or passed",
-      "release": "not published"
+      "verification": "Isolated graybox logic tested; production implementation, executable runtime acceptance and source reviews pending.",
+      "release": "not published",
+      "prototype_evidence": {
+        "status": "isolated interaction prototype logic-tested; not game runtime",
+        "source": "development/m19-graybox/index.html",
+        "test": "development/m19-graybox/test.cjs",
+        "evidence": "63 state/route assertions passed using Node mock DOM, no browser executable available; no touch/audio/physical iPhone verification",
+        "limitations": "Schematic topology, abstract combat and NPC proxies; no production or complete mission acceptance."
+      }
     }
   ],
   "automation": {

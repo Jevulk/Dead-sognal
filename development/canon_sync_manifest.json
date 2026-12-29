@@ -1971,6 +1971,13 @@
       "Legacy summer/Autumn label and live atlas/map parity",
       "Command Center refresh and private publication verification",
       "Marketing/sponsorship remain unchanged; no new media or disclosure"
-    ]
+    ],
+    "graybox": {
+      "status": "isolated interaction prototype logic-tested; not game runtime",
+      "source": "development/m19-graybox/index.html",
+      "test": "development/m19-graybox/test.cjs",
+      "evidence": "63 state/route assertions passed using Node mock DOM, no browser executable available; no touch/audio/physical iPhone verification",
+      "limitations": "Schematic topology, abstract combat and NPC proxies; no production or complete mission acceptance."
+    }
   }
 }
