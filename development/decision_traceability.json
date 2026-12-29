@@ -1783,6 +1783,59 @@
       "verification": "Source artwork SHA-256 matches authoritative atlas hashes; approved high-level direction recorded and dialogue preserved; physical, requirements, runtime and publication verification pending.",
       "implementation": "No runtime implementation or new media.",
       "tests": []
+    },
+    {
+      "id": "DEC-M19-WATCHER-HANDOFF-20261229",
+      "decision": "Approve prior dam/onsite-boy direction; Watcher warns of approaching Ascended machines, is destroyed, triggering Jack's protective battle. Natural farewell and meaningful next-story lead required. Recover B142 damage/relay continuity and legacy Against All Odds carrier handoff; floor plan proposed.",
+      "approval_evidence": {
+        "reference": "2026-12-29 owner: “The dialogue needs a natural exit... the watcher is giving a warning and then destroyed by the attacking machines, this kicks off jacks fight to protect Walter and the boy... I like the rest of this. Let’s lock it in, update the mission based on my recommendations and create the damn floor plan...” Exact request in conversation."
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md (Watcher fleet, M19 chronology, 2049 reunion; B142 source evidence recovered; full scene merge pending)",
+      "mission_scene_links": [
+        "development/M19_WATCHER_AND_HANDOFF.md",
+        "development/M19_HAWTHORNE_DAM_DESIGN.md",
+        "development/m19-floorplan/hawthorne-dam-floorplan-r2.png"
+      ],
+      "requirement_ids": [
+        "DS-CAMPAIGN-005",
+        "DS-REFUGE-08"
+      ],
+      "impact_assessment": "Preserve HW-1047 Watcher, prior M04 relay blast, separate spillway, no new family clue beyond recovered carrier ID handoff, M18 alliance, student protected, next mission date unresolved. Precise staging, dialogue, exact dimensions, enemy roster, revised next mission not approved.",
+      "affected_artifacts": [
+        "master",
+        "requirements",
+        "storyline",
+        "missions",
+        "dialogue",
+        "characters",
+        "atlas",
+        "game_map",
+        "gameplay_controls",
+        "art_audio",
+        "marketing_pitch",
+        "sponsorship",
+        "engineering",
+        "tests",
+        "command_center"
+      ],
+      "artifact_links": [
+        {
+          "component": "new scene treatment",
+          "location": "development/M19_WATCHER_AND_HANDOFF.md",
+          "status": "approval recorded; detailed dialogue, layout and logic proposed"
+        },
+        {
+          "component": "floor plan",
+          "location": "development/m19-floorplan/hawthorne-dam-floorplan-r2.png",
+          "status": "conceptual game schematic; not calibrated atlas geometry"
+        }
+      ],
+      "contradictions": [
+        "Legacy atlas Autumn vs approved summer 2048; legacy mission 17/18/19 superseded by M19/M20/M21 proposed current sequence; route and M20 detailed timing pending."
+      ],
+      "verification": "Original private Story Lock B142/B155 and legacy Campaign Review row 17–19 read, atlas numbering mapping checked; diagram visually inspected; physical implementation/CI/private publication pending.",
+      "implementation": "No runtime, atlas map, new media cinematic or game level implementation.",
+      "tests": []
     }
   ],
   "dialogue_audit": {

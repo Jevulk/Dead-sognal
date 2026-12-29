@@ -2051,9 +2051,9 @@
       "verification": "detailed mission review pending",
       "season": "summer",
       "approvedDesignDirection": {
-        "decision": "DEC-M19-ONSITE-20261229",
-        "scope": "Partly operational dam; reconnect both banks, visible coordinated essential supplies, persistent regional service; Walter and approximately 14-year-old student present on site; face-to-face memories honoring prior player actions; if combat occurs Jack protects them; five-scene emotional arc retained. Exact dialogue, layout, route, encounter and runtime unverified.",
-        "source": "development/M19_HAWTHORNE_DAM_DESIGN.md"
+        "decision": "DEC-M19-WATCHER-HANDOFF-20261229",
+        "scope": "Partly operational dam; reconnect both banks, visible coordinated essential supplies, persistent regional service; Walter and approximately 14-year-old student present on site; face-to-face memories honoring prior player actions; if combat occurs Jack protects them; five-scene emotional arc retained. HW-1047 Watcher detects approaching Ascended machines, warns, then is destroyed, triggering Jack's protection of Walter and boy. Natural farewell/meaningful handoff required; recovered B142 damaged relay and legacy verified carrier ID through Refuge preserve story continuity. Exact dialogue, layout, route, roster, M20 timing and runtime unverified.",
+        "source": "development/M19_WATCHER_AND_HANDOFF.md"
       },
       "objectiveReview": {
         "status": "pending_scene_level_verification",
