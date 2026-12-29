@@ -19,7 +19,7 @@ Owner: “I approve, let’s proceed. Should we also proceed with associated dia
 5. Define complete scene/action/dialogue, objectives and checkpoints, difficulty hints, encounter roster/detection/retreat conditions, asset and animation requirements, environmental/weather progression, atlas/Jack map agreement, post-completion world state, tests, cinematic storyboard and marketing impact before lock.
 
 ## Scene and dialogue treatment — review draft
-Dialogue status: only Walter's recovered CSV row 131, M19 Opening, is previously approved verbatim. All other speech below is proposed, not yet promoted into the active dialogue CSV. No voice or cinematic generation.
+Dialogue status at original draft: Walter's recovered CSV row 131 was previously approved verbatim. Subsequent owner lock accepts the five-scene direction and previously displayed S02 and S03 excerpt lines; other speech remains draft. Active CSV promotion and full context verification pending. Expanded treatment: [M19_DEVELOPMENT_TREATMENT.md](M19_DEVELOPMENT_TREATMENT.md); decision DEC-M19-DEPTH-20261229.
 
 ### M19-S01 — Another summer (home transition / playable)
 Following the approved M18 home return, fade across the elapsed seasons to summer 2048. Jack and Rosco at home; evidence wall still reflects the unresolved search and existing evidence only. Objective candidate: Meet Walter. Arrival location and route remain unresolved; no forced new evidence, no invented family whereabouts. HUD hidden during cinematic, then restored when player control returns.

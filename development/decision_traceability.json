@@ -1679,6 +1679,58 @@
       "verification": "Approval evidence and existing CSV row verified; scene detail, master merge, requirements, tests, publication and runtime pending.",
       "implementation": "Not implemented; no new media or geometry.",
       "tests": []
+    },
+    {
+      "id": "DEC-M19-DEPTH-20261229",
+      "decision": "Lock integrated mission/dialogue review workflow and M19 five-scene direction and displayed dialogue excerpts; develop deeper emotional purpose and player value before scene lock.",
+      "approval_evidence": {
+        "reference": "2026-12-29 owner: “Lock it in and let’s proceed. The overall mission needs more depth. What is the players getting from all this. What is the emotional impact, we need to get the scene to a developable scene with impactful context. Let’s proceed with your recommendation.” Reply to five-scene outline, opening and calm traversal dialogue excerpts, and recommendation for integrated dialogue development."
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md (existing emotional/companion/human arc and M19 chronology; comprehensive scene merge pending)",
+      "mission_scene_links": [
+        "development/M19_BOTH_BANKS_REVIEW_DRAFT.md",
+        "development/M19_DEVELOPMENT_TREATMENT.md"
+      ],
+      "requirement_ids": [
+        "DS-CAMPAIGN-005",
+        "DS-REFUGE-08"
+      ],
+      "impact_assessment": "Preserve approved five scenes and displayed S02/S03 dialogue; newly proposed shipment stakes, paired puzzle, student callback and ending not locked. No new geography, runtime, canon knowledge or asset changes. Reconcile at comprehensive scene gate.",
+      "affected_artifacts": [
+        "master",
+        "requirements",
+        "storyline",
+        "missions",
+        "dialogue",
+        "characters",
+        "atlas",
+        "game_map",
+        "gameplay_controls",
+        "art_audio",
+        "marketing_pitch",
+        "sponsorship",
+        "engineering",
+        "tests",
+        "command_center"
+      ],
+      "artifact_links": [
+        {
+          "component": "prior draft and approval",
+          "location": "development/M19_BOTH_BANKS_REVIEW_DRAFT.md",
+          "status": "purpose, direction, displayed excerpts approved; remaining lines draft"
+        },
+        {
+          "component": "new treatment",
+          "location": "development/M19_DEVELOPMENT_TREATMENT.md",
+          "status": "proposed scene logic, emotional payoff, dialogue and acceptance"
+        }
+      ],
+      "contradictions": [
+        "Legacy atlas season Autumn vs approved summer 2048; route remains provisional."
+      ],
+      "verification": "Source dialogue and prior baseline reviewed; all new specifics proposed, production/testing/publishing pending.",
+      "implementation": "No runtime implementation or media generation.",
+      "tests": []
     }
   ],
   "dialogue_audit": {
