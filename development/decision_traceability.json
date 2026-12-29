@@ -2031,6 +2031,64 @@
         "TEST-DS-M19-REPAIR-01",
         "TEST-DS-M19-OPENING-01"
       ]
+    },
+    {
+      "id": "DEC-M19-GRAYBOX-20261229",
+      "decision": "Owner locks the isolated M19 graybox milestone and authorizes environmental scale development. No numeric dimensions, proposed openings or production readiness approved.",
+      "approval_evidence": {
+        "reference": "Owner 2026-12-29: 'Lock it in and let’s proceed' immediately following 63-assertion graybox report and recommendation of environmental level scale."
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md (M19 R6 direction unchanged)",
+      "mission_scene_links": [
+        "development/M19_PLAYABLE_SCENE_R6.md",
+        "development/m19-graybox/README.md",
+        "development/m19-scale/README.md"
+      ],
+      "requirement_ids": [
+        "DS-M19-PLAYABLE-01",
+        "DS-M19-FAILURE-01",
+        "DS-M19-REPAIR-01"
+      ],
+      "impact_assessment": "Preserve atlas geography and approved artwork; numerical study only. Prior 300–450 m estimate was provisional; candidate modeled noncombat route 665.3 m at 200 m crest. I5 additional opening only a test candidate; actual actor scale, route, physics, source asset and audio pending.",
+      "affected_artifacts": [
+        "master",
+        "requirements",
+        "storyline",
+        "missions",
+        "dialogue",
+        "characters",
+        "atlas",
+        "game_map",
+        "gameplay_controls",
+        "art_audio",
+        "marketing_pitch",
+        "sponsorship",
+        "engineering",
+        "tests",
+        "command_center"
+      ],
+      "artifact_links": [
+        {
+          "component": "graybox",
+          "location": "development/m19-graybox/index.html",
+          "status": "owner-approved milestone; logic-only verification"
+        },
+        {
+          "component": "scale design",
+          "location": "development/m19-scale/layout.json",
+          "status": "candidate dimensions; not approved or implemented"
+        }
+      ],
+      "contradictions": [
+        "Earlier provisional walking estimate lower than modeled candidate route; needs physical traversal validation. No calibrated atlas dimensions."
+      ],
+      "verification": "63 preceding logic assertions; candidate arithmetic, opening and path-surface checks passed; plan and Blender massing preview visually inspected; no in-engine, mobile device or publication verification.",
+      "implementation": "Isolated design massing source, no game runtime geometry change.",
+      "tests": [
+        "TEST-DS-M19-PLAYABLE-01",
+        "TEST-DS-M19-FAILURE-01",
+        "TEST-DS-M19-REPAIR-01"
+      ]
     }
   ],
   "dialogue_audit": {

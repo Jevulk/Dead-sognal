@@ -1,0 +1,587 @@
+{
+  "status": "provisional local metric blockout; not surveyed geometry or an atlas revision",
+  "source": "M19_PLAYABLE_SCENE_R6.md, M19_HAWTHORNE_DAM_DESIGN.md, m19-floorplan/draw_floorplan_r3.py",
+  "units": "metres",
+  "coordinate_system": "relative x near to far, y upstream positive, z crest level 0; no geographic coordinates",
+  "crest_span": 200,
+  "crest_width": 9,
+  "visible_height": 50,
+  "human_proxy_height": 1.8,
+  "human_proxy_note": "unapproved generic scale reference, not Jack's measured height",
+  "rooms": [
+    {
+      "id": "A",
+      "name": "Supply forecourt",
+      "rect": [
+        -66,
+        -25,
+        -48,
+        6
+      ],
+      "height": 0.1,
+      "color": "#697c65"
+    },
+    {
+      "id": "B",
+      "name": "Workshop",
+      "rect": [
+        -48,
+        -23,
+        -33,
+        -9
+      ],
+      "height": 4,
+      "color": "#7193a0"
+    },
+    {
+      "id": "E2",
+      "name": "Safe room",
+      "rect": [
+        -48,
+        -36,
+        -33,
+        -25
+      ],
+      "height": 3.4,
+      "color": "#7fa68a"
+    },
+    {
+      "id": "H",
+      "name": "Service hall",
+      "rect": [
+        -33,
+        -36,
+        -25,
+        -9
+      ],
+      "height": 4,
+      "color": "#92a5aa"
+    },
+    {
+      "id": "P",
+      "name": "Powerhouse",
+      "rect": [
+        -25,
+        -36,
+        -3,
+        -9
+      ],
+      "height": 8,
+      "color": "#a98e75"
+    },
+    {
+      "id": "L",
+      "name": "Near crest landing",
+      "rect": [
+        -3,
+        -18,
+        0,
+        5
+      ],
+      "height": 0.1,
+      "color": "#86928d"
+    },
+    {
+      "id": "C",
+      "name": "Crest",
+      "rect": [
+        0,
+        -4.5,
+        200,
+        4.5
+      ],
+      "height": 0.1,
+      "color": "#98a0a1"
+    },
+    {
+      "id": "F",
+      "name": "Far crest road",
+      "rect": [
+        200,
+        -6,
+        240,
+        6
+      ],
+      "height": 0.1,
+      "color": "#86928d"
+    },
+    {
+      "id": "DE",
+      "name": "Relay inspection",
+      "rect": [
+        207,
+        -18,
+        213,
+        -6
+      ],
+      "height": 3.5,
+      "color": "#b1a486"
+    },
+    {
+      "id": "D",
+      "name": "Relay communications",
+      "rect": [
+        213,
+        -18,
+        224,
+        -6
+      ],
+      "height": 3.5,
+      "color": "#b3a17c"
+    },
+    {
+      "id": "DV",
+      "name": "Receiving vestibule",
+      "rect": [
+        224,
+        -18,
+        230,
+        -6
+      ],
+      "height": 3.5,
+      "color": "#9daa8c"
+    },
+    {
+      "id": "R",
+      "name": "Near-bank road",
+      "rect": [
+        -66,
+        -4.5,
+        0,
+        4.5
+      ],
+      "height": 0.1,
+      "color": "#86928d"
+    },
+    {
+      "id": "NA",
+      "name": "Inspection apron",
+      "rect": [
+        -48,
+        -9,
+        -25,
+        -4.5
+      ],
+      "height": 0.1,
+      "color": "#87928d"
+    },
+    {
+      "id": "NE",
+      "name": "Near service path",
+      "rect": [
+        -53,
+        -36,
+        -48,
+        -25
+      ],
+      "height": 0.1,
+      "color": "#87928d"
+    },
+    {
+      "id": "FE",
+      "name": "Far service path",
+      "rect": [
+        230,
+        -18,
+        235,
+        -6
+      ],
+      "height": 0.1,
+      "color": "#87928d"
+    }
+  ],
+  "opening_candidates": {
+    "E1": {
+      "at": [
+        -48,
+        -15
+      ],
+      "clear_width": 2.4,
+      "connects": [
+        "A",
+        "B"
+      ]
+    },
+    "I1": {
+      "at": [
+        -33,
+        -15
+      ],
+      "clear_width": 2,
+      "connects": [
+        "B",
+        "H"
+      ]
+    },
+    "E2": {
+      "at": [
+        -33,
+        -30
+      ],
+      "clear_width": 1.8,
+      "connects": [
+        "H",
+        "E2"
+      ]
+    },
+    "E4": {
+      "at": [
+        -48,
+        -30
+      ],
+      "clear_width": 1.8,
+      "connects": [
+        "E2",
+        "outside near service path"
+      ]
+    },
+    "I2": {
+      "at": [
+        -25,
+        -17
+      ],
+      "clear_width": 2.5,
+      "connects": [
+        "H",
+        "P"
+      ]
+    },
+    "E3": {
+      "at": [
+        -3,
+        -15
+      ],
+      "clear_width": 3,
+      "connects": [
+        "P",
+        "L"
+      ]
+    },
+    "E5": {
+      "at": [
+        200,
+        0
+      ],
+      "clear_width": 9,
+      "connects": [
+        "C",
+        "F"
+      ]
+    },
+    "E6": {
+      "at": [
+        240,
+        0
+      ],
+      "clear_width": 9,
+      "connects": [
+        "F",
+        "existing road"
+      ]
+    },
+    "E7": {
+      "at": [
+        210,
+        -6
+      ],
+      "clear_width": 2,
+      "connects": [
+        "F",
+        "DE"
+      ]
+    },
+    "I3": {
+      "at": [
+        213,
+        -12
+      ],
+      "clear_width": 1.5,
+      "connects": [
+        "DE",
+        "D"
+      ]
+    },
+    "I4": {
+      "at": [
+        224,
+        -12
+      ],
+      "clear_width": 1.5,
+      "connects": [
+        "D",
+        "DV"
+      ]
+    },
+    "E8": {
+      "at": [
+        230,
+        -12
+      ],
+      "clear_width": 1.8,
+      "connects": [
+        "DV",
+        "outside far service path"
+      ]
+    },
+    "I5": {
+      "at": [
+        -30,
+        -9
+      ],
+      "clear_width": 2,
+      "connects": [
+        "H",
+        "inspection apron (candidate only)"
+      ],
+      "status": "new candidate opening, not approved; if rejected reroute via E1"
+    }
+  },
+  "anchors": {
+    "worker_A": [
+      -55,
+      -15
+    ],
+    "workshop_bench": [
+      -42,
+      -15
+    ],
+    "inspection_point": [
+      -36,
+      -8
+    ],
+    "shelter": [
+      -40,
+      -30
+    ],
+    "powerhouse": [
+      -14,
+      -17
+    ],
+    "watcher": [
+      5,
+      0
+    ],
+    "near_crest": [
+      0,
+      0
+    ],
+    "far_crest": [
+      200,
+      0
+    ],
+    "relay_terminal": [
+      219,
+      -12
+    ],
+    "worker_B": [
+      227,
+      -12
+    ],
+    "farewell": [
+      -55,
+      -15
+    ]
+  },
+  "candidate_paths": {
+    "arrival_to_bench": [
+      [
+        -55,
+        -15
+      ],
+      [
+        -48,
+        -15
+      ],
+      [
+        -42,
+        -15
+      ]
+    ],
+    "bench_to_inspection": [
+      [
+        -42,
+        -15
+      ],
+      [
+        -33,
+        -15
+      ],
+      [
+        -30,
+        -15
+      ],
+      [
+        -30,
+        -9
+      ],
+      [
+        -36,
+        -8
+      ]
+    ],
+    "protected_withdrawal": [
+      [
+        -36,
+        -8
+      ],
+      [
+        -30,
+        -9
+      ],
+      [
+        -30,
+        -15
+      ],
+      [
+        -30,
+        -30
+      ],
+      [
+        -33,
+        -30
+      ],
+      [
+        -40,
+        -30
+      ]
+    ],
+    "shelter_to_bench": [
+      [
+        -40,
+        -30
+      ],
+      [
+        -33,
+        -30
+      ],
+      [
+        -30,
+        -30
+      ],
+      [
+        -30,
+        -15
+      ],
+      [
+        -33,
+        -15
+      ],
+      [
+        -42,
+        -15
+      ]
+    ],
+    "bench_to_relay": [
+      [
+        -42,
+        -15
+      ],
+      [
+        -33,
+        -15
+      ],
+      [
+        -30,
+        -15
+      ],
+      [
+        -30,
+        -17
+      ],
+      [
+        -25,
+        -17
+      ],
+      [
+        -14,
+        -17
+      ],
+      [
+        -3,
+        -15
+      ],
+      [
+        -1,
+        -15
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        200,
+        0
+      ],
+      [
+        210,
+        0
+      ],
+      [
+        210,
+        -6
+      ],
+      [
+        210,
+        -12
+      ],
+      [
+        213,
+        -12
+      ],
+      [
+        219,
+        -12
+      ]
+    ],
+    "relay_to_farewell": [
+      [
+        219,
+        -12
+      ],
+      [
+        213,
+        -12
+      ],
+      [
+        210,
+        -12
+      ],
+      [
+        210,
+        -6
+      ],
+      [
+        210,
+        0
+      ],
+      [
+        200,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        -55,
+        0
+      ],
+      [
+        -55,
+        -15
+      ]
+    ]
+  },
+  "notes": [
+    "Openings and proxy human scale are candidate design values, not approved engineering dimensions.",
+    "Inspection point is just outside the workshop/hall, protected people remain adult supervised; real warning range/occlusion pending.",
+    "E4 and E8 remain candidate secondary personnel egress paths; no actual geographic route or new bridge is established.",
+    "Water and dam body are visual-only; no water control/power operation or functional facility engineering.",
+    "Enemy navigation and combat routes not optimized here; only civilian/player story adjacency and scale.",
+    "I5 is an unapproved candidate hall-to-inspection opening, a local alternative to using E1. Do not merge into canonical geometry until reviewed."
+  ]
+}

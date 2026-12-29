@@ -1,0 +1,32 @@
+{
+  "status": "candidate arithmetic and topology checks passed; no physical or runtime validation",
+  "path_m": {
+    "arrival_to_bench": 13.0,
+    "bench_to_inspection": 24.1,
+    "protected_withdrawal": 37.1,
+    "shelter_to_bench": 37.0,
+    "bench_to_relay": 290.2,
+    "relay_to_farewell": 301.0
+  },
+  "main_route_m_without_combat_or_shelter_approach": 665.3,
+  "scale_comparison": [
+    {
+      "crest_m": 180,
+      "local_route_m": 625.3,
+      "walk_min_at_1_4_mps": 7.44,
+      "brisk_min_at_2_4_mps": 4.34
+    },
+    {
+      "crest_m": 200,
+      "local_route_m": 665.3,
+      "walk_min_at_1_4_mps": 7.92,
+      "brisk_min_at_2_4_mps": 4.62
+    },
+    {
+      "crest_m": 240,
+      "local_route_m": 745.3,
+      "walk_min_at_1_4_mps": 8.87,
+      "brisk_min_at_2_4_mps": 5.18
+    }
+  ]
+}

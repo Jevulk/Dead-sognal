@@ -1977,7 +1977,20 @@
       "source": "development/m19-graybox/index.html",
       "test": "development/m19-graybox/test.cjs",
       "evidence": "63 state/route assertions passed using Node mock DOM, no browser executable available; no touch/audio/physical iPhone verification",
-      "limitations": "Schematic topology, abstract combat and NPC proxies; no production or complete mission acceptance."
+      "limitations": "Schematic topology, abstract combat and NPC proxies; no production or complete mission acceptance.",
+      "approval": "Owner locks isolated milestone, not production readiness"
+    },
+    "scale_study": {
+      "status": "candidate scale study; no numeric approval or production implementation",
+      "source": "development/m19-scale/README.md",
+      "layout": "development/m19-scale/layout.json",
+      "plan": "development/m19-scale/scale-plan.jpg",
+      "massing": "development/m19-scale/massing-preview.jpg",
+      "test": "development/m19-scale/validate.py",
+      "results": "development/m19-scale/scale-results.json",
+      "candidate": "200m crest / 9m access / 50m visible height; 665.3m lower-bound local route excluding combat",
+      "approval": "graybox milestone approved; candidate dimensions and I5 pending",
+      "remaining": "Physical geometry, atlas calibration, route/camera, movement, actor assets, audio, exact dialogue, iPhone and runtime verification."
     }
   }
 }
