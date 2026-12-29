@@ -117,7 +117,11 @@
         },
         "jackCorrectionsV25": {
           "source": "sponsorship/cinematic/jack/interaction-corrections-v25/technical-evidence-v25.json",
-          "status": "provisional independent exit sampled test pass; door visual candidate; prior exit/grip rejected; no production closure"
+          "status": "pickup sampled technical pass; V25 door grip orientation rejected"
+        },
+        "jackLeftGripV26": {
+          "source": "sponsorship/cinematic/jack/left-hand-grip-v26/technical-evidence-v26.json",
+          "status": "provisional anatomy-focused candidate only; no production closure"
         }
       }
     },
@@ -266,7 +270,11 @@
         },
         "jackCorrectionsV25": {
           "source": "sponsorship/cinematic/jack/interaction-corrections-v25/technical-evidence-v25.json",
-          "status": "provisional independent exit sampled test pass; door visual candidate; prior exit/grip rejected; no production closure"
+          "status": "pickup sampled technical pass; V25 door grip orientation rejected"
+        },
+        "jackLeftGripV26": {
+          "source": "sponsorship/cinematic/jack/left-hand-grip-v26/technical-evidence-v26.json",
+          "status": "provisional anatomy-focused candidate only; no production closure"
         }
       }
     },
@@ -536,7 +544,11 @@
         },
         "jackCorrectionsV25": {
           "source": "sponsorship/cinematic/jack/interaction-corrections-v25/technical-evidence-v25.json",
-          "status": "provisional independent exit sampled test pass; door visual candidate; prior exit/grip rejected; no production closure"
+          "status": "pickup sampled technical pass; V25 door grip orientation rejected"
+        },
+        "jackLeftGripV26": {
+          "source": "sponsorship/cinematic/jack/left-hand-grip-v26/technical-evidence-v26.json",
+          "status": "provisional anatomy-focused candidate only; no production closure"
         }
       }
     },
@@ -909,7 +921,11 @@
         },
         "jackCorrectionsV25": {
           "source": "sponsorship/cinematic/jack/interaction-corrections-v25/technical-evidence-v25.json",
-          "status": "provisional independent exit sampled test pass; door visual candidate; prior exit/grip rejected; no production closure"
+          "status": "pickup sampled technical pass; V25 door grip orientation rejected"
+        },
+        "jackLeftGripV26": {
+          "source": "sponsorship/cinematic/jack/left-hand-grip-v26/technical-evidence-v26.json",
+          "status": "provisional anatomy-focused candidate only; no production closure"
         }
       }
     },
@@ -1026,7 +1042,11 @@
         },
         "jackCorrectionsV25": {
           "source": "sponsorship/cinematic/jack/interaction-corrections-v25/technical-evidence-v25.json",
-          "status": "provisional independent exit sampled test pass; door visual candidate; prior exit/grip rejected; no production closure"
+          "status": "pickup sampled technical pass; V25 door grip orientation rejected"
+        },
+        "jackLeftGripV26": {
+          "source": "sponsorship/cinematic/jack/left-hand-grip-v26/technical-evidence-v26.json",
+          "status": "provisional anatomy-focused candidate only; no production closure"
         }
       }
     },
@@ -1148,7 +1168,11 @@
         },
         "jackCorrectionsV25": {
           "source": "sponsorship/cinematic/jack/interaction-corrections-v25/technical-evidence-v25.json",
-          "status": "provisional independent exit sampled test pass; door visual candidate; prior exit/grip rejected; no production closure"
+          "status": "pickup sampled technical pass; V25 door grip orientation rejected"
+        },
+        "jackLeftGripV26": {
+          "source": "sponsorship/cinematic/jack/left-hand-grip-v26/technical-evidence-v26.json",
+          "status": "provisional anatomy-focused candidate only; no production closure"
         }
       }
     },
@@ -1318,7 +1342,11 @@
         },
         "jackCorrectionsV25": {
           "source": "sponsorship/cinematic/jack/interaction-corrections-v25/technical-evidence-v25.json",
-          "status": "provisional independent exit sampled test pass; door visual candidate; prior exit/grip rejected; no production closure"
+          "status": "pickup sampled technical pass; V25 door grip orientation rejected"
+        },
+        "jackLeftGripV26": {
+          "source": "sponsorship/cinematic/jack/left-hand-grip-v26/technical-evidence-v26.json",
+          "status": "provisional anatomy-focused candidate only; no production closure"
         }
       }
     },
@@ -1501,7 +1529,11 @@
         },
         "jackCorrectionsV25": {
           "source": "sponsorship/cinematic/jack/interaction-corrections-v25/technical-evidence-v25.json",
-          "status": "provisional independent exit sampled test pass; door visual candidate; prior exit/grip rejected; no production closure"
+          "status": "pickup sampled technical pass; V25 door grip orientation rejected"
+        },
+        "jackLeftGripV26": {
+          "source": "sponsorship/cinematic/jack/left-hand-grip-v26/technical-evidence-v26.json",
+          "status": "provisional anatomy-focused candidate only; no production closure"
         }
       }
     },
@@ -1747,7 +1779,11 @@
         },
         "jackCorrectionsV25": {
           "source": "sponsorship/cinematic/jack/interaction-corrections-v25/technical-evidence-v25.json",
-          "status": "provisional independent exit sampled test pass; door visual candidate; prior exit/grip rejected; no production closure"
+          "status": "pickup sampled technical pass; V25 door grip orientation rejected"
+        },
+        "jackLeftGripV26": {
+          "source": "sponsorship/cinematic/jack/left-hand-grip-v26/technical-evidence-v26.json",
+          "status": "provisional anatomy-focused candidate only; no production closure"
         }
       }
     }

@@ -1710,9 +1710,15 @@
       },
       "interaction_corrections_v25": {
         "evidence": "sponsorship/cinematic/jack/interaction-corrections-v25/technical-evidence-v25.json",
-        "status": "provisional independent exit and visual grip correction; prior pickup exit and door grip rejected; chain rebuild and entry review pending",
+        "status": "pickup independent exit provisional technical pass; V25 door grip orientation rejected by owner, timing retained as direction; entry review and chain rebuild pending",
         "existing_actions": 86,
         "new_actions": 1
+      },
+      "left_hand_grip_v26": {
+        "evidence": "sponsorship/cinematic/jack/left-hand-grip-v26/technical-evidence-v26.json",
+        "status": "provisional anatomy-focused visual review; V25 grip rejected; no rig or final approval",
+        "existing_actions": 87,
+        "new_actions": 0
       }
     }
   }

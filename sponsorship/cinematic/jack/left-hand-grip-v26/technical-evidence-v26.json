@@ -1,0 +1,19 @@
+{
+  "review": "V26 isolated close-up has palm-facing approach and thumb in foreground during grip; fingers close around the knob by frame 5 while door is shut, and visible gap appears at frame 11. By frame 8 the knuckle/dorsal surface becomes more prominent during knob turn. Left-handedness is not reliably established by the image generator, and the palm-facing orientation is not retained through the opening; treat as partial visual evidence only, not accepted or final. V25 grip orientation rejected by owner; pickup V25 unchanged. No new rig action or production approval. Do not use as approved character artwork.",
+  "native_frames": 12,
+  "native_resolution": [
+    352,
+    352
+  ],
+  "duration_s": 2.64,
+  "export_resolution": [
+    720,
+    720
+  ],
+  "audio": false,
+  "preview": {
+    "filename": "DEAD-SIGNAL-Jack-Left-Hand-Grip-v26.mp4",
+    "sha256": "409b7dcbd882a35318863c29fe74a3ed0317221d6cac4d7c3cadcd1867324582"
+  },
+  "owner_review": "Owner 2026-12-28 rejects V25 left-hand finger orientation: palm side visible, thumb in front, fingers naturally wrap handle, grip achieved before door moves. No visual or production acceptance inferred."
+}
