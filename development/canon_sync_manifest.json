@@ -1991,6 +1991,14 @@
       "candidate": "200m crest / 9m access / 50m visible height; 665.3m lower-bound local route excluding combat",
       "approval": "graybox milestone approved; candidate dimensions and I5 pending",
       "remaining": "Physical geometry, atlas calibration, route/camera, movement, actor assets, audio, exact dialogue, iPhone and runtime verification."
+    },
+    "dialogue_rehearsal": {
+      "status": "owner-reaffirmed scene direction; isolated dialogue rehearsal logic-tested",
+      "source": "development/m19-dialogue-pass/dialogue.json",
+      "prototype": "development/m19-dialogue-pass/index.html",
+      "test": "development/m19-dialogue-pass/test.cjs",
+      "verification": "81 logic/route assertions passed using actual embedded script, mocked DOM; full residence, sheltered postbattle, bench clue, far clue and local test acknowledgement; browser, audio and production verification pending",
+      "scope": "Preserve R6 exact prior dialogue and master design; new bench/ack lines working, active CSV not changed, no new art or route."
     }
   }
 }

@@ -1,0 +1,61 @@
+{
+  "status": "owner-reaffirmed scene direction; working dialogue and marker art, not final voice or production dialogue acceptance",
+  "source": "../M19_PLAYABLE_SCENE_R6.md",
+  "scenes": {
+    "radio": [
+      "Walter (radio): Jack, you copy?",
+      "Jack: Yeah, Walter. What's going on?",
+      "Walter (radio): We've got the dam running well enough to keep the water moving. But the two banks still can't talk to each other.",
+      "Jack: Is everyone all right?",
+      "Walter (radio): For now. We've got supplies sitting here and people waiting on the other side. I could use someone who knows these systems.",
+      "Jack: I'll come take a look.",
+      "Walter (radio): I'll be in the workshop when you get here.",
+      "Jack: See you soon."
+    ],
+    "postbattle": [
+      "Boy: What were those things?",
+      "Jack: Ascended patrol machines. They were coming for the dam.",
+      "Walter: They don't want people running things without them.",
+      "Boy: That machine on the road... it was trying to warn us.",
+      "Jack: It was.",
+      "Boy: You could've left.",
+      "Jack: I wasn't going to leave you two here.",
+      "Walter: Well, we're still here. Thanks to you.",
+      "Jack: I need to get to the relay on the other bank. If I can get it talking to this station, we can finish what we started.",
+      "Boy: Walter showed me how to read the old station tags. I think I can help.",
+      "Walter: Let's get you the right one before you go.",
+      "Jack: All right. Show me."
+    ],
+    "bench": [
+      "Boy: Here. Walter showed me this one. The old mark's still under the dirt.",
+      "The boy points to the aged BANK A plaque beside the communications bench: a circle above two separate horizontal bars.",
+      "Boy: It's a circle with two lines. I wrote it down for you.",
+      "Jack: Good catch. Keep that with Walter. I'll check the other end.",
+      "Boy: Okay."
+    ],
+    "far": [
+      "Worker B: We can hear our own set. Nothing from the other bank.",
+      "Jack examines the scuffed BANK B plaque beside the relay terminal: a triangle above three separate horizontal bars."
+    ],
+    "ack": [
+      "Jack: I've got both station tags. Let's try this.",
+      "Walter (local link test): There it is. Hold on.",
+      "Boy (restored test link): Did our mark work?",
+      "Jack: It did. Nice work.",
+      "Worker B: We can hear them.",
+      "Walter (link test): I'm getting you loud and clear."
+    ]
+  },
+  "locations": {
+    "radio": "Mercer residence; independent existing radio channel to be validated; first objective only after complete call",
+    "postbattle": "E2 safe room, following protection success; playable, no forced cutscene",
+    "bench": "B workshop, supervised boy and Walter; journal records A after dialogue",
+    "far": "D communication room beside fictional terminal, worker B present; no cross-bank dialogue yet",
+    "ack": "D terminal to B local test channel after correct pair, operational flag after two-way acknowledgement"
+  },
+  "markers": {
+    "A": {"label":"BANK A","symbol":"circle","horizontal_bars":2,"id":"c2","location":"aged rectangular plaque beside B communications bench at readable height","discovery":"boy points out and records; Jack can inspect journal; no dangerous task"},
+    "B": {"label":"BANK B","symbol":"triangle","horizontal_bars":3,"id":"t3","location":"scuffed rectangular plaque beside D fictional terminal at I3 entry","discovery":"Jack inspects with Worker B present"},
+    "rule":"Match both recorded station IDs in separate fictional slots; mismatch feedback and retry; correct pair enables local test, not regional service until roundtrip confirmed."
+  }
+}

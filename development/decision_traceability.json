@@ -2089,6 +2089,64 @@
         "TEST-DS-M19-FAILURE-01",
         "TEST-DS-M19-REPAIR-01"
       ]
+    },
+    {
+      "id": "DEC-M19-DIALOGUE-RECONFIRM-20261229",
+      "decision": "Owner explicitly reaffirms opening residence dialogue, playable postbattle discussion, Jack's reason for crossing, boy's contribution and recognizable two-bank puzzle clues; carry into next iteration. Exact new bench/ack speech is authored working text, no final production or voice acceptance.",
+      "approval_evidence": {
+        "reference": "2026-12-29 owner: 'After the batttle, we need a scene where Jack, Walter, and the boy discuss the threat ... [Jack] is heading to the other side ... If the boy assist Jack in the puzzle ... that needs to be a part of the dialogue.' Also requests residence dialogue, recognizable markings, boy's assistance; 'I like this, let’s lock it in and proceed to your next recommended topics.'"
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md (R6 M19 direction, unchanged)",
+      "mission_scene_links": [
+        "development/M19_PLAYABLE_SCENE_R6.md",
+        "development/m19-dialogue-pass/dialogue.json",
+        "development/m19-dialogue-pass/index.html"
+      ],
+      "requirement_ids": [
+        "DS-M19-OPENING-01",
+        "DS-M19-PLAYABLE-01",
+        "DS-M19-REPAIR-01"
+      ],
+      "impact_assessment": "Retain existing approved Walter water/banks line, dual-use dialogue, prior encounter and failure rules; postbattle progress gated by player-controlled dialogue, boy identifies supervised near-bank mark, far mark found by Jack, correct pair enables local acknowledgement before regional link and carrier ID; no early family reveal or geographic revision.",
+      "affected_artifacts": [
+        "master",
+        "requirements",
+        "storyline",
+        "missions",
+        "dialogue",
+        "characters",
+        "atlas",
+        "game_map",
+        "gameplay_controls",
+        "art_audio",
+        "marketing_pitch",
+        "sponsorship",
+        "engineering",
+        "tests",
+        "command_center"
+      ],
+      "artifact_links": [
+        {
+          "component": "scene direction",
+          "location": "development/M19_PLAYABLE_SCENE_R6.md",
+          "status": "owner reaffirmed"
+        },
+        {
+          "component": "dialogue rehearsal",
+          "location": "development/m19-dialogue-pass/index.html",
+          "status": "logic tested; production pending"
+        }
+      ],
+      "contradictions": [
+        "Prior R6 records included dialogue, earlier V1 condensed the scene; V2 explicitly stages it. Active dialogue CSV not promoted until exact new lines final reviewed."
+      ],
+      "verification": "81 logic/route assertions passed using actual embedded script, mocked DOM; full residence, sheltered postbattle, bench clue, far clue and local test acknowledgement; browser, audio and production verification pending",
+      "implementation": "Isolated V2 rehearsal only; no production changes.",
+      "tests": [
+        "TEST-DS-M19-OPENING-01",
+        "TEST-DS-M19-PLAYABLE-01",
+        "TEST-DS-M19-REPAIR-01"
+      ]
     }
   ],
   "dialogue_audit": {
