@@ -1,0 +1,130 @@
+{
+  "status": "candidate fictional puzzle; no real equipment operations",
+  "seed": 6,
+  "size": 3,
+  "edge_order": [
+    "N",
+    "E",
+    "S",
+    "W"
+  ],
+  "tiles": [
+    {
+      "id": "K",
+      "edges": [
+        "circle",
+        "blank",
+        "blank",
+        "wave"
+      ]
+    },
+    {
+      "id": "L",
+      "edges": [
+        "square",
+        "circle",
+        "circle",
+        "star"
+      ]
+    },
+    {
+      "id": "M",
+      "edges": [
+        "square",
+        "triangle",
+        "circle",
+        "square"
+      ]
+    },
+    {
+      "id": "N",
+      "edges": [
+        "blank",
+        "blank",
+        "circle",
+        "wave"
+      ]
+    },
+    {
+      "id": "O",
+      "edges": [
+        "bankA",
+        "wave",
+        "triangle",
+        "wave"
+      ]
+    },
+    {
+      "id": "P",
+      "edges": [
+        "blank",
+        "blank",
+        "circle",
+        "square"
+      ]
+    },
+    {
+      "id": "Q",
+      "edges": [
+        "moon",
+        "square",
+        "square",
+        "wave"
+      ]
+    },
+    {
+      "id": "R",
+      "edges": [
+        "square",
+        "blank",
+        "blank",
+        "wave"
+      ]
+    },
+    {
+      "id": "S",
+      "edges": [
+        "circle",
+        "bankB",
+        "circle",
+        "square"
+      ]
+    }
+  ],
+  "frame": [
+    {
+      "row": 0,
+      "col": 1,
+      "side": 0,
+      "symbol": "star"
+    },
+    {
+      "row": 1,
+      "col": 0,
+      "side": 3,
+      "symbol": "bankA"
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "side": 1,
+      "symbol": "bankB"
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "side": 2,
+      "symbol": "moon"
+    }
+  ],
+  "blank_boundary": true,
+  "ids": {
+    "A": "circle above two bars",
+    "B": "triangle above three bars"
+  },
+  "rules": "Place all nine unique modules, rotate in 90-degree increments; adjacent glyphs must match and exterior edges must match the visible frame. All remaining frame edges blank. No tile auto-placement or solution reveal.",
+  "solver_evidence": {
+    "unique_solutions": 1,
+    "search_nodes": 19
+  }
+}

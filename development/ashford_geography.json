@@ -1001,5 +1001,29 @@
       ],
       "status": "Approved stop sequence; route bends/physical distances unverified where absent from recovered artwork"
     }
-  ]
+  ],
+  "objectiveOverlays": {
+    "M19-REPAIR-COMMS": {
+      "id": "M19-REPAIR-COMMS",
+      "title": "Repair Dam Communications",
+      "atlasAnchorKey": "Dam",
+      "source": "../ashford_geography.json",
+      "anchor": [
+        448,
+        192
+      ],
+      "frame": [
+        780,
+        520
+      ],
+      "radius_px": 24,
+      "radius_status": "candidate display radius only; not world metres, not a new pin or exact relay coordinate",
+      "active_after": "battle secured, postbattle dialogue and supervised boy clue completed",
+      "active_until": "two-way communications acknowledgment completed",
+      "regional_display": "soft highlighted search ring around existing Hawthorne Dam landmark, no exact puzzle pin; identical data for atlas and Jack's map",
+      "local_display": "general relay search region until Jack discovers BANK B plaque; after discovery show interaction icon on terminal proxy only",
+      "knowledge": "no puzzle solution, unseen exact location or permanent geographic change; no early objective",
+      "map_parity": "source overlay for both views; production consumers and private publication not yet integrated"
+    }
+  }
 }

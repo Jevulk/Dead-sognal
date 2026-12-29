@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "69d21b1fbad27905224ab0c8ffecc886b6e09826",
+  "source_blob": "1dbdc9080ea938849a93408efe299615c4770809",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -15092,6 +15092,58 @@
         "expected": "Test available radio source, approved home sequence, objective creation after call, normal travel before commitment, and no unearned family lead."
       },
       "evidence": []
+    },
+    {
+      "id": "DS-M19-OBJECTIVE-02",
+      "source": "M19 owner-approved repair objective and player-completed puzzle R7",
+      "source_clause": "After securing the battle and completing the postbattle and supervised boy clue dialogue, automatically change the main objective from protecting Walter and the boy to Repair Dam Communications; keep the objective active until two-way communications are acknowledged. The atlas and Jack's map use the same discovery-gated general search ring at the existing Hawthorne Dam landmark, with exact interaction location revealed only after local discovery.",
+      "source_reference": "development/m19-puzzle/README.md",
+      "mission": 19,
+      "scene_evidence_id": null,
+      "classification": "mission_specific",
+      "status": "blocked",
+      "blocker": "Prototype logic only; exact layout, human difficulty, shared rendered map and runtime acceptance pending",
+      "feature": "DS-M19-OBJECTIVE-02",
+      "acceptance": "Test no premature objective or ring, same shared anchor and stage in both map consumers, precise local marker after discovery, and removal after verified link; preserve unchanged geography and checkpoint rules.",
+      "assignment": {
+        "id": "ENG-DS-M19-OBJECTIVE-02",
+        "state": "draft",
+        "action": "After securing the battle and completing the postbattle and supervised boy clue dialogue, automatically change the main objective from protecting Walter and the boy to Repair Dam Communications; keep the objective active until two-way communications are acknowledged. The atlas and Jack's map use the same discovery-gated general search ring at the existing Hawthorne Dam landmark, with exact interaction location revealed only after local discovery.",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-M19-OBJECTIVE-02",
+        "state": "draft",
+        "method": "Isolated logic harness and planned human/device acceptance",
+        "expected": "Test no premature objective or ring, same shared anchor and stage in both map consumers, precise local marker after discovery, and removal after verified link; preserve unchanged geography and checkpoint rules."
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-M19-PUZZLE-02",
+      "source": "M19 owner-approved repair objective and player-completed puzzle R7",
+      "source_clause": "The Hawthorne Dam communications puzzle requires the player to precisely assemble and manipulate multiple fictional pieces using both observed station identifiers and visible constraints, retry incorrect solutions, and confirm the two-way link only after correct assembly. The boy may supply starting clues and optional difficulty-appropriate nudges, but must never solve or place pieces for the player.",
+      "source_reference": "development/m19-puzzle/README.md",
+      "mission": 19,
+      "scene_evidence_id": null,
+      "classification": "mission_specific",
+      "status": "blocked",
+      "blocker": "Prototype logic only; exact layout, human difficulty, shared rendered map and runtime acceptance pending",
+      "feature": "DS-M19-PUZZLE-02",
+      "acceptance": "Test clue gating, unique valid arrangement, rotations and placement, invalid/no completion, retry, no hint solution or auto-placement, optional Normal/Medium/Difficult limits, local-test and acknowledgment gating; human difficulty and production UI acceptance pending.",
+      "assignment": {
+        "id": "ENG-DS-M19-PUZZLE-02",
+        "state": "draft",
+        "action": "The Hawthorne Dam communications puzzle requires the player to precisely assemble and manipulate multiple fictional pieces using both observed station identifiers and visible constraints, retry incorrect solutions, and confirm the two-way link only after correct assembly. The boy may supply starting clues and optional difficulty-appropriate nudges, but must never solve or place pieces for the player.",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-M19-PUZZLE-02",
+        "state": "draft",
+        "method": "Isolated logic harness and planned human/device acceptance",
+        "expected": "Test clue gating, unique valid arrangement, rotations and placement, invalid/no completion, retry, no hint solution or auto-placement, optional Normal/Medium/Difficult limits, local-test and acknowledgment gating; human difficulty and production UI acceptance pending."
+      },
+      "evidence": []
     }
   ],
   "approved_decisions": [
@@ -15230,6 +15282,18 @@
         "DS-M19-OPENING-01"
       ],
       "title": "M19 playable encounter, failure and dam repair"
+    },
+    {
+      "id": "DEC-M19-PUZZLE-R7-20261229",
+      "title": "Repair objective and player-completed puzzle",
+      "status": "direction approved; exact board and hint lines working",
+      "source": "development/m19-puzzle/README.md",
+      "reference_summary": "User explicitly requests Repair Dam Communications after battle and dialogue, obscure objective ring, more complex multiple-piece puzzle completed by player, and boy's helpful hints without solving.",
+      "implementation": "V3 isolated puzzle logic, objective/ring preview and 127 assertions; production atlas/player-map, UI and difficulty validation pending.",
+      "requirement_ids": [
+        "DS-M19-OBJECTIVE-02",
+        "DS-M19-PUZZLE-02"
+      ]
     }
   ]
 }

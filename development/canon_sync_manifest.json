@@ -1999,6 +1999,16 @@
       "test": "development/m19-dialogue-pass/test.cjs",
       "verification": "81 logic/route assertions passed using actual embedded script, mocked DOM; full residence, sheltered postbattle, bench clue, far clue and local test acknowledgement; browser, audio and production verification pending",
       "scope": "Preserve R6 exact prior dialogue and master design; new bench/ack lines working, active CSV not changed, no new art or route."
+    },
+    "puzzle_r7": {
+      "status": "approved design direction; isolated logic-tested V3",
+      "source": "development/m19-puzzle/README.md",
+      "prototype": "development/m19-puzzle/index.html",
+      "board": "development/m19-puzzle/board.json",
+      "test": "development/m19-puzzle/test.cjs",
+      "map": "development/ashford_geography.json objectiveOverlays.M19-REPAIR-COMMS",
+      "verification": "127 assertions; one complete arrangement; no actual browser/physical iPhone or production integration",
+      "remaining": "Human difficulty test, exact boy name and working hint/board dialogue review, actual map consumer synchronization, channel verification and 3D physical integration."
     }
   }
 }

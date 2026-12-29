@@ -1,6 +1,6 @@
 {
-  "registryBlob": "1fe0f16d9c60f6e4c55b33aef0f32a171ef2e22a",
-  "scope": "589 inventory rows; batch 11 specifies 24 late mission/strategic records (9 new, 15 existing); semantic closure pending; M19 R6 adds 4 blocked design requirements.",
+  "registryBlob": "2e0ac48c0b6150855d6159737f2ff9c0c5aa398b",
+  "scope": "589 inventory rows; batch 11 specifies 24 late mission/strategic records (9 new, 15 existing); semantic closure pending; M19 R6 adds 4 blocked design requirements.; M19 R7 adds 2 blocked objective/puzzle requirements.",
   "policy": "Triage only; no semantic approval or engineering readiness inferred. Existing approval contradictions and omissions block creative closure; future decomposition does not.",
   "items": [
     {
@@ -5381,6 +5381,24 @@
       "canonDisposition": "pending",
       "engineeringDisposition": "specified_blocked",
       "reviewNote": "Direction approved; exact authored details, radio path, geometry and runtime validation pending. M19-R6-01,12"
+    },
+    {
+      "id": "DS-M19-OBJECTIVE-02",
+      "source": "M19 R7 owner-approved direction",
+      "priority": "P0",
+      "reviewLane": "m19_puzzle",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "prototype_tested",
+      "reviewNote": "Scope logic-tested; exact board/hints, real map integration and human/device acceptance pending."
+    },
+    {
+      "id": "DS-M19-PUZZLE-02",
+      "source": "M19 R7 owner-approved direction",
+      "priority": "P0",
+      "reviewLane": "m19_puzzle",
+      "canonDisposition": "pending",
+      "engineeringDisposition": "prototype_tested",
+      "reviewNote": "Scope logic-tested; exact board/hints, real map integration and human/device acceptance pending."
     }
   ],
   "initialCriticalReview": {

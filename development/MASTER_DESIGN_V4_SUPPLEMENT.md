@@ -658,3 +658,14 @@ An in-world Walter radio call at the Mercer residence initiates the first Hawtho
 Draft acceptance: Test available radio source, approved home sequence, objective creation after call, normal travel before commitment, and no unearned family lead.
 
 See development/M19_PLAYABLE_SCENE_R6.md. Existing exact approved dialogue and atlas artwork retained. Runtime, remaining downstream audit, Command Center publication and full verification pending.
+
+## M19 — Repair objective and expanded puzzle R7 (2026-12-29)
+Owner locks all prior designs and explicitly requires postbattle/associated-dialogue objective shift, shared atlas/player-map search guidance, multi-piece player-completed puzzle and optional boy nudges without solving. Use temporary “the boy” until actual name approved; exact dialogue and chosen board layout are working content. Preserve approved bank plaques from R6, no new atlas location or physical geometry. Candidate nine-module 3×3 message weave with rotation and glyph alignment; no real infrastructure procedure. Starting note at B, B-bank plaque at D, test then acknowledgment before regional link, shipment and lead. Written hints from boy or verified independent contact, never assume broken cross-bank link works. See development/m19-puzzle/README.md; no production or published site verification. 
+
+### DS-M19-OBJECTIVE-02
+After securing the battle and completing the postbattle and supervised boy clue dialogue, automatically change the main objective from protecting Walter and the boy to Repair Dam Communications; keep the objective active until two-way communications are acknowledged. The atlas and Jack's map use the same discovery-gated general search ring at the existing Hawthorne Dam landmark, with exact interaction location revealed only after local discovery.
+Draft acceptance: Test no premature objective or ring, same shared anchor and stage in both map consumers, precise local marker after discovery, and removal after verified link; preserve unchanged geography and checkpoint rules.
+
+### DS-M19-PUZZLE-02
+The Hawthorne Dam communications puzzle requires the player to precisely assemble and manipulate multiple fictional pieces using both observed station identifiers and visible constraints, retry incorrect solutions, and confirm the two-way link only after correct assembly. The boy may supply starting clues and optional difficulty-appropriate nudges, but must never solve or place pieces for the player.
+Draft acceptance: Test clue gating, unique valid arrangement, rotations and placement, invalid/no completion, retry, no hint solution or auto-placement, optional Normal/Medium/Difficult limits, local-test and acknowledgment gating; human difficulty and production UI acceptance pending.

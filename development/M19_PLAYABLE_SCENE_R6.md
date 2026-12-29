@@ -1,4 +1,6 @@
 # M19 Both Banks — R6 playable encounter, mission failure, dialogue and authored puzzle
+**R7 refinement:** [Message Weave and repair objective](m19-puzzle/README.md) supersedes simple matching-only completion and objective wording; R6 bank tags, dialogue, failure and acknowledgement remain intact.
+
 2026-12-29. This refinement supersedes R5 on camera handling, failure, armament and postbattle/puzzle staging. Owner requested lock and proceed. Mission direction and explicit rules are approved; exact new dialogue and puzzle marker artwork below are selected working content, not separately approved or implemented. R5 remains historical except where superseded. Summer 2048, Hawthorne Dam; no atlas coordinates, artwork, or physical route changes.
 
 ## Recovered Ascended machine canon

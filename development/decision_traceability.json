@@ -2147,6 +2147,61 @@
         "TEST-DS-M19-PLAYABLE-01",
         "TEST-DS-M19-REPAIR-01"
       ]
+    },
+    {
+      "id": "DEC-M19-PUZZLE-R7-20261229",
+      "decision": "Approve postbattle/dialogue switch to Repair Dam Communications, general objective ring shared by atlas and player map, substantive player-completed multi-piece puzzle with optional boy nudges never giving solution; preserve prior designs.",
+      "approval_evidence": {
+        "reference": "2026-12-29 owner: objective to change after battle and associated dialogue; atlas objective icon or obscure highlighted ring; boy starts puzzle but player solves multiple pieces, manipulate precisely; optional hints without solving; lock everything else and proceed."
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md (M19 R7)",
+      "mission_scene_links": [
+        "development/m19-puzzle/README.md",
+        "development/M19_PLAYABLE_SCENE_R6.md"
+      ],
+      "requirement_ids": [
+        "DS-M19-OBJECTIVE-02",
+        "DS-M19-PUZZLE-02"
+      ],
+      "impact_assessment": "Explicit repair wording, stage-gated objective and map overlay using existing Dam pin no geography drift; selected working 9-module weave requiring player operation, hints via boy's written note or verified independent channel; no automatic solve even Normal for this mission. Boy name not verified; no new name locked.",
+      "affected_artifacts": [
+        "master",
+        "requirements",
+        "storyline",
+        "missions",
+        "dialogue",
+        "characters",
+        "atlas",
+        "game_map",
+        "gameplay_controls",
+        "art_audio",
+        "marketing_pitch",
+        "sponsorship",
+        "engineering",
+        "tests",
+        "command_center"
+      ],
+      "artifact_links": [
+        {
+          "component": "shared objective overlay",
+          "location": "development/ashford_geography.json",
+          "status": "recorded source; actual atlas/game consumers pending"
+        },
+        {
+          "component": "puzzle",
+          "location": "development/m19-puzzle/index.html",
+          "status": "isolated logic checked; exact board/production pending"
+        }
+      ],
+      "contradictions": [
+        "Original R6 simple identity matching superseded by multi-piece extension; R6 bank clues remain. Earlier generic Normal auto-solve superseded for this specific puzzle. Boy name unrecovered."
+      ],
+      "verification": "127 scoped logic assertions passed; unique board verified; no actual browser/device/audio or private publication.",
+      "implementation": "Isolated V3 puzzle and map preview; production runtime unchanged.",
+      "tests": [
+        "TEST-DS-M19-OBJECTIVE-02",
+        "TEST-DS-M19-PUZZLE-02"
+      ]
     }
   ],
   "dialogue_audit": {
