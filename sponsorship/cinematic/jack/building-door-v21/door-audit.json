@@ -1,0 +1,42 @@
+{
+  "status": "PASS: reopened joint, markers, hinge and sampled centerline checks",
+  "existing_actions_unchanged": 80,
+  "new_provisional_actions": 2,
+  "total_actions": 82,
+  "actions": {
+    "Push_Casual": {
+      "samples": 1281,
+      "max_pose_error_m": 1.6205012798309326e-05,
+      "max_contact_error_m": 4.953375500021774e-07,
+      "max_planted_foot_drift_m": 2.384185791015625e-07,
+      "max_hinge_error_rad": 5.918711898367235e-08,
+      "non_hand_forearm_sampled_leaf_centerline_margin_m": 0.12618200559512083,
+      "sampled_aperture_crossing_margin_m": 0.06102434396743772,
+      "contact_sample_counts": {
+        "foot_L:ground": 709,
+        "foot_R:ground": 753,
+        "hand_R:handle": 282,
+        "hand_L:handle": 243
+      }
+    },
+    "Pull_Cautious": {
+      "samples": 1521,
+      "max_pose_error_m": 0.0001532137364966469,
+      "max_contact_error_m": 4.881694093609204e-07,
+      "max_planted_foot_drift_m": 1.7881393432617188e-07,
+      "max_hinge_error_rad": 5.9546231501173e-08,
+      "non_hand_forearm_sampled_leaf_centerline_margin_m": 0.08669361053001268,
+      "sampled_aperture_crossing_margin_m": 0.05139598846435545,
+      "contact_sample_counts": {
+        "foot_L:ground": 858,
+        "foot_R:ground": 909,
+        "hand_L:handle": 335,
+        "hand_R:handle": 289
+      }
+    }
+  },
+  "limitations": [
+    "proxy only; no final skin, gripping fingers, physical forces, mesh collision, production locomotion blend or photoreal likeness",
+    "push/casual and pull/cautious are paired studies, not independently blended acting controls"
+  ]
+}

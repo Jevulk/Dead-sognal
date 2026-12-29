@@ -1,0 +1,19 @@
+{
+  "status": "provisional technical evidence",
+  "owner_review": "Owner 2026-12-28 authorized continuation into building door interactions (\"Let’s proceed\"). No explicit V20 or V21 visual or production sign-off inferred.",
+  "audit": "sponsorship/cinematic/jack/building-door-v21/door-audit.json",
+  "previous_actions": 80,
+  "new_actions": 2,
+  "total_actions": 82,
+  "samples": 2802,
+  "video": {
+    "library_file_id": "libfile_3bbc653c72888191ba3e5485dcb8cb48",
+    "sha256": "b11b235211e7e18e1a73be47045362283756cb0d57a440c687ff7bf64ea8e9fd"
+  },
+  "package": {
+    "library_file_id": "libfile_3aa7db65e3108191a0a5e3a8f92cbbab",
+    "sha256": "a9db8914aba38bb4e5a1e064d24373564f2518f066af842a32d3d41aa105cbcd"
+  },
+  "audit_sha256": "5787484b6f9be75ebfcad6ff1facebfd29ea564a232f518ebeb0edda58417890",
+  "limitations": "V21 adds two provisional building-door actions (push/casual and pull/cautious), preserving all 80 prior saved action signatures (82 total). Contact sequence: approach, reach handle, opening hinge, step around leaf, regrip, close, continue. Saved-file 2,802 samples; maximum hand/sole marker error and planted-foot drift below 0.001 mm; evaluated hinge alignment; lowest sampled aperture centerline margin 51.396 mm and non-hand/forearm leaf margin 86.694 mm. Provisional dimensions and paired acting/timing; no independent acting blend, final skin or grip, force, full mesh collision, naturalness, gameplay or photoreal likeness verification. No changes to approved story, geography, dialogue, artwork or driving. Next: continuous chained movement and interaction transitions before photoreal rendering."
+}

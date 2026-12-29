@@ -1,0 +1,5 @@
+# V21 building door interaction
+
+V21 adds two provisional building-door actions (push/casual and pull/cautious), preserving all 80 prior saved action signatures (82 total). Contact sequence: approach, reach handle, opening hinge, step around leaf, regrip, close, continue. Saved-file 2,802 samples; maximum hand/sole marker error and planted-foot drift below 0.001 mm; evaluated hinge alignment; lowest sampled aperture centerline margin 51.396 mm and non-hand/forearm leaf margin 86.694 mm. Provisional dimensions and paired acting/timing; no independent acting blend, final skin or grip, force, full mesh collision, naturalness, gameplay or photoreal likeness verification. No changes to approved story, geography, dialogue, artwork or driving. Next: continuous chained movement and interaction transitions before photoreal rendering.
+
+Build on V20 blend with reusable motion_library.py, mount.py and ladder_contact.py from the prior package. Reopen output using verify.py; render.py produces the diagnostic from independently sampled saved data. Exact audit and Library file references are in technical-evidence-v21.json.

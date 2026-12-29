@@ -102,6 +102,10 @@
         "jackPickupV20": {
           "source": "sponsorship/cinematic/jack/pickup-interaction-v20/technical-evidence-v20.json",
           "status": "provisional pickup contact and chassis dip foundation; physical and visual verification open"
+        },
+        "jackDoorV21": {
+          "source": "sponsorship/cinematic/jack/building-door-v21/technical-evidence-v21.json",
+          "status": "provisional door contact foundation; full downstream physical and visual verification open"
         }
       }
     },
@@ -235,6 +239,10 @@
         "jackPickupV20": {
           "source": "sponsorship/cinematic/jack/pickup-interaction-v20/technical-evidence-v20.json",
           "status": "provisional pickup contact and chassis dip foundation; physical and visual verification open"
+        },
+        "jackDoorV21": {
+          "source": "sponsorship/cinematic/jack/building-door-v21/technical-evidence-v21.json",
+          "status": "provisional door contact foundation; full downstream physical and visual verification open"
         }
       }
     },
@@ -489,6 +497,10 @@
         "jackPickupV20": {
           "source": "sponsorship/cinematic/jack/pickup-interaction-v20/technical-evidence-v20.json",
           "status": "provisional pickup contact and chassis dip foundation; physical and visual verification open"
+        },
+        "jackDoorV21": {
+          "source": "sponsorship/cinematic/jack/building-door-v21/technical-evidence-v21.json",
+          "status": "provisional door contact foundation; full downstream physical and visual verification open"
         }
       }
     },
@@ -846,6 +858,10 @@
         "jackPickupV20": {
           "source": "sponsorship/cinematic/jack/pickup-interaction-v20/technical-evidence-v20.json",
           "status": "provisional pickup contact and chassis dip foundation; physical and visual verification open"
+        },
+        "jackDoorV21": {
+          "source": "sponsorship/cinematic/jack/building-door-v21/technical-evidence-v21.json",
+          "status": "provisional door contact foundation; full downstream physical and visual verification open"
         }
       }
     },
@@ -947,6 +963,10 @@
         "jackPickupV20": {
           "source": "sponsorship/cinematic/jack/pickup-interaction-v20/technical-evidence-v20.json",
           "status": "provisional pickup contact and chassis dip foundation; physical and visual verification open"
+        },
+        "jackDoorV21": {
+          "source": "sponsorship/cinematic/jack/building-door-v21/technical-evidence-v21.json",
+          "status": "provisional door contact foundation; full downstream physical and visual verification open"
         }
       }
     },
@@ -1053,6 +1073,10 @@
         "jackPickupV20": {
           "source": "sponsorship/cinematic/jack/pickup-interaction-v20/technical-evidence-v20.json",
           "status": "provisional pickup contact and chassis dip foundation; physical and visual verification open"
+        },
+        "jackDoorV21": {
+          "source": "sponsorship/cinematic/jack/building-door-v21/technical-evidence-v21.json",
+          "status": "provisional door contact foundation; full downstream physical and visual verification open"
         }
       }
     },
@@ -1207,6 +1231,10 @@
         "jackPickupV20": {
           "source": "sponsorship/cinematic/jack/pickup-interaction-v20/technical-evidence-v20.json",
           "status": "provisional pickup contact and chassis dip foundation; physical and visual verification open"
+        },
+        "jackDoorV21": {
+          "source": "sponsorship/cinematic/jack/building-door-v21/technical-evidence-v21.json",
+          "status": "provisional door contact foundation; full downstream physical and visual verification open"
         }
       }
     },
@@ -1374,6 +1402,10 @@
         "jackPickupV20": {
           "source": "sponsorship/cinematic/jack/pickup-interaction-v20/technical-evidence-v20.json",
           "status": "provisional pickup contact and chassis dip foundation; physical and visual verification open"
+        },
+        "jackDoorV21": {
+          "source": "sponsorship/cinematic/jack/building-door-v21/technical-evidence-v21.json",
+          "status": "provisional door contact foundation; full downstream physical and visual verification open"
         }
       }
     },
@@ -1604,6 +1636,10 @@
         "jackPickupV20": {
           "source": "sponsorship/cinematic/jack/pickup-interaction-v20/technical-evidence-v20.json",
           "status": "provisional pickup contact and chassis dip foundation; physical and visual verification open"
+        },
+        "jackDoorV21": {
+          "source": "sponsorship/cinematic/jack/building-door-v21/technical-evidence-v21.json",
+          "status": "provisional door contact foundation; full downstream physical and visual verification open"
         }
       }
     }

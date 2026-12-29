@@ -1685,6 +1685,14 @@
         "total_actions": 80,
         "samples": 2162,
         "status": "saved-file marker, hinge, board, seat and prescribed chassis dip checks passed; shared reverse exit and visual/production review open"
+      },
+      "building_door_v21": {
+        "evidence": "sponsorship/cinematic/jack/building-door-v21/technical-evidence-v21.json",
+        "retained_actions": 80,
+        "new_provisional_actions": 2,
+        "total_actions": 82,
+        "samples": 2802,
+        "status": "saved-file contact, hinge and sampled centerline checks passed; visual/production and continuous transitions open"
       }
     }
   }
