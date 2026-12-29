@@ -1731,6 +1731,58 @@
       "verification": "Source dialogue and prior baseline reviewed; all new specifics proposed, production/testing/publishing pending.",
       "implementation": "No runtime implementation or media generation.",
       "tests": []
+    },
+    {
+      "id": "DEC-M19-ONSITE-20261229",
+      "decision": "Lock R2 emotional direction except revised student location: boy accompanies Walter to Hawthorne Dam, face-to-face remembered interaction, and Jack protects Walter and boy if fighting occurs. Preserve visible shipment payoff, paired communications challenge, five-scene outline and closing theme.",
+      "approval_evidence": {
+        "reference": "2026-12-29 owner: “The 14 yo boy, why not bring him into the dam with Walter. The dialogue and memories between the boy and Jack can be face to face..  if Jack has to fight at the dam, why not fight to keep Walter and the boy safe.  Let’s revisit how to make the emotional encounter with the boy more impactful. Lock in everything else and let’s proceed with the dam storyline development and Hawthorne dam design.”"
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md (human arc A, companion, emotional development and M19 chronology; full scene merge pending)",
+      "mission_scene_links": [
+        "development/M19_HAWTHORNE_DAM_DESIGN.md",
+        "development/M19_DEVELOPMENT_TREATMENT.md"
+      ],
+      "requirement_ids": [
+        "DS-CAMPAIGN-005",
+        "DS-REFUGE-08"
+      ],
+      "impact_assessment": "R2 offsite-only student and no on-site presence superseded. Noncombatant supervised safe work, conditional memories, protective encounter; age/likeness and prior player choices honored. Locally proposed layout derived visually from verified atlas, no geometry amended. New exact dialogue, roster, puzzle detail, dimensions and safe-zone logic need review.",
+      "affected_artifacts": [
+        "master",
+        "requirements",
+        "storyline",
+        "missions",
+        "dialogue",
+        "characters",
+        "atlas",
+        "game_map",
+        "gameplay_controls",
+        "art_audio",
+        "marketing_pitch",
+        "sponsorship",
+        "engineering",
+        "tests",
+        "command_center"
+      ],
+      "artifact_links": [
+        {
+          "component": "level and scene treatment",
+          "location": "development/M19_HAWTHORNE_DAM_DESIGN.md",
+          "status": "approved direction; physical and scene specifics proposed"
+        },
+        {
+          "component": "continuity",
+          "location": "development/mission_continuity.json",
+          "status": "approved direction recorded, detailed review pending"
+        }
+      ],
+      "contradictions": [
+        "Legacy atlas scene Autumn vs approved summer 2048 remains for active-consumer verification; geography pin/route unchanged."
+      ],
+      "verification": "Source artwork SHA-256 matches authoritative atlas hashes; approved high-level direction recorded and dialogue preserved; physical, requirements, runtime and publication verification pending.",
+      "implementation": "No runtime implementation or new media.",
+      "tests": []
     }
   ],
   "dialogue_audit": {
