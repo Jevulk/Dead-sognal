@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "8a578f1e9665bbe888cf2e100ab83ce86c460a03",
+  "source_blob": "71feafecafea75d276c92c6ec499fbb3be6e5b74",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -14998,7 +14998,7 @@
       "scene_evidence_id": "M19-R6-02,03",
       "classification": "mission_specific",
       "status": "blocked",
-      "blocker": "R14 measured-layout logic and three emulated mobile browser smoke checks passed; physical device, full mission browser test, production animations, collision and gameplay acceptance pending.",
+      "blocker": "R14 metric and browser smoke passed; R16 candidate powerhouse static collision footprints pass route and state regression; dynamic combat cover, full actor collision, physical device and production gameplay pending.",
       "feature": "DS-M19-PLAYABLE-01",
       "acceptance": "Test warning and subtitle order, unrestricted camera/movement, finite roster, exterior origin, protected NPC withdrawal, interior and permitted exterior play, and cleared access.",
       "assignment": {
@@ -15010,13 +15010,16 @@
       "test": {
         "id": "TEST-DS-M19-PLAYABLE-01",
         "state": "draft",
-        "method": "Planned scripted/manual graybox acceptance; measured-layout integrated mission logic regression; actual mobile browser smoke checks and saved scene preservation audit",
+        "method": "Planned scripted/manual graybox acceptance; measured-layout integrated mission logic regression; actual mobile browser smoke checks and saved scene preservation audit; candidate machinery footprint regression and saved mesh bounds checks",
         "expected": "Test warning and subtitle order, unrestricted camera/movement, finite roster, exterior origin, protected NPC withdrawal, interior and permitted exterior play, and cleared access."
       },
       "evidence": [
         "development/m19-vertical-slice/test.cjs",
         "testing/m19-metric.spec.cjs",
-        "development/m19-environment/saved-verification.json"
+        "development/m19-environment/saved-verification.json",
+        "development/m19-powerhouse/test.cjs",
+        "development/m19-powerhouse/navigation-audit.json",
+        "development/m19-powerhouse/saved-verification.json"
       ]
     },
     {

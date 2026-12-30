@@ -1,0 +1,7 @@
+{
+  "original_objects_preserved": 262,
+  "candidate_low_mesh_bounds_checked": 124,
+  "outside_candidate_footprints": [],
+  "fan_actions_verified": 2,
+  "limits": "bounds checked at frame 1; not dynamic player/AI collision acceptance"
+}
