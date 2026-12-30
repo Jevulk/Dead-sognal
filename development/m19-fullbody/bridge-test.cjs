@@ -1,0 +1,17 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+const {createBridge,timing}=require('./contact-bridge.cjs');
+const html=fs.readFileSync(require('node:path').join(__dirname,'../m19-powerhouse/index.html'),'utf8');
+const te=vm.runInNewContext(html.slice(html.indexOf('function terminalEngine('),html.indexOf('const terminalData='))+';terminalEngine',{})(require('../m19-physical/geometry.json').terminal);
+const state=te.fresh();te.find(state,'A');te.find(state,'B');let permit=true,events=[],calls=0,checks=0;
+const eq=(a,b)=>{assert.equal(a,b);checks++};
+const bridge=createBridge({allowed:(k,p)=>permit&&(k==='power'?!state.ack:!state.power&&state.found.includes(p.id)),apply:(k,p)=>{calls++;return k==='place'?te.place(state,p.slot,p.id):k==='rotate'?te.rotate(state,p.id):te.toggle(state)},cue:(e,k)=>events.push(e+':'+k)});
+let p={id:'A',slot:6};eq(bridge.begin('place',p,0),true);p.id='B';eq(bridge.begin('rotate',{id:'A'},0),false);bridge.tick(279);eq(events.length,0);bridge.tick(280);eq(events[0],'grip:place');bridge.tick(649);eq(state.cells[6],null);bridge.tick(650);eq(state.cells[6],'A');eq(state.turns.A,0);bridge.tick(650);eq(calls,1);bridge.tick(950);eq(bridge.busy(),false);
+eq(bridge.begin('rotate',{id:'A'},1000),true);bridge.tick(2149);eq(state.turns.A,0);bridge.tick(2150);eq(state.turns.A,1);bridge.tick(2500);eq(bridge.busy(),false);eq(calls,2);
+eq(bridge.begin('place',{id:'B',slot:0},3000),true);bridge.tick(3280);permit=false;bridge.tick(3650);eq(state.cells[0],null);eq(bridge.busy(),false);permit=true;
+eq(bridge.begin('power',{},4000),true);bridge.tick(4559);eq(state.result,'off');bridge.tick(4560);eq(state.result,'red');bridge.tick(4800);eq(bridge.busy(),false);eq(bridge.begin('rotate',{id:'A'},4900),false);
+eq(bridge.begin('power',{},5000),true);bridge.tick(5800);eq(state.power,false);eq(bridge.busy(),false);
+eq(bridge.begin('rotate',{id:'A'},6000),true);bridge.tick(6280);eq(bridge.cancel().committed,false);bridge.tick(8000);eq(state.turns.A,1);
+eq(bridge.begin('rotate',{id:'A'},9000),true);bridge.tick(10150);eq(bridge.cancel().committed,true);eq(state.turns.A,2);eq(bridge.busy(),false);
+eq(bridge.begin('place',{id:'missing',slot:2},11000),false);eq(bridge.begin('bogus',{},11000),false);eq(bridge.begin('place',{id:'A',slot:20},11000),true);bridge.tick(11950);eq(bridge.busy(),false);eq(state.cells[6],'A');
+eq(bridge.begin('rotate',{id:'A'},12000),true);bridge.tick(12280);bridge.tick(12001);eq(state.turns.A,2);bridge.tick(13500);eq(state.turns.A,3);eq(bridge.busy(),false);
+console.log('PASS '+checks+' event-adapter assertions using original terminal engine; runtime not wired');

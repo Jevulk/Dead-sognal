@@ -15,3 +15,5 @@ Proxy walking eye height 1.570–1.616 m; do not infer final standing height or 
 
 ## Remaining
 Approved photoreal facial likeness, clothing and cap remain the source-of-truth references; current mannequin is NOT approved likeness. Final skinned body, standing eye-height calibration, full-body terminal contact, dynamic collision/combat cover, runtime camera and physical iPhone acceptance remain open. No live game release or site publication claimed; no additional spending.
+
+R18 derivative: [full-body contact study](../m19-fullbody/README.md). R17 gait source and approved appearance references unchanged.

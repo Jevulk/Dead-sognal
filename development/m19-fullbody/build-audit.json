@@ -1,0 +1,878 @@
+{
+  "source_actions_preserved": 9,
+  "environment_objects_preserved": 446,
+  "frames": 124,
+  "minimum_arm_reach_margin_m": 0.05271185148968194,
+  "idle_proxy_eye_height_m": 1.6150000095367432,
+  "stance_x": 223.01,
+  "records": [
+    {
+      "frame": 1,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "walk",
+      "reach_margin_m": 0.05797885292041138
+    },
+    {
+      "frame": 2,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "walk",
+      "reach_margin_m": 0.05797813880566205
+    },
+    {
+      "frame": 3,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "walk",
+      "reach_margin_m": 0.05797867424669567
+    },
+    {
+      "frame": 4,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "walk",
+      "reach_margin_m": 0.057978388554397076
+    },
+    {
+      "frame": 5,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "walk",
+      "reach_margin_m": 0.05798116617683646
+    },
+    {
+      "frame": 6,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "walk",
+      "reach_margin_m": 0.0579777953723678
+    },
+    {
+      "frame": 7,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "walk",
+      "reach_margin_m": 0.057980177612338424
+    },
+    {
+      "frame": 8,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "walk",
+      "reach_margin_m": 0.057979882411541506
+    },
+    {
+      "frame": 9,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "walk",
+      "reach_margin_m": 0.05798136514219954
+    },
+    {
+      "frame": 10,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "walk",
+      "reach_margin_m": 0.05797841962806449
+    },
+    {
+      "frame": 11,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "walk",
+      "reach_margin_m": 0.05797816593713423
+    },
+    {
+      "frame": 12,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "walk",
+      "reach_margin_m": 0.057978959591316825
+    },
+    {
+      "frame": 13,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "walk",
+      "reach_margin_m": 0.05797858581579318
+    },
+    {
+      "frame": 14,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "walk",
+      "reach_margin_m": 0.05797829776828267
+    },
+    {
+      "frame": 15,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "walk",
+      "reach_margin_m": 0.057979033449337414
+    },
+    {
+      "frame": 16,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "walk",
+      "reach_margin_m": 0.057978065295612446
+    },
+    {
+      "frame": 17,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "walk",
+      "reach_margin_m": 0.057977576465650604
+    },
+    {
+      "frame": 18,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "walk",
+      "reach_margin_m": 0.057980185032942
+    },
+    {
+      "frame": 19,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "walk",
+      "reach_margin_m": 0.05798041599928294
+    },
+    {
+      "frame": 20,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "walk",
+      "reach_margin_m": 0.057977943088077355
+    },
+    {
+      "frame": 21,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "walk",
+      "reach_margin_m": 0.057977307702131387
+    },
+    {
+      "frame": 22,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "walk",
+      "reach_margin_m": 0.05797844675955188
+    },
+    {
+      "frame": 23,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "walk",
+      "reach_margin_m": 0.05797843075893094
+    },
+    {
+      "frame": 24,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "walk",
+      "reach_margin_m": 0.0579790128108314
+    },
+    {
+      "frame": 25,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "walk",
+      "reach_margin_m": 0.05797923148628148
+    },
+    {
+      "frame": 26,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "walk",
+      "reach_margin_m": 0.057978585495935264
+    },
+    {
+      "frame": 27,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.06078951832824536
+    },
+    {
+      "frame": 28,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.06767338299356168
+    },
+    {
+      "frame": 29,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.07575078811448183
+    },
+    {
+      "frame": 30,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.08292224231689482
+    },
+    {
+      "frame": 31,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.08922834136471441
+    },
+    {
+      "frame": 32,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.096904216268483
+    },
+    {
+      "frame": 33,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.10899810326456139
+    },
+    {
+      "frame": 34,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.12753604332012602
+    },
+    {
+      "frame": 35,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.15187379500817955
+    },
+    {
+      "frame": 36,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.17819432443209687
+    },
+    {
+      "frame": 37,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.20033329257280474
+    },
+    {
+      "frame": 38,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.21245449300660285
+    },
+    {
+      "frame": 39,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.21259143862372115
+    },
+    {
+      "frame": 40,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.204386336662235
+    },
+    {
+      "frame": 41,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.19485785214717338
+    },
+    {
+      "frame": 42,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.1906818761288399
+    },
+    {
+      "frame": 43,
+      "r12_frame": 1,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.1906818761288399
+    },
+    {
+      "frame": 44,
+      "r12_frame": 2,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.18955946861398004
+    },
+    {
+      "frame": 45,
+      "r12_frame": 3,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.1864580352558755
+    },
+    {
+      "frame": 46,
+      "r12_frame": 4,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.18174575012006383
+    },
+    {
+      "frame": 47,
+      "r12_frame": 5,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.17580519284824792
+    },
+    {
+      "frame": 48,
+      "r12_frame": 6,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.1690328541039986
+    },
+    {
+      "frame": 49,
+      "r12_frame": 7,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.16187621173984723
+    },
+    {
+      "frame": 50,
+      "r12_frame": 8,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.15481146967265336
+    },
+    {
+      "frame": 51,
+      "r12_frame": 9,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.14836339768489454
+    },
+    {
+      "frame": 52,
+      "r12_frame": 10,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.14307008551444678
+    },
+    {
+      "frame": 53,
+      "r12_frame": 11,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.13948177130203387
+    },
+    {
+      "frame": 54,
+      "r12_frame": 12,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.1381817321556123
+    },
+    {
+      "frame": 55,
+      "r12_frame": 13,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.1381817321556123
+    },
+    {
+      "frame": 56,
+      "r12_frame": 14,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.1381817321556123
+    },
+    {
+      "frame": 57,
+      "r12_frame": 15,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.1381817321556123
+    },
+    {
+      "frame": 58,
+      "r12_frame": 16,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.1381817321556123
+    },
+    {
+      "frame": 59,
+      "r12_frame": 17,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.1381817321556123
+    },
+    {
+      "frame": 60,
+      "r12_frame": 18,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.1381817321556123
+    },
+    {
+      "frame": 61,
+      "r12_frame": 19,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.1381817321556123
+    },
+    {
+      "frame": 62,
+      "r12_frame": 20,
+      "grip_locked": true,
+      "control": "interaction",
+      "reach_margin_m": 0.1381817321556123
+    },
+    {
+      "frame": 63,
+      "r12_frame": 21,
+      "grip_locked": true,
+      "control": "interaction",
+      "reach_margin_m": 0.13656088265866984
+    },
+    {
+      "frame": 64,
+      "r12_frame": 22,
+      "grip_locked": true,
+      "control": "interaction",
+      "reach_margin_m": 0.13206008417052645
+    },
+    {
+      "frame": 65,
+      "r12_frame": 23,
+      "grip_locked": true,
+      "control": "interaction",
+      "reach_margin_m": 0.1252364443098823
+    },
+    {
+      "frame": 66,
+      "r12_frame": 24,
+      "grip_locked": true,
+      "control": "interaction",
+      "reach_margin_m": 0.11659590502188921
+    },
+    {
+      "frame": 67,
+      "r12_frame": 25,
+      "grip_locked": true,
+      "control": "interaction",
+      "reach_margin_m": 0.10672036294964571
+    },
+    {
+      "frame": 68,
+      "r12_frame": 26,
+      "grip_locked": true,
+      "control": "interaction",
+      "reach_margin_m": 0.0961728214248751
+    },
+    {
+      "frame": 69,
+      "r12_frame": 27,
+      "grip_locked": true,
+      "control": "interaction",
+      "reach_margin_m": 0.08552381056547337
+    },
+    {
+      "frame": 70,
+      "r12_frame": 28,
+      "grip_locked": true,
+      "control": "interaction",
+      "reach_margin_m": 0.07540218226780726
+    },
+    {
+      "frame": 71,
+      "r12_frame": 29,
+      "grip_locked": true,
+      "control": "interaction",
+      "reach_margin_m": 0.06642563081683539
+    },
+    {
+      "frame": 72,
+      "r12_frame": 30,
+      "grip_locked": true,
+      "control": "interaction",
+      "reach_margin_m": 0.05922109678620335
+    },
+    {
+      "frame": 73,
+      "r12_frame": 31,
+      "grip_locked": true,
+      "control": "interaction",
+      "reach_margin_m": 0.05444556861478722
+    },
+    {
+      "frame": 74,
+      "r12_frame": 32,
+      "grip_locked": true,
+      "control": "interaction",
+      "reach_margin_m": 0.05271185148968194
+    },
+    {
+      "frame": 75,
+      "r12_frame": 33,
+      "grip_locked": true,
+      "control": "interaction",
+      "reach_margin_m": 0.05366646788915952
+    },
+    {
+      "frame": 76,
+      "r12_frame": 34,
+      "grip_locked": true,
+      "control": "interaction",
+      "reach_margin_m": 0.05632018931171323
+    },
+    {
+      "frame": 77,
+      "r12_frame": 35,
+      "grip_locked": true,
+      "control": "interaction",
+      "reach_margin_m": 0.06030264667093055
+    },
+    {
+      "frame": 78,
+      "r12_frame": 36,
+      "grip_locked": true,
+      "control": "interaction",
+      "reach_margin_m": 0.06517163029270301
+    },
+    {
+      "frame": 79,
+      "r12_frame": 37,
+      "grip_locked": true,
+      "control": "interaction",
+      "reach_margin_m": 0.07042445998898778
+    },
+    {
+      "frame": 80,
+      "r12_frame": 38,
+      "grip_locked": true,
+      "control": "interaction",
+      "reach_margin_m": 0.07552871440805331
+    },
+    {
+      "frame": 81,
+      "r12_frame": 39,
+      "grip_locked": true,
+      "control": "interaction",
+      "reach_margin_m": 0.0799758448445631
+    },
+    {
+      "frame": 82,
+      "r12_frame": 40,
+      "grip_locked": true,
+      "control": "interaction",
+      "reach_margin_m": 0.08334652067589526
+    },
+    {
+      "frame": 83,
+      "r12_frame": 41,
+      "grip_locked": true,
+      "control": "interaction",
+      "reach_margin_m": 0.08537921225155892
+    },
+    {
+      "frame": 84,
+      "r12_frame": 42,
+      "grip_locked": true,
+      "control": "interaction",
+      "reach_margin_m": 0.0860152470281344
+    },
+    {
+      "frame": 85,
+      "r12_frame": 43,
+      "grip_locked": true,
+      "control": "interaction",
+      "reach_margin_m": 0.08540583183956796
+    },
+    {
+      "frame": 86,
+      "r12_frame": 44,
+      "grip_locked": true,
+      "control": "interaction",
+      "reach_margin_m": 0.08388312301940343
+    },
+    {
+      "frame": 87,
+      "r12_frame": 45,
+      "grip_locked": true,
+      "control": "interaction",
+      "reach_margin_m": 0.08189889688460805
+    },
+    {
+      "frame": 88,
+      "r12_frame": 46,
+      "grip_locked": true,
+      "control": "interaction",
+      "reach_margin_m": 0.07995075150206121
+    },
+    {
+      "frame": 89,
+      "r12_frame": 47,
+      "grip_locked": true,
+      "control": "interaction",
+      "reach_margin_m": 0.07851269843225117
+    },
+    {
+      "frame": 90,
+      "r12_frame": 48,
+      "grip_locked": true,
+      "control": "interaction",
+      "reach_margin_m": 0.07797020037340341
+    },
+    {
+      "frame": 91,
+      "r12_frame": 49,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.07797020037340341
+    },
+    {
+      "frame": 92,
+      "r12_frame": 50,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.07797020037340341
+    },
+    {
+      "frame": 93,
+      "r12_frame": 51,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.07797020037340341
+    },
+    {
+      "frame": 94,
+      "r12_frame": 52,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.07797020037340341
+    },
+    {
+      "frame": 95,
+      "r12_frame": 53,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.07797020037340341
+    },
+    {
+      "frame": 96,
+      "r12_frame": 54,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.07797020037340341
+    },
+    {
+      "frame": 97,
+      "r12_frame": 55,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.07797020037340341
+    },
+    {
+      "frame": 98,
+      "r12_frame": 56,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.07797020037340341
+    },
+    {
+      "frame": 99,
+      "r12_frame": 57,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.08005456737378575
+    },
+    {
+      "frame": 100,
+      "r12_frame": 58,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.08569031639092545
+    },
+    {
+      "frame": 101,
+      "r12_frame": 59,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.09392948737548629
+    },
+    {
+      "frame": 102,
+      "r12_frame": 60,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.10386519509686237
+    },
+    {
+      "frame": 103,
+      "r12_frame": 61,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.1145360042692008
+    },
+    {
+      "frame": 104,
+      "r12_frame": 62,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.12508416085188184
+    },
+    {
+      "frame": 105,
+      "r12_frame": 63,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.1346374093084418
+    },
+    {
+      "frame": 106,
+      "r12_frame": 64,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.14241220578181357
+    },
+    {
+      "frame": 107,
+      "r12_frame": 65,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.1476174579037074
+    },
+    {
+      "frame": 108,
+      "r12_frame": 66,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.1495298970758257
+    },
+    {
+      "frame": 109,
+      "r12_frame": 66,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.1557279949457826
+    },
+    {
+      "frame": 110,
+      "r12_frame": 66,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.17234459228967364
+    },
+    {
+      "frame": 111,
+      "r12_frame": 66,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.19543975054296542
+    },
+    {
+      "frame": 112,
+      "r12_frame": 66,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.22002731445596047
+    },
+    {
+      "frame": 113,
+      "r12_frame": 66,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.24081310479119733
+    },
+    {
+      "frame": 114,
+      "r12_frame": 66,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.2528539838016083
+    },
+    {
+      "frame": 115,
+      "r12_frame": 66,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.2532350597694872
+    },
+    {
+      "frame": 116,
+      "r12_frame": 66,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.24171524760768542
+    },
+    {
+      "frame": 117,
+      "r12_frame": 66,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.22052767261639955
+    },
+    {
+      "frame": 118,
+      "r12_frame": 66,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.19293121391031476
+    },
+    {
+      "frame": 119,
+      "r12_frame": 66,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.162171604528213
+    },
+    {
+      "frame": 120,
+      "r12_frame": 66,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.13119303932442078
+    },
+    {
+      "frame": 121,
+      "r12_frame": 66,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.10269863660031464
+    },
+    {
+      "frame": 122,
+      "r12_frame": 66,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.07933126189082651
+    },
+    {
+      "frame": 123,
+      "r12_frame": 66,
+      "grip_locked": false,
+      "control": "interaction",
+      "reach_margin_m": 0.06364941556861203
+    },
+    {
+      "frame": 124,
+      "r12_frame": 66,
+      "grip_locked": false,
+      "control": "return",
+      "reach_margin_m": 0.057979120154805
+    }
+  ]
+}

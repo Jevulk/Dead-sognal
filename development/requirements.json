@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "6199077eed7a135f48c71e8937f683ac427160f4",
+  "source_blob": "60904b3764cfe0648d7c3618d3b676b9ecfdcb14",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -14998,7 +14998,7 @@
       "scene_evidence_id": "M19-R6-02,03",
       "classification": "mission_specific",
       "status": "blocked",
-      "blocker": "R14 metric and browser smoke passed; R16 static footprint and R17 technical walk/camera tested; final approved likeness/skin, dynamic collision/combat, full runtime and physical device acceptance pending.",
+      "blocker": "R18 technical rig contact and isolated event adapter tested; production skin/likeness, all-slot contact, runtime wiring, full collision, human and physical device acceptance pending.",
       "feature": "DS-M19-PLAYABLE-01",
       "acceptance": "Test warning and subtitle order, unrestricted camera/movement, finite roster, exterior origin, protected NPC withdrawal, interior and permitted exterior play, and cleared access.",
       "assignment": {
@@ -15010,7 +15010,7 @@
       "test": {
         "id": "TEST-DS-M19-PLAYABLE-01",
         "state": "draft",
-        "method": "Planned scripted/manual graybox acceptance; measured-layout integrated mission logic regression; actual mobile browser smoke checks and saved scene preservation audit; candidate machinery footprint regression and saved mesh bounds checks; R17 existing walk and baked camera static checks, independent saved-frame verification",
+        "method": "Planned scripted/manual graybox acceptance; measured-layout integrated mission logic regression; actual mobile browser smoke checks and saved scene preservation audit; candidate machinery footprint regression and saved mesh bounds checks; R17 existing walk and baked camera static checks, independent saved-frame verification; R18 reopened full-body contact and isolated existing-engine event adapter checks",
         "expected": "Test warning and subtitle order, unrestricted camera/movement, finite roster, exterior origin, protected NPC withdrawal, interior and permitted exterior play, and cleared access."
       },
       "evidence": [
@@ -15021,7 +15021,9 @@
         "development/m19-powerhouse/navigation-audit.json",
         "development/m19-powerhouse/saved-verification.json",
         "development/m19-character/saved-verification.json",
-        "development/m19-character/camera-test.py"
+        "development/m19-character/camera-test.py",
+        "development/m19-fullbody/saved-verification.json",
+        "development/m19-fullbody/bridge-test.cjs"
       ]
     },
     {
@@ -15145,7 +15147,7 @@
       "scene_evidence_id": null,
       "classification": "mission_specific",
       "status": "blocked",
-      "blocker": "R14 integrated measured-layout logic tested; browser/device, production animation and gameplay, final collision and human acceptance pending.",
+      "blocker": "R18 technical rig contact and isolated event adapter tested; production skin/likeness, all-slot contact, runtime wiring, full collision, human and physical device acceptance pending.",
       "feature": "DS-M19-PUZZLE-02",
       "acceptance": "Verify nine unique discoverable tokens in mapped props, precise sequence/orientation, no validation while off, red on incorrect/incomplete power-on, green only on valid power-on, manual retry, no auto-placement or hint solution, two-way acknowledgment, preserved checkpoint/mission/map gates; human difficulty, physical UI and production acceptance pending. Verify wall mounting, eye-height calibration, clear door and standing interaction, independent plaque, prop and map parity.",
       "assignment": {
@@ -15157,13 +15159,15 @@
       "test": {
         "id": "TEST-DS-M19-PUZZLE-02",
         "state": "draft",
-        "method": "Integrated logic, terminal and metric navigation checks; planned actual device/game acceptance; independent saved-file skeletal grip/seat/rotation test; switch detent, interruption, input lock and ack tests; measured-layout integrated mission logic regression",
+        "method": "Integrated logic, terminal and metric navigation checks; planned actual device/game acceptance; independent saved-file skeletal grip/seat/rotation test; switch detent, interruption, input lock and ack tests; measured-layout integrated mission logic regression; R18 reopened full-body contact and isolated existing-engine event adapter checks",
         "expected": "Verify nine unique discoverable tokens in mapped props, precise sequence/orientation, no validation while off, red on incorrect/incomplete power-on, green only on valid power-on, manual retry, no auto-placement or hint solution, two-way acknowledgment, preserved checkpoint/mission/map gates; human difficulty, physical UI and production acceptance pending. Verify wall mounting, eye-height calibration, clear door and standing interaction, independent plaque, prop and map parity."
       },
       "evidence": [
         "development/m19-contact/saved-verification.json",
         "development/m19-integrated/test.cjs",
-        "development/m19-vertical-slice/test.cjs"
+        "development/m19-vertical-slice/test.cjs",
+        "development/m19-fullbody/saved-verification.json",
+        "development/m19-fullbody/bridge-test.cjs"
       ]
     }
   ],
