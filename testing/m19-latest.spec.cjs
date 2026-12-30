@@ -1,0 +1,74 @@
+const {test,expect}=require('@playwright/test');
+const data=require('../development/m19-terminal/terminal.json'),engine=require('../development/m19-terminal/engine.js')(data);
+const solution=engine.solve(); // test-only independent solver; never in the player-facing interface.
+test('M19 R22c latest prototype: real controls, native browser canvas, complete mission state and map parity',async({page})=>{
+ test.setTimeout(90000);
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto('/development/m19-map/index.html');
+ await expect(page.locator('#objective')).toHaveText('Answer Walter’s radio call');
+ await expect(page.locator('#map')).toBeVisible();
+ await expect(page.locator('#objectiveArtwork')).toHaveCSS('opacity','0');
+ await expect.poll(()=>page.locator('#objectiveArtwork').evaluate(e=>e.complete&&e.naturalWidth>0)).toBe(true);
+ // Real input smoke before deterministic accelerated mission traversal.
+ const action=page.locator('#action');
+ for(let i=0;i<20;i++){if(await page.evaluate(()=>window.m19test.state().stage)==='travel')break;await action.tap()}
+ await expect(page.locator('#objective')).toHaveText('Meet Walter at Hawthorne Dam');
+ const before=await page.evaluate(()=>window.m19test.state().pos);
+ const right=page.locator('[data-key=right]');await right.scrollIntoViewIfNeeded();let box=await right.boundingBox();expect(box).not.toBeNull();
+ await page.mouse.move(box.x+box.width/2,box.y+box.height/2);await page.mouse.down();
+ await expect.poll(()=>page.evaluate(()=>window.m19test.state().pos.x)).toBeGreaterThan(before.x+.15);
+ await page.mouse.up();const released=await page.evaluate(()=>window.m19test.state().pos);
+ await page.waitForTimeout(250);expect(await page.evaluate(()=>window.m19test.state().pos)).toEqual(released);
+ // Test hooks step along actual collision-checked coordinates, not teleportation or a human playtime claim.
+ const first=await page.evaluate(()=>{
+  const t=window.m19test,assert=(v,m)=>{if(!v)throw Error(m)},grid=.25,known=new Map();
+  const go=(tx,ty)=>{const p=t.state().pos,k=(x,y)=>x+','+y,start=[Math.round(p.x/grid),Math.round(p.y/grid)],end=[Math.round(tx/grid),Math.round(ty/grid)],q=[start],parent=new Map([[k(...start),null]]);
+   function can(x,y){let h=k(x,y);if(!known.has(h))known.set(h,t.walkable(x*grid,y*grid));return known.get(h)}
+   for(let i=0;i<q.length&&!parent.has(k(...end));i++){let [x,y]=q[i];for(let [dx,dy] of [[1,0],[-1,0],[0,1],[0,-1]]){let nx=x+dx,ny=y+dy,h=k(nx,ny);if(!parent.has(h)&&can(nx,ny)){parent.set(h,[x,y]);q.push([nx,ny])}}}
+   assert(parent.has(k(...end)),'route unavailable');let route=[],v=end;while(k(...v)!==k(...start)){route.push(v);v=parent.get(k(...v))}
+   for(let [x,y] of route.reverse()){let p=t.state().pos;t.move(x*grid-p.x,y*grid-p.y)}
+   const actual=t.state().pos;assert(Math.abs(actual.x-end[0]*grid)<1e-5&&Math.abs(actual.y-end[1]*grid)<1e-5,'route did not reach destination')};
+  const finish=()=>{for(let i=0;i<40&&t.state().dialogue;i++)t.action();assert(!t.state().dialogue,'dialogue incomplete')};
+  window.__m19Acceptance={go,finish,assert};
+  go(...t.positions.walter);t.action();assert(t.state().committed&&t.state().stage==='talk','commit gate');
+  t.action();assert(t.state().stage==='warning','warning stage');assert(t.encounterState().ground.length===3&&t.encounterState().observer!==null,'roster');
+  t.death('Eli');assert(t.state().failed,'protected death');t.restore();assert(t.state().watcher&&t.state().stage==='warning','pre-event restore');
+  for(let i=0;i<6;i++)t.warnStep();assert(t.state().watcherDestroyedBy==='Sentinel 1','destruction attribution');t.encounterTick(60);
+  assert(t.encounterState().observer===null&&t.state().enemy.filter(Boolean).length===3,'observer independent');
+  for(let e of t.roster){go(e.x,e.y);t.action()}assert(t.state().stage==='after','protect gate');
+  go(...t.positions.shelter);for(let i=0;i<800;i++)t.presenceTick(.05);
+  return {view:t.view3DState(),ring:t.ringState()};
+ });
+ expect(first.view.available).toBe(true);expect(first.ring).toBe('hidden');
+ await page.locator('#view3D').tap();await expect(page.locator('#postbattleCanvas')).toBeVisible();
+ expect(await page.evaluate(()=>document.getElementById('postbattleCanvas').getContext('2d').getImageData(450,230,1,1).data[3])).toBeGreaterThan(0);
+ const beforeOrbit=await page.evaluate(()=>window.m19test.state());await page.locator('#orbitLeft').tap();expect(await page.evaluate(()=>window.m19test.state())).toEqual(beforeOrbit);
+ await page.evaluate(()=>{const t=window.m19test,{go,finish,assert}=window.__m19Acceptance;t.action();finish();assert(t.state().stage==='tag','postbattle dialogue');go(...t.positions.walter);t.action();finish();assert(t.ringState()==='search'&&t.mapPresentation().local==='search','repair gate')});
+ await expect(page.locator('#ring')).toBeVisible();
+ let placement=await page.locator('#ring').evaluate(e=>[e.style.left,e.style.top,e.style.width,e.style.height]);
+ await page.locator('#atlasView').tap();expect(await page.locator('#ring').evaluate(e=>[e.style.left,e.style.top,e.style.width,e.style.height])).toEqual(placement);
+ await page.locator('#playerView').tap();expect(await page.locator('#objectiveArtwork').evaluate(e=>e.style.clipPath)).toContain('ellipse');
+ expect(solution.length).toBe(1);
+ const result=await page.evaluate(sol=>{
+  const t=window.m19test,{go,finish,assert}=window.__m19Acceptance;
+  const contact=(fn,...args)=>{assert(fn(...args),'contact rejected');const m=t.contactState();assert(m,'missing contact');t.powerTick(m.start+2000);assert(!t.powerBusy(),'contact not released')};
+  for(let p of t.tokenProps.filter(p=>p.bank==='near')){go(...p.xy);t.action()}
+  go(...t.positions.plaque);t.action();finish();assert(t.state().farTag&&t.mapPresentation().local==='terminal','local discovery gate');
+  for(let p of t.tokenProps.filter(p=>p.bank==='far')){go(...p.xy);t.action()}
+  assert(t.state().terminal.found.length===9,'token collection');go(...t.positions.relay);
+  contact(t.powerTerminal);assert(t.state().terminal.result==='red'&&!t.state().failed,'incomplete power retry');contact(t.powerTerminal);
+  for(let [i,[id,r]] of sol.entries()){assert(t.selectToken(id),'token select');contact(t.placeToken,i);for(let j=0;j<r;j++)contact(t.rotateToken)}
+  assert(t.state().terminal.result==='off','no unpowered validation');contact(t.powerTerminal);assert(t.state().terminal.result==='green'&&t.ringState()==='search'&&!t.state().link,'green not acknowledged');
+  finish();assert(t.state().link&&t.ringState()==='hidden','both bank ack');
+  t.death('Jack');t.restore();assert(t.state().link&&t.state().terminal.found.length===9,'post-link recovery');
+  go(...t.positions.forecourt);t.action();finish();assert(t.state().supply,'supply coordination');
+  const carrierPremature=t.state().carrier; // existing design gap: flag can precede shown carrier line; not approval evidence.
+  t.action();finish();assert(t.state().completed&&!t.state().committed,'farewell');
+  return {done:t.state().stage,carrierPremature,ring:t.ringState(),history:t.state().history};
+ },solution[0]);
+ expect(result.done).toBe('done');expect(result.ring).toBe('hidden');
+ expect(result.history.some(x=>x.includes('Refuge has a match. A carrier ID.'))).toBe(true);
+ test.info().annotations.push({type:'known-design-gap',description:'Carrier flag before farewell line: '+result.carrierPremature+'; verified handoff contract needs separate closure.'});
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1)).toBe(true);
+ expect(errors).toEqual([]);
+});

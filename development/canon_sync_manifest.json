@@ -2151,6 +2151,26 @@
       "verification": "9,316 exact embedded-script integrated assertions (22 new state/DOM); 411 shared-map assertions including original Atlas-137 patch function on cached verified source (403 without patch). Canonical frame, all four artwork SHA-256 hashes, pins, routes and storyline revision match. Regional ring uses existing Dam pin and radius; both map views match; safe failure/reset, clue discovery, green vs two-way acknowledgment and regional nondisclosure; player dam artwork clipped by candidate discovery mask.",
       "limitations": "Existing private planning atlas patch prepared but not yet published. M19 is isolated prototype, not campaign runtime; root Brookhaven known-only map unchanged. Candidate mask not full campaign discovery/fog, no physical scale, real browser or iPhone verification. No approval or artwork/anchor/route changes.",
       "next": "R22d latest browser/mission acceptance, then publish the combined private dashboard and original atlas update; no extra expense."
+    },
+    "acceptance_r22d": {
+      "status": "R22d acceptance review completed for isolated prototype; Mission 19 design closure and production acceptance blocked by explicit remaining gates",
+      "source": "development/m19-map/R22D_ACCEPTANCE.md",
+      "tests": [
+        "development/m19-map/test.cjs",
+        "development/m19-map/map-test.cjs",
+        "development/m19-map/terminal-acceptance.cjs",
+        "development/m19-map/scene-acceptance.cjs",
+        "testing/m19-latest.spec.cjs"
+      ],
+      "verification": "Independent exact R22c script 9,316 integrated assertions; 411 shared-map including original atlas patch mock DOM; original four artwork hashes and spatial/continuity validation; 2,416 independent terminal-engine assertions covering 27 rotations, 36 swaps and three hint profiles; 125 native canvas assertions, 24 camera cases, 16 room meshes/36 body parts. Latest browser test authored and syntax checked, not executed (local Chromium binary missing, GitHub jobs queued).",
+      "gaps": [
+        "S02 approved conditional recognition, full inspection and worker staging missing.",
+        "Carrier flag can precede displayed verified Refuge handoff.",
+        "Protected worker availability and dynamic safety/early-interception contract unverified; no new fail rule.",
+        "Candidate 665.3m local route versus prior 300–450m working loop; dimensions/I5/route calibration open.",
+        "Production actor/art, audio, human difficulty, device and private republication pending."
+      ],
+      "next": "R22e bounded continuity and spatial closure; consolidate Site publication after correction. No new approved art, design or expense; no M20 detailed design until closure."
     }
   }
 }

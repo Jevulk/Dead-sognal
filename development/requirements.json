@@ -15031,7 +15031,10 @@
         "development/m19-postbattle/scene-test-results.json",
         "development/m19-postbattle/scene-test.cjs",
         "development/m19-encounter/test.cjs",
-        "development/m19-encounter/README.md"
+        "development/m19-encounter/README.md",
+        "development/m19-map/R22D_ACCEPTANCE.md",
+        "development/m19-map/test.cjs",
+        "development/m19-map/scene-acceptance.cjs"
       ]
     },
     {
@@ -15059,7 +15062,9 @@
         "expected": "Test precommit free exploration, both-bank movement, all outer exits before and after completion, each actor death separately, checkpoint persistence, and nonlethal wrong puzzle retries."
       },
       "evidence": [
-        "development/m19-vertical-slice/test.cjs"
+        "development/m19-vertical-slice/test.cjs",
+        "development/m19-map/R22D_ACCEPTANCE.md",
+        "development/m19-map/test.cjs"
       ]
     },
     {
@@ -15087,7 +15092,9 @@
         "expected": "Test postcombat dialogue positions and state, distinct accessible clue marks for two banks, correct and wrong pairs, retries, difficulty hints, no premature link, supplies or carrier ID, and farewell completion."
       },
       "evidence": [
-        "development/m19-vertical-slice/test.cjs"
+        "development/m19-vertical-slice/test.cjs",
+        "development/m19-map/R22D_ACCEPTANCE.md",
+        "development/m19-map/test.cjs"
       ]
     },
     {
@@ -15115,7 +15122,9 @@
         "expected": "Test available radio source, approved home sequence, objective creation after call, normal travel before commitment, and no unearned family lead."
       },
       "evidence": [
-        "development/m19-vertical-slice/test.cjs"
+        "development/m19-vertical-slice/test.cjs",
+        "development/m19-map/R22D_ACCEPTANCE.md",
+        "development/m19-map/test.cjs"
       ]
     },
     {
@@ -15147,7 +15156,8 @@
         "development/m19-map/test.cjs",
         "development/m19-map/map-test.cjs",
         "development/validate_atlas_sync.py",
-        "development/m19-map/README.md"
+        "development/m19-map/README.md",
+        "development/m19-map/R22D_ACCEPTANCE.md"
       ]
     },
     {
@@ -15183,7 +15193,10 @@
         "development/m19-terminal-motion/saved-verification.json",
         "development/m19-terminal-motion/test.cjs",
         "development/m19-living/presence-test.cjs",
-        "development/m19-living/test.cjs"
+        "development/m19-living/test.cjs",
+        "development/m19-map/R22D_ACCEPTANCE.md",
+        "development/m19-map/test.cjs",
+        "development/m19-map/terminal-acceptance.cjs"
       ]
     }
   ],

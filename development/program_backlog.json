@@ -3274,6 +3274,17 @@
         "verification": "9,294 exact embedded-script assertions, including 9,003 sampled ground-proxy clearance checks; three armed Sentinel proxies advance from existing far-bank road through E3 to original powerhouse endpoints, unarmed Observer is separate and departs independently, Sentinel 1 explicitly destroys Watcher after existing warning; player movement, protected death/restore, finite roster, inherited full walkthrough and terminal gates tested.",
         "limitations": "Provisional 5 proxy m/s and 39.2s approach; timing and early player interception need playtesting. Warning-stage ground interaction remains disabled; no actual projectile, machine assets, dynamic actor collision, real browser/device, spatial audio, photorealism or production acceptance. No geography or story/dialogue/token changes; R21 3D scene assets untouched.",
         "next": "R22c atlas/player-map parity; R22d latest browser/full mission acceptance. R22a publication receipt: development/R22A_PUBLICATION_CHECKPOINT.md; R22b private publication not claimed."
+      },
+      "acceptance_r22d": {
+        "source": "development/m19-map/R22D_ACCEPTANCE.md",
+        "status": "R22d acceptance review completed for isolated prototype; Mission 19 design closure and production acceptance blocked by explicit remaining gates",
+        "tests": [
+          "development/m19-map/test.cjs",
+          "development/m19-map/map-test.cjs",
+          "development/m19-map/terminal-acceptance.cjs",
+          "development/m19-map/scene-acceptance.cjs",
+          "testing/m19-latest.spec.cjs"
+        ]
       }
     },
     {
@@ -3334,6 +3345,17 @@
         "prototype": "development/m19-vertical-slice/index.html",
         "test": "development/m19-vertical-slice/test.cjs",
         "verification": "R14 integrated measured-layout playable graybox: R13 mission state and R11 physical geometry combined in the same executable; no replacement atlas or narrative changes. 211 integrated assertions traversed the metric geometry from radio to farewell, including road boundary and protected deaths, finite proxy encounter, exact nine source props, wall-occluded interactions, door/cabinet clearance, detent, retry, two-way acknowledgment. Existing R13 191, terminal 87, metric walkthrough 13; 73,176 reachable samples and 21 anchors unchanged. Actor/entry blocking and local follow-camera are provisional technical choices. Browser smoke blocked by missing local Chromium binary; no physical iPhone, full 3D/photorealistic, full collision or game release verified."
+      },
+      "acceptance_r22d": {
+        "source": "development/m19-map/R22D_ACCEPTANCE.md",
+        "status": "R22d acceptance review completed for isolated prototype; Mission 19 design closure and production acceptance blocked by explicit remaining gates",
+        "tests": [
+          "development/m19-map/test.cjs",
+          "development/m19-map/map-test.cjs",
+          "development/m19-map/terminal-acceptance.cjs",
+          "development/m19-map/scene-acceptance.cjs",
+          "testing/m19-latest.spec.cjs"
+        ]
       }
     },
     {
@@ -3394,6 +3416,17 @@
         "prototype": "development/m19-vertical-slice/index.html",
         "test": "development/m19-vertical-slice/test.cjs",
         "verification": "R14 integrated measured-layout playable graybox: R13 mission state and R11 physical geometry combined in the same executable; no replacement atlas or narrative changes. 211 integrated assertions traversed the metric geometry from radio to farewell, including road boundary and protected deaths, finite proxy encounter, exact nine source props, wall-occluded interactions, door/cabinet clearance, detent, retry, two-way acknowledgment. Existing R13 191, terminal 87, metric walkthrough 13; 73,176 reachable samples and 21 anchors unchanged. Actor/entry blocking and local follow-camera are provisional technical choices. Browser smoke blocked by missing local Chromium binary; no physical iPhone, full 3D/photorealistic, full collision or game release verified."
+      },
+      "acceptance_r22d": {
+        "source": "development/m19-map/R22D_ACCEPTANCE.md",
+        "status": "R22d acceptance review completed for isolated prototype; Mission 19 design closure and production acceptance blocked by explicit remaining gates",
+        "tests": [
+          "development/m19-map/test.cjs",
+          "development/m19-map/map-test.cjs",
+          "development/m19-map/terminal-acceptance.cjs",
+          "development/m19-map/scene-acceptance.cjs",
+          "testing/m19-latest.spec.cjs"
+        ]
       }
     },
     {
@@ -3454,6 +3487,17 @@
         "prototype": "development/m19-vertical-slice/index.html",
         "test": "development/m19-vertical-slice/test.cjs",
         "verification": "R14 integrated measured-layout playable graybox: R13 mission state and R11 physical geometry combined in the same executable; no replacement atlas or narrative changes. 211 integrated assertions traversed the metric geometry from radio to farewell, including road boundary and protected deaths, finite proxy encounter, exact nine source props, wall-occluded interactions, door/cabinet clearance, detent, retry, two-way acknowledgment. Existing R13 191, terminal 87, metric walkthrough 13; 73,176 reachable samples and 21 anchors unchanged. Actor/entry blocking and local follow-camera are provisional technical choices. Browser smoke blocked by missing local Chromium binary; no physical iPhone, full 3D/photorealistic, full collision or game release verified."
+      },
+      "acceptance_r22d": {
+        "source": "development/m19-map/R22D_ACCEPTANCE.md",
+        "status": "R22d acceptance review completed for isolated prototype; Mission 19 design closure and production acceptance blocked by explicit remaining gates",
+        "tests": [
+          "development/m19-map/test.cjs",
+          "development/m19-map/map-test.cjs",
+          "development/m19-map/terminal-acceptance.cjs",
+          "development/m19-map/scene-acceptance.cjs",
+          "testing/m19-latest.spec.cjs"
+        ]
       }
     },
     {
@@ -3502,6 +3546,17 @@
         "verification": "9,316 exact embedded-script integrated assertions (22 new state/DOM); 411 shared-map assertions including original Atlas-137 patch function on cached verified source (403 without patch). Canonical frame, all four artwork SHA-256 hashes, pins, routes and storyline revision match. Regional ring uses existing Dam pin and radius; both map views match; safe failure/reset, clue discovery, green vs two-way acknowledgment and regional nondisclosure; player dam artwork clipped by candidate discovery mask.",
         "limitations": "Existing private planning atlas patch prepared but not yet published. M19 is isolated prototype, not campaign runtime; root Brookhaven known-only map unchanged. Candidate mask not full campaign discovery/fog, no physical scale, real browser or iPhone verification. No approval or artwork/anchor/route changes.",
         "next": "R22d latest browser/mission acceptance, then publish the combined private dashboard and original atlas update; no extra expense."
+      },
+      "acceptance_r22d": {
+        "source": "development/m19-map/R22D_ACCEPTANCE.md",
+        "status": "R22d acceptance review completed for isolated prototype; Mission 19 design closure and production acceptance blocked by explicit remaining gates",
+        "tests": [
+          "development/m19-map/test.cjs",
+          "development/m19-map/map-test.cjs",
+          "development/m19-map/terminal-acceptance.cjs",
+          "development/m19-map/scene-acceptance.cjs",
+          "testing/m19-latest.spec.cjs"
+        ]
       }
     },
     {
@@ -3613,6 +3668,17 @@
         "presence_test": "development/m19-living/presence-test.cjs",
         "audio": "development/m19-living/water-wind.mp3",
         "verification": "R20 owner authorized living environment integration, not new narrative/art. R19 exact isolated graybox extended with render-only Walter, Eli, Worker A/B presence states, ten local collision-checked paths through existing doorways, provisional speaker/heading/gait/breath/gesture cues, Jack input-derived movement/interaction blend, safe-room withdrawal/return and far-bank speaker presence, forecourt farewell staging. Dialogue text, gameplay control, protected failure, checkpoints, objective state, tokens, puzzle solution, enemy roster, atlas and geometry unchanged. Fast dialogue advances explicitly resynchronize visual actors to authored scene anchors rather than add new gameplay gates; may visibly snap, needs production choreography. R15 reservoir bounds/R16 housing footprints reused for water/fan drawings; existing machinery loop plus original 8s filtered-noise water/wind, opt-in gain by zone, visibility pause, reduced decorative motion. 260 existing exact-script integrated assertions pass; 13,104 direct assertions across 3,260 sampled frames verify static actor path clearance, presence, failure/restart, rapid dialogue sync, movement blend, audio state and no semantic mutation. Real canvas render walkthrough 213 assertions, six-frame review. Not browser screenshot, 3D character playback, real facial emotion, fluid simulation, dynamic actor collision, production sound listening, physical iPhone or published game/site. R19 workflow preflight/canon/command-center refresh/mobile quality all succeeded; R20 live site not verified. No expense."
+      },
+      "acceptance_r22d": {
+        "source": "development/m19-map/R22D_ACCEPTANCE.md",
+        "status": "R22d acceptance review completed for isolated prototype; Mission 19 design closure and production acceptance blocked by explicit remaining gates",
+        "tests": [
+          "development/m19-map/test.cjs",
+          "development/m19-map/map-test.cjs",
+          "development/m19-map/terminal-acceptance.cjs",
+          "development/m19-map/scene-acceptance.cjs",
+          "testing/m19-latest.spec.cjs"
+        ]
       }
     }
   ],
@@ -3658,24 +3724,30 @@
         "date": "2026-12-30",
         "track": "game development",
         "mission": 19,
-        "stage": "R22c shared map policy and existing atlas patch validated; private publication/CI and production gates pending",
+        "stage": "R22d independent acceptance review completed; design closure not certified",
         "last_verified_evidence": {
-          "source_head": "14ac434b745a3f66d4d185c9f5409080fd7aef33",
-          "scope": "R22c shared objective policy, isolated player-map view and original private atlas patch logic-tested; private publication/production integration pending",
+          "source_head": "abde5b9b83acf29556bb7c6f8e857acaf784e1f2",
+          "scope": "R22d acceptance review completed for isolated prototype; Mission 19 design closure and production acceptance blocked by explicit remaining gates",
           "references": [
-            "development/m19-map/README.md",
+            "development/m19-map/R22D_ACCEPTANCE.md",
             "development/m19-map/test.cjs",
             "development/m19-map/map-test.cjs",
-            "development/validate_atlas_sync.py"
+            "development/m19-map/terminal-acceptance.cjs",
+            "development/m19-map/scene-acceptance.cjs",
+            "testing/m19-latest.spec.cjs"
           ]
         },
-        "next_action": "R22d: latest prototype mobile browser and complete mission acceptance; publish consolidated private dashboard and original atlas patch.",
+        "next_action": "R22e: reconcile already-approved S02 conditional recognition and S05 carrier gate, protection contract and spatial design readiness; targeted tests.",
         "queued_actions": [
-          "R22d: latest browser and mission acceptance, then consolidated private publication."
+          "R22e: continuity/protection/spatial design closure; escalate genuine conflicts only.",
+          "Refresh/publish combined private Command Center and original atlas, then Mission 20 design when M19 gates close."
         ],
         "blockers": [
-          "R22b/R22c private site refresh and latest exact-head CI pending.",
-          "Production appearance, physical device acceptance and integrated campaign gameplay pending."
+          "S02 approved conditional recognition, full inspection and worker staging missing.",
+          "Carrier flag can precede displayed verified Refuge handoff.",
+          "Protected worker availability and dynamic safety/early-interception contract unverified; no new fail rule.",
+          "Candidate 665.3m local route versus prior 300–450m working loop; dimensions/I5/route calibration open.",
+          "Production actor/art, audio, human difficulty, device and private republication pending."
         ],
         "owner_decision_required": false,
         "r22a_evidence": {
