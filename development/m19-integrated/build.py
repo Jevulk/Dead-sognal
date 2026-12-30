@@ -99,4 +99,6 @@ if (base/'m19-physical/sound.js').exists():
  s=s.replace("return canOperate()&&s.selected?te.rotate(s.terminal,s.selected):false","let ok=canOperate()&&s.selected?te.rotate(s.terminal,s.selected):false;if(ok)sfx.cue('seat');return ok")
  s=s.replace("if(!canOperate()||!te.toggle(s.terminal))return false;","if(!canOperate()||!te.toggle(s.terminal))return false;sfx.cue('switch');")
  s=s.replace("$('terminalPower').onclick=powerTerminal;","$('repairSound').onclick=()=>{$('repairSound').textContent='Mechanical sound: '+(sfx.enable()?'on':'off')};$('terminalPower').onclick=powerTerminal;")
+from importlib.machinery import SourceFileLoader
+s=SourceFileLoader('power_motion',str(p/'power-motion.py')).load_module().integrate(s)
 (p/'index.html').write_text(s)

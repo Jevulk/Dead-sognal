@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "95ce9a9b4ac25d8cc454c7334f54295ef8986700",
+  "source_blob": "9c634b40be9de7d0fe04d2da67aed562ad035b85",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -15128,7 +15128,7 @@
       "scene_evidence_id": null,
       "classification": "mission_specific",
       "status": "blocked",
-      "blocker": "R11 wall placement and R12 isolated hand contact study tested; actual Jack, skin collision, switch, physical device and final runtime acceptance pending.",
+      "blocker": "R11 wall placement, R12 hand contact and R13 integrated switch timing tested; actual Jack and eye height, skin collision, true hand-to-switch action, physical device and final runtime acceptance pending.",
       "feature": "DS-M19-PUZZLE-02",
       "acceptance": "Verify nine unique discoverable tokens in mapped props, precise sequence/orientation, no validation while off, red on incorrect/incomplete power-on, green only on valid power-on, manual retry, no auto-placement or hint solution, two-way acknowledgment, preserved checkpoint/mission/map gates; human difficulty, physical UI and production acceptance pending. Verify wall mounting, eye-height calibration, clear door and standing interaction, independent plaque, prop and map parity.",
       "assignment": {
@@ -15140,11 +15140,12 @@
       "test": {
         "id": "TEST-DS-M19-PUZZLE-02",
         "state": "draft",
-        "method": "Integrated logic, terminal and metric navigation checks; planned actual device/game acceptance; independent saved-file skeletal grip/seat/rotation test",
+        "method": "Integrated logic, terminal and metric navigation checks; planned actual device/game acceptance; independent saved-file skeletal grip/seat/rotation test; switch detent, interruption, input lock and ack tests",
         "expected": "Verify nine unique discoverable tokens in mapped props, precise sequence/orientation, no validation while off, red on incorrect/incomplete power-on, green only on valid power-on, manual retry, no auto-placement or hint solution, two-way acknowledgment, preserved checkpoint/mission/map gates; human difficulty, physical UI and production acceptance pending. Verify wall mounting, eye-height calibration, clear door and standing interaction, independent plaque, prop and map parity."
       },
       "evidence": [
-        "development/m19-contact/saved-verification.json"
+        "development/m19-contact/saved-verification.json",
+        "development/m19-integrated/test.cjs"
       ]
     }
   ],

@@ -689,3 +689,7 @@ Owner directs wall mount at Jack's eye height so it looks natural. The communica
 
 ### M19 R12 — wall terminal hand contact evidence
 R12 owner reaffirmed R11 wall mount. V27-derived contact study, 89 existing actions preserved, two new actions, 66 frames. Independent saved-file checks: zero pregrip movement, 100.006 mm seating, 90° rotation, zero center drift, <0.04 mm skeletal grip error; 12.9 mm minimum other-digit centerline clearance. Rigid skeletal proxy only; actual Jack model, eye height, skin collision, switch and runtime device acceptance pending. Central grip rib candidate, not approved artwork; nine token positions and atlas unchanged. See development/m19-contact/README.md.
+
+
+### M19 R13 — timed communications switch interaction
+R13 reaffirmed R11 eye-height wall mount. Integrated graybox switch now uses existing 0.8 s contact cue: throw at 420 ms, engine toggle/lamps/opt-in local mechanical click at 560 ms, input release at 800 ms. Repeated activation, movement and token edits are gated during action; failed mission cancels pending switch. 191 integrated state/route/contact-timing assertions and 87 independent terminal-engine assertions pass. CSS lever is a functional proxy, no actual Jack skeletal hand-to-toggle or full-body motion, browser/iPhone/audio acceptance or final art verified. Nine tokens, clues, puzzle solution, rooms, atlas, and narrative remain unchanged.
