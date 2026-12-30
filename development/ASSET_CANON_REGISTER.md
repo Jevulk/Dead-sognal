@@ -63,3 +63,6 @@ Owner 2026-12-27 directed natural civilian/work clothes before the world is a wa
 
 ## Ascended machine roster recovery R6 — 2026-12-29
 Supersedes incomplete December 24 table on names, patrol roles and armament only. Conversation recovery identifies Sentinel armed light ground patrol (four legs), Observer unarmed four-protected-rotor aerial reconnaissance, Bastion armed security/unarmed transport vehicle, Ravager heavy assault, Nexus regional command with limited defensive armament, K-56 Dominion strategic siege. Exact deployment variants, original visual asset bytes, dimensions, rigs, and weapon values still pending recovery/verification. No concept art replacements generated. See M19_PLAYABLE_SCENE_R6.md and DEC-ASCENDED-ROSTER-R6-20261229. Preserve all earlier actual approved artwork and dark faction appearance.
+
+
+**R9/R10 owner lock (2026-12-29):** Eli is the approved name of the 14-year-old student. Explicit approval supersedes R8 working-name uncertainty and locks the terminal design, token locations and associated approved lines. See development/m19-integrated/README.md and development/m19-physical/README.md. Prior narrative and conditional recognition preserved. Separate metric and mission prototypes, no production release.

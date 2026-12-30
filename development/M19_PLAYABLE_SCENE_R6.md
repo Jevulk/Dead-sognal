@@ -51,3 +51,6 @@ Draft acceptance cases: M19-R6-01 radio source and objective/free roam; 02 exact
 
 
 **R8 physical terminal refinement:** development/m19-terminal/README.md supersedes R7 board presentation and R6 simple matching; postbattle workshop clue is now a physical token discovery and boy's notes. Existing dialogue locations, bank plaques, protection, repair objective, two-way acknowledgement and farewell remain. New exact lines are working; production dialogue unchanged.
+
+
+**R9/R10 owner lock (2026-12-29):** Eli is the approved name of the 14-year-old student. Explicit approval supersedes R8 working-name uncertainty and locks the terminal design, token locations and associated approved lines. See development/m19-integrated/README.md and development/m19-physical/README.md. Prior narrative and conditional recognition preserved. Separate metric and mission prototypes, no production release.

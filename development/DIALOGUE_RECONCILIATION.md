@@ -40,3 +40,6 @@ Direct user clarification 2026-12-26: "Responder replaces tracker as tracker and
 
 ## P0 batch 04 — approved literal dialogue restoration
 The active CSV now contains 154 rows (147 prior rows unchanged, plus seven). Row 148 is Claire’s exact exterior recall from CANON_DECISION_M02.md, subsequent user approval. Rows 149–154 are the six exact lines in MASTER_DESIGN_V4_SUPPLEMENT.md, “Mission 18 Right of Way — approved additions, 2026-12-23”, defining alliance cinematic. Cue labels are descriptive source references, not independently approved scene numbers. No M11–17 proposed excerpts or M9/M10 working lines have been promoted. Full M18 containment exchange and remaining scripts still require evidence.
+
+
+**R9/R10 owner lock (2026-12-29):** Eli is the approved name of the 14-year-old student. Explicit approval supersedes R8 working-name uncertainty and locks the terminal design, token locations and associated approved lines. See development/m19-integrated/README.md and development/m19-physical/README.md. Prior narrative and conditional recognition preserved. Separate metric and mission prototypes, no production release.

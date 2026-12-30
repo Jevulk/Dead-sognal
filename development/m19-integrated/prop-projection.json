@@ -1,0 +1,101 @@
+[
+  {
+    "id": "A",
+    "room": "P",
+    "xy": [
+      469,
+      189
+    ],
+    "name": "Idle supply trolley tray",
+    "clue": "Loose token-shaped recess in tray; after battle only.",
+    "bank": "near"
+  },
+  {
+    "id": "B",
+    "room": "D",
+    "xy": [
+      830,
+      334
+    ],
+    "name": "Spare-parts drawer below counter",
+    "clue": "Empty circular impression inside drawer.",
+    "bank": "far"
+  },
+  {
+    "id": "C",
+    "room": "B",
+    "xy": [
+      283,
+      96
+    ],
+    "name": "Shallow drawer of labelled spares",
+    "clue": "Faded spare-parts label.",
+    "bank": "near"
+  },
+  {
+    "id": "D",
+    "room": "DE",
+    "xy": [
+      775,
+      344
+    ],
+    "name": "Small wall parts cabinet",
+    "clue": "Worn communications inventory label.",
+    "bank": "far"
+  },
+  {
+    "id": "E",
+    "room": "DV",
+    "xy": [
+      864,
+      334
+    ],
+    "name": "Worker B\u2019s parts case",
+    "clue": "Worker B identifies the case; Jack retrieves token.",
+    "bank": "far"
+  },
+  {
+    "id": "F",
+    "room": "H",
+    "xy": [
+      331,
+      183
+    ],
+    "name": "Canvas tool pouch on shelf",
+    "clue": "Discarded communications service tag.",
+    "bank": "near"
+  },
+  {
+    "id": "G",
+    "room": "D",
+    "xy": [
+      797,
+      334
+    ],
+    "name": "Worktable beneath folded rag",
+    "clue": "Metal edge catches light.",
+    "bank": "far"
+  },
+  {
+    "id": "H",
+    "room": "B",
+    "xy": [
+      222,
+      137
+    ],
+    "name": "Bench parts tin",
+    "clue": "Eli points to the tin; Jack retrieves it.",
+    "bank": "near"
+  },
+  {
+    "id": "I",
+    "room": "DE",
+    "xy": [
+      764,
+      272
+    ],
+    "name": "Inspection desk document tray",
+    "clue": "Old relay inspection sheet.",
+    "bank": "far"
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "navigation_sample_metres": 0.25,
+  "player_radius": 0.3,
+  "reachable_samples": 73238,
+  "reachable_anchors": {
+    "worker_A": true,
+    "workshop_bench": true,
+    "inspection_point": true,
+    "shelter": true,
+    "powerhouse": true,
+    "watcher": true,
+    "near_crest": true,
+    "far_crest": true,
+    "relay_terminal": true,
+    "worker_B": true,
+    "farewell": true,
+    "token_A": true,
+    "token_B": true,
+    "token_C": true,
+    "token_D": true,
+    "token_E": true,
+    "token_F": true,
+    "token_G": true,
+    "token_H": true,
+    "token_I": true
+  },
+  "token_count": 9,
+  "excluded_candidate_opening": "I5",
+  "limits": "floor/wall only, before prop and character collision; local metric candidate, no physical gameplay verification"
+}

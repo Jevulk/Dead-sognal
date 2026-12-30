@@ -3392,12 +3392,12 @@
       "status": "blocked",
       "requirement": "DS-M19-PUZZLE-02",
       "requires": [],
-      "source": "development/m19-terminal/README.md",
+      "source": "development/m19-integrated/README.md",
       "test_id": "TEST-DS-M19-PUZZLE-02",
-      "code_target": "isolated terminal study and future walkable mission integration",
+      "code_target": "R9 integrated graybox; R10 physical study; production merge/retarget pending",
       "acceptance": "Verify nine unique discoverable tokens in mapped props, precise sequence/orientation, no validation while off, red on incorrect/incomplete power-on, green only on valid power-on, manual retry, no auto-placement or hint solution, two-way acknowledgment, preserved checkpoint/mission/map gates; human difficulty, physical UI and production acceptance pending.",
       "action": "The Hawthorne Dam communications repair uses nine located metal tokens on a physical fictional communications terminal. The player must collect and precisely order, insert and orient the tokens against both station identifiers and engraved constraints, then power on to receive only global green (correct) or red (incorrect/incomplete) feedback. Power off to retry without penalty; success requires two-way acknowledgement. The boy provides starting clues and optional difficulty-appropriate nudges, never solves or places tokens.",
-      "verification": "87 isolated logic assertions passed, unique arrangement and all nine prop centers inside existing local room bounds. Browser test could not run (Chromium binary absent); no live game, device or site verification.",
+      "verification": "165 integrated graybox assertions, 87 terminal assertions, 127 archived V3 regression assertions; 10 metric walkthrough checks and 73,238 reachable metric samples, all 20 anchors. 3D model render inspected. Actual browser/device/audio/retarget/production not verified.",
       "release": "not published",
       "puzzle_r7": {
         "status": "approved design direction; isolated logic-tested V3",
@@ -3418,6 +3418,19 @@
         "map": "development/ashford_geography.json objectiveOverlays.M19-REPAIR-COMMS unchanged",
         "verification": "87 isolated logic assertions passed, unique arrangement and all nine prop centers inside existing local room bounds. Browser test could not run (Chromium binary absent); no live game, device or site verification.",
         "remaining": "Walkable scene, pickup/checkpoint integration, exact art/voice/character name, human/device acceptance, shared rendered map and Command Center republication."
+      },
+      "integrated_r9_r10": {
+        "status": "explicit owner approval of Eli and R8 design; R9 integrated graybox and R10 physical study tested in scope",
+        "source": "development/m19-integrated/README.md",
+        "prototype": "development/m19-integrated/index.html",
+        "physical": "development/m19-physical/README.md",
+        "walkthrough": "development/m19-physical/walk.html",
+        "model": "development/m19-physical/model.py",
+        "geometry": "development/m19-physical/geometry.json",
+        "preview": "development/m19-physical/terminal-preview.jpg",
+        "test": "development/m19-integrated/test.cjs",
+        "verification": "165 integrated graybox assertions, 87 terminal assertions, 127 archived V3 regression assertions; 10 metric walkthrough checks and 73,238 reachable metric samples, all 20 anchors. 3D model render inspected. Actual browser/device/audio/retarget/production not verified.",
+        "remaining": "Merge metric navigation into mission runtime, final 3D art and collision, retarget actual Jack hand animation, physical device/audio and human difficulty acceptance, live map parity, Command Center republication."
       }
     }
   ],

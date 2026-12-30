@@ -153,3 +153,10 @@ index,Mission,Cue,Speaker,Performance,Line,Approval
 152,18,Defining alliance cinematic,Guardian,,Yes.,Approved
 153,18,Defining alliance cinematic,Jack,,Then help me find my family.,Approved
 154,18,Defining alliance cinematic,Guardian,,I will.,Approved
+155,19,"S04 Workshop handoff",Eli,"Playable; supervised by Walter","Walter keeps the spare pieces in little tins and drawers. I found one over here.",Approved
+156,19,"S04 Workshop handoff",Jack,"Playable; supervised by Walter","Good work. Show me what you've got.",Approved
+157,19,"S04 Workshop handoff",Eli,"Playable; supervised by Walter","Look at the markings. Walter showed me how they're supposed to connect.",Approved
+158,19,"S04 Workshop handoff",Jack,"Playable; supervised by Walter","All right. I'll take it from here. Stay with Walter.",Approved
+159,19,"S04 Optional journal hint",Eli,"Prior written note; optional request","Start with the two bank marks Walter showed us.",Approved
+160,19,"S04 Optional journal hint",Eli,"Prior written note; optional request","Follow the engraved line. The marks facing each other should agree.",Approved
+161,19,"S04 Optional journal hint",Eli,"Prior written note; optional request","Check the little notches. A piece can fit but still be turned the wrong way.",Approved

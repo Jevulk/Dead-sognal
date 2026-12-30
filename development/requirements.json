@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "78d0fa92e60efda943133010cac1623ed4fb7fd5",
+  "source_blob": "12a2afd3d13a4f605962d5e27635df4d4dbace65",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -15123,12 +15123,12 @@
       "id": "DS-M19-PUZZLE-02",
       "source": "M19 owner-approved physical terminal refinement R8",
       "source_clause": "The Hawthorne Dam communications repair uses nine located metal tokens on a physical fictional communications terminal. The player must collect and precisely order, insert and orient the tokens against both station identifiers and engraved constraints, then power on to receive only global green (correct) or red (incorrect/incomplete) feedback. Power off to retry without penalty; success requires two-way acknowledgement. The boy provides starting clues and optional difficulty-appropriate nudges, never solves or places tokens.",
-      "source_reference": "development/m19-terminal/README.md",
+      "source_reference": "development/m19-integrated/README.md",
       "mission": 19,
       "scene_evidence_id": null,
       "classification": "mission_specific",
       "status": "blocked",
-      "blocker": "Isolated terminal logic only; physical art, human difficulty, shared rendered map, checkpoint and runtime acceptance pending",
+      "blocker": "Integrated graybox and metric study tested separately; final 3D integration, art, actor contacts, device/human acceptance pending.",
       "feature": "DS-M19-PUZZLE-02",
       "acceptance": "Verify nine unique discoverable tokens in mapped props, precise sequence/orientation, no validation while off, red on incorrect/incomplete power-on, green only on valid power-on, manual retry, no auto-placement or hint solution, two-way acknowledgment, preserved checkpoint/mission/map gates; human difficulty, physical UI and production acceptance pending.",
       "assignment": {
@@ -15140,7 +15140,7 @@
       "test": {
         "id": "TEST-DS-M19-PUZZLE-02",
         "state": "draft",
-        "method": "Isolated terminal engine tests; planned human/device and runtime acceptance",
+        "method": "Integrated logic, terminal and metric navigation checks; planned actual device/game acceptance",
         "expected": "Verify nine unique discoverable tokens in mapped props, precise sequence/orientation, no validation while off, red on incorrect/incomplete power-on, green only on valid power-on, manual retry, no auto-placement or hint solution, two-way acknowledgment, preserved checkpoint/mission/map gates; human difficulty, physical UI and production acceptance pending."
       },
       "evidence": []
@@ -15304,6 +15304,20 @@
       "implementation": "87 isolated logic assertions passed, unique arrangement and all nine prop centers inside existing local room bounds. Browser test could not run (Chromium binary absent); no live game, device or site verification.",
       "requirement_ids": [
         "DS-M19-PUZZLE-02"
+      ]
+    },
+    {
+      "id": "DEC-M19-ELI-TERMINAL-LOCK-R9-20261229",
+      "title": "Lock Eli and physical terminal design; proceed R9/R10",
+      "status": "explicitly owner-approved; prototype evidence not production",
+      "source": "development/m19-integrated/README.md",
+      "reference_summary": "2026-12-29 user agrees with everything and explicitly locks Eli’s name; requests walkable environment and reusable prop/interaction/audio development.",
+      "implementation": "165 integrated graybox assertions, 87 terminal assertions, 127 archived V3 regression assertions; 10 metric walkthrough checks and 73,238 reachable metric samples, all 20 anchors. 3D model render inspected. Actual browser/device/audio/retarget/production not verified.",
+      "requirement_ids": [
+        "DS-M19-PUZZLE-02",
+        "DS-M19-OBJECTIVE-02",
+        "DS-M19-REPAIR-01",
+        "DS-M19-FAILURE-01"
       ]
     }
   ]

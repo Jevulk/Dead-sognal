@@ -2019,6 +2019,19 @@
       "map": "development/ashford_geography.json objectiveOverlays.M19-REPAIR-COMMS unchanged",
       "verification": "87 isolated logic assertions passed, unique arrangement and all nine prop centers inside existing local room bounds. Browser test could not run (Chromium binary absent); no live game, device or site verification.",
       "remaining": "Walkable scene, pickup/checkpoint integration, exact art/voice/character name, human/device acceptance, shared rendered map and Command Center republication."
+    },
+    "integrated_r9_r10": {
+      "status": "explicit owner approval of Eli and R8 design; R9 integrated graybox and R10 physical study tested in scope",
+      "source": "development/m19-integrated/README.md",
+      "prototype": "development/m19-integrated/index.html",
+      "physical": "development/m19-physical/README.md",
+      "walkthrough": "development/m19-physical/walk.html",
+      "model": "development/m19-physical/model.py",
+      "geometry": "development/m19-physical/geometry.json",
+      "preview": "development/m19-physical/terminal-preview.jpg",
+      "test": "development/m19-integrated/test.cjs",
+      "verification": "165 integrated graybox assertions, 87 terminal assertions, 127 archived V3 regression assertions; 10 metric walkthrough checks and 73,238 reachable metric samples, all 20 anchors. 3D model render inspected. Actual browser/device/audio/retarget/production not verified.",
+      "remaining": "Merge metric navigation into mission runtime, final 3D art and collision, retarget actual Jack hand animation, physical device/audio and human difficulty acceptance, live map parity, Command Center republication."
     }
   }
 }

@@ -2258,6 +2258,69 @@
       "tests": [
         "TEST-DS-M19-PUZZLE-02"
       ]
+    },
+    {
+      "id": "DEC-M19-ELI-TERMINAL-LOCK-R9-20261229",
+      "decision": "Approve name Eli and all R8 recommendations; proceed physical walkable environment and interactive repair.",
+      "approval_evidence": {
+        "reference": "2026-12-29 user: I agree with everything. Lock it all in including Eli’s name. Subsequent request repeats R10 development scope."
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md (M19 R9–R10)",
+      "mission_scene_links": [
+        "development/m19-integrated/README.md",
+        "development/m19-physical/README.md",
+        "development/m19-terminal/README.md"
+      ],
+      "requirement_ids": [
+        "DS-M19-PUZZLE-02",
+        "DS-M19-OBJECTIVE-02",
+        "DS-M19-REPAIR-01",
+        "DS-M19-FAILURE-01"
+      ],
+      "impact_assessment": "R8 layout and name explicitly locked; R9 graybox, R10 separate metric geometry and asset study, no atlas changes/marketing claims.",
+      "affected_artifacts": [
+        "master",
+        "characters",
+        "storyline",
+        "missions",
+        "dialogue",
+        "atlas",
+        "game_map",
+        "storyboard",
+        "art",
+        "engineering",
+        "tests",
+        "command_center",
+        "marketing_pitch"
+      ],
+      "artifact_links": [
+        {
+          "component": "integrated prototype",
+          "location": "development/m19-integrated/index.html",
+          "status": "tested logic"
+        },
+        {
+          "component": "3D study",
+          "location": "development/m19-physical/README.md",
+          "status": "separate navigation and prop model evidence"
+        },
+        {
+          "component": "dialogue",
+          "location": "development/dialogue_reconciled.csv",
+          "status": "seven approved workshop/hint lines appended"
+        }
+      ],
+      "contradictions": [
+        "R8 name uncertainty superseded"
+      ],
+      "verification": "165 integrated graybox assertions, 87 terminal assertions, 127 archived V3 regression assertions; 10 metric walkthrough checks and 73,238 reachable metric samples, all 20 anchors. 3D model render inspected. Actual browser/device/audio/retarget/production not verified.",
+      "implementation": "isolated and separate studies, no runtime release",
+      "tests": [
+        "TEST-DS-M19-PUZZLE-02",
+        "TEST-DS-M19-OBJECTIVE-02",
+        "TEST-DS-M19-REPAIR-01",
+        "TEST-DS-M19-FAILURE-01"
+      ]
     }
   ],
   "dialogue_audit": {

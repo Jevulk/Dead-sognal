@@ -235,5 +235,12 @@
     "Reconcile 90-second shot variants with approval history; retain existing private drafts.",
     "Validate free 10–15 second genuine cinematic motion proof; existing still edit is not that validation.",
     "No sponsor outreach, public release, purchase or paid hosting."
-  ]
+  ],
+  "m19Terminal": {
+    "status": "approved R8 design, authored reusable 3D prop study; not final art",
+    "character": "Eli, 14; no new likeness asserted",
+    "source": "development/m19-physical/README.md",
+    "preview": "development/m19-physical/terminal-preview.jpg",
+    "remaining": "actual retargeting and full production artwork/physical collision"
+  }
 }
