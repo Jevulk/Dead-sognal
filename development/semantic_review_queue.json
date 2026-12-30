@@ -1,5 +1,5 @@
 {
-  "registryBlob": "66fe6f2c266f38983ba257814dd8ce171301a768",
+  "registryBlob": "a8080af5114bc2b8427f938c8b683d35a640b620",
   "scope": "589 inventory rows; batch 11 specifies 24 late mission/strategic records (9 new, 15 existing); semantic closure pending; M19 R6 adds 4 blocked design requirements.; M19 R7 adds 2 blocked objective/puzzle requirements.",
   "policy": "Triage only; no semantic approval or engineering readiness inferred. Existing approval contradictions and omissions block creative closure; future decomposition does not.",
   "items": [
@@ -5398,7 +5398,7 @@
       "reviewLane": "m19_puzzle",
       "canonDisposition": "pending",
       "engineeringDisposition": "prototype_tested",
-      "reviewNote": "168 integrated assertions, 87 terminal assertions, 13 metric walkthrough checks, five mounting checks; 73,176 reachable samples, all 21 named anchors. Close-up and room-context blockout inspected. Actual Jack eye height, hand retarget, physical device, production scene pending."
+      "reviewNote": "168 integrated assertions, 87 terminal assertions, 13 metric walkthrough checks, five mounting checks; 73,176 reachable samples, all 21 named anchors. Close-up and room-context blockout inspected. Actual Jack eye height, hand retarget, physical device, production scene pending. R12 owner reaffirmed R11 wall mount. V27-derived contact study, 89 existing actions preserved, two new actions, 66 frames. Independent saved-file checks: zero pregrip movement, 100.006 mm seating, 90° rotation, zero center drift, <0.04 mm skeletal grip error; 12.9 mm minimum other-digit centerline clearance. Rigid skeletal proxy only; actual Jack model, eye height, skin collision, switch and runtime device acceptance pending. Central grip rib candidate, not approved artwork; nine token positions and atlas unchanged."
     }
   ],
   "initialCriticalReview": {

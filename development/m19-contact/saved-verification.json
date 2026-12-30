@@ -1,0 +1,11 @@
+{
+  "source_actions": 89,
+  "saved_frames": 66,
+  "pregrip_motion_m": 0.0,
+  "seat_travel_m": 0.100006103515625,
+  "rotation_degrees": 89.99999931675467,
+  "rotation_center_drift_m": 0.0,
+  "max_grip_point_error_m": 3.896142400062382e-05,
+  "other_digit_centerline_min_face_clearance_m": 0.012905334174633026,
+  "limitation": "centerline only; actual mesh skin, wrist/forearm and collision not certified"
+}

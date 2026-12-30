@@ -1,0 +1,22 @@
+{
+  "status": "V27 derived skeletal rigid-volume proxy; not whole body or production hand",
+  "prior_actions_preserved": 89,
+  "new_actions": 2,
+  "frames": 66,
+  "max_baked_target_error_m": 1.5289027085146973e-05,
+  "locked_contact_lateral_error_m": 7.962882518780523e-07,
+  "contact_z_relative_token_range_m": [
+    -0.012038953602313995,
+    -0.0119931073859334
+  ],
+  "grip_complete_frame": 20,
+  "seat_starts_frame": 21,
+  "rotation_starts_frame": 33,
+  "rotation_complete_frame": 48,
+  "release_start_frame": 49,
+  "limitations": [
+    "central rib is candidate ergonomic detail, not approved final token art",
+    "rigid proxy volumes, no full skin/self-collision/forearm/standing stance validation",
+    "no power switch hand action in this pass"
+  ]
+}

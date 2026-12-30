@@ -69,3 +69,6 @@ Supersedes incomplete December 24 table on names, patrol roles and armament only
 
 
 **R11 owner-approved wall mount:** Existing D terminal becomes wall-mounted at standing Jack eye level (generic proxy 1.65m, calibrated actual model pending); use anchor relocated within D, BANK B plaque remains beside I3. No changes to nine token locations, dialogue narrative, doors, atlas or geography. See development/m19-physical/README.md.
+
+
+**R12 hand contact study (not artwork approval):** R12 owner reaffirmed R11 wall mount. V27-derived contact study, 89 existing actions preserved, two new actions, 66 frames. Independent saved-file checks: zero pregrip movement, 100.006 mm seating, 90° rotation, zero center drift, <0.04 mm skeletal grip error; 12.9 mm minimum other-digit centerline clearance. Rigid skeletal proxy only; actual Jack model, eye height, skin collision, switch and runtime device acceptance pending. Central grip rib candidate, not approved artwork; nine token positions and atlas unchanged.

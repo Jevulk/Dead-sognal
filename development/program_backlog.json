@@ -3443,6 +3443,13 @@
         "test": "development/m19-physical/validate.py",
         "verification": "168 integrated assertions, 87 terminal assertions, 13 metric walkthrough checks, five mounting checks; 73,176 reachable samples, all 21 named anchors. Close-up and room-context blockout inspected. Actual Jack eye height, hand retarget, physical device, production scene pending.",
         "remaining": "Calibrate panel to approved Jack rig eye height; physically retarget hand/finger motions, production materials, collision, device/audio and site publication."
+      },
+      "contact_r12": {
+        "status": "isolated technical prototype tested; not production release",
+        "source": "development/m19-contact/README.md",
+        "verification": "R12 owner reaffirmed R11 wall mount. V27-derived contact study, 89 existing actions preserved, two new actions, 66 frames. Independent saved-file checks: zero pregrip movement, 100.006 mm seating, 90° rotation, zero center drift, <0.04 mm skeletal grip error; 12.9 mm minimum other-digit centerline clearance. Rigid skeletal proxy only; actual Jack model, eye height, skin collision, switch and runtime device acceptance pending. Central grip rib candidate, not approved artwork; nine token positions and atlas unchanged.",
+        "preview": "development/m19-contact/contact-study.jpg",
+        "approval": "R11 wall mounting reaffirmed; no new art approval"
       }
     }
   ],

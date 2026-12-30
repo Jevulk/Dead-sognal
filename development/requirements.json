@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "30606f671f670417ceb2e73486b3dcb43032c8b6",
+  "source_blob": "95ce9a9b4ac25d8cc454c7334f54295ef8986700",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -15128,7 +15128,7 @@
       "scene_evidence_id": null,
       "classification": "mission_specific",
       "status": "blocked",
-      "blocker": "R11 wall mount study and relocated integrated prototype tested; final Jack height, actor retarget, full 3D art and device acceptance pending.",
+      "blocker": "R11 wall placement and R12 isolated hand contact study tested; actual Jack, skin collision, switch, physical device and final runtime acceptance pending.",
       "feature": "DS-M19-PUZZLE-02",
       "acceptance": "Verify nine unique discoverable tokens in mapped props, precise sequence/orientation, no validation while off, red on incorrect/incomplete power-on, green only on valid power-on, manual retry, no auto-placement or hint solution, two-way acknowledgment, preserved checkpoint/mission/map gates; human difficulty, physical UI and production acceptance pending. Verify wall mounting, eye-height calibration, clear door and standing interaction, independent plaque, prop and map parity.",
       "assignment": {
@@ -15140,10 +15140,12 @@
       "test": {
         "id": "TEST-DS-M19-PUZZLE-02",
         "state": "draft",
-        "method": "Integrated logic, terminal and metric navigation checks; planned actual device/game acceptance",
+        "method": "Integrated logic, terminal and metric navigation checks; planned actual device/game acceptance; independent saved-file skeletal grip/seat/rotation test",
         "expected": "Verify nine unique discoverable tokens in mapped props, precise sequence/orientation, no validation while off, red on incorrect/incomplete power-on, green only on valid power-on, manual retry, no auto-placement or hint solution, two-way acknowledgment, preserved checkpoint/mission/map gates; human difficulty, physical UI and production acceptance pending. Verify wall mounting, eye-height calibration, clear door and standing interaction, independent plaque, prop and map parity."
       },
-      "evidence": []
+      "evidence": [
+        "development/m19-contact/saved-verification.json"
+      ]
     }
   ],
   "approved_decisions": [
