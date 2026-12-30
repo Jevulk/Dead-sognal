@@ -2059,6 +2059,13 @@
       "prototype": "development/m19-integrated/index.html",
       "test": "development/m19-integrated/test.cjs",
       "approval": "R11 wall mounting reaffirmed; no new art approval"
+    },
+    "metric_r14": {
+      "status": "metric integrated graybox logic tested; browser and production acceptance pending",
+      "source": "development/m19-vertical-slice/README.md",
+      "prototype": "development/m19-vertical-slice/index.html",
+      "test": "development/m19-vertical-slice/test.cjs",
+      "verification": "R14 integrated measured-layout playable graybox: R13 mission state and R11 physical geometry combined in the same executable; no replacement atlas or narrative changes. 211 integrated assertions traversed the metric geometry from radio to farewell, including road boundary and protected deaths, finite proxy encounter, exact nine source props, wall-occluded interactions, door/cabinet clearance, detent, retry, two-way acknowledgment. Existing R13 191, terminal 87, metric walkthrough 13; 73,176 reachable samples and 21 anchors unchanged. Actor/entry blocking and local follow-camera are provisional technical choices. Browser smoke blocked by missing local Chromium binary; no physical iPhone, full 3D/photorealistic, full collision or game release verified."
     }
   }
 }

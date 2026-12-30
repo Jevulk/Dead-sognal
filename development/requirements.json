@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "9c634b40be9de7d0fe04d2da67aed562ad035b85",
+  "source_blob": "9b748865acf64355a3df54d12549a7a68dddefa2",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -14998,7 +14998,7 @@
       "scene_evidence_id": "M19-R6-02,03",
       "classification": "mission_specific",
       "status": "blocked",
-      "blocker": "Detailed graybox, runtime geometry, dialogue and acceptance execution pending",
+      "blocker": "R14 integrated measured-layout logic tested; browser/device, production animation and gameplay, final collision and human acceptance pending.",
       "feature": "DS-M19-PLAYABLE-01",
       "acceptance": "Test warning and subtitle order, unrestricted camera/movement, finite roster, exterior origin, protected NPC withdrawal, interior and permitted exterior play, and cleared access.",
       "assignment": {
@@ -15010,10 +15010,12 @@
       "test": {
         "id": "TEST-DS-M19-PLAYABLE-01",
         "state": "draft",
-        "method": "Planned scripted/manual graybox acceptance",
+        "method": "Planned scripted/manual graybox acceptance; measured-layout integrated mission logic regression",
         "expected": "Test warning and subtitle order, unrestricted camera/movement, finite roster, exterior origin, protected NPC withdrawal, interior and permitted exterior play, and cleared access."
       },
-      "evidence": []
+      "evidence": [
+        "development/m19-vertical-slice/test.cjs"
+      ]
     },
     {
       "id": "DS-M19-FAILURE-01",
@@ -15024,7 +15026,7 @@
       "scene_evidence_id": "M19-R6-04,05,10",
       "classification": "mission_specific",
       "status": "blocked",
-      "blocker": "Detailed graybox, runtime geometry, dialogue and acceptance execution pending",
+      "blocker": "R14 integrated measured-layout logic tested; browser/device, production animation and gameplay, final collision and human acceptance pending.",
       "feature": "DS-M19-FAILURE-01",
       "acceptance": "Test precommit free exploration, both-bank movement, all outer exits before and after completion, each actor death separately, checkpoint persistence, and nonlethal wrong puzzle retries.",
       "assignment": {
@@ -15036,10 +15038,12 @@
       "test": {
         "id": "TEST-DS-M19-FAILURE-01",
         "state": "draft",
-        "method": "Planned scripted/manual graybox acceptance",
+        "method": "Planned scripted/manual graybox acceptance; measured-layout integrated mission logic regression",
         "expected": "Test precommit free exploration, both-bank movement, all outer exits before and after completion, each actor death separately, checkpoint persistence, and nonlethal wrong puzzle retries."
       },
-      "evidence": []
+      "evidence": [
+        "development/m19-vertical-slice/test.cjs"
+      ]
     },
     {
       "id": "DS-M19-REPAIR-01",
@@ -15050,7 +15054,7 @@
       "scene_evidence_id": "M19-R6-06,07,08,09",
       "classification": "mission_specific",
       "status": "blocked",
-      "blocker": "Detailed graybox, runtime geometry, dialogue and acceptance execution pending",
+      "blocker": "R14 integrated measured-layout logic tested; browser/device, production animation and gameplay, final collision and human acceptance pending.",
       "feature": "DS-M19-REPAIR-01",
       "acceptance": "Test postcombat dialogue positions and state, distinct accessible clue marks for two banks, correct and wrong pairs, retries, difficulty hints, no premature link, supplies or carrier ID, and farewell completion.",
       "assignment": {
@@ -15062,10 +15066,12 @@
       "test": {
         "id": "TEST-DS-M19-REPAIR-01",
         "state": "draft",
-        "method": "Planned scripted/manual graybox acceptance",
+        "method": "Planned scripted/manual graybox acceptance; measured-layout integrated mission logic regression",
         "expected": "Test postcombat dialogue positions and state, distinct accessible clue marks for two banks, correct and wrong pairs, retries, difficulty hints, no premature link, supplies or carrier ID, and farewell completion."
       },
-      "evidence": []
+      "evidence": [
+        "development/m19-vertical-slice/test.cjs"
+      ]
     },
     {
       "id": "DS-M19-OPENING-01",
@@ -15076,7 +15082,7 @@
       "scene_evidence_id": "M19-R6-01,12",
       "classification": "mission_specific",
       "status": "blocked",
-      "blocker": "Detailed graybox, runtime geometry, dialogue and acceptance execution pending",
+      "blocker": "R14 integrated measured-layout logic tested; browser/device, production animation and gameplay, final collision and human acceptance pending.",
       "feature": "DS-M19-OPENING-01",
       "acceptance": "Test available radio source, approved home sequence, objective creation after call, normal travel before commitment, and no unearned family lead.",
       "assignment": {
@@ -15088,10 +15094,12 @@
       "test": {
         "id": "TEST-DS-M19-OPENING-01",
         "state": "draft",
-        "method": "Planned scripted/manual graybox acceptance",
+        "method": "Planned scripted/manual graybox acceptance; measured-layout integrated mission logic regression",
         "expected": "Test available radio source, approved home sequence, objective creation after call, normal travel before commitment, and no unearned family lead."
       },
-      "evidence": []
+      "evidence": [
+        "development/m19-vertical-slice/test.cjs"
+      ]
     },
     {
       "id": "DS-M19-OBJECTIVE-02",
@@ -15102,7 +15110,7 @@
       "scene_evidence_id": null,
       "classification": "mission_specific",
       "status": "blocked",
-      "blocker": "Prototype logic only; exact layout, human difficulty, shared rendered map and runtime acceptance pending",
+      "blocker": "R14 integrated measured-layout logic tested; browser/device, production animation and gameplay, final collision and human acceptance pending.",
       "feature": "DS-M19-OBJECTIVE-02",
       "acceptance": "Test no premature objective or ring, same shared anchor and stage in both map consumers, precise local marker after discovery, and removal after verified link; preserve unchanged geography and checkpoint rules.",
       "assignment": {
@@ -15114,10 +15122,12 @@
       "test": {
         "id": "TEST-DS-M19-OBJECTIVE-02",
         "state": "draft",
-        "method": "Isolated logic harness and planned human/device acceptance",
+        "method": "Isolated logic harness and planned human/device acceptance; measured-layout integrated mission logic regression",
         "expected": "Test no premature objective or ring, same shared anchor and stage in both map consumers, precise local marker after discovery, and removal after verified link; preserve unchanged geography and checkpoint rules."
       },
-      "evidence": []
+      "evidence": [
+        "development/m19-vertical-slice/test.cjs"
+      ]
     },
     {
       "id": "DS-M19-PUZZLE-02",
@@ -15128,7 +15138,7 @@
       "scene_evidence_id": null,
       "classification": "mission_specific",
       "status": "blocked",
-      "blocker": "R11 wall placement, R12 hand contact and R13 integrated switch timing tested; actual Jack and eye height, skin collision, true hand-to-switch action, physical device and final runtime acceptance pending.",
+      "blocker": "R14 integrated measured-layout logic tested; browser/device, production animation and gameplay, final collision and human acceptance pending.",
       "feature": "DS-M19-PUZZLE-02",
       "acceptance": "Verify nine unique discoverable tokens in mapped props, precise sequence/orientation, no validation while off, red on incorrect/incomplete power-on, green only on valid power-on, manual retry, no auto-placement or hint solution, two-way acknowledgment, preserved checkpoint/mission/map gates; human difficulty, physical UI and production acceptance pending. Verify wall mounting, eye-height calibration, clear door and standing interaction, independent plaque, prop and map parity.",
       "assignment": {
@@ -15140,12 +15150,13 @@
       "test": {
         "id": "TEST-DS-M19-PUZZLE-02",
         "state": "draft",
-        "method": "Integrated logic, terminal and metric navigation checks; planned actual device/game acceptance; independent saved-file skeletal grip/seat/rotation test; switch detent, interruption, input lock and ack tests",
+        "method": "Integrated logic, terminal and metric navigation checks; planned actual device/game acceptance; independent saved-file skeletal grip/seat/rotation test; switch detent, interruption, input lock and ack tests; measured-layout integrated mission logic regression",
         "expected": "Verify nine unique discoverable tokens in mapped props, precise sequence/orientation, no validation while off, red on incorrect/incomplete power-on, green only on valid power-on, manual retry, no auto-placement or hint solution, two-way acknowledgment, preserved checkpoint/mission/map gates; human difficulty, physical UI and production acceptance pending. Verify wall mounting, eye-height calibration, clear door and standing interaction, independent plaque, prop and map parity."
       },
       "evidence": [
         "development/m19-contact/saved-verification.json",
-        "development/m19-integrated/test.cjs"
+        "development/m19-integrated/test.cjs",
+        "development/m19-vertical-slice/test.cjs"
       ]
     }
   ],
