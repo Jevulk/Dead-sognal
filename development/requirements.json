@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "2a6155f2a6c682d83636cedfca5ab85e23786b1b",
+  "source_blob": "7ffb1690a3e910cd2d45ca9de3fdfe08f1046787",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -14998,7 +14998,7 @@
       "scene_evidence_id": "M19-R6-02,03",
       "classification": "mission_specific",
       "status": "blocked",
-      "blocker": "R20 isolated living environment and timed mission state tested; final skinned/photoreal assets, dynamic collision, skeletal runtime playback, production choreography/audio, human and physical device acceptance pending.",
+      "blocker": "R21 local 3D postbattle view and existing mission state tested; final skinned/photoreal assets, dynamic collision, production choreography/audio, complete skeletal runtime and physical-device acceptance pending.",
       "feature": "DS-M19-PLAYABLE-01",
       "acceptance": "Test warning and subtitle order, unrestricted camera/movement, finite roster, exterior origin, protected NPC withdrawal, interior and permitted exterior play, and cleared access.",
       "assignment": {
@@ -15010,7 +15010,7 @@
       "test": {
         "id": "TEST-DS-M19-PLAYABLE-01",
         "state": "draft",
-        "method": "Planned scripted/manual graybox acceptance; measured-layout integrated mission logic regression; actual mobile browser smoke checks and saved scene preservation audit; candidate machinery footprint regression and saved mesh bounds checks; R17 existing walk and baked camera static checks, independent saved-frame verification; R18 reopened full-body contact and isolated existing-engine event adapter checks; R19 reopened 29 action clips and 260 exact-script timed mission assertions; R20 exact-script 260 mission assertions and render-only presence/audio state checks",
+        "method": "Planned scripted/manual graybox acceptance; measured-layout integrated mission logic regression; actual mobile browser smoke checks and saved scene preservation audit; candidate machinery footprint regression and saved mesh bounds checks; R17 existing walk and baked camera static checks, independent saved-frame verification; R18 reopened full-body contact and isolated existing-engine event adapter checks; R19 reopened 29 action clips and 260 exact-script timed mission assertions; R20 exact-script 260 mission assertions and render-only presence/audio state checks; R21 native 3D canvas and exact postbattle gameplay state checks",
         "expected": "Test warning and subtitle order, unrestricted camera/movement, finite roster, exterior origin, protected NPC withdrawal, interior and permitted exterior play, and cleared access."
       },
       "evidence": [
@@ -15027,7 +15027,9 @@
         "development/m19-terminal-motion/saved-verification.json",
         "development/m19-terminal-motion/test.cjs",
         "development/m19-living/presence-test.cjs",
-        "development/m19-living/test.cjs"
+        "development/m19-living/test.cjs",
+        "development/m19-postbattle/scene-test-results.json",
+        "development/m19-postbattle/scene-test.cjs"
       ]
     },
     {

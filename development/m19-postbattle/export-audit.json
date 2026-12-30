@@ -1,0 +1,13 @@
+{
+  "room_meshes": 16,
+  "room_triangles": 512,
+  "body_parts": 36,
+  "body_triangles": 2676,
+  "walk_frames": 26,
+  "source_actions": {
+    "BODY_Walk": "dd3bd361c3c32eb59979c5ce98ad881aec6398398bfae680250962477b3849c8",
+    "BODY_Idle": "4568f92fcd819a3e42dae110efedd62fa878bef10cadbf374300fe237901f9a8"
+  },
+  "source_sha256": "f55408079127b9886a60c9fe73a1534539fae4ca461e3b3f4f9e7dc288244373",
+  "scope": "derivative geometry only; original sources unchanged"
+}

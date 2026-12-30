@@ -1,0 +1,15 @@
+{
+  "assertions": 125,
+  "camera_cases": 24,
+  "room_meshes": 16,
+  "body_parts": 36,
+  "triangles_per_frame_range": [
+    33,
+    5420
+  ],
+  "native_canvas_ms_range": [
+    8.152724999999919,
+    65.77528699999993
+  ],
+  "scope": "actual CPU 3D mesh projection through native canvas, not browser/device benchmark; exact mission controls and dialogue state in mock DOM; no final skin, textures or sound verification"
+}
