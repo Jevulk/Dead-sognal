@@ -3487,6 +3487,21 @@
         "prototype": "development/m19-vertical-slice/index.html",
         "test": "development/m19-vertical-slice/test.cjs",
         "verification": "R14 integrated measured-layout playable graybox: R13 mission state and R11 physical geometry combined in the same executable; no replacement atlas or narrative changes. 211 integrated assertions traversed the metric geometry from radio to farewell, including road boundary and protected deaths, finite proxy encounter, exact nine source props, wall-occluded interactions, door/cabinet clearance, detent, retry, two-way acknowledgment. Existing R13 191, terminal 87, metric walkthrough 13; 73,176 reachable samples and 21 anchors unchanged. Actor/entry blocking and local follow-camera are provisional technical choices. Browser smoke blocked by missing local Chromium binary; no physical iPhone, full 3D/photorealistic, full collision or game release verified."
+      },
+      "map_r22c": {
+        "status": "R22c shared objective policy, isolated player-map view and original private atlas patch logic-tested; private publication/production integration pending",
+        "source": "development/m19-map/README.md",
+        "prototype": "development/m19-map/index.html",
+        "policy": "development/m19-map/objective-map.js",
+        "atlasPatch": "development/m19-map/apply-atlas-patch.py",
+        "tests": [
+          "development/m19-map/test.cjs",
+          "development/m19-map/map-test.cjs",
+          "development/validate_atlas_sync.py"
+        ],
+        "verification": "9,316 exact embedded-script integrated assertions (22 new state/DOM); 411 shared-map assertions including original Atlas-137 patch function on cached verified source (403 without patch). Canonical frame, all four artwork SHA-256 hashes, pins, routes and storyline revision match. Regional ring uses existing Dam pin and radius; both map views match; safe failure/reset, clue discovery, green vs two-way acknowledgment and regional nondisclosure; player dam artwork clipped by candidate discovery mask.",
+        "limitations": "Existing private planning atlas patch prepared but not yet published. M19 is isolated prototype, not campaign runtime; root Brookhaven known-only map unchanged. Candidate mask not full campaign discovery/fog, no physical scale, real browser or iPhone verification. No approval or artwork/anchor/route changes.",
+        "next": "R22d latest browser/mission acceptance, then publish the combined private dashboard and original atlas update; no extra expense."
       }
     },
     {
@@ -3643,24 +3658,24 @@
         "date": "2026-12-30",
         "track": "game development",
         "mission": 19,
-        "stage": "R22b prototype logic validated; commit/CI and release gates separate",
+        "stage": "R22c shared map policy and existing atlas patch validated; private publication/CI and production gates pending",
         "last_verified_evidence": {
-          "source_head": "9225296a4201b9470f5bd10fe5f76096f06aebf8",
-          "scope": "R22b isolated finite encounter and inherited mission logic tested; not production release or new art approval",
+          "source_head": "14ac434b745a3f66d4d185c9f5409080fd7aef33",
+          "scope": "R22c shared objective policy, isolated player-map view and original private atlas patch logic-tested; private publication/production integration pending",
           "references": [
-            "development/m19-encounter/README.md",
-            "development/m19-encounter/test.cjs",
-            "development/R22A_PUBLICATION_CHECKPOINT.md"
+            "development/m19-map/README.md",
+            "development/m19-map/test.cjs",
+            "development/m19-map/map-test.cjs",
+            "development/validate_atlas_sync.py"
           ]
         },
-        "next_action": "R22c: verify shared atlas/player map objective parity; preserve geographic source and artwork.",
+        "next_action": "R22d: latest prototype mobile browser and complete mission acceptance; publish consolidated private dashboard and original atlas patch.",
         "queued_actions": [
-          "R22c: shared atlas/player map objective parity.",
-          "R22d: extend latest prototype browser and mission acceptance; design closure separate from production readiness."
+          "R22d: latest browser and mission acceptance, then consolidated private publication."
         ],
         "blockers": [
-          "R22b private-site freshness and exact-head CI pending; R22a publication verified.",
-          "Production appearance, physical device acceptance and integrated gameplay pending."
+          "R22b/R22c private site refresh and latest exact-head CI pending.",
+          "Production appearance, physical device acceptance and integrated campaign gameplay pending."
         ],
         "owner_decision_required": false,
         "r22a_evidence": {

@@ -1,0 +1,38 @@
+// Execute existing full R14/R16 mission walkthrough against R19 derived script,
+// plus delayed event and cancel/recovery assertions. No browser/device claim.
+const fs=require('node:fs'),path=require('node:path'),Module=require('node:module');
+let source=fs.readFileSync(path.join(__dirname,'../m19-vertical-slice/test.cjs'),'utf8');
+function replace(a,b){if(!source.includes(a))throw Error('test source changed '+a.slice(0,70));source=source.replace(a,b)}
+replace("const state=t.state;","const state=t.state;const rawPlace=t.placeToken,rawRotate=t.rotateToken,rawRemove=t.removeToken;function finishContact(fn,...args){let ok=fn(...args);if(ok)t.powerTick(1500);return ok}t.placeToken=(i)=>finishContact(rawPlace,i);t.rotateToken=()=>finishContact(rawRotate);t.removeToken=()=>finishContact(rawRemove);");
+replace("const geom=require('../m19-physical/geometry.json');", "const geom=require('../m19-physical/geometry.json');const candidate=require('../m19-powerhouse/candidate.json');for(const p of candidate.footprints){const [a,b,c,d]=p.rect;eq(t.walkable((a+c)/2,(b+d)/2),false);eq(t.walkable(c+.65,(b+d)/2),true)}for(const p of Object.values(candidate.required_locations))eq(t.walkable(...p),true);");
+replace("t.action();for(let i=0;i<6;i++)t.warnStep();eq(state().stage,'combat');eq(state().watcher,false);",`
+t.action();eq(state().stage,'warning');eq(t.encounterState().ground.length,3);eq(t.encounterState().ground.every(g=>g.pos[0]>=200),true);eq(t.encounterState().observer!==null,true);
+eq(state().watcher,true);eq(state().watcherDestroyedBy,null);
+t.encounterTick(.9);eq(state().warningIndex,1);eq(state().history.at(-1).includes('Hostile contacts'),true);
+t.encounterTick(1.4);eq(state().warningIndex,2);eq(state().line.includes('Ground contacts: three. Aerial contact: one.'),true);
+let p0=state().pos;t.move(.1,0);eq(state().pos.x>p0.x,true);
+t.encounterTick(10);eq(state().stage,'warning');eq(state().watcher,true);
+t.death('Eli');eq(state().failed,true);t.encounterTick(60);eq(state().watcher,true);t.restore();eq(state().stage,'warning');eq(t.encounterState().elapsed,0);eq(state().watcher,true);eq(state().watcherDestroyedBy,null);
+for(let i=0;i<5;i++)t.warnStep();eq(state().stage,'warning');eq(state().watcher,true);eq(state().line.includes('Transmitting threat data'),true);
+t.warnStep();eq(state().stage,'combat');eq(state().watcher,false);eq(state().watcherDestroyedBy,'Sentinel 1');eq(state().history.filter(x=>x.includes('destroys the Watcher')).length,1);eq(t.encounterState().ground.every(g=>g.pos[0]>0),true);
+t.encounterTick(60);eq(t.encounterState().observer,null);eq(state().stage,'combat');eq(state().enemy.filter(Boolean).length,3);
+for(let i=0;i<=3000;i++){let sample=t.encounterSample(i*.02);for(const p of sample.ground)eq(t.walkable(...p),true,'ground proxy clearance '+i+' '+p);}
+for(let i=0;i<3;i++)eq(JSON.stringify(t.encounterState().ground[i].pos),JSON.stringify([t.roster[i].x,t.roster[i].y]));
+`);
+replace("for(let [i,[id,r]] of sol[0].entries())", `
+const id0=sol[0][0][0],id1=sol[0][1][0];
+eq(t.selectToken(id0),true);eq(rawPlace(0),true);eq(t.powerBusy(),true);eq(t.contactState().kind,'place');eq(state().terminal.cells[0],null);t.powerTick(374);eq(t.contactState().gripped,false);t.powerTick(375);eq(t.contactState().gripped,true);eq(state().terminal.cells[0],null);
+eq(t.selectToken(id1),false);eq(rawRotate(),false);eq(rawRemove(),false);eq(t.powerTerminal(),false);let lock=state().pos;t.move(.2,0);eq(state().pos.x,lock.x);t.powerTick(1041);eq(state().terminal.cells[0],null);t.powerTick(1042);eq(state().terminal.cells[0],id0);eq(state().terminal.turns[id0],0);t.powerTick(1042);eq(state().terminal.cells[0],id0);eq(t.powerBusy(),true);t.powerTick(1500);eq(t.powerBusy(),false);
+eq(rawRotate(),true);t.powerTick(1041);eq(state().terminal.turns[id0],0);t.powerTick(1042);eq(state().terminal.turns[id0],1);t.powerTick(1042);eq(state().terminal.turns[id0],1);t.powerTick(1500);
+eq(rawRemove(),true);t.powerTick(1124);eq(state().terminal.cells[0],id0);t.powerTick(1125);eq(state().terminal.cells[0],null);t.powerTick(1500);eq(state().terminal.found.includes(id0),true);
+for(let j=0;j<3;j++)eq(t.rotateToken(),true);eq(state().terminal.turns[id0],0);
+eq(rawPlace(0),true);t.powerTick(375);t.death('Walter');eq(t.powerBusy(),false);t.powerTick(2000);eq(state().terminal.cells[0],null);eq(state().failed,true);t.restore();eq(state().terminal.found.length,9);eq(t.powerBusy(),false);go(...t.positions.relay);
+for(let [i,[id,r]] of sol[0].entries())`);
+// R22c checks use the real embedded renderMap against the inherited mock DOM.
+replace("function finish(){", `eq(t.mapPresentation().regional,'hidden');eq(t.mapPresentation().artworkVisible,false);eq(nodes.get('objectiveArtwork').style.opacity,'0');nodes.get('atlasView').click();eq(t.mapPresentation().artworkVisible,true);eq(t.mapPresentation().clip,'none');nodes.get('playerView').click();eq(t.mapPresentation().artworkVisible,false);function finish(){`);
+replace("eq(state().tag,true);eq(t.ringState(),'search');", `eq(state().tag,true);eq(t.ringState(),'search');eq(t.mapPresentation().local,'search');eq(nodes.get('ring').style.display,'block');let ring=[nodes.get('ring').style.left,nodes.get('ring').style.top,nodes.get('ring').style.width,nodes.get('ring').style.height];eq(t.mapPresentation().clip.startsWith('ellipse('),true);nodes.get('atlasView').click();eq(t.mapPresentation().clip,'none');eq(JSON.stringify([nodes.get('ring').style.left,nodes.get('ring').style.top,nodes.get('ring').style.width,nodes.get('ring').style.height]),JSON.stringify(ring));nodes.get('playerView').click();eq(t.mapPresentation().regional,'search');`);
+replace("eq(state().farTag,true);", "eq(state().farTag,true);eq(t.mapPresentation().local,'terminal');eq(t.mapPresentation().regional,'search');");
+replace("eq(state().failed,true);t.restore();eq(state().terminal.result,'off');", "eq(state().failed,true);eq(t.ringState(),'hidden');eq(t.mapPresentation().local,'hidden');t.restore();eq(t.ringState(),'search');eq(t.mapPresentation().local,'terminal');eq(state().terminal.result,'off');");
+replace("eq(state().stage,'ack');eq(state().link,false);", "eq(state().stage,'ack');eq(state().link,false);eq(t.ringState(),'search');eq(t.mapPresentation().local,'terminal');");
+replace("eq(state().terminal.ack,true);eq(t.ringState(),'hidden');", "eq(state().terminal.ack,true);eq(t.ringState(),'hidden');eq(t.mapPresentation().local,'hidden');eq(nodes.get('ring').style.display,'none');");
+const file=path.join(__dirname,'test.cjs'),m=new Module(file,module);m.filename=file;m.paths=module.paths;m._compile(source,file);

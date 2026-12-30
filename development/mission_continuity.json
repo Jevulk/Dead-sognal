@@ -2105,6 +2105,12 @@
           "status": "R22b isolated finite encounter and inherited mission logic tested; not production release or new art approval",
           "verification": "9,294 exact embedded-script assertions, including 9,003 sampled ground-proxy clearance checks; three armed Sentinel proxies advance from existing far-bank road through E3 to original powerhouse endpoints, unarmed Observer is separate and departs independently, Sentinel 1 explicitly destroys Watcher after existing warning; player movement, protected death/restore, finite roster, inherited full walkthrough and terminal gates tested.",
           "limitations": "Provisional 5 proxy m/s and 39.2s approach; timing and early player interception need playtesting. Warning-stage ground interaction remains disabled; no actual projectile, machine assets, dynamic actor collision, real browser/device, spatial audio, photorealism or production acceptance. No geography or story/dialogue/token changes; R21 3D scene assets untouched."
+        },
+        "mapR22c": {
+          "source": "development/m19-map/README.md",
+          "status": "R22c shared objective policy, isolated player-map view and original private atlas patch logic-tested; private publication/production integration pending",
+          "verification": "9,316 exact embedded-script integrated assertions (22 new state/DOM); 411 shared-map assertions including original Atlas-137 patch function on cached verified source (403 without patch). Canonical frame, all four artwork SHA-256 hashes, pins, routes and storyline revision match. Regional ring uses existing Dam pin and radius; both map views match; safe failure/reset, clue discovery, green vs two-way acknowledgment and regional nondisclosure; player dam artwork clipped by candidate discovery mask.",
+          "limitations": "Existing private planning atlas patch prepared but not yet published. M19 is isolated prototype, not campaign runtime; root Brookhaven known-only map unchanged. Candidate mask not full campaign discovery/fog, no physical scale, real browser or iPhone verification. No approval or artwork/anchor/route changes."
         }
       },
       "repairObjective": {

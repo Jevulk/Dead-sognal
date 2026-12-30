@@ -15139,11 +15139,15 @@
       "test": {
         "id": "TEST-DS-M19-OBJECTIVE-02",
         "state": "draft",
-        "method": "Isolated logic harness and planned human/device acceptance; measured-layout integrated mission logic regression",
+        "method": "Isolated logic harness and planned human/device acceptance; measured-layout integrated mission logic regression; R22c shared objective policy, exact integrated map UI state, original private Atlas-137 patch mock-DOM and source artwork verification",
         "expected": "Test no premature objective or ring, same shared anchor and stage in both map consumers, precise local marker after discovery, and removal after verified link; preserve unchanged geography and checkpoint rules."
       },
       "evidence": [
-        "development/m19-vertical-slice/test.cjs"
+        "development/m19-vertical-slice/test.cjs",
+        "development/m19-map/test.cjs",
+        "development/m19-map/map-test.cjs",
+        "development/validate_atlas_sync.py",
+        "development/m19-map/README.md"
       ]
     },
     {
