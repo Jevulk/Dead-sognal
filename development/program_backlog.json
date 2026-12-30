@@ -3204,6 +3204,13 @@
         "prototype": "development/m19-vertical-slice/index.html",
         "test": "development/m19-vertical-slice/test.cjs",
         "verification": "R14 integrated measured-layout playable graybox: R13 mission state and R11 physical geometry combined in the same executable; no replacement atlas or narrative changes. 211 integrated assertions traversed the metric geometry from radio to farewell, including road boundary and protected deaths, finite proxy encounter, exact nine source props, wall-occluded interactions, door/cabinet clearance, detent, retry, two-way acknowledgment. Existing R13 191, terminal 87, metric walkthrough 13; 73,176 reachable samples and 21 anchors unchanged. Actor/entry blocking and local follow-camera are provisional technical choices. Browser smoke blocked by missing local Chromium binary; no physical iPhone, full 3D/photorealistic, full collision or game release verified."
+      },
+      "environment_r15": {
+        "status": "candidate material and lighting study; saved geometry verified, not final artwork",
+        "source": "development/m19-environment/README.md",
+        "preview": "development/m19-environment/review-sheet.jpg",
+        "verification": "R15 owner authorized environmental look development, not new final art. Local procedural PBR and practical lights across five views: communications, workshop, powerhouse, safe room, crest. 159 original objects preserved on independent saved-file mesh/text/transform check (font evaluated bounds max 0.09 mm); 46 equivalent render-wall interval checks, lamps inactive and water mapping keyframes verified. 103 candidate visual-only objects, including replacement wall union, ceilings, upper service pipes and lamps. Existing 43 source walls hidden in derivative render only, tops of three exterior render mass proxies lowered 0.22 m to avoid coincident floor faces. Canonical geometry, nine token locations, switch and eye-level mount, and atlas unchanged. Low-sample noisy images and sparse prop dressing are preliminary; no photorealism, flowing-water visual verification, collision integration, acoustic ambience or production acceptance claimed.",
+        "browser_retry": "R14 retry verified from GitHub job log 163045414990: run 52684236545 passed 114 browser tests, including three dam-specific tests (iPhone WebKit portrait/landscape, Android Chromium); radio tap, held movement/release, canvas and viewport validated. Canon sync run 52684236561 succeeded. Physical device and full mission browser playthrough still pending."
       }
     },
     {

@@ -1,0 +1,22 @@
+{
+  "status": "candidate environmental visual study; owner-approved layout not changed",
+  "mission": 19,
+  "season": "summer 2048",
+  "geometry": "../m19-physical/geometry.json",
+  "gameplay": "../m19-vertical-slice/index.html",
+  "rules": [
+    "Use the existing measured room boundaries, entrances, prop and interaction anchors.",
+    "Keep the 1.65 m provisional terminal panel center pending calibration against actual Jack standing eye height.",
+    "Keep machinery and scenery clear of doors, approved route and interaction volumes; assess new collision before runtime integration.",
+    "Electrical and industrial scenery is fictional visual dressing, not operating instructions.",
+    "Retain the nine historical token props and global red/green light behavior."
+  ],
+  "rooms": {
+    "crest": {"materials":["weathered concrete","asphalt","water"],"lighting":"summer overcast daylight","motion":["procedural water-current material","wind in vegetation candidate"],"audio":"wind and low flowing-water ambience pending"},
+    "P": {"materials":["damp concrete","aged enamel","scuffed metal"],"lighting":"industrial practicals with softened contrast","motion":["candidate equipment vibration","suspended dust"],"audio":"subtle machinery and resonant room tone pending"},
+    "B": {"materials":["worn timber","aged enamel","concrete"],"lighting":"warm task practical and ambient industrial light","motion":["small prop interaction only after collision/hand acceptance"],"audio":"tool and metal contact pending"},
+    "E2": {"materials":["worn concrete","painted steel"],"lighting":"working warm lamp; no theatrical horror lighting","motion":["subtle background motion only; no new story action"],"audio":"quieter shelter room tone pending"},
+    "D": {"materials":["damp concrete","aged enamel","nickel","tarnished brass"],"lighting":"neutral task illumination, warm overhead practical","motion":["existing token and switch cues, separate from environmental material motion"],"audio":"existing opt-in mechanical click; ambience pending"}
+  },
+  "validation": ["source geometry hashes","original object geometry/transform signatures","nine tokens unchanged","inactive lamps before deliberate power","verify actor collision and material runtime performance before production","no new cost"]
+}

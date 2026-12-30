@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "9b748865acf64355a3df54d12549a7a68dddefa2",
+  "source_blob": "8a578f1e9665bbe888cf2e100ab83ce86c460a03",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -14998,7 +14998,7 @@
       "scene_evidence_id": "M19-R6-02,03",
       "classification": "mission_specific",
       "status": "blocked",
-      "blocker": "R14 integrated measured-layout logic tested; browser/device, production animation and gameplay, final collision and human acceptance pending.",
+      "blocker": "R14 measured-layout logic and three emulated mobile browser smoke checks passed; physical device, full mission browser test, production animations, collision and gameplay acceptance pending.",
       "feature": "DS-M19-PLAYABLE-01",
       "acceptance": "Test warning and subtitle order, unrestricted camera/movement, finite roster, exterior origin, protected NPC withdrawal, interior and permitted exterior play, and cleared access.",
       "assignment": {
@@ -15010,11 +15010,13 @@
       "test": {
         "id": "TEST-DS-M19-PLAYABLE-01",
         "state": "draft",
-        "method": "Planned scripted/manual graybox acceptance; measured-layout integrated mission logic regression",
+        "method": "Planned scripted/manual graybox acceptance; measured-layout integrated mission logic regression; actual mobile browser smoke checks and saved scene preservation audit",
         "expected": "Test warning and subtitle order, unrestricted camera/movement, finite roster, exterior origin, protected NPC withdrawal, interior and permitted exterior play, and cleared access."
       },
       "evidence": [
-        "development/m19-vertical-slice/test.cjs"
+        "development/m19-vertical-slice/test.cjs",
+        "testing/m19-metric.spec.cjs",
+        "development/m19-environment/saved-verification.json"
       ]
     },
     {

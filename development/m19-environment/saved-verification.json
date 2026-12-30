@@ -1,0 +1,9 @@
+{
+  "source_object_count": 159,
+  "unchanged_original_meshes_text_and_transforms": true,
+  "water_mapping_keyframes": true,
+  "terminal_lamps_inactive": true,
+  "max_evaluated_font_bounds_difference_m": 8.99999999999998e-05,
+  "render_wall_interval_checks": 46,
+  "note": "No full scene collision, photorealism, gameplay or visual flow certification."
+}

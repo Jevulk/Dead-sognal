@@ -1,0 +1,27 @@
+{
+  "status": "candidate procedural visual study, not approved production art",
+  "source_geometry_sha256": "843cd17cc92273e52f3fcb55ae8ce8bee1b5d0ced0ca7823e7618e299c1db388",
+  "source_scene_sha256": "a2bbcc7f001942a694395a8b153f2d5c853ade7ab289f16e242c7cb1a795f5e9",
+  "original_objects_preserved": 159,
+  "nine_tokens_preserved": true,
+  "new_candidate_objects": 103,
+  "rendered_views": [
+    "communications",
+    "workshop",
+    "powerhouse",
+    "safe-room",
+    "crest"
+  ],
+  "original_walls_hidden_render_only": 43,
+  "render_wall_union": true,
+  "water_material_motion_frames": [
+    1,
+    121
+  ],
+  "limitations": [
+    "no full actor or production runtime",
+    "decorative additions not collision-tested or approved",
+    "exterior water level reused from provisional blockout; render-only mass tops lowered 0.22m to avoid coincident floors",
+    "still images; animated flow not visually verified"
+  ]
+}

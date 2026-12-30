@@ -5,3 +5,6 @@ Validation: node test.cjs runs the existing R13 full mission journey over actual
 
 ## Browser retry
 Local Chromium binary remains missing. Targeted R14 visual/input smoke test now participates in the existing mobile quality gate (iPhone 13 WebKit portrait and landscape, Pixel 7 Chromium emulations); result pending. Verifies radio touch input, held movement input and release, canvas rendering, viewport width and runtime errors. This is not physical iPhone acceptance or full browser mission playthrough. No new workflow, runner or browser dependencies.
+
+
+**Browser retry result:** R14 retry verified from GitHub job log 163045414990: run 52684236545 passed 114 browser tests, including three dam-specific tests (iPhone WebKit portrait/landscape, Android Chromium); radio tap, held movement/release, canvas and viewport validated. Canon sync run 52684236561 succeeded. Physical device and full mission browser playthrough still pending.
