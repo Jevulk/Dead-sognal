@@ -3634,7 +3634,7 @@
         "date": "2026-12-30",
         "track": "game development",
         "mission": 19,
-        "stage": "R21 reviewed; R22 reconciliation pending",
+        "stage": "R22a repository dashboard refresh prepared; exact-head CI and private publication pending",
         "last_verified_evidence": {
           "commit": "5c5f1484c4e5b5c4a5ef63f0a4722aa4f2ff423b",
           "scope": "R21 technical prototype and four exact-head workflow successes; not production or private-site verification",
@@ -3644,7 +3644,7 @@
             "development/canon_sync_manifest.json"
           ]
         },
-        "next_action": "R22a: reconcile committed Command Center snapshot against current sources, verify generated snapshot and identify private publication status.",
+        "next_action": "Verify committed snapshot and private publication freshness; then R22b encounter reconciliation.",
         "queued_actions": [
           "R22b: reconcile authored Watcher/Observer encounter representation and tests, preserving approved roles.",
           "R22c: verify shared atlas/player map objective parity; preserve geography.",
@@ -3654,7 +3654,13 @@
           "Private-site freshness not verified.",
           "Production appearance, physical device acceptance and integrated gameplay remain pending."
         ],
-        "owner_decision_required": false
+        "owner_decision_required": false,
+        "r22a_evidence": {
+          "source_head": "99e0f026153b03d206d5c9793a12f254ba775c9a",
+          "scope": "Regenerate both repository dashboards from exact source blobs; expose current checkpoint and M19 acceptance evidence. No gameplay, geography or approvals changed.",
+          "checks": "Exact source blob hashes, generator idempotence, embedded source comparisons, four tab identifiers and JavaScript syntax; post-commit checks separate.",
+          "private_site": "Existing owner site and URL confirmed; snapshot publication not yet verified."
+        }
       }
     }
   },

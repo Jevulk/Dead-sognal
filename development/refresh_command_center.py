@@ -26,6 +26,7 @@ for area,tracks in (("game",{"A","E"}),("design",{"B","C"}),("automation",{"D"})
     d[area]["tasks"]=[t for t in tasks if t.get("track") in tracks]
 d["design"]["mission_acceptance_trace"]=json.loads((root/"mission_acceptance_trace.json").read_text())
 
+d["automation"]["policy"]=data["program_backlog"]["operating_model"]
 d["automation"]["execution"]=data["status"].get("execution",{})
 d["automation"]["runner"]=data["status"].get("runner",{})
 d["design"]["reviews"]=data["design_review_tracker"]["items"]
