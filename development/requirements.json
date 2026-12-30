@@ -15064,7 +15064,9 @@
       "evidence": [
         "development/m19-vertical-slice/test.cjs",
         "development/m19-map/R22D_ACCEPTANCE.md",
-        "development/m19-map/test.cjs"
+        "development/m19-map/test.cjs",
+        "development/m19-continuity/README.md",
+        "development/m19-continuity/test.cjs"
       ]
     },
     {
@@ -15094,7 +15096,9 @@
       "evidence": [
         "development/m19-vertical-slice/test.cjs",
         "development/m19-map/R22D_ACCEPTANCE.md",
-        "development/m19-map/test.cjs"
+        "development/m19-map/test.cjs",
+        "development/m19-continuity/README.md",
+        "development/m19-continuity/test.cjs"
       ]
     },
     {
@@ -15124,7 +15128,9 @@
       "evidence": [
         "development/m19-vertical-slice/test.cjs",
         "development/m19-map/R22D_ACCEPTANCE.md",
-        "development/m19-map/test.cjs"
+        "development/m19-map/test.cjs",
+        "development/m19-continuity/README.md",
+        "development/m19-continuity/test.cjs"
       ]
     },
     {
@@ -15157,7 +15163,9 @@
         "development/m19-map/map-test.cjs",
         "development/validate_atlas_sync.py",
         "development/m19-map/README.md",
-        "development/m19-map/R22D_ACCEPTANCE.md"
+        "development/m19-map/R22D_ACCEPTANCE.md",
+        "development/m19-continuity/README.md",
+        "development/m19-continuity/test.cjs"
       ]
     },
     {

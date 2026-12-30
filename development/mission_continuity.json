@@ -2123,6 +2123,27 @@
             "Candidate 665.3m local route versus prior 300–450m working loop; dimensions/I5/route calibration open.",
             "Production actor/art, audio, human difficulty, device and private republication pending."
           ]
+        },
+        "continuityR22e1": {
+          "source": "development/m19-continuity/README.md",
+          "status": "Owner approved R22e correction direction; R22e1 isolated prototype implemented and independently tested; production and private publication pending.",
+          "baseline": "ecb4855a6e4dce7a8c300fd812f552642f77650a",
+          "tests": [
+            "development/m19-continuity/test.cjs",
+            "development/m19-continuity/scene-acceptance.cjs",
+            "testing/m19-latest.spec.cjs"
+          ],
+          "results": "9374 integrated logic assertions; 127 native canvas assertions; 24 camera cases; 403 map and 2416 terminal regression assertions; browser spec syntax checked, browser/device execution not verified.",
+          "changes": [
+            "S02 known/helped/met versus unknown recognition; optional worker approach; complete inspection dialogue before warning.",
+            "S05 past gratitude only if actual helped history; neutral current-day gratitude otherwise.",
+            "Supply confirmation does not set carrier; first displayed Refuge carrier reference sets checkpoint and journal; no identifier or destination invented."
+          ],
+          "remaining": [
+            "Production campaign history adapter and authored dialogue timing, actor presence and supervised safe arrival, dynamic protection/early-interception contract.",
+            "I5 and measured route calibration (665.3m candidate versus 300–450m working loop).",
+            "Real Chromium/WebKit execution, physical iPhone, final art/audio, private Command Center and original atlas republication."
+          ]
         }
       },
       "repairObjective": {

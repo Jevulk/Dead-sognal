@@ -1,10 +1,10 @@
 const {test,expect}=require('@playwright/test');
 const data=require('../development/m19-terminal/terminal.json'),engine=require('../development/m19-terminal/engine.js')(data);
 const solution=engine.solve(); // test-only independent solver; never in the player-facing interface.
-test('M19 R22c latest prototype: real controls, native browser canvas, complete mission state and map parity',async({page})=>{
+test('M19 R22e1 latest prototype: real controls, native browser canvas, complete mission state and map parity',async({page})=>{
  test.setTimeout(90000);
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
- await page.goto('/development/m19-map/index.html');
+ await page.goto('/development/m19-continuity/index.html');
  await expect(page.locator('#objective')).toHaveText('Answer Walter’s radio call');
  await expect(page.locator('#map')).toBeVisible();
  await expect(page.locator('#objectiveArtwork')).toHaveCSS('opacity','0');
@@ -30,8 +30,8 @@ test('M19 R22c latest prototype: real controls, native browser canvas, complete 
    const actual=t.state().pos;assert(Math.abs(actual.x-end[0]*grid)<1e-5&&Math.abs(actual.y-end[1]*grid)<1e-5,'route did not reach destination')};
   const finish=()=>{for(let i=0;i<40&&t.state().dialogue;i++)t.action();assert(!t.state().dialogue,'dialogue incomplete')};
   window.__m19Acceptance={go,finish,assert};
-  go(...t.positions.walter);t.action();assert(t.state().committed&&t.state().stage==='talk','commit gate');
-  t.action();assert(t.state().stage==='warning','warning stage');assert(t.encounterState().ground.length===3&&t.encounterState().observer!==null,'roster');
+  go(...t.positions.walter);t.action();finish();assert(t.state().committed&&t.state().stage==='talk','commit gate');
+  t.action();finish();assert(t.state().stage==='warning','warning stage');assert(t.encounterState().ground.length===3&&t.encounterState().observer!==null,'roster');
   t.death('Eli');assert(t.state().failed,'protected death');t.restore();assert(t.state().watcher&&t.state().stage==='warning','pre-event restore');
   for(let i=0;i<6;i++)t.warnStep();assert(t.state().watcherDestroyedBy==='Sentinel 1','destruction attribution');t.encounterTick(60);
   assert(t.encounterState().observer===null&&t.state().enemy.filter(Boolean).length===3,'observer independent');
@@ -62,13 +62,13 @@ test('M19 R22c latest prototype: real controls, native browser canvas, complete 
   finish();assert(t.state().link&&t.ringState()==='hidden','both bank ack');
   t.death('Jack');t.restore();assert(t.state().link&&t.state().terminal.found.length===9,'post-link recovery');
   go(...t.positions.forecourt);t.action();finish();assert(t.state().supply,'supply coordination');
-  const carrierPremature=t.state().carrier; // existing design gap: flag can precede shown carrier line; not approval evidence.
-  t.action();finish();assert(t.state().completed&&!t.state().committed,'farewell');
+  const carrierPremature=t.state().carrier;assert(!carrierPremature,'no carrier before message');
+  t.action();assert(t.state().carrier&&t.state().carrierJournal.source==='Refuge','carrier message gate');finish();assert(t.state().completed&&!t.state().committed,'farewell');
   return {done:t.state().stage,carrierPremature,ring:t.ringState(),history:t.state().history};
  },solution[0]);
  expect(result.done).toBe('done');expect(result.ring).toBe('hidden');
  expect(result.history.some(x=>x.includes('Refuge has a match. A carrier ID.'))).toBe(true);
- test.info().annotations.push({type:'known-design-gap',description:'Carrier flag before farewell line: '+result.carrierPremature+'; verified handoff contract needs separate closure.'});
+ expect(result.carrierPremature).toBe(false);
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1)).toBe(true);
  expect(errors).toEqual([]);
 });

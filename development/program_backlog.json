@@ -3724,30 +3724,26 @@
         "date": "2026-12-30",
         "track": "game development",
         "mission": 19,
-        "stage": "R22d independent acceptance review completed; design closure not certified",
+        "stage": "R22e1 continuity and carrier sequencing implemented and locally tested; R22e2 protection/spatial gates open",
         "last_verified_evidence": {
-          "source_head": "abde5b9b83acf29556bb7c6f8e857acaf784e1f2",
-          "scope": "R22d acceptance review completed for isolated prototype; Mission 19 design closure and production acceptance blocked by explicit remaining gates",
+          "source_head": "ecb4855a6e4dce7a8c300fd812f552642f77650a",
+          "scope": "Owner approved R22e correction direction; R22e1 isolated prototype implemented and independently tested; production and private publication pending.",
           "references": [
-            "development/m19-map/R22D_ACCEPTANCE.md",
-            "development/m19-map/test.cjs",
-            "development/m19-map/map-test.cjs",
-            "development/m19-map/terminal-acceptance.cjs",
-            "development/m19-map/scene-acceptance.cjs",
+            "development/m19-continuity/README.md",
+            "development/m19-continuity/test.cjs",
+            "development/m19-continuity/scene-acceptance.cjs",
             "testing/m19-latest.spec.cjs"
           ]
         },
-        "next_action": "R22e: reconcile already-approved S02 conditional recognition and S05 carrier gate, protection contract and spatial design readiness; targeted tests.",
+        "next_action": "R22e2 independently reconcile worker safe arrival and early-interception protection contract, I5 geometry and measured route scale; keep approved failure rules.",
         "queued_actions": [
-          "R22e: continuity/protection/spatial design closure; escalate genuine conflicts only.",
-          "Refresh/publish combined private Command Center and original atlas, then Mission 20 design when M19 gates close."
+          "R22e2 protection and spatial gate closure.",
+          "Refresh/publish combined private Command Center and original atlas; Mission 20 only after Mission 19 design closure."
         ],
         "blockers": [
-          "S02 approved conditional recognition, full inspection and worker staging missing.",
-          "Carrier flag can precede displayed verified Refuge handoff.",
-          "Protected worker availability and dynamic safety/early-interception contract unverified; no new fail rule.",
-          "Candidate 665.3m local route versus prior 300–450m working loop; dimensions/I5/route calibration open.",
-          "Production actor/art, audio, human difficulty, device and private republication pending."
+          "Production campaign history adapter and authored dialogue timing, actor presence and supervised safe arrival, dynamic protection/early-interception contract.",
+          "I5 and measured route calibration (665.3m candidate versus 300–450m working loop).",
+          "Real Chromium/WebKit execution, physical iPhone, final art/audio, private Command Center and original atlas republication."
         ],
         "owner_decision_required": false,
         "r22a_evidence": {
@@ -3755,6 +3751,27 @@
           "scope": "Regenerate both repository dashboards from exact source blobs; expose current checkpoint and M19 acceptance evidence. No gameplay, geography or approvals changed.",
           "checks": "Exact source blob hashes, generator idempotence, embedded source comparisons, four tab identifiers and JavaScript syntax; post-commit checks separate.",
           "private_site": "Published successfully; verified receipt development/R22A_PUBLICATION_CHECKPOINT.md"
+        },
+        "r22e1_evidence": {
+          "source": "development/m19-continuity/README.md",
+          "status": "Owner approved R22e correction direction; R22e1 isolated prototype implemented and independently tested; production and private publication pending.",
+          "baseline": "ecb4855a6e4dce7a8c300fd812f552642f77650a",
+          "tests": [
+            "development/m19-continuity/test.cjs",
+            "development/m19-continuity/scene-acceptance.cjs",
+            "testing/m19-latest.spec.cjs"
+          ],
+          "results": "9374 integrated logic assertions; 127 native canvas assertions; 24 camera cases; 403 map and 2416 terminal regression assertions; browser spec syntax checked, browser/device execution not verified.",
+          "changes": [
+            "S02 known/helped/met versus unknown recognition; optional worker approach; complete inspection dialogue before warning.",
+            "S05 past gratitude only if actual helped history; neutral current-day gratitude otherwise.",
+            "Supply confirmation does not set carrier; first displayed Refuge carrier reference sets checkpoint and journal; no identifier or destination invented."
+          ],
+          "remaining": [
+            "Production campaign history adapter and authored dialogue timing, actor presence and supervised safe arrival, dynamic protection/early-interception contract.",
+            "I5 and measured route calibration (665.3m candidate versus 300–450m working loop).",
+            "Real Chromium/WebKit execution, physical iPhone, final art/audio, private Command Center and original atlas republication."
+          ]
         }
       }
     }
