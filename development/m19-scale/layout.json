@@ -370,8 +370,8 @@
       0
     ],
     "relay_terminal": [
-      219,
-      -12
+      222.75,
+      -8.9
     ],
     "worker_B": [
       227,
@@ -380,6 +380,10 @@
     "farewell": [
       -55,
       -15
+    ],
+    "bank_B_plaque": [
+      213.7,
+      -11.2
     ]
   },
   "candidate_paths": {
@@ -533,14 +537,14 @@
         -12
       ],
       [
-        219,
-        -12
+        222.75,
+        -8.9
       ]
     ],
     "relay_to_farewell": [
       [
-        219,
-        -12
+        222.75,
+        -8.9
       ],
       [
         213,
@@ -582,6 +586,7 @@
     "E4 and E8 remain candidate secondary personnel egress paths; no actual geographic route or new bridge is established.",
     "Water and dam body are visual-only; no water control/power operation or functional facility engineering.",
     "Enemy navigation and combat routes not optimized here; only civilian/player story adjacency and scale.",
-    "I5 is an unapproved candidate hall-to-inspection opening, a local alternative to using E1. Do not merge into canonical geometry until reviewed."
+    "I5 is an unapproved candidate hall-to-inspection opening, a local alternative to using E1. Do not merge into canonical geometry until reviewed.",
+    "R11 owner-approved wall-mounted terminal in D; interaction anchor 222.75,-8.9. Plaque remains at I3; fixture dimensions are provisional visual scale, not new geography."
   ]
 }

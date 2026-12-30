@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "12a2afd3d13a4f605962d5e27635df4d4dbace65",
+  "source_blob": "30606f671f670417ceb2e73486b3dcb43032c8b6",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -15122,26 +15122,26 @@
     {
       "id": "DS-M19-PUZZLE-02",
       "source": "M19 owner-approved physical terminal refinement R8",
-      "source_clause": "The Hawthorne Dam communications repair uses nine located metal tokens on a physical fictional communications terminal. The player must collect and precisely order, insert and orient the tokens against both station identifiers and engraved constraints, then power on to receive only global green (correct) or red (incorrect/incomplete) feedback. Power off to retry without penalty; success requires two-way acknowledgement. The boy provides starting clues and optional difficulty-appropriate nudges, never solves or places tokens.",
-      "source_reference": "development/m19-integrated/README.md",
+      "source_clause": "The Hawthorne Dam communications repair uses nine located metal tokens on a physical fictional communications terminal. The player must collect and precisely order, insert and orient the tokens against both station identifiers and engraved constraints, then power on to receive only global green (correct) or red (incorrect/incomplete) feedback. Power off to retry without penalty; success requires two-way acknowledgement. The boy provides starting clues and optional difficulty-appropriate nudges, never solves or places tokens. The communications terminal must be physically mounted on a solid wall in room D at Jack's standing eye height, integrated naturally with industrial furnishings, accessible without obstructing doors or movement. Preserve the approved nine-socket path, lights, switch, hidden-token placements and distinct BANK B clue near I3.",
+      "source_reference": "development/m19-physical/README.md",
       "mission": 19,
       "scene_evidence_id": null,
       "classification": "mission_specific",
       "status": "blocked",
-      "blocker": "Integrated graybox and metric study tested separately; final 3D integration, art, actor contacts, device/human acceptance pending.",
+      "blocker": "R11 wall mount study and relocated integrated prototype tested; final Jack height, actor retarget, full 3D art and device acceptance pending.",
       "feature": "DS-M19-PUZZLE-02",
-      "acceptance": "Verify nine unique discoverable tokens in mapped props, precise sequence/orientation, no validation while off, red on incorrect/incomplete power-on, green only on valid power-on, manual retry, no auto-placement or hint solution, two-way acknowledgment, preserved checkpoint/mission/map gates; human difficulty, physical UI and production acceptance pending.",
+      "acceptance": "Verify nine unique discoverable tokens in mapped props, precise sequence/orientation, no validation while off, red on incorrect/incomplete power-on, green only on valid power-on, manual retry, no auto-placement or hint solution, two-way acknowledgment, preserved checkpoint/mission/map gates; human difficulty, physical UI and production acceptance pending. Verify wall mounting, eye-height calibration, clear door and standing interaction, independent plaque, prop and map parity.",
       "assignment": {
         "id": "ENG-DS-M19-PUZZLE-02",
         "state": "draft",
-        "action": "The Hawthorne Dam communications repair uses nine located metal tokens on a physical fictional communications terminal. The player must collect and precisely order, insert and orient the tokens against both station identifiers and engraved constraints, then power on to receive only global green (correct) or red (incorrect/incomplete) feedback. Power off to retry without penalty; success requires two-way acknowledgement. The boy provides starting clues and optional difficulty-appropriate nudges, never solves or places tokens.",
+        "action": "The Hawthorne Dam communications repair uses nine located metal tokens on a physical fictional communications terminal. The player must collect and precisely order, insert and orient the tokens against both station identifiers and engraved constraints, then power on to receive only global green (correct) or red (incorrect/incomplete) feedback. Power off to retry without penalty; success requires two-way acknowledgement. The boy provides starting clues and optional difficulty-appropriate nudges, never solves or places tokens. The communications terminal must be physically mounted on a solid wall in room D at Jack's standing eye height, integrated naturally with industrial furnishings, accessible without obstructing doors or movement. Preserve the approved nine-socket path, lights, switch, hidden-token placements and distinct BANK B clue near I3.",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-M19-PUZZLE-02",
         "state": "draft",
         "method": "Integrated logic, terminal and metric navigation checks; planned actual device/game acceptance",
-        "expected": "Verify nine unique discoverable tokens in mapped props, precise sequence/orientation, no validation while off, red on incorrect/incomplete power-on, green only on valid power-on, manual retry, no auto-placement or hint solution, two-way acknowledgment, preserved checkpoint/mission/map gates; human difficulty, physical UI and production acceptance pending."
+        "expected": "Verify nine unique discoverable tokens in mapped props, precise sequence/orientation, no validation while off, red on incorrect/incomplete power-on, green only on valid power-on, manual retry, no auto-placement or hint solution, two-way acknowledgment, preserved checkpoint/mission/map gates; human difficulty, physical UI and production acceptance pending. Verify wall mounting, eye-height calibration, clear door and standing interaction, independent plaque, prop and map parity."
       },
       "evidence": []
     }
@@ -15318,6 +15318,17 @@
         "DS-M19-OBJECTIVE-02",
         "DS-M19-REPAIR-01",
         "DS-M19-FAILURE-01"
+      ]
+    },
+    {
+      "id": "DEC-M19-WALL-MOUNT-R11-20261229",
+      "title": "Wall-mount Hawthorne Dam terminal at Jack's eye height",
+      "status": "explicit owner lock; blockout tested",
+      "source": "development/m19-physical/README.md",
+      "reference_summary": "2026-12-29: mount on the wall at Jack eye height, ensure it does not look out of place, lock and proceed.",
+      "implementation": "168 integrated assertions, 87 terminal assertions, 13 metric walkthrough checks, five mounting checks; 73,176 reachable samples, all 21 named anchors. Close-up and room-context blockout inspected. Actual Jack eye height, hand retarget, physical device, production scene pending.",
+      "requirement_ids": [
+        "DS-M19-PUZZLE-02"
       ]
     }
   ]

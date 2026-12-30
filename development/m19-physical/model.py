@@ -27,12 +27,19 @@ for n,o in d['openings'].items():
  # header only; no new opening or operational structure
  x,y=o['at'];axis=next((w['axis'] for w in d['walls'] if w['room'] in o['connects'] and w['fixed'] in [x,y]),'x')
  # existing walls define gaps; omit header where ambiguous.
-# Cabinet exact local anchor; panel faces I3 (west).
-x,y=219,-12
-cube('Terminal steel enclosure',(x,y,1.02),(.30,1.26,1.46),steel,.025)
-cube('Inset terminal face',(x-.161,y,1.22),(.035,1.20,.68),dark,.011)
+# Wall-mounted fixture, flush against east wall with front toward room (west).
+f=d['fixture'];x,y=f['center'];z=f['panel_center_z']
+cube('Wall-mounted terminal enclosure',(x,y,z),(f['depth'],f['width'],f['height']),steel,.025)
+cube('Inset terminal face',(x-.161,y,z),(.035,1.20,.68),dark,.011)
+for a in [-.59,.59]:
+ for b in [-.39,.39]:disc('Recessed enclosure fastener',(x-.156,y+a,z+b),.012,.007,metal)
+# Decorative room-integrated mounting backplate; purely fictional visual dressing.
+cube('Mounting surround',(223.905,y,z),(.03,1.36,.96),dark,.01)
+cube('Communications workbench',(221.4,-7.7,.46),(1.05,1.65,.92),steel,.024)
+cube('Workbench top',(221.4,-7.7,.94),(1.1,1.7,.07),wood,.012)
+
 def panel(v):
- return (x-.19,y-(v[0]/100-.5)*1.20,.91+(1-v[1]/100)*.68)
+ return (x-.19,y-(v[0]/100-.5)*1.20,f["panel_z"][0]+(1-v[1]/100)*.68)
 def strip(n,a,b):
  pos1=Vector(panel(a));pos2=Vector(panel(b));pos1.x-=.004;pos2.x-=.004
  o=cube(n,(pos1+pos2)/2,(.008,.014,(pos2-pos1).length),brass);o.rotation_euler=(pos2-pos1).to_track_quat('Z','Y').to_euler()
@@ -42,13 +49,13 @@ for slot in d['terminal']['slots']:
  cube('Index notch '+str(slot['id']),(loc[0]-.029,loc[1],loc[2]+.058),(.012,.009,.013),brass)
 for name,m in [('green',green),('red',red)]:
  loc=panel(d['terminal']['terminal']['lamps'][name]);disc(name+' bezel',loc,.028,.03,metal);disc(name+' lens',(loc[0]-.022,*loc[1:]),.022,.028,m)
-label('Green label','OK',(x-.194,y-.43,1.40),.025,metal);label('Red label','ERR',(x-.194,y-.52,1.40),.025,metal)
+label('Green label','OK',(x-.194,y-.43,1.80),.025,metal);label('Red label','ERR',(x-.194,y-.52,1.80),.025,metal)
 loc=panel(d['terminal']['terminal']['power']);disc('Switch base',loc,.039,.025,metal);toggle=cube('Power toggle',(loc[0]-.034,loc[1],loc[2]-.018),(.045,.018,.065),dark,.004)
 # Fixture-only action; user switch event will trigger at detent. No animated hand claimed.
 toggle.rotation_euler[1]=0;toggle.keyframe_insert(data_path='rotation_euler',frame=1);toggle.keyframe_insert(data_path='rotation_euler',frame=10);toggle.rotation_euler[1]=-.5;toggle.keyframe_insert(data_path='rotation_euler',frame=14);toggle.keyframe_insert(data_path='rotation_euler',frame=22);toggle.animation_data.action.name='FIXTURE_M19_Terminal_Toggle_Proxy'
-label('Cabinet plate','HAWTHORNE  /  LINK RELAY',(x-.194,y+.22,1.55),.039,metal)
-label('Bank A','BANK A',(x-.194,y+.48,1.31),.031,metal);label('Bank B','BANK B',(x-.194,y+.48,.99),.031,metal)
-label('Intermediate marker 1','TRIANGLE',(x-.194,y-.075,1.49),.018,brass);label('Intermediate marker 2','SQUARE',(x-.194,y-.075,1.06),.018,brass)
+label('Cabinet plate','HAWTHORNE  /  LINK RELAY',(x-.194,y+.22,1.98),.039,metal)
+label('Bank A','BANK A',(x-.194,y+.48,1.71),.031,metal);label('Bank B','BANK B',(x-.194,y+.48,1.39),.031,metal)
+label('Intermediate marker 1','TRIANGLE',(x-.194,y-.075,1.89),.018,brass);label('Intermediate marker 2','SQUARE',(x-.194,y-.075,1.46),.018,brass)
 # All nine unique props at approved locations; visible disc inside/at prop for technical review.
 tokens={}
 for t in d['props']:
@@ -64,11 +71,12 @@ for t in d['props']:
   stamp=apply(bpy.context.object,'Token '+t['id']+' glyph '+glyph,dark);stamp.data.body={'A':'○=','B':'△≡','wave':'≈','ring':'○','triangle':'△','cross':'+','square':'□','star':'✦'}[glyph];stamp.data.size=.018;stamp.data.align_x='CENTER';stamp.data.align_y='CENTER';stamp.parent=o;stamp.matrix_parent_inverse=o.matrix_world.inverted()
 # 3D reusable prop mesh and contact targets (not a hand animation).
 for n,q in [('Grip target',(-.13,0,0)),('Seat target',(0,0,0)),('Release target',(-.09,0,.04))]:
- bpy.ops.object.empty_add(type='PLAIN_AXES',location=(x-.21+q[0],y+q[1],1.22+q[2]));bpy.context.object.name=n
+ bpy.ops.object.empty_add(type='PLAIN_AXES',location=(x-.21+q[0],y+q[1],z+q[2]));bpy.context.object.name=n
 # Camera in D looking toward the console, no walls removed for this closeup.
 scene=bpy.context.scene;scene.unit_settings.system='METRIC';scene.frame_set(1)
-bpy.ops.object.camera_add(location=(216.5,-13.75,1.8));cam=bpy.context.object;cam.rotation_euler=(Vector((219,-12,1.1))-cam.location).to_track_quat('-Z','Y').to_euler();cam.data.lens=42;scene.camera=cam
+bpy.ops.object.camera_add(location=(220.7,-10.9,1.70));cam=bpy.context.object;cam.rotation_euler=(Vector((x,y,z))-cam.location).to_track_quat('-Z','Y').to_euler();cam.data.lens=43;scene.camera=cam
 scene.render.engine='BLENDER_WORKBENCH';sh=scene.display.shading;sh.light='STUDIO';sh.color_type='MATERIAL';sh.show_shadows=True;sh.show_cavity=True;sh.cavity_type='BOTH';sh.background_type='WORLD';scene.world.color=(.07,.09,.10)
 scene.render.resolution_x=1000;scene.render.resolution_y=700;scene.render.resolution_percentage=100;scene.render.image_settings.file_format='JPEG';scene.render.image_settings.quality=88
 scene.render.filepath=str(p/'terminal-preview.jpg');bpy.ops.wm.save_as_mainfile(filepath=str(p/'hawthorne-physical.blend'));bpy.ops.render.render(write_still=True)
+cam.location=(217.5,-12.5,1.65);cam.rotation_euler=(Vector((223.2,-8.5,1.20))-cam.location).to_track_quat('-Z','Y').to_euler();cam.data.lens=35;scene.render.filepath=str(p/'wall-context.jpg');bpy.ops.render.render(write_still=True)
 print('MODEL',len(bpy.data.objects),'objects',len(tokens),'recoverable tokens')

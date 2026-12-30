@@ -1,5 +1,5 @@
 {
-  "registryBlob": "4a5cba14c6e7ca63834444f9103069ab7e08361a",
+  "registryBlob": "66fe6f2c266f38983ba257814dd8ce171301a768",
   "scope": "589 inventory rows; batch 11 specifies 24 late mission/strategic records (9 new, 15 existing); semantic closure pending; M19 R6 adds 4 blocked design requirements.; M19 R7 adds 2 blocked objective/puzzle requirements.",
   "policy": "Triage only; no semantic approval or engineering readiness inferred. Existing approval contradictions and omissions block creative closure; future decomposition does not.",
   "items": [
@@ -5393,12 +5393,12 @@
     },
     {
       "id": "DS-M19-PUZZLE-02",
-      "source": "M19 R9/R10 explicit lock and prototype",
+      "source": "M19 R11 wall mount",
       "priority": "P0",
       "reviewLane": "m19_puzzle",
       "canonDisposition": "pending",
       "engineeringDisposition": "prototype_tested",
-      "reviewNote": "165 integrated graybox assertions, 87 terminal assertions, 127 archived V3 regression assertions; 10 metric walkthrough checks and 73,238 reachable metric samples, all 20 anchors. 3D model render inspected. Actual browser/device/audio/retarget/production not verified."
+      "reviewNote": "168 integrated assertions, 87 terminal assertions, 13 metric walkthrough checks, five mounting checks; 73,176 reachable samples, all 21 named anchors. Close-up and room-context blockout inspected. Actual Jack eye height, hand retarget, physical device, production scene pending."
     }
   ],
   "initialCriticalReview": {

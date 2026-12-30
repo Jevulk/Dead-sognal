@@ -37,12 +37,12 @@ for k,o in d['opening_candidates'].items():
  x,y=o['at']
  if -69<x<8 and -40<y<9:b.scatter(x,y,s=21,marker='s',color=gold,zorder=9);b.text(x+.6,y+.9,k,fontsize=7,color='#ffffff',zorder=10)
 axis(c,(198,242),(-22,9),'03  |  Far bank — relay and receiving worker')
-rooms(c);path(c,'bench_to_relay',cyan);anchor(c,'relay_terminal','BANK B / terminal',-11,-8);anchor(c,'worker_B','Receiving worker',7,9,green)
+rooms(c);path(c,'bench_to_relay',cyan);anchor(c,'relay_terminal','Wall relay (use position)',-12,-8);anchor(c,'bank_B_plaque','BANK B plaque',-12,8);anchor(c,'worker_B','Receiving worker',7,9,green)
 for k,o in d['opening_candidates'].items():
  x,y=o['at']
  if 198<x<242 and -22<y<9:c.scatter(x,y,s=21,marker='s',color=gold,zorder=9);c.text(x+.4,y+.7,k,fontsize=7,color=fg,zorder=10)
 foot.axis('off');foot.text(0,.95,'A supply forecourt   B workshop   E2 shelter   H service hall   P powerhouse   DE inspection   D relay   DV vestibule',transform=foot.transAxes,fontsize=10)
 foot.text(0,.32,'I5 is a proposed local inspection opening, not approved. E4/E8 egress candidates require physical validation. No real dam controls.',transform=foot.transAxes,fontsize=10,color=muted)
-fig.text(.06,.955,'HAWTHORNE DAM  /  LEVEL SCALE STUDY',fontsize=23,weight='bold');fig.text(.06,.916,'M19 BOTH BANKS · SUMMER 2048 · METRIC CANDIDATE V1',color=gold,fontsize=11,weight='bold')
+fig.text(.06,.955,'HAWTHORNE DAM  /  LEVEL SCALE STUDY',fontsize=23,weight='bold');fig.text(.06,.916,'M19 BOTH BANKS · SUMMER 2048 · METRIC CANDIDATE · R11 WALL MOUNT',color=gold,fontsize=11,weight='bold')
 fig.text(.06,.889,'Not a surveyed structure or new atlas. Existing geographic anchors unchanged.',color=muted,fontsize=10)
 fig.savefig(root/'scale-plan.png',facecolor=bg)

@@ -2321,6 +2321,60 @@
         "TEST-DS-M19-REPAIR-01",
         "TEST-DS-M19-FAILURE-01"
       ]
+    },
+    {
+      "id": "DEC-M19-WALL-MOUNT-R11-20261229",
+      "decision": "The communications terminal must be physically mounted on a solid wall in room D at Jack's standing eye height, integrated naturally with industrial furnishings, accessible without obstructing doors or movement. Preserve the approved nine-socket path, lights, switch, hidden-token placements and distinct BANK B clue near I3.",
+      "approval_evidence": {
+        "reference": "2026-12-29 direct owner instruction: mount it on the wall at Jack eye height, ensure it doesn't look out of place; lock and proceed."
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md (M19 R11)",
+      "mission_scene_links": [
+        "development/m19-physical/README.md",
+        "development/m19-terminal/README.md",
+        "development/m19-integrated/README.md"
+      ],
+      "requirement_ids": [
+        "DS-M19-PUZZLE-02"
+      ],
+      "impact_assessment": "Supersedes freestanding prop; local mount/use anchor changed, I3 clue remains. Nine hiding spots and entire atlas untouched; no narrative or marketing change.",
+      "affected_artifacts": [
+        "master",
+        "missions",
+        "dialogue_staging",
+        "atlas",
+        "game_map",
+        "art",
+        "engineering",
+        "tests",
+        "command_center",
+        "storyboard"
+      ],
+      "artifact_links": [
+        {
+          "component": "wall mounted model",
+          "location": "development/m19-physical/terminal-preview.jpg",
+          "status": "blockout checked"
+        },
+        {
+          "component": "updated metric plan",
+          "location": "development/m19-scale/scale-plan.jpg",
+          "status": "candidate local scale"
+        },
+        {
+          "component": "prototype",
+          "location": "development/m19-integrated/index.html",
+          "status": "logic tested"
+        }
+      ],
+      "contradictions": [
+        "R10 freestanding cabinet superseded"
+      ],
+      "verification": "168 integrated assertions, 87 terminal assertions, 13 metric walkthrough checks, five mounting checks; 73,176 reachable samples, all 21 named anchors. Close-up and room-context blockout inspected. Actual Jack eye height, hand retarget, physical device, production scene pending.",
+      "implementation": "isolated model and schematic interaction update",
+      "tests": [
+        "TEST-DS-M19-PUZZLE-02"
+      ]
     }
   ],
   "dialogue_audit": {

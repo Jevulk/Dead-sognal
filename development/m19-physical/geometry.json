@@ -754,15 +754,54 @@
       "height": 0.88
     }
   ],
+  "collision_rects": [
+    {
+      "id": "cabinet",
+      "rect": [
+        223.62,
+        -9.53,
+        223.92,
+        -8.27
+      ]
+    },
+    {
+      "id": "workbench",
+      "rect": [
+        220.85,
+        -8.55,
+        221.95,
+        -6.85
+      ]
+    }
+  ],
   "terminal": {
     "status": "authored candidate local placement design; no atlas geometry changes",
     "terminal": {
       "room": "D",
       "xy": [
-        219,
-        -12
+        222.75,
+        -8.9
       ],
-      "face": "toward I3 approach",
+      "face": "west toward room interior",
+      "wall_mount": {
+        "wall": "D east wall",
+        "wall_x": 224,
+        "wall_inner_x": 223.92,
+        "center": [
+          223.77,
+          -8.9
+        ],
+        "panel_center_z": 1.65,
+        "interaction_stand": [
+          222.75,
+          -8.9
+        ],
+        "plaque_xy": [
+          213.7,
+          -11.2
+        ],
+        "status": "owner-approved wall mount and eye-level design; metric dimensions provisional"
+      },
       "bankB": "I3 entry plaque",
       "lamps": {
         "green": [
@@ -1046,17 +1085,41 @@
   },
   "fixture": {
     "center": [
-      219,
-      -12
+      223.77,
+      -8.9
     ],
-    "height": 1.46,
+    "interaction_stand": [
+      222.75,
+      -8.9
+    ],
+    "mount": {
+      "wall": "D east wall",
+      "wall_x": 224,
+      "wall_inner_x": 223.92,
+      "center": [
+        223.77,
+        -8.9
+      ],
+      "panel_center_z": 1.65,
+      "interaction_stand": [
+        222.75,
+        -8.9
+      ],
+      "plaque_xy": [
+        213.7,
+        -11.2
+      ],
+      "status": "owner-approved wall mount and eye-level design; metric dimensions provisional"
+    },
+    "height": 0.86,
     "width": 1.26,
     "depth": 0.3,
     "face": "west",
     "panel_z": [
-      0.91,
-      1.59
+      1.31,
+      1.99
     ],
+    "panel_center_z": 1.65,
     "slot_diameter": 0.11,
     "token_diameter": 0.102,
     "token_thickness": 0.012
@@ -1099,8 +1162,8 @@
       0
     ],
     "relay_terminal": [
-      219,
-      -12
+      222.75,
+      -8.9
     ],
     "worker_B": [
       227,
@@ -1109,6 +1172,10 @@
     "farewell": [
       -55,
       -15
+    ],
+    "bank_B_plaque": [
+      213.7,
+      -11.2
     ]
   }
 }

@@ -66,3 +66,6 @@ Supersedes incomplete December 24 table on names, patrol roles and armament only
 
 
 **R9/R10 owner lock (2026-12-29):** Eli is the approved name of the 14-year-old student. Explicit approval supersedes R8 working-name uncertainty and locks the terminal design, token locations and associated approved lines. See development/m19-integrated/README.md and development/m19-physical/README.md. Prior narrative and conditional recognition preserved. Separate metric and mission prototypes, no production release.
+
+
+**R11 owner-approved wall mount:** Existing D terminal becomes wall-mounted at standing Jack eye level (generic proxy 1.65m, calibrated actual model pending); use anchor relocated within D, BANK B plaque remains beside I3. No changes to nine token locations, dialogue narrative, doors, atlas or geography. See development/m19-physical/README.md.

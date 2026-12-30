@@ -3386,18 +3386,18 @@
     },
     {
       "id": "ENG-DS-M19-PUZZLE-02",
-      "title": "The Hawthorne Dam communications repair uses nine located metal tokens on a physical fictional communications terminal. The player must collect and precisely order, insert and orient the tokens against both station identifiers and engraved constraints, then power on to receive only global green (correct) or red (incorrect/incomplete) feedback. Power off to retry without penalty; success requires two-way acknowledgement. The boy provides starting clues and optional difficulty-appropriate nudges, never solves or places tokens.",
+      "title": "The Hawthorne Dam communications repair uses nine located metal tokens on a physical fictional communications terminal. The player must collect and precisely order, insert and orient the tokens against both station identifiers and engraved constraints, then power on to receive only global green (correct) or red (incorrect/incomplete) feedback. Power off to retry without penalty; success requires two-way acknowledgement. The boy provides starting clues and optional difficulty-appropriate nudges, never solves or places tokens. The communications terminal must be physically mounted on a solid wall in room D at Jack's standing eye height, integrated naturally with industrial furnishings, accessible without obstructing doors or movement. Preserve the approved nine-socket path, lights, switch, hidden-token placements and distinct BANK B clue near I3.",
       "track": "A",
       "priority": "P0",
       "status": "blocked",
       "requirement": "DS-M19-PUZZLE-02",
       "requires": [],
-      "source": "development/m19-integrated/README.md",
+      "source": "development/m19-physical/README.md",
       "test_id": "TEST-DS-M19-PUZZLE-02",
       "code_target": "R9 integrated graybox; R10 physical study; production merge/retarget pending",
-      "acceptance": "Verify nine unique discoverable tokens in mapped props, precise sequence/orientation, no validation while off, red on incorrect/incomplete power-on, green only on valid power-on, manual retry, no auto-placement or hint solution, two-way acknowledgment, preserved checkpoint/mission/map gates; human difficulty, physical UI and production acceptance pending.",
-      "action": "The Hawthorne Dam communications repair uses nine located metal tokens on a physical fictional communications terminal. The player must collect and precisely order, insert and orient the tokens against both station identifiers and engraved constraints, then power on to receive only global green (correct) or red (incorrect/incomplete) feedback. Power off to retry without penalty; success requires two-way acknowledgement. The boy provides starting clues and optional difficulty-appropriate nudges, never solves or places tokens.",
-      "verification": "165 integrated graybox assertions, 87 terminal assertions, 127 archived V3 regression assertions; 10 metric walkthrough checks and 73,238 reachable metric samples, all 20 anchors. 3D model render inspected. Actual browser/device/audio/retarget/production not verified.",
+      "acceptance": "Verify nine unique discoverable tokens in mapped props, precise sequence/orientation, no validation while off, red on incorrect/incomplete power-on, green only on valid power-on, manual retry, no auto-placement or hint solution, two-way acknowledgment, preserved checkpoint/mission/map gates; human difficulty, physical UI and production acceptance pending. Verify wall mounting, eye-height calibration, clear door and standing interaction, independent plaque, prop and map parity.",
+      "action": "The Hawthorne Dam communications repair uses nine located metal tokens on a physical fictional communications terminal. The player must collect and precisely order, insert and orient the tokens against both station identifiers and engraved constraints, then power on to receive only global green (correct) or red (incorrect/incomplete) feedback. Power off to retry without penalty; success requires two-way acknowledgement. The boy provides starting clues and optional difficulty-appropriate nudges, never solves or places tokens. The communications terminal must be physically mounted on a solid wall in room D at Jack's standing eye height, integrated naturally with industrial furnishings, accessible without obstructing doors or movement. Preserve the approved nine-socket path, lights, switch, hidden-token placements and distinct BANK B clue near I3.",
+      "verification": "168 integrated assertions, 87 terminal assertions, 13 metric walkthrough checks, five mounting checks; 73,176 reachable samples, all 21 named anchors. Close-up and room-context blockout inspected. Actual Jack eye height, hand retarget, physical device, production scene pending.",
       "release": "not published",
       "puzzle_r7": {
         "status": "approved design direction; isolated logic-tested V3",
@@ -3431,6 +3431,18 @@
         "test": "development/m19-integrated/test.cjs",
         "verification": "165 integrated graybox assertions, 87 terminal assertions, 127 archived V3 regression assertions; 10 metric walkthrough checks and 73,238 reachable metric samples, all 20 anchors. 3D model render inspected. Actual browser/device/audio/retarget/production not verified.",
         "remaining": "Merge metric navigation into mission runtime, final 3D art and collision, retarget actual Jack hand animation, physical device/audio and human difficulty acceptance, live map parity, Command Center republication."
+      },
+      "wall_mount_r11": {
+        "status": "owner approved wall-mounted eye-level direction; physical blockout and schematic use-position implemented",
+        "source": "development/m19-physical/README.md",
+        "geometry": "development/m19-physical/geometry.json",
+        "roomPlan": "development/m19-scale/scale-plan.jpg",
+        "prototype": "development/m19-integrated/index.html",
+        "preview": "development/m19-physical/terminal-preview.jpg",
+        "contextPreview": "development/m19-physical/wall-context.jpg",
+        "test": "development/m19-physical/validate.py",
+        "verification": "168 integrated assertions, 87 terminal assertions, 13 metric walkthrough checks, five mounting checks; 73,176 reachable samples, all 21 named anchors. Close-up and room-context blockout inspected. Actual Jack eye height, hand retarget, physical device, production scene pending.",
+        "remaining": "Calibrate panel to approved Jack rig eye height; physically retarget hand/finger motions, production materials, collision, device/audio and site publication."
       }
     }
   ],

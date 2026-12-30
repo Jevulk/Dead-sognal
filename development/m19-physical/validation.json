@@ -1,7 +1,8 @@
 {
+  "wall_mount_checks": 5,
   "navigation_sample_metres": 0.25,
   "player_radius": 0.3,
-  "reachable_samples": 73238,
+  "reachable_samples": 73176,
   "reachable_anchors": {
     "worker_A": true,
     "workshop_bench": true,
@@ -14,6 +15,7 @@
     "relay_terminal": true,
     "worker_B": true,
     "farewell": true,
+    "bank_B_plaque": true,
     "token_A": true,
     "token_B": true,
     "token_C": true,
@@ -26,5 +28,5 @@
   },
   "token_count": 9,
   "excluded_candidate_opening": "I5",
-  "limits": "floor/wall only, before prop and character collision; local metric candidate, no physical gameplay verification"
+  "limits": "floor/wall and cabinet/workbench collision only; remaining prop and character collision deferred; local metric candidate, no physical gameplay verification"
 }

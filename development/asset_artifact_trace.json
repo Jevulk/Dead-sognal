@@ -241,6 +241,18 @@
     "character": "Eli, 14; no new likeness asserted",
     "source": "development/m19-physical/README.md",
     "preview": "development/m19-physical/terminal-preview.jpg",
-    "remaining": "actual retargeting and full production artwork/physical collision"
+    "remaining": "actual retargeting and full production artwork/physical collision",
+    "wall_mount_r11": {
+      "status": "owner approved wall-mounted eye-level direction; physical blockout and schematic use-position implemented",
+      "source": "development/m19-physical/README.md",
+      "geometry": "development/m19-physical/geometry.json",
+      "roomPlan": "development/m19-scale/scale-plan.jpg",
+      "prototype": "development/m19-integrated/index.html",
+      "preview": "development/m19-physical/terminal-preview.jpg",
+      "contextPreview": "development/m19-physical/wall-context.jpg",
+      "test": "development/m19-physical/validate.py",
+      "verification": "168 integrated assertions, 87 terminal assertions, 13 metric walkthrough checks, five mounting checks; 73,176 reachable samples, all 21 named anchors. Close-up and room-context blockout inspected. Actual Jack eye height, hand retarget, physical device, production scene pending.",
+      "remaining": "Calibrate panel to approved Jack rig eye height; physically retarget hand/finger motions, production materials, collision, device/audio and site publication."
+    }
   }
 }

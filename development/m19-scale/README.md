@@ -15,3 +15,5 @@ Candidate local route lower bound (non-combat legs only, excludes approach to sh
 - The prior top-down playable graybox remains unchanged and is not rescaled; this batch is an isolated scale study. Existing game runtime, atlas art/coordinates, dialogue CSV and approved machine assets unchanged. Command Center derived tracking can refresh through existing GitHub automation; no private site republish claim.
    
 Next: map candidate room graph to an isolated physical/walkable 3D graybox, compare I5 against E1 with player/companion movement and sightline/audio checks, resolve actual asset dimensions and radio channel, tune encounter and checkpoint states, validate on iPhone. Keep M20 design gate open pending comprehensive M19 acceptance.
+
+R11: shared local anchor updated for wall-mounted terminal, BANK B plaque tracked separately; candidate routes, scale results and plan regenerated. Approved atlas artwork/geographic marker unchanged. Wall-mount eye-height dimensions remain art proxies, not final Jack measurements.

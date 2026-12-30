@@ -25,10 +25,10 @@ go(238,280);t.action();finish();eq(state().stage,'tag');go(237,188);t.action();f
 eq(t.powerTerminal(),false);eq(t.selectToken('A'),false);
 for(let p of t.tokenProps.filter(p=>p.bank==='near').slice(0,3)){eq(t.walkable(...p.xy),true);go(...p.xy);eq(t.nearbyProp().id,p.id);t.action();let n=state().terminal.found.length;t.action();eq(state().terminal.found.length,n)}
 let count=state().terminal.found.length;t.death('Eli');t.restore();eq(state().terminal.found.length,count);
-go(818,306);eq(state().notice,true);t.action();finish();eq(state().stage,'puzzle');eq(state().farTag,true);eq(t.powerTerminal(),true);eq(state().terminal.result,'red');eq(state().link,false);eq(t.powerTerminal(),true);
+go(...t.positions.plaque);eq(state().notice,true);t.action();finish();eq(state().stage,'puzzle');eq(state().farTag,true);eq(t.powerTerminal(),false);go(...t.positions.relay);eq(t.powerTerminal(),true);eq(state().terminal.result,'red');eq(state().link,false);eq(t.powerTerminal(),true);
 for(let p of t.tokenProps.filter(p=>!state().terminal.found.includes(p.id))){eq(t.walkable(...p.xy),true);go(...p.xy);eq(t.nearbyProp().id,p.id);t.action()}
 eq(state().terminal.found.length,9);eq(t.ringState(),'search');eq(t.powerTerminal(),false); // last prop is not at terminal
-go(818,306);eq(t.hint('normal')!==null,true);eq(t.hint('normal')!==null,true);eq(t.hint('normal')!==null,true);eq(t.hint('normal'),null);
+go(...t.positions.relay);eq(t.hint('normal')!==null,true);eq(t.hint('normal')!==null,true);eq(t.hint('normal')!==null,true);eq(t.hint('normal'),null);
 const data=require('../m19-terminal/terminal.json'),engine=require('../m19-terminal/engine.js')(data),sol=engine.solve();eq(sol.length,1);
 for(let [i,[id,r]] of sol[0].entries()){eq(t.selectToken(id),true);eq(t.placeToken(i),true);for(let j=0;j<r;j++)eq(t.rotateToken(),true)}
 eq(state().terminal.result,'off');t.selectToken(sol[0][0][0]);t.rotateToken();t.powerTerminal();eq(state().terminal.result,'red');eq(t.rotateToken(),false);eq(state().failed,false);t.powerTerminal();for(let j=0;j<3;j++)t.rotateToken();

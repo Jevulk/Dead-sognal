@@ -6,9 +6,101 @@
     "reference_only": "Preserve left-hand chirality, grip-before-fixture motion, wrist continuity and existing actions. Do not reuse door-specific arc as a token grasp."
   },
   "clips": [
-    {"id":"TOKEN_PICKUP","seconds":1.2,"phases":[[0,"approach"],[0.35,"thumb and index contact"],[0.48,"secure grasp"],[0.62,"lift starts"],[1.2,"inventory and release"]]},
-    {"id":"TOKEN_SEAT_ROTATE","seconds":1.5,"phases":[[0,"approach with token"],[0.4,"align plane, notch visible"],[0.65,"seat against socket, fingers remain attached"],[0.8,"rotate as requested"],[1.15,"rotation complete, metal detent"],[1.5,"release and withdraw"]]},
-    {"id":"TERMINAL_POWER","seconds":0.8,"phases":[[0,"approach toggle"],[0.28,"finger contact"],[0.42,"toggle starts"],[0.56,"detent and switch event"],[0.8,"release"]]}
+    {
+      "id": "TOKEN_PICKUP",
+      "seconds": 1.2,
+      "phases": [
+        [
+          0,
+          "approach"
+        ],
+        [
+          0.35,
+          "thumb and index contact"
+        ],
+        [
+          0.48,
+          "secure grasp"
+        ],
+        [
+          0.62,
+          "lift starts"
+        ],
+        [
+          1.2,
+          "inventory and release"
+        ]
+      ]
+    },
+    {
+      "id": "TOKEN_SEAT_ROTATE",
+      "seconds": 1.5,
+      "phases": [
+        [
+          0,
+          "approach with token"
+        ],
+        [
+          0.4,
+          "align plane, notch visible"
+        ],
+        [
+          0.65,
+          "seat against socket, fingers remain attached"
+        ],
+        [
+          0.8,
+          "rotate as requested"
+        ],
+        [
+          1.15,
+          "rotation complete, metal detent"
+        ],
+        [
+          1.5,
+          "release and withdraw"
+        ]
+      ]
+    },
+    {
+      "id": "TERMINAL_POWER",
+      "seconds": 0.8,
+      "phases": [
+        [
+          0,
+          "approach toggle"
+        ],
+        [
+          0.28,
+          "finger contact"
+        ],
+        [
+          0.42,
+          "toggle starts"
+        ],
+        [
+          0.56,
+          "detent and switch event"
+        ],
+        [
+          0.8,
+          "release"
+        ]
+      ]
+    }
   ],
-  "acceptance": ["finger contacts before prop moves", "no wrist inversion", "seat-plane alignment", "no penetrations", "token and hand remain coupled through rotation", "no indication before deliberate switch activation", "reuse rig and animation library, not finished cinematic generation"]
+  "acceptance": [
+    "finger contacts before prop moves",
+    "no wrist inversion",
+    "seat-plane alignment",
+    "no penetrations",
+    "token and hand remain coupled through rotation",
+    "no indication before deliberate switch activation",
+    "reuse rig and animation library, not finished cinematic generation"
+  ],
+  "mount_context": {
+    "fixture": "wall mounted; panel center matches Jack eye-height proxy 1.65m",
+    "stance": "standing at the relocated use anchor, feet grounded, no bending or reaching through wall",
+    "status": "contact targets authored; actual Jack retarget pending"
+  }
 }

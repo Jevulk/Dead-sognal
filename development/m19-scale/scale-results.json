@@ -5,28 +5,28 @@
     "bench_to_inspection": 24.1,
     "protected_withdrawal": 37.1,
     "shelter_to_bench": 37.0,
-    "bench_to_relay": 290.2,
-    "relay_to_farewell": 301.0
+    "bench_to_relay": 294.4,
+    "relay_to_farewell": 305.2
   },
-  "main_route_m_without_combat_or_shelter_approach": 665.3,
+  "main_route_m_without_combat_or_shelter_approach": 673.7,
   "scale_comparison": [
     {
       "crest_m": 180,
-      "local_route_m": 625.3,
-      "walk_min_at_1_4_mps": 7.44,
-      "brisk_min_at_2_4_mps": 4.34
+      "local_route_m": 633.7,
+      "walk_min_at_1_4_mps": 7.54,
+      "brisk_min_at_2_4_mps": 4.4
     },
     {
       "crest_m": 200,
-      "local_route_m": 665.3,
-      "walk_min_at_1_4_mps": 7.92,
-      "brisk_min_at_2_4_mps": 4.62
+      "local_route_m": 673.7,
+      "walk_min_at_1_4_mps": 8.02,
+      "brisk_min_at_2_4_mps": 4.68
     },
     {
       "crest_m": 240,
-      "local_route_m": 745.3,
-      "walk_min_at_1_4_mps": 8.87,
-      "brisk_min_at_2_4_mps": 5.18
+      "local_route_m": 753.7,
+      "walk_min_at_1_4_mps": 8.97,
+      "brisk_min_at_2_4_mps": 5.23
     }
   ]
 }
