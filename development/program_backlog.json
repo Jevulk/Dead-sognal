@@ -3614,7 +3614,49 @@
       "Maintain source-to-requirement-to-assignment-to-test-to-release traceability",
       "Use existing scheduled watchdogs until event-driven handoffs are verified"
     ],
-    "parallel_policy": "All three primary tracks remain mandatory; rank directs discretionary effort, not serial execution. Continue release registry and dashboard work when eligible and design preparation while preserving formal design gates. Reevaluate priorities at each synchronization event."
+    "parallel_policy": "All three primary tracks remain mandatory; rank directs discretionary effort, not serial execution. Continue release registry and dashboard work when eligible and design preparation while preserving formal design gates. Reevaluate priorities at each synchronization event.",
+    "recoverable_cycles": {
+      "approved": true,
+      "approval": "2026-12-30 owner: Let’s adopt this and continue to evaluate ways to keep game design and development moving quickly and with top notch quality.",
+      "purpose": "Reduce timeout rework and usage while maintaining existing quality, traceability and release gates.",
+      "cycle_rules": [
+        "Start from current develop head, latest verified checkpoint and task-relevant sources; avoid reconstructing the full conversation.",
+        "Select one independently deliverable objective with explicit acceptance tests. Split long operations at safe recoverable boundaries; use bounded tool calls.",
+        "Reuse approved assets, animations, dialogue, geography and tests. Use lightweight technical previews before expensive final rendering; never equate previews with final quality.",
+        "Independently inspect diff and downstream impacts, run relevant tests, commit verified increments, reread affected artifacts and monitor exact-head CI. Do not mark pending CI or publication verified.",
+        "At interruption or handoff, recover branch head, changed paths, completed checks, failed/pending checks, blockers, next smallest action and approval requirements. Inspect prior work before retrying; never blindly repeat writes or renders.",
+        "Keep unrelated eligible work moving during blockers. Escalate only genuine conflicts, major decisions or critical blockers. No extra spending; maintain separate sponsorship workstream.",
+        "Evaluate latency, rework, usage-heavy operations, test coverage, defect escapes and user-visible quality at checkpoints; improve the process based on measured evidence, not invented usage data or guarantees."
+      ],
+      "quality_gate": "development/QUALITY_STANDARD.md remains mandatory; no relaxed visual, device, audio, narrative, gameplay or release acceptance.",
+      "checkpoint_location": "Operating model current_checkpoint and exact commit-linked implementation/acceptance records; update at meaningful handoffs; use existing watchdogs, no new paid services.",
+      "current_checkpoint": {
+        "date": "2026-12-30",
+        "track": "game development",
+        "mission": 19,
+        "stage": "R21 reviewed; R22 reconciliation pending",
+        "last_verified_evidence": {
+          "commit": "5c5f1484c4e5b5c4a5ef63f0a4722aa4f2ff423b",
+          "scope": "R21 technical prototype and four exact-head workflow successes; not production or private-site verification",
+          "references": [
+            "development/m19-postbattle/README.md",
+            "development/mission_acceptance_trace.json",
+            "development/canon_sync_manifest.json"
+          ]
+        },
+        "next_action": "R22a: reconcile committed Command Center snapshot against current sources, verify generated snapshot and identify private publication status.",
+        "queued_actions": [
+          "R22b: reconcile authored Watcher/Observer encounter representation and tests, preserving approved roles.",
+          "R22c: verify shared atlas/player map objective parity; preserve geography.",
+          "R22d: extend latest prototype browser and mission acceptance evidence; distinguish design closure from production readiness."
+        ],
+        "blockers": [
+          "Private-site freshness not verified.",
+          "Production appearance, physical device acceptance and integrated gameplay remain pending."
+        ],
+        "owner_decision_required": false
+      }
+    }
   },
   "execution_policy": "Prioritize AUTO-07, AUTO-01, AUTO-02, AUTO-03 and SDLC-02; concurrently continue SDLC-01, DEV-01, REQ-01 through REQ-04 and REL-02. Preserve DES-09 readiness gate; design preparation may continue without approving unresolved geography.",
   "primary_track_order": [
