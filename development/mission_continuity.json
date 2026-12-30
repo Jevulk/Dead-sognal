@@ -2099,7 +2099,13 @@
             "testStatus": "not executed",
             "source": "development/M19_PLAYABLE_SCENE_R6.md"
           }
-        ]
+        ],
+        "encounterR22b": {
+          "source": "development/m19-encounter/README.md",
+          "status": "R22b isolated finite encounter and inherited mission logic tested; not production release or new art approval",
+          "verification": "9,294 exact embedded-script assertions, including 9,003 sampled ground-proxy clearance checks; three armed Sentinel proxies advance from existing far-bank road through E3 to original powerhouse endpoints, unarmed Observer is separate and departs independently, Sentinel 1 explicitly destroys Watcher after existing warning; player movement, protected death/restore, finite roster, inherited full walkthrough and terminal gates tested.",
+          "limitations": "Provisional 5 proxy m/s and 39.2s approach; timing and early player interception need playtesting. Warning-stage ground interaction remains disabled; no actual projectile, machine assets, dynamic actor collision, real browser/device, spatial audio, photorealism or production acceptance. No geography or story/dialogue/token changes; R21 3D scene assets untouched."
+        }
       },
       "repairObjective": {
         "id": "M19-REPAIR-COMMS",

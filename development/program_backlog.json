@@ -3265,6 +3265,15 @@
         "scene_test": "development/m19-postbattle/scene-test.cjs",
         "evidence": "development/m19-postbattle/scene-test-results.json",
         "verification": "R21 owner authorized representative 3D postbattle integration, not new art. R20 exact mission script gains optional 3D safe-room view restricted to E2 after combat; same existing movement controls, existing postbattle dialogue, orbit without mutating mission state; overhead view restored after scene, failure or checkpoint restore. R16 source 16 room meshes (512 triangles); V27 technical rigid parts 36 (2,676 simplified triangles); 26 original gait samples with locomotion translation removed for input-driven travel. Original BODY_Walk and BODY_Idle signatures and asset SHA recorded. Tinted NPC technical stand-ins; Eli scale .86 is temporary visual placeholder, not approved size/likeness. CPU projection uses approximate painter ordering, source flat material colors, candidate camera clamp and subtle gesture/breath; no full depth-buffer/mesh collision, final model, photoreal appearance, facial emotion, lip sync, natural scene choreography or camera-relative controls. Existing R20 opt-in zone ambience paths preserved; listening pending. Independent 260 exact-script mission assertions and 125 additional actual native canvas/mock-DOM scene assertions including 24 safe-room camera cases, player movement and dialogue during view, orbit state invariance and closure/recovery. Four-frame review is genuine 3D projected technical geometry, not browser/device screenshot or cinematic. Local Chromium binary absent, iPhone/browser performance unverified. R20 workflows preflight, canon, command-center refresh, mobile quality all succeeded; current live site not verified. Approved map/room/story/dialogue/token/art baselines unchanged. No expenses or release."
+      },
+      "encounter_r22b": {
+        "status": "R22b isolated finite encounter and inherited mission logic tested; not production release or new art approval",
+        "source": "development/m19-encounter/README.md",
+        "prototype": "development/m19-encounter/index.html",
+        "test": "development/m19-encounter/test.cjs",
+        "verification": "9,294 exact embedded-script assertions, including 9,003 sampled ground-proxy clearance checks; three armed Sentinel proxies advance from existing far-bank road through E3 to original powerhouse endpoints, unarmed Observer is separate and departs independently, Sentinel 1 explicitly destroys Watcher after existing warning; player movement, protected death/restore, finite roster, inherited full walkthrough and terminal gates tested.",
+        "limitations": "Provisional 5 proxy m/s and 39.2s approach; timing and early player interception need playtesting. Warning-stage ground interaction remains disabled; no actual projectile, machine assets, dynamic actor collision, real browser/device, spatial audio, photorealism or production acceptance. No geography or story/dialogue/token changes; R21 3D scene assets untouched.",
+        "next": "R22c atlas/player-map parity; R22d latest browser/full mission acceptance. R22a publication receipt: development/R22A_PUBLICATION_CHECKPOINT.md; R22b private publication not claimed."
       }
     },
     {
@@ -3634,32 +3643,31 @@
         "date": "2026-12-30",
         "track": "game development",
         "mission": 19,
-        "stage": "R22a repository dashboard refresh prepared; exact-head CI and private publication pending",
+        "stage": "R22b prototype logic validated; commit/CI and release gates separate",
         "last_verified_evidence": {
-          "commit": "5c5f1484c4e5b5c4a5ef63f0a4722aa4f2ff423b",
-          "scope": "R21 technical prototype and four exact-head workflow successes; not production or private-site verification",
+          "source_head": "9225296a4201b9470f5bd10fe5f76096f06aebf8",
+          "scope": "R22b isolated finite encounter and inherited mission logic tested; not production release or new art approval",
           "references": [
-            "development/m19-postbattle/README.md",
-            "development/mission_acceptance_trace.json",
-            "development/canon_sync_manifest.json"
+            "development/m19-encounter/README.md",
+            "development/m19-encounter/test.cjs",
+            "development/R22A_PUBLICATION_CHECKPOINT.md"
           ]
         },
-        "next_action": "Verify committed snapshot and private publication freshness; then R22b encounter reconciliation.",
+        "next_action": "R22c: verify shared atlas/player map objective parity; preserve geographic source and artwork.",
         "queued_actions": [
-          "R22b: reconcile authored Watcher/Observer encounter representation and tests, preserving approved roles.",
-          "R22c: verify shared atlas/player map objective parity; preserve geography.",
-          "R22d: extend latest prototype browser and mission acceptance evidence; distinguish design closure from production readiness."
+          "R22c: shared atlas/player map objective parity.",
+          "R22d: extend latest prototype browser and mission acceptance; design closure separate from production readiness."
         ],
         "blockers": [
-          "Private-site freshness not verified.",
-          "Production appearance, physical device acceptance and integrated gameplay remain pending."
+          "R22b private-site freshness and exact-head CI pending; R22a publication verified.",
+          "Production appearance, physical device acceptance and integrated gameplay pending."
         ],
         "owner_decision_required": false,
         "r22a_evidence": {
           "source_head": "99e0f026153b03d206d5c9793a12f254ba775c9a",
           "scope": "Regenerate both repository dashboards from exact source blobs; expose current checkpoint and M19 acceptance evidence. No gameplay, geography or approvals changed.",
           "checks": "Exact source blob hashes, generator idempotence, embedded source comparisons, four tab identifiers and JavaScript syntax; post-commit checks separate.",
-          "private_site": "Existing owner site and URL confirmed; snapshot publication not yet verified."
+          "private_site": "Published successfully; verified receipt development/R22A_PUBLICATION_CHECKPOINT.md"
         }
       }
     }
