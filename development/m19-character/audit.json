@@ -1,0 +1,35 @@
+{
+  "status": "existing V27 technical body proxy; no likeness or production gameplay approval",
+  "source_body_sha256": "f55408079127b9886a60c9fe73a1534539fae4ca461e3b3f4f9e7dc288244373",
+  "source_action_preserved": true,
+  "source_action_signature": "dd3bd361c3c32eb59979c5ce98ad881aec6398398bfae680250962477b3849c8",
+  "environment_objects_preserved": 446,
+  "body_frames": 101,
+  "walk_cycles": 4,
+  "actor_distance_m": 4.119998931884766,
+  "camera_and_body_checks": 101,
+  "camera_boom_m_range": [
+    3.033562262423503,
+    3.033562262423503
+  ],
+  "stance_intervals": 120,
+  "max_planted_foot_drift_m": 1.9073486328125e-06,
+  "proxy_mesh_height_m_range": [
+    1.6625020503997803,
+    1.7089120149612427
+  ],
+  "proxy_floor_clearance_m_range": [
+    0.009999895468354225,
+    0.010000014677643776
+  ],
+  "proxy_walking_eye_height_m_range": [
+    1.5695019960403442,
+    1.6159119606018066
+  ],
+  "limitations": [
+    "no final approved facial/clothing art or full-body skin",
+    "eye height measured walking proxy only; no terminal mount change",
+    "no dynamic skin/capsule collision, combat or final gameplay camera",
+    "video technical workbench shading, not photorealism"
+  ]
+}

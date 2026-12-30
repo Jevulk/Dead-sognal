@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "71feafecafea75d276c92c6ec499fbb3be6e5b74",
+  "source_blob": "6199077eed7a135f48c71e8937f683ac427160f4",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -14998,7 +14998,7 @@
       "scene_evidence_id": "M19-R6-02,03",
       "classification": "mission_specific",
       "status": "blocked",
-      "blocker": "R14 metric and browser smoke passed; R16 candidate powerhouse static collision footprints pass route and state regression; dynamic combat cover, full actor collision, physical device and production gameplay pending.",
+      "blocker": "R14 metric and browser smoke passed; R16 static footprint and R17 technical walk/camera tested; final approved likeness/skin, dynamic collision/combat, full runtime and physical device acceptance pending.",
       "feature": "DS-M19-PLAYABLE-01",
       "acceptance": "Test warning and subtitle order, unrestricted camera/movement, finite roster, exterior origin, protected NPC withdrawal, interior and permitted exterior play, and cleared access.",
       "assignment": {
@@ -15010,7 +15010,7 @@
       "test": {
         "id": "TEST-DS-M19-PLAYABLE-01",
         "state": "draft",
-        "method": "Planned scripted/manual graybox acceptance; measured-layout integrated mission logic regression; actual mobile browser smoke checks and saved scene preservation audit; candidate machinery footprint regression and saved mesh bounds checks",
+        "method": "Planned scripted/manual graybox acceptance; measured-layout integrated mission logic regression; actual mobile browser smoke checks and saved scene preservation audit; candidate machinery footprint regression and saved mesh bounds checks; R17 existing walk and baked camera static checks, independent saved-frame verification",
         "expected": "Test warning and subtitle order, unrestricted camera/movement, finite roster, exterior origin, protected NPC withdrawal, interior and permitted exterior play, and cleared access."
       },
       "evidence": [
@@ -15019,7 +15019,9 @@
         "development/m19-environment/saved-verification.json",
         "development/m19-powerhouse/test.cjs",
         "development/m19-powerhouse/navigation-audit.json",
-        "development/m19-powerhouse/saved-verification.json"
+        "development/m19-powerhouse/saved-verification.json",
+        "development/m19-character/saved-verification.json",
+        "development/m19-character/camera-test.py"
       ]
     },
     {

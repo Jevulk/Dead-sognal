@@ -1,0 +1,12 @@
+{
+  "status":"R17 character/camera technical candidate, not final appearance",
+  "source_body":"DEAD-SIGNAL-Jack-Anatomical-Left-Hand-v27.blend",
+  "body_action":"BODY_Walk",
+  "source_frames":[2,27],
+  "source_fps":25,
+  "cycle_displacement_m":1.04,
+  "cycles":4,
+  "route":{"start":[-23.45,-17.0],"forward":[1,0],"room":"P"},
+  "camera":{"boom_m":3.0,"shoulder_m":0.45,"height_m":2.17,"target_height_m":1.39,"radius_m":0.15,"step_m":0.10,"minimum_boom_m":0.50},
+  "constraints":["preserve original character asset and actions","preserve approved appearance references; technical body proxy only","camera and body candidate collision tests against unchanged R14/R16 geometry","no combat or new movement path authority","terminal eye-height calibration pending actual Jack standing mesh"]
+}

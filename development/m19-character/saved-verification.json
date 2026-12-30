@@ -1,0 +1,10 @@
+{
+  "frames_reopened": 101,
+  "preserved_walk_signature": "dd3bd361c3c32eb59979c5ce98ad881aec6398398bfae680250962477b3849c8",
+  "max_camera_position_error_m": 7.667446617493108e-07,
+  "planted_intervals": 120,
+  "max_planted_foot_drift_m": 1.9073486328125e-06,
+  "actor_displacement_m": 4.119998931884766,
+  "lens_mm": 26.0,
+  "status": "saved technical proxy checks passed; not production model, skinned mesh or live gameplay"
+}

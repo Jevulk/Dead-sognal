@@ -6,3 +6,5 @@ Candidate collision preview: run `python build-preview.py`, then `node test.cjs`
 Original non-musical 8-second machinery ambience: ambience.py (NumPy) creates PCM at 24 kHz, MP3 preview encoded with ffmpeg; loop boundary and peak tested in source PCM. No licensed sample, music, or paid service. Listening and spatial audio integration pending; do not represent as verified live audio.
 
 Previous R15 GitHub runs: mobile browser quality, command center snapshot refresh, canon synchronization and workflow preflight succeeded on be419725efee3acb38635da9049feba634f61d63. Live site publication is separate and not verified by snapshot job.
+
+R17 derivative: see [character and camera study](../m19-character/README.md). Existing source scene and candidate footprints unchanged.
