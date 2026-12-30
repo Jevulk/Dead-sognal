@@ -3680,6 +3680,22 @@
           "testing/m19-latest.spec.cjs"
         ]
       }
+    },
+    {
+      "id": "ENG-DS-HUMAN-ELI-01",
+      "title": "Implement required M7 Eli encounter and cross-mission memory",
+      "track": "A",
+      "priority": "P0",
+      "status": "blocked",
+      "requirement": "DS-HUMAN-ELI-01",
+      "requires": [],
+      "source": "development/eli-arc/README.md",
+      "test_id": "TEST-DS-HUMAN-ELI-01",
+      "code_target": "M7 authored scene and persistent campaign save; M19 continuity adapter",
+      "acceptance": "Test out-of-order safe/meet/farewell rejection, completion gate, retry/reload and M19 recognition, no fabricated history from missing/legacy data, and human/device scene acceptance.",
+      "action": "In Mission 7 Jack must meet eight-year-old Eli and his mother, help them reach the existing dispatch shelter and complete the goodbye before Mission 7 completion; persist the true encounter outcome across checkpoints and years. Optional 2045 age-11 Refuge callback; Mission 19 age-14 recognition and genuine gratitude follow earned history, supervised clue and player-only puzzle unchanged.",
+      "verification": "14 isolated history contract assertions; 9377 integrated mission assertions; 127 native canvas assertions and 24 camera cases. Browser syntax checked; no browser/device execution verified.",
+      "release": "not published"
     }
   ],
   "automation": {
@@ -3724,26 +3740,25 @@
         "date": "2026-12-30",
         "track": "game development",
         "mission": 19,
-        "stage": "R22e1 continuity and carrier sequencing implemented and locally tested; R22e2 protection/spatial gates open",
+        "stage": "R22e2a Eli arc owner lock and transport terminology clarification; contract tested",
         "last_verified_evidence": {
-          "source_head": "ecb4855a6e4dce7a8c300fd812f552642f77650a",
-          "scope": "Owner approved R22e correction direction; R22e1 isolated prototype implemented and independently tested; production and private publication pending.",
+          "source_head": "5d2d278140284d35e278190a4fde81c3f28b8367",
+          "scope": "Owner approved required M7 encounter and Eli arc; transport terminology correction authorized. Isolated state contract and M19 dialogue prototype tested; full M7/M19 implementation, browser, physical device and private publication pending.",
           "references": [
-            "development/m19-continuity/README.md",
-            "development/m19-continuity/test.cjs",
-            "development/m19-continuity/scene-acceptance.cjs",
-            "testing/m19-latest.spec.cjs"
+            "development/eli-arc/README.md",
+            "development/eli-arc/test.cjs",
+            "development/m19-continuity/test.cjs"
           ]
         },
-        "next_action": "R22e2 independently reconcile worker safe arrival and early-interception protection contract, I5 geometry and measured route scale; keep approved failure rules.",
+        "next_action": "R22e2b: reconcile worker actual safe arrival/early-interception protection and spatial gate; plan M7 authored staging, production save adapter and M17 evidence linkage.",
         "queued_actions": [
           "R22e2 protection and spatial gate closure.",
           "Refresh/publish combined private Command Center and original atlas; Mission 20 only after Mission 19 design closure."
         ],
         "blockers": [
-          "Production campaign history adapter and authored dialogue timing, actor presence and supervised safe arrival, dynamic protection/early-interception contract.",
-          "I5 and measured route calibration (665.3m candidate versus 300–450m working loop).",
-          "Real Chromium/WebKit execution, physical iPhone, final art/audio, private Command Center and original atlas republication."
+          "Production M7 encounter, actual safe arrival and save adapter; optional 2045 callback staging and age-consistent art.",
+          "M19 worker safe arrival, early-interception protection contract, I5 and measured route scale; real browser/iPhone, production and private publication.",
+          "M17 Ethan terminology reconciliation and M20 exact vehicle identification, evidence origin/schedule, vehicle/recorder design and recovery staging; no date or route changed."
         ],
         "owner_decision_required": false,
         "r22a_evidence": {
@@ -3771,6 +3786,19 @@
             "Production campaign history adapter and authored dialogue timing, actor presence and supervised safe arrival, dynamic protection/early-interception contract.",
             "I5 and measured route calibration (665.3m candidate versus 300–450m working loop).",
             "Real Chromium/WebKit execution, physical iPhone, final art/audio, private Command Center and original atlas republication."
+          ]
+        },
+        "eli_transport_r22e2a": {
+          "source": "development/eli-arc/README.md",
+          "decision": "DEC-ELI-ARC-TRANSPORT-20261230",
+          "status": "Owner approved required M7 encounter and Eli arc; transport terminology correction authorized. Isolated state contract and M19 dialogue prototype tested; full M7/M19 implementation, browser, physical device and private publication pending.",
+          "scope": "M7 2042 at existing dispatch shelter before established rest, M15-era 2045 optional Refuge/Walter callback, M19 2048 face-to-face recognition and supervised first clue. Existing geography, route, clue positions, failure rules, chronology and other optional arcs unchanged.",
+          "verification": "14 isolated history contract assertions; 9377 integrated mission assertions; 127 native canvas assertions and 24 camera cases. Browser syntax checked; no browser/device execution verified.",
+          "transport": "Medical transport vehicle is target; its onboard transfer recorder is evidence. Verified vehicle identification via Refuge after restored communications; precise number, provenance and schedule unresolved. No live family contact or facility reveal in M19.",
+          "remaining": [
+            "Production M7 encounter, actual safe arrival and save adapter; optional 2045 callback staging and age-consistent art.",
+            "M19 worker safe arrival, early-interception protection contract, I5 and measured route scale; real browser/iPhone, production and private publication.",
+            "M17 Ethan terminology reconciliation and M20 exact vehicle identification, evidence origin/schedule, vehicle/recorder design and recovery staging; no date or route changed."
           ]
         }
       }

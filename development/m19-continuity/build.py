@@ -27,4 +27,13 @@ change("case'talk':if(near(spots.walter)){say('Jack: And if we reconnect it, the
 change("s.link&&s.supply&&s.carrier&&Object.values(s.protected).every(Boolean)){beginDialogue('farewell','done')", "s.link&&s.supply&&Object.values(s.protected).every(Boolean)){beginDialogue('farewell','done')")
 change("+'/5.';$('notes')", "+'/5.';if(s.carrierJournal)$('journal').textContent+=' · Refuge reported a carrier match; identifier and destination not specified in this prototype.';$('notes')")
 change("window.m19test={state:", "window.m19test={setEliHistory,sceneLines:id=>copy(sceneLines(id)),state:")
+# Descriptive terminology: transport vehicle distinct from onboard recorder.
+change("Walter: Refuge has a match. A carrier ID.", "Walter: Refuge found a match. One of the medical transports.")
+change("Jack: They know where it's going?", "Jack: Do they know where it's headed?")
+change("Walter: Not yet. They've got the number. They want to talk to you.", "Walter: Not yet. They've confirmed the vehicle's identification. They want to talk to you.")
+change("Confirm the carrier lead and say goodbye", "Confirm the medical transport lead and say goodbye")
+change("Mission complete · Follow the carrier lead", "Mission complete · Follow the medical transport lead")
+change("Mission complete — return to Refuge and follow the carrier lead.", "Mission complete — return to Refuge and follow the medical transport lead.")
+change("authored carrier reference received", "authored medical transport reference received")
+change("Refuge reported a carrier match; identifier and destination not specified in this prototype.", "Refuge identified a medical transport vehicle; identification number and destination not specified in this prototype.")
 (root/'index.html').write_text(s)

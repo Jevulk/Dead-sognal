@@ -160,3 +160,9 @@ index,Mission,Cue,Speaker,Performance,Line,Approval
 159,19,"S04 Optional journal hint",Eli,"Prior written note; optional request","Start with the two bank marks Walter showed us.",Approved
 160,19,"S04 Optional journal hint",Eli,"Prior written note; optional request","Follow the engraved line. The marks facing each other should agree.",Approved
 161,19,"S04 Optional journal hint",Eli,"Prior written note; optional request","Check the little notches. A piece can fit but still be turned the wrong way.",Approved
+162,7,"Required Eli encounter at dispatch shelter","Eli's mother","Approach","We don't know where we're supposed to go.",Approved
+163,7,"Required Eli encounter at dispatch shelter","Jack","Approach","Come on. Let's get you somewhere safe.",Approved
+164,7,"Required Eli encounter at dispatch shelter","Eli","After actual safe arrival","Are you looking for somebody too?",Approved
+165,7,"Required Eli encounter at dispatch shelter","Jack","After actual safe arrival","My wife and daughter.",Approved
+166,7,"Required Eli encounter at dispatch shelter","Eli","After actual safe arrival","I hope you find them.",Approved
+167,7,"Required Eli encounter at dispatch shelter","Jack","After actual safe arrival","Thanks, buddy.",Approved

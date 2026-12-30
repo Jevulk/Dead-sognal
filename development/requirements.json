@@ -2558,7 +2558,10 @@
         "expected": "Develop optional human arcs from 2042 through recovery with recognizable faces, voices, personalities, age-appropriate changes, persistent memory of Jack's significant actions, believable geographic continuity, and later conversations/circumstances reflecting assistance.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [
+        "development/eli-arc/README.md"
+      ],
+      "reconciliation_note": "Explicit required Eli M7 encounter is sole exception to optional human arcs. Medical transport terminology per development/eli-arc/README.md; no production closure."
     },
     {
       "id": "DS-HUMAN-02-002",
@@ -15098,8 +15101,10 @@
         "development/m19-map/R22D_ACCEPTANCE.md",
         "development/m19-map/test.cjs",
         "development/m19-continuity/README.md",
-        "development/m19-continuity/test.cjs"
-      ]
+        "development/m19-continuity/test.cjs",
+        "development/eli-arc/README.md"
+      ],
+      "reconciliation_note": "Explicit required Eli M7 encounter is sole exception to optional human arcs. Medical transport terminology per development/eli-arc/README.md; no production closure."
     },
     {
       "id": "DS-M19-OPENING-01",
@@ -15205,6 +15210,35 @@
         "development/m19-map/R22D_ACCEPTANCE.md",
         "development/m19-map/test.cjs",
         "development/m19-map/terminal-acceptance.cjs"
+      ]
+    },
+    {
+      "id": "DS-HUMAN-ELI-01",
+      "source": "2026-12-30 owner lock",
+      "source_clause": "In Mission 7 Jack must meet eight-year-old Eli and his mother, help them reach the existing dispatch shelter and complete the goodbye before Mission 7 completion; persist the true encounter outcome across checkpoints and years. Optional 2045 age-11 Refuge callback; Mission 19 age-14 recognition and genuine gratitude follow earned history, supervised clue and player-only puzzle unchanged.",
+      "source_reference": "development/eli-arc/README.md",
+      "mission": 7,
+      "classification": "mission_specific",
+      "status": "blocked",
+      "blocker": "Isolated state contract tested; production scene/save integration, character art, choreography and human/device acceptance pending.",
+      "feature": "DS-HUMAN-ELI-01",
+      "acceptance": "Test out-of-order safe/meet/farewell rejection, completion gate, retry/reload and M19 recognition, no fabricated history from missing/legacy data, and human/device scene acceptance.",
+      "assignment": {
+        "id": "ENG-DS-HUMAN-ELI-01",
+        "state": "draft",
+        "action": "In Mission 7 Jack must meet eight-year-old Eli and his mother, help them reach the existing dispatch shelter and complete the goodbye before Mission 7 completion; persist the true encounter outcome across checkpoints and years. Optional 2045 age-11 Refuge callback; Mission 19 age-14 recognition and genuine gratitude follow earned history, supervised clue and player-only puzzle unchanged.",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-HUMAN-ELI-01",
+        "state": "draft",
+        "method": "isolated state and M19 integrated contract, planned runtime and device acceptance",
+        "expected": "Test out-of-order safe/meet/farewell rejection, completion gate, retry/reload and M19 recognition, no fabricated history from missing/legacy data, and human/device scene acceptance."
+      },
+      "evidence": [
+        "development/eli-arc/README.md",
+        "development/eli-arc/test.cjs",
+        "development/m19-continuity/test.cjs"
       ]
     }
   ],

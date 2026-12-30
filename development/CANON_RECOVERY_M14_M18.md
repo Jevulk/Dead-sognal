@@ -24,3 +24,6 @@ Automatic home transition after M17, elapsed seasons montage, Rosco/evidence wal
 - Atlas and Jack map must update simultaneously for bridge, tributary, roads, gates, Site Zero and mission markers; preserve discovery gating. No map edits in this evidence-only batch.
 - M19 Both Banks (2048) remains unapproved next mission review. Validate Hawthorne Dam geography before review.
 - Recover exact dialogue, scene IDs, source approvals, asset references, encounter counts and difficulty rules; reconcile all dependent artifacts under CANON_RECONCILIATION.md.
+
+
+**2026-12-30 owner lock and nomenclature clarification:** M7 2042 at existing dispatch shelter before established rest, M15-era 2045 optional Refuge/Walter callback, M19 2048 face-to-face recognition and supervised first clue. Existing geography, route, clue positions, failure rules, chronology and other optional arcs unchanged. Medical transport vehicle is target; its onboard transfer recorder is evidence. Verified vehicle identification via Refuge after restored communications; precise number, provenance and schedule unresolved. No live family contact or facility reveal in M19. Earlier historical terminology remains provenance only. See development/eli-arc/README.md.

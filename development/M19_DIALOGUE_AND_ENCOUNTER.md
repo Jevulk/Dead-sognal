@@ -48,3 +48,6 @@ Logical flag order: arrived → inspected → valid threat warning → Watcher d
 
 
 **R11 owner-approved wall mount:** Existing D terminal becomes wall-mounted at standing Jack eye level (generic proxy 1.65m, calibrated actual model pending); use anchor relocated within D, BANK B plaque remains beside I3. No changes to nine token locations, dialogue narrative, doors, atlas or geography. See development/m19-physical/README.md.
+
+
+**2026-12-30 owner lock and nomenclature clarification:** M7 2042 at existing dispatch shelter before established rest, M15-era 2045 optional Refuge/Walter callback, M19 2048 face-to-face recognition and supervised first clue. Existing geography, route, clue positions, failure rules, chronology and other optional arcs unchanged. Medical transport vehicle is target; its onboard transfer recorder is evidence. Verified vehicle identification via Refuge after restored communications; precise number, provenance and schedule unresolved. No live family contact or facility reveal in M19. Earlier historical terminology remains provenance only. See development/eli-arc/README.md.

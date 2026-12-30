@@ -171,7 +171,8 @@
         "DS-SCENE-M07-E03",
         "DS-SCENE-M07-E04",
         "DS-SCENE-M07-E05",
-        "DS-SCENE-M07-E06"
+        "DS-SCENE-M07-E06",
+        "DS-HUMAN-ELI-01"
       ],
       "test_ids": [
         "TEST-DS-DIALOGUE-006",
@@ -182,10 +183,12 @@
         "TEST-DS-SCENE-M07-E03",
         "TEST-DS-SCENE-M07-E04",
         "TEST-DS-SCENE-M07-E05",
-        "TEST-DS-SCENE-M07-E06"
+        "TEST-DS-SCENE-M07-E06",
+        "TEST-DS-HUMAN-ELI-01"
       ],
       "gap": "Power puzzle, partial recording/replay and paper dependency need atomic tests.",
-      "execution": "not verified"
+      "execution": "not verified",
+      "eli_history_contract": "development/eli-arc/README.md"
     },
     {
       "mission": 8,
@@ -1228,6 +1231,19 @@
         "Production campaign history adapter and authored dialogue timing, actor presence and supervised safe arrival, dynamic protection/early-interception contract.",
         "I5 and measured route calibration (665.3m candidate versus 300–450m working loop).",
         "Real Chromium/WebKit execution, physical iPhone, final art/audio, private Command Center and original atlas republication."
+      ]
+    },
+    "eli_transport_r22e2a": {
+      "source": "development/eli-arc/README.md",
+      "decision": "DEC-ELI-ARC-TRANSPORT-20261230",
+      "status": "Owner approved required M7 encounter and Eli arc; transport terminology correction authorized. Isolated state contract and M19 dialogue prototype tested; full M7/M19 implementation, browser, physical device and private publication pending.",
+      "scope": "M7 2042 at existing dispatch shelter before established rest, M15-era 2045 optional Refuge/Walter callback, M19 2048 face-to-face recognition and supervised first clue. Existing geography, route, clue positions, failure rules, chronology and other optional arcs unchanged.",
+      "verification": "14 isolated history contract assertions; 9377 integrated mission assertions; 127 native canvas assertions and 24 camera cases. Browser syntax checked; no browser/device execution verified.",
+      "transport": "Medical transport vehicle is target; its onboard transfer recorder is evidence. Verified vehicle identification via Refuge after restored communications; precise number, provenance and schedule unresolved. No live family contact or facility reveal in M19.",
+      "remaining": [
+        "Production M7 encounter, actual safe arrival and save adapter; optional 2045 callback staging and age-consistent art.",
+        "M19 worker safe arrival, early-interception protection contract, I5 and measured route scale; real browser/iPhone, production and private publication.",
+        "M17 Ethan terminology reconciliation and M20 exact vehicle identification, evidence origin/schedule, vehicle/recorder design and recovery staging; no date or route changed."
       ]
     }
   }

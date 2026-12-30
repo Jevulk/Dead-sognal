@@ -24,6 +24,7 @@ jobs:
           node testing/check_shelter_visual.cjs
           node testing/check_depot_route.cjs
           node development/m19-map/test.cjs
+          node development/eli-arc/test.cjs
           node development/m19-continuity/test.cjs
           node development/m19-map/map-test.cjs
           node development/m19-map/terminal-acceptance.cjs

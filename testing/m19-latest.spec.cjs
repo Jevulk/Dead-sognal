@@ -67,7 +67,7 @@ test('M19 R22e1 latest prototype: real controls, native browser canvas, complete
   return {done:t.state().stage,carrierPremature,ring:t.ringState(),history:t.state().history};
  },solution[0]);
  expect(result.done).toBe('done');expect(result.ring).toBe('hidden');
- expect(result.history.some(x=>x.includes('Refuge has a match. A carrier ID.'))).toBe(true);
+ expect(result.history.some(x=>x.includes('Refuge found a match. One of the medical transports.'))).toBe(true);
  expect(result.carrierPremature).toBe(false);
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1)).toBe(true);
  expect(errors).toEqual([]);
