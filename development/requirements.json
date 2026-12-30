@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "7287600e530d07f5960d286705ca27b91a08e4bc",
+  "source_blob": "2a6155f2a6c682d83636cedfca5ab85e23786b1b",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -14998,7 +14998,7 @@
       "scene_evidence_id": "M19-R6-02,03",
       "classification": "mission_specific",
       "status": "blocked",
-      "blocker": "R19 all-nine-slot candidate skeletal actions and timed mission graybox tested; final skin/likeness, full mesh collision, all starting-angle and inventory transitions, skeletal runtime playback, human and physical device acceptance pending.",
+      "blocker": "R20 isolated living environment and timed mission state tested; final skinned/photoreal assets, dynamic collision, skeletal runtime playback, production choreography/audio, human and physical device acceptance pending.",
       "feature": "DS-M19-PLAYABLE-01",
       "acceptance": "Test warning and subtitle order, unrestricted camera/movement, finite roster, exterior origin, protected NPC withdrawal, interior and permitted exterior play, and cleared access.",
       "assignment": {
@@ -15010,7 +15010,7 @@
       "test": {
         "id": "TEST-DS-M19-PLAYABLE-01",
         "state": "draft",
-        "method": "Planned scripted/manual graybox acceptance; measured-layout integrated mission logic regression; actual mobile browser smoke checks and saved scene preservation audit; candidate machinery footprint regression and saved mesh bounds checks; R17 existing walk and baked camera static checks, independent saved-frame verification; R18 reopened full-body contact and isolated existing-engine event adapter checks; R19 reopened 29 action clips and 260 exact-script timed mission assertions",
+        "method": "Planned scripted/manual graybox acceptance; measured-layout integrated mission logic regression; actual mobile browser smoke checks and saved scene preservation audit; candidate machinery footprint regression and saved mesh bounds checks; R17 existing walk and baked camera static checks, independent saved-frame verification; R18 reopened full-body contact and isolated existing-engine event adapter checks; R19 reopened 29 action clips and 260 exact-script timed mission assertions; R20 exact-script 260 mission assertions and render-only presence/audio state checks",
         "expected": "Test warning and subtitle order, unrestricted camera/movement, finite roster, exterior origin, protected NPC withdrawal, interior and permitted exterior play, and cleared access."
       },
       "evidence": [
@@ -15025,7 +15025,9 @@
         "development/m19-fullbody/saved-verification.json",
         "development/m19-fullbody/bridge-test.cjs",
         "development/m19-terminal-motion/saved-verification.json",
-        "development/m19-terminal-motion/test.cjs"
+        "development/m19-terminal-motion/test.cjs",
+        "development/m19-living/presence-test.cjs",
+        "development/m19-living/test.cjs"
       ]
     },
     {
@@ -15149,7 +15151,7 @@
       "scene_evidence_id": null,
       "classification": "mission_specific",
       "status": "blocked",
-      "blocker": "R19 all-nine-slot candidate skeletal actions and timed mission graybox tested; final skin/likeness, full mesh collision, all starting-angle and inventory transitions, skeletal runtime playback, human and physical device acceptance pending.",
+      "blocker": "R20 isolated living environment and timed mission state tested; final skinned/photoreal assets, dynamic collision, skeletal runtime playback, production choreography/audio, human and physical device acceptance pending.",
       "feature": "DS-M19-PUZZLE-02",
       "acceptance": "Verify nine unique discoverable tokens in mapped props, precise sequence/orientation, no validation while off, red on incorrect/incomplete power-on, green only on valid power-on, manual retry, no auto-placement or hint solution, two-way acknowledgment, preserved checkpoint/mission/map gates; human difficulty, physical UI and production acceptance pending. Verify wall mounting, eye-height calibration, clear door and standing interaction, independent plaque, prop and map parity.",
       "assignment": {
@@ -15161,7 +15163,7 @@
       "test": {
         "id": "TEST-DS-M19-PUZZLE-02",
         "state": "draft",
-        "method": "Integrated logic, terminal and metric navigation checks; planned actual device/game acceptance; independent saved-file skeletal grip/seat/rotation test; switch detent, interruption, input lock and ack tests; measured-layout integrated mission logic regression; R18 reopened full-body contact and isolated existing-engine event adapter checks; R19 reopened 29 action clips and 260 exact-script timed mission assertions",
+        "method": "Integrated logic, terminal and metric navigation checks; planned actual device/game acceptance; independent saved-file skeletal grip/seat/rotation test; switch detent, interruption, input lock and ack tests; measured-layout integrated mission logic regression; R18 reopened full-body contact and isolated existing-engine event adapter checks; R19 reopened 29 action clips and 260 exact-script timed mission assertions; R20 exact-script 260 mission assertions and render-only presence/audio state checks",
         "expected": "Verify nine unique discoverable tokens in mapped props, precise sequence/orientation, no validation while off, red on incorrect/incomplete power-on, green only on valid power-on, manual retry, no auto-placement or hint solution, two-way acknowledgment, preserved checkpoint/mission/map gates; human difficulty, physical UI and production acceptance pending. Verify wall mounting, eye-height calibration, clear door and standing interaction, independent plaque, prop and map parity."
       },
       "evidence": [
@@ -15171,7 +15173,9 @@
         "development/m19-fullbody/saved-verification.json",
         "development/m19-fullbody/bridge-test.cjs",
         "development/m19-terminal-motion/saved-verification.json",
-        "development/m19-terminal-motion/test.cjs"
+        "development/m19-terminal-motion/test.cjs",
+        "development/m19-living/presence-test.cjs",
+        "development/m19-living/test.cjs"
       ]
     }
   ],
