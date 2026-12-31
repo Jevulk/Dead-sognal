@@ -1,7 +1,7 @@
 const {test,expect}=require('@playwright/test');
 const data=require('../development/m19-terminal/terminal.json'),engine=require('../development/m19-terminal/engine.js')(data);
 const solution=engine.solve(); // test-only independent solver; never in the player-facing interface.
-test('M19 R22e1 latest prototype: real controls, native browser canvas, complete mission state and map parity',async({page})=>{
+test('M19 R22e2 latest prototype: real controls, native browser canvas, complete mission state and map parity',async({page})=>{
  test.setTimeout(90000);
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto('/development/m19-continuity/index.html');
@@ -35,8 +35,8 @@ test('M19 R22e1 latest prototype: real controls, native browser canvas, complete
   t.death('Eli');assert(t.state().failed,'protected death');t.restore();assert(t.state().watcher&&t.state().stage==='warning','pre-event restore');
   for(let i=0;i<6;i++)t.warnStep();assert(t.state().watcherDestroyedBy==='Sentinel 1','destruction attribution');t.encounterTick(60);
   assert(t.encounterState().observer===null&&t.state().enemy.filter(Boolean).length===3,'observer independent');
-  for(let e of t.roster){go(e.x,e.y);t.action()}assert(t.state().stage==='after','protect gate');
-  go(...t.positions.shelter);for(let i=0;i<800;i++)t.presenceTick(.05);
+  for(let e of t.roster){go(e.x,e.y);t.action()}assert(t.state().stage==='combat'&&!t.protectionStatus().ready,'early clearance must not complete protection');
+  go(...t.positions.shelter);t.action();assert(!t.state().dialogue,'no early postbattle dialogue');for(let i=0;i<1000&&t.state().stage==='combat';i++)t.presenceTick(.05);assert(t.state().stage==='after'&&t.protectionStatus().ready,'physical shelter arrival gate');
   return {view:t.view3DState(),ring:t.ringState()};
  });
  expect(first.view.available).toBe(true);expect(first.ring).toBe('hidden');

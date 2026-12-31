@@ -41,4 +41,35 @@ replace("begin();go(-65.5,0);", `for(const prior of ['unknown','met','helped']){
  t.reset();eq(t.setEliHistory(prior),true);begin();eq(state().history.some(x=>x==='Eli: Jack?'),prior!=='unknown');eq(state().history.some(x=>x.includes('this is Eli')),prior==='unknown');eq(t.sceneLines('supplies').some(x=>x.includes('my mom was scared')),prior==='helped');eq(t.setEliHistory('unknown'),false);
 }t.reset();t.action();finish();go(...t.positions.workerA);t.action();eq(state().dialogue.id,'workerBrief');finish();eq(state().workerBriefed,true);eq(state().committed,false);t.action();eq(state().dialogue,null);t.reset();eq(t.setEliHistory('bad'),false);let arc=require('../eli-arc/history.cjs'),prior=arc.initial();for(let e of ['meet','reachSafety','farewell'])prior=arc.transition(prior,e);eq(arc.canFinishM7(prior),true);eq(t.setEliHistory(arc.historyForM19(JSON.parse(JSON.stringify(prior)))),true);begin();eq(state().history.includes('Eli: Jack?'),true);go(-65.5,0);`);
 replace("finish();eq(state().carrier,true);eq(state().supply,true);t.action();eq(state().completed,false);", "finish();eq(state().carrier,false);eq(state().carrierJournal,null);eq(state().supply,true);t.death('Jack');t.restore();eq(state().carrier,false);t.action();eq(state().carrier,true);eq(state().carrierJournal.source,'Refuge');eq(state().carrierJournal.identifier,null);eq(state().history.at(-1),'Walter: Refuge found a match. One of the medical transports.');t.death('Jack');t.restore();eq(state().carrier,true);eq(state().dialogue.id,'farewell');eq(state().completed,false);");
+// R22e2: both event orders, real position samples, no false confirmation/checkpoint or snap.
+replace("for(let e of t.roster){go(e.x,e.y);t.action()}eq(state().stage,'after');eq(t.ringState(),'hidden');", `
+function clearThreats(){for(let e of t.roster){go(e.x,e.y);t.action()}eq(state().enemy.some(Boolean),false)}
+function restartWarning(){eq(state().stage,'warning');eq(state().watcher,true);eq(state().enemy.every(Boolean),true);eq(t.protectionStatus().ready,false);for(let i=0;i<6;i++)t.warnStep();t.encounterTick(60);eq(state().stage,'combat')}
+function advanceShelter(){
+ let prior=t.presenceState(),frames=0;
+ for(;frames<1000&&!['Walter','Eli','Worker A','Worker B'].every(n=>t.protectionStatus()[n]);frames++){
+  t.presenceTick(.05);let next=t.presenceState();
+  for(let n of ['Walter','Eli','Worker A','Worker B']){
+   let a=prior.actors[n].pos,b=next.actors[n].pos;
+   eq(t.walkable(...b),true);eq(Math.hypot(a[0]-b[0],a[1]-b[1])<=.1050001,true,'no teleport '+n);
+  }
+  eq(next.resyncs,prior.resyncs,'no visual snap during evacuation');prior=next;
+ }
+ eq(frames>0&&frames<1000,true,'physical shelter arrival');return frames;
+}
+clearThreats();eq(state().stage,'combat');eq(t.protectionStatus().ready,false);eq(t.protectionStatus().threatsCleared,true);eq(t.protectionStatus()['Worker B'],true);eq(t.ringState(),'hidden');
+go(...t.positions.shelter);t.action();eq(state().dialogue,null);eq(state().stage,'combat');eq(nodes.get('objective').textContent,'Protect Walter and Eli');eq(nodes.get('action').disabled,true);eq(t.view3DState().available,false);
+let beforeWait=JSON.stringify(t.presenceState().actors);for(let i=0;i<10;i++)t.action();eq(JSON.stringify(t.presenceState().actors),beforeWait);eq(state().history.some(x=>x.includes('Access secured')),false);
+t.death('Eli');eq(state().failed,true);t.presenceTick(.1);eq(t.protectionStatus().ready,false);t.restore();restartWarning();
+clearThreats();go(-65.5,0);t.move(-1,0);eq(state().failed,true);t.restore();restartWarning();
+let frames=advanceShelter();eq(state().stage,'combat');eq(t.protectionStatus().threatsCleared,false);eq(t.protectionStatus().ready,false);go(...t.positions.shelter);t.action();eq(state().dialogue,null);
+t.death('Worker A');eq(state().failed,false);clearThreats();eq(state().stage,'after');eq(t.protectionStatus().ready,true);t.reset();begin();t.action();finish();restartWarning();
+clearThreats();go(...t.positions.shelter);eq(state().stage,'combat');let fastFrames=advanceShelter();eq(frames,fastFrames);eq(state().stage,'after');eq(t.protectionStatus().ready,true);eq(nodes.get('action').disabled,false);eq(state().history.filter(x=>x.includes('Access secured')).length,1);eq(t.ringState(),'hidden');
+let confirmed=t.presenceState();t.death('Jack');t.restore();eq(state().stage,'after');eq(state().enemy.some(Boolean),false);eq(state().watcher,false);eq(t.protectionStatus().ready,true);
+for(let n of ['Walter','Eli','Worker A','Worker B'])eq(JSON.stringify(t.presenceState().actors[n].pos),JSON.stringify(confirmed.actors[n].pos));
+let beforeDialogue=t.presenceState().resyncs;t.action();eq(state().dialogue.id,'postbattle');eq(t.presenceState().resyncs,beforeDialogue);finish();eq(state().stage,'tag');
+// Re-enter original inherited walkthrough at C2 for unchanged downstream coverage.
+t.death('Jack');t.restore();eq(state().stage,'after');
+console.log('Shelter paths reached in '+fastFrames+' physical 50 ms steps; early-clear and arrival-first orders checked.');
+`);
 const file=path.join(__dirname,'test.cjs'),m=new Module(file,module);m.filename=file;m.paths=module.paths;m._compile(source,file);

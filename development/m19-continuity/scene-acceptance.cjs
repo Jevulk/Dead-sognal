@@ -17,7 +17,7 @@ function finish(){for(let i=0;i<40&&state().dialogue;i++)t.action();eq(state().d
 function advance(n){for(let i=0;i<n;i++)t.presenceTick(.05)}
 function snap(name){if(process.env.M19_SAVE_PREVIEWS==='1')fs.writeFileSync(path.join(__dirname,name+'.png'),surfaces.postbattleCanvas.toBuffer('image/png'))}
 eq(t.view3DState().available,false);eq(t.view3DState().active,false);t.action();finish();go(...t.positions.walter);t.action();finish();t.action();finish();for(let i=0;i<6;i++)t.warnStep();
-t.encounterTick(60);for(let e of t.roster){go(e.x,e.y);t.action()}eq(state().stage,'after');go(-37.5,-30);advance(800);eq(t.view3DState().available,true);let prev=JSON.stringify(state());nodes.get('view3D').click();eq(t.view3DState().active,true);eq(JSON.stringify(state()),prev);snap('01-entry');
+t.encounterTick(60);for(let e of t.roster){go(e.x,e.y);t.action()}eq(state().stage,'combat');eq(t.protectionStatus().ready,false);advance(1000);eq(state().stage,'after');eq(t.protectionStatus().ready,true);go(-37.5,-30);advance(800);eq(t.view3DState().available,true);let prev=JSON.stringify(state());nodes.get('view3D').click();eq(t.view3DState().active,true);eq(JSON.stringify(state()),prev);snap('01-entry');
 let start=state().pos;t.move(-.25,0);advance(1);ok(Math.abs(state().pos.x-(start.x-.25))<1e-6);eq(t.view3DState().active,true);
 go(-38.5,-29.5);t.action();eq(state().dialogue.id,'postbattle');advance(10);vm.runInContext('paint()',sandbox);snap('02-eli');
 prev=JSON.stringify(state());nodes.get('orbitLeft').click();eq(JSON.stringify(state()),prev);snap('03-orbit');

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "4a38f30d3bb33e28b69a6e6fcaea333146fa93db",
+  "source_blob": "5bf2f0a0ec6bd8b4ef59d2c7a24aebcd1eadb9dd",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -15001,7 +15001,7 @@
       "scene_evidence_id": "M19-R6-02,03",
       "classification": "mission_specific",
       "status": "blocked",
-      "blocker": "R21 local 3D postbattle view and existing mission state tested; final skinned/photoreal assets, dynamic collision, production choreography/audio, complete skeletal runtime and physical-device acceptance pending.",
+      "blocker": "R21 local 3D postbattle view and existing mission state tested; final skinned/photoreal assets, dynamic collision, production choreography/audio, complete skeletal runtime and physical-device acceptance pending. R22e2 isolated arrival gate now implemented/tested; production and browser/device acceptance still open.",
       "feature": "DS-M19-PLAYABLE-01",
       "acceptance": "Test warning and subtitle order, unrestricted camera/movement, finite roster, exterior origin, protected NPC withdrawal, interior and permitted exterior play, and cleared access. Protection completion is permitted only when finite ground threats are cleared, Jack/Walter/Eli survive, Walter/Eli/Worker A physically reach their existing E2 shelter anchors via collision-checked paths, and Worker B remains available in the safe far-bank vestibule. Before these conditions, keep the protection objective active and prevent postbattle dialogue/C2; do not teleport actors, impose a wait timer, add a worker death failure, or require pursuing a retreating Observer. Verify fast threat-clear before arrival, normal arrival, Jack waiting at shelter, protected-person death or site departure before C2, and checkpoint retry.",
       "assignment": {
@@ -15013,7 +15013,7 @@
       "test": {
         "id": "TEST-DS-M19-PLAYABLE-01",
         "state": "draft",
-        "method": "Planned scripted/manual graybox acceptance; measured-layout integrated mission logic regression; actual mobile browser smoke checks and saved scene preservation audit; candidate machinery footprint regression and saved mesh bounds checks; R17 existing walk and baked camera static checks, independent saved-frame verification; R18 reopened full-body contact and isolated existing-engine event adapter checks; R19 reopened 29 action clips and 260 exact-script timed mission assertions; R20 exact-script 260 mission assertions and render-only presence/audio state checks; R21 native 3D canvas and exact postbattle gameplay state checks; R22b finite road contact and warning/destruction state, checkpoint and sampled clearance checks",
+        "method": "Planned scripted/manual graybox acceptance; measured-layout integrated mission logic regression; actual mobile browser smoke checks and saved scene preservation audit; candidate machinery footprint regression and saved mesh bounds checks; R17 existing walk and baked camera static checks, independent saved-frame verification; R18 reopened full-body contact and isolated existing-engine event adapter checks; R19 reopened 29 action clips and 260 exact-script timed mission assertions; R20 exact-script 260 mission assertions and render-only presence/audio state checks; R21 native 3D canvas and exact postbattle gameplay state checks; R22b finite road contact and warning/destruction state, checkpoint and sampled clearance checks; R22e2 exact script arrival order and C2 recovery plus native canvas",
         "expected": "Test warning and subtitle order, unrestricted camera/movement, finite roster, exterior origin, protected NPC withdrawal, interior and permitted exterior play, and cleared access. Protection completion is permitted only when finite ground threats are cleared, Jack/Walter/Eli survive, Walter/Eli/Worker A physically reach their existing E2 shelter anchors via collision-checked paths, and Worker B remains available in the safe far-bank vestibule. Before these conditions, keep the protection objective active and prevent postbattle dialogue/C2; do not teleport actors, impose a wait timer, add a worker death failure, or require pursuing a retreating Observer. Verify fast threat-clear before arrival, normal arrival, Jack waiting at shelter, protected-person death or site departure before C2, and checkpoint retry."
       },
       "evidence": [
@@ -15037,7 +15037,9 @@
         "development/m19-encounter/README.md",
         "development/m19-map/R22D_ACCEPTANCE.md",
         "development/m19-map/test.cjs",
-        "development/m19-map/scene-acceptance.cjs"
+        "development/m19-map/scene-acceptance.cjs",
+        "development/m19-continuity/safe-arrival-evidence.json",
+        "development/m19-continuity/test.cjs"
       ]
     },
     {
@@ -15049,7 +15051,7 @@
       "scene_evidence_id": "M19-R6-04,05,10",
       "classification": "mission_specific",
       "status": "blocked",
-      "blocker": "R14 integrated measured-layout logic tested; browser/device, production animation and gameplay, final collision and human acceptance pending.",
+      "blocker": "R14 integrated measured-layout logic tested; browser/device, production animation and gameplay, final collision and human acceptance pending. R22e2 isolated arrival gate now implemented/tested; production and browser/device acceptance still open.",
       "feature": "DS-M19-FAILURE-01",
       "acceptance": "Test precommit free exploration, both-bank movement, all outer exits before and after completion, each actor death separately, checkpoint persistence, and nonlethal wrong puzzle retries.",
       "assignment": {
@@ -15061,7 +15063,7 @@
       "test": {
         "id": "TEST-DS-M19-FAILURE-01",
         "state": "draft",
-        "method": "Planned scripted/manual graybox acceptance; measured-layout integrated mission logic regression",
+        "method": "Planned scripted/manual graybox acceptance; measured-layout integrated mission logic regression; R22e2 exact script arrival order and C2 recovery plus native canvas",
         "expected": "Test precommit free exploration, both-bank movement, all outer exits before and after completion, each actor death separately, checkpoint persistence, and nonlethal wrong puzzle retries."
       },
       "evidence": [
@@ -15069,7 +15071,8 @@
         "development/m19-map/R22D_ACCEPTANCE.md",
         "development/m19-map/test.cjs",
         "development/m19-continuity/README.md",
-        "development/m19-continuity/test.cjs"
+        "development/m19-continuity/test.cjs",
+        "development/m19-continuity/safe-arrival-evidence.json"
       ]
     },
     {
@@ -15147,7 +15150,7 @@
       "scene_evidence_id": null,
       "classification": "mission_specific",
       "status": "blocked",
-      "blocker": "R14 integrated measured-layout logic tested; browser/device, production animation and gameplay, final collision and human acceptance pending.",
+      "blocker": "R14 integrated measured-layout logic tested; browser/device, production animation and gameplay, final collision and human acceptance pending. R22e2 isolated arrival gate now implemented/tested; production and browser/device acceptance still open.",
       "feature": "DS-M19-OBJECTIVE-02",
       "acceptance": "Test no premature objective or ring, same shared anchor and stage in both map consumers, precise local marker after discovery, and removal after verified link; preserve unchanged geography and checkpoint rules.",
       "assignment": {
@@ -15159,7 +15162,7 @@
       "test": {
         "id": "TEST-DS-M19-OBJECTIVE-02",
         "state": "draft",
-        "method": "Isolated logic harness and planned human/device acceptance; measured-layout integrated mission logic regression; R22c shared objective policy, exact integrated map UI state, original private Atlas-137 patch mock-DOM and source artwork verification",
+        "method": "Isolated logic harness and planned human/device acceptance; measured-layout integrated mission logic regression; R22c shared objective policy, exact integrated map UI state, original private Atlas-137 patch mock-DOM and source artwork verification; R22e2 exact script arrival order and C2 recovery plus native canvas",
         "expected": "Test no premature objective or ring, same shared anchor and stage in both map consumers, precise local marker after discovery, and removal after verified link; preserve unchanged geography and checkpoint rules."
       },
       "evidence": [
@@ -15170,7 +15173,8 @@
         "development/m19-map/README.md",
         "development/m19-map/R22D_ACCEPTANCE.md",
         "development/m19-continuity/README.md",
-        "development/m19-continuity/test.cjs"
+        "development/m19-continuity/test.cjs",
+        "development/m19-continuity/safe-arrival-evidence.json"
       ]
     },
     {

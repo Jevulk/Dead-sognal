@@ -3159,7 +3159,7 @@
       "code_target": "isolated M19 graybox and future authored mission runtime; no existing game edit",
       "acceptance": "Test warning and subtitle order, unrestricted camera/movement, finite roster, exterior origin, protected NPC withdrawal, interior and permitted exterior play, and cleared access. Protection completion is permitted only when finite ground threats are cleared, Jack/Walter/Eli survive, Walter/Eli/Worker A physically reach their existing E2 shelter anchors via collision-checked paths, and Worker B remains available in the safe far-bank vestibule. Before these conditions, keep the protection objective active and prevent postbattle dialogue/C2; do not teleport actors, impose a wait timer, add a worker death failure, or require pursuing a retreating Observer. Verify fast threat-clear before arrival, normal arrival, Jack waiting at shelter, protected-person death or site departure before C2, and checkpoint retry.",
       "action": "During the Hawthorne Dam walk-and-talk, the road-origin Watcher warning and destruction occur in real time with continued player control; finite Ascended forces advance into the powerhouse while Walter and the boy take shelter.",
-      "verification": "Prototype gap confirmed in source: last enemy currently advances stage without checking actor arrival; implementation and acceptance pending.",
+      "verification": "R22e2 protection implementation: 18,653 exact embedded-script assertions, 130 native canvas assertions (24 camera cases), 403 map and 2,416 terminal-engine assertions plus 87 legacy terminal checks; 510 × 50 ms sampled shelter-path steps (25.5 simulated seconds, not a fixed wait). Actual E2 arrival for Walter/Eli/Worker A, Worker B at DV, finite ground clearance and protected survival jointly gate C2/postbattle; fast threats-first and arrival-first tested, no teleport on sampled evacuation, no new worker-death failure, pre-C2 death/abandonment restore warning and C2 restore preserves committed outcome. Updated browser spec syntax checked; local Chromium wrapper lacks executable; real browser/device, dynamic combat/actor collision, later dialogue choreography, production assets and private publication remain open. Prior narrative-first workflows all succeeded. No changes to approved layout, atlas, token art/solution, chronology, or dialogue.",
       "release": "not published",
       "prototype_evidence": {
         "status": "isolated interaction prototype logic-tested; not game runtime",
@@ -3285,6 +3285,46 @@
           "development/m19-map/scene-acceptance.cjs",
           "testing/m19-latest.spec.cjs"
         ]
+      },
+      "safe_arrival_r22e2": {
+        "status": "prototype logic and native canvas tested; production/browser/device pending",
+        "base": "b4f7d195898c49d349d69ae1e2f6059514d0b8ea",
+        "implementation": "development/m19-continuity/index.html",
+        "generator": "development/m19-continuity/build.py",
+        "tests": [
+          "development/m19-continuity/test.cjs",
+          "development/m19-continuity/scene-acceptance.cjs",
+          "testing/m19-latest.spec.cjs"
+        ],
+        "checks": {
+          "integratedAssertions": 18653,
+          "nativeCanvasAssertions": 130,
+          "cameraCases": 24,
+          "mapAssertions": 403,
+          "terminalAssertions": 2416,
+          "terminalLegacyAssertions": 87,
+          "evacuationFramesAt50ms": 510,
+          "evacuationSimulationSeconds": 25.5
+        },
+        "cases": [
+          "ground-clear before workers arrive",
+          "actors arrive before final hostile resolved",
+          "Worker B at original DV anchor",
+          "pre-C2 Eli death restores warning",
+          "leaving site before C2 restores warning",
+          "C2 recovery preserves committed threat outcome and actor positions",
+          "no premature objective or dialogue",
+          "no teleport during sampled evacuation",
+          "no new worker-death failure",
+          "full inherited puzzle and farewell walkthrough"
+        ],
+        "limitations": [
+          "Abstract machine neutralization, no production collision/combat",
+          "Movement path times are proxy simulation measurements, not fixed gameplay waits",
+          "Native canvas uses mock DOM; local Chromium wrapper missing actual executable; updated real-browser spec syntax checked only",
+          "Post-shelter actor choreography outside this gate, campaign save integration, I5/route scale, final art/audio, published game and live private Command Center not verified"
+        ],
+        "priorWorkflows": "Previous narrative-first commit's canon, preflight, Command Center refresh, mobile gate all completed successfully."
       }
     },
     {

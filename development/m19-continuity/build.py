@@ -36,4 +36,41 @@ change("Mission complete · Follow the carrier lead", "Mission complete · Follo
 change("Mission complete — return to Refuge and follow the carrier lead.", "Mission complete — return to Refuge and follow the medical transport lead.")
 change("authored carrier reference received", "authored medical transport reference received")
 change("Refuge reported a carrier match; identifier and destination not specified in this prototype.", "Refuge identified a medical transport vehicle; identification number and destination not specified in this prototype.")
+
+# R22e2: protection safety is driven by actual authored actor arrival, not dialogue snapping.
+change("// R20 render-only presentation, no authoring of new canonical locations or gameplay state.", "// R22e2: existing collision-checked actor paths; arrival is authoritative for the protection gate.")
+change("let required=id==='postbattle'?['Walter','Eli','Worker A']:id==='bench'?", "let required=id==='bench'?")
+change("function snapshot(){return JSON.parse(JSON.stringify({actors,jack,time,resyncs}))}\n return {reset,tick,snapshot,paths}", """function shelterStatus(){
+  const arrived=(name,goal,roomId)=>{
+   const c=actors[name],room=g.rooms.find(r=>r.id===roomId);
+   if(!c||!room||!goal)return false;
+   const [x,y]=c.pos,[x0,y0,x1,y1]=room.rect;
+   return c.index>=c.route.length&&c.delay<=0&&dist(c.pos,goal)<=.02&&x>=x0&&x<=x1&&y>=y0&&y<=y1&&walkable(x,y);
+  };
+  const status={Walter:arrived('Walter',shelter.Walter,'E2'),Eli:arrived('Eli',shelter.Eli,'E2'),'Worker A':arrived('Worker A',shelter['Worker A'],'E2'),'Worker B':arrived('Worker B',wB.home,'DV')};
+  return {...status,ready:Object.values(status).every(Boolean)};
+ }
+ function snapshot(){return JSON.parse(JSON.stringify({actors,jack,time,resyncs}))}
+ return {reset,tick,snapshot,paths,shelterStatus}""")
+change("function action(){if(powerBusy()", """function protectionStatus(){
+ const people=presence.shelterStatus(),threatsCleared=!s.enemy.some(Boolean),survivors=Object.values(s.protected).every(Boolean);
+ return {...people,threatsCleared,survivors,ready:people.ready&&threatsCleared&&survivors&&!s.failed};
+}
+function settleProtection(){
+ if(s.stage!=='combat'||!protectionStatus().ready)return false;
+ s.stage='after';say('Access secured. Walter, Eli and worker A are sheltered.');save();return true;
+}
+function advancePresence(dt){
+ presence.tick(s,dt,powerBusy());
+ if(settleProtection())update();
+}
+function action(){if(powerBusy()""")
+change("if(!s.enemy.some(Boolean)&&Object.values(s.protected).every(Boolean)){s.stage='after';say('Access secured. Walter, Eli and worker A are sheltered.');save()}", "if(!s.enemy.some(Boolean)&&!settleProtection()){say('Ground threats cleared. Confirming everyone has reached shelter.')}")
+change("case'after':if(near(spots.shelter)){beginDialogue('postbattle','tag')}", "case'after':if(protectionStatus().ready&&near(spots.shelter)){beginDialogue('postbattle','tag')}")
+change("combat:'Resolve nearby machine',after:", "combat:s.enemy.some(Boolean)?'Resolve nearby machine':'Shelter evacuation in progress',after:")
+change("presence.tick(s,dt/1000,powerBusy());zoneAudio.tick", "advancePresence(dt/1000);zoneAudio.tick")
+change("presenceTick:dt=>presence.tick(s,dt,powerBusy()),presenceMix:", "presenceTick:advancePresence,protectionStatus,presenceMix:")
+
+change("s.stage==='warning'||s.stage==='puzzle'&&!t&&!s.dialogue", "s.stage==='warning'||s.stage==='combat'&&!s.enemy.some(Boolean)||s.stage==='puzzle'&&!t&&!s.dialogue")
+change("s.stage==='warning'||s.stage==='puzzle'&&!nearbyProp()&&!s.dialogue", "s.stage==='warning'||s.stage==='combat'&&!s.enemy.some(Boolean)||s.stage==='puzzle'&&!nearbyProp()&&!s.dialogue")
 (root/'index.html').write_text(s)

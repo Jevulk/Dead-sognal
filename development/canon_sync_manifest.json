@@ -2275,6 +2275,46 @@
       ],
       "elapsedMonthsStatus": "8 months is the April planning reference only, not a minimum or mandate",
       "draftPhasePlanStatus": "historical candidate beats retained for review; no required phases, time targets, or extra content"
+    },
+    "safe_arrival_r22e2": {
+      "status": "prototype logic and native canvas tested; production/browser/device pending",
+      "base": "b4f7d195898c49d349d69ae1e2f6059514d0b8ea",
+      "implementation": "development/m19-continuity/index.html",
+      "generator": "development/m19-continuity/build.py",
+      "tests": [
+        "development/m19-continuity/test.cjs",
+        "development/m19-continuity/scene-acceptance.cjs",
+        "testing/m19-latest.spec.cjs"
+      ],
+      "checks": {
+        "integratedAssertions": 18653,
+        "nativeCanvasAssertions": 130,
+        "cameraCases": 24,
+        "mapAssertions": 403,
+        "terminalAssertions": 2416,
+        "terminalLegacyAssertions": 87,
+        "evacuationFramesAt50ms": 510,
+        "evacuationSimulationSeconds": 25.5
+      },
+      "cases": [
+        "ground-clear before workers arrive",
+        "actors arrive before final hostile resolved",
+        "Worker B at original DV anchor",
+        "pre-C2 Eli death restores warning",
+        "leaving site before C2 restores warning",
+        "C2 recovery preserves committed threat outcome and actor positions",
+        "no premature objective or dialogue",
+        "no teleport during sampled evacuation",
+        "no new worker-death failure",
+        "full inherited puzzle and farewell walkthrough"
+      ],
+      "limitations": [
+        "Abstract machine neutralization, no production collision/combat",
+        "Movement path times are proxy simulation measurements, not fixed gameplay waits",
+        "Native canvas uses mock DOM; local Chromium wrapper missing actual executable; updated real-browser spec syntax checked only",
+        "Post-shelter actor choreography outside this gate, campaign save integration, I5/route scale, final art/audio, published game and live private Command Center not verified"
+      ],
+      "priorWorkflows": "Previous narrative-first commit's canon, preflight, Command Center refresh, mobile gate all completed successfully."
     }
   }
 }
