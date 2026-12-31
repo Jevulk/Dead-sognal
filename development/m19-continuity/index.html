@@ -13,7 +13,7 @@
 <div class="layout"><section class="view"><canvas id="map" width="900" height="465" aria-label="Metric dam level with player, workers and mission markers"></canvas><canvas id="postbattleCanvas" width="900" height="465" aria-label="3D technical shelter and forecourt rehearsal"></canvas><div id="postbattleTools"><button id="view3D" aria-pressed="false">3D safe-room view</button><button id="orbitLeft" aria-label="Orbit camera left">Camera left</button><button id="orbitRight" aria-label="Orbit camera right">Camera right</button></div><div class="controls"><div class="dpad" aria-label="Movement controls"><button class="up" data-key="up" aria-label="Move up">↑</button><button class="left" data-key="left" aria-label="Move left">←</button><button class="down" data-key="down" aria-label="Move down">↓</button><button class="right" data-key="right" aria-label="Move right">→</button></div><button id="action">Interact</button></div><div class="legend"><span><i class="dot" style="background:#60cde3"></i>Jack</span><span><i class="dot" style="background:#9bcda5"></i>Protected people</span><span><i class="dot" style="background:#e47c68"></i>Machine proxy</span><span><i class="dot" style="background:#e8bf79"></i>Objective</span></div></section>
 <section class="panel"><h2>Dialogue / event</h2><div id="line" class="dialogue" aria-live="polite"></div><div id="puzzle"><h2>Far-bank communications terminal</h2><p class="note">Follow the engraved connection. Recovered pieces can be rotated and seated while power is off.</p><div class="relay-cabinet" id="relayCabinet"><svg viewBox="0 0 100 100" preserveAspectRatio="none" style="position:absolute;width:100%;height:100%;pointer-events:none"><path d="M 3 23 H 68 V 69 H 3" fill="none" stroke="#252d28" stroke-width="3"/><path d="M 3 23 H 68 V 69 H 3" fill="none" stroke="#b9a46b" stroke-width=".9"/><path d="M 55 20 v6 M 55 66 v6" stroke="#ebc783" stroke-width=".8"/></svg>
 <span class="label" style="left:2%;top:6%">HAWTHORNE / LINK RELAY</span><span class="label" style="left:2%;top:33%">BANK A ○ ═</span><span class="label" style="left:2%;top:85%">BANK B △ ≡</span><span class="label" style="left:80%;top:5%">LINK STATUS</span><span class="label" style="left:81%;top:25%">OK</span><span class="label" style="left:91%;top:25%">ERR</span><span class="label" style="left:57%;top:17%">△</span><span class="label" style="left:58%;top:72%">□</span><div id="green" class="lamp green" style="left:86%;top:18%"></div><div id="red" class="lamp red" style="left:93%;top:18%"></div><button class="power" id="terminalPower">POWER OFF</button><div id="terminalSlots"></div></div>
-<div id="tokenRack" class="token-rack"></div><div class="terminal-actions"><button id="rotateToken">Rotate selected 90°</button><button id="removeToken">Remove selected</button></div><canvas id="skeletalReference" width="520" height="245" style="display:none;width:100%;height:auto;border:1px solid #35463d;margin-top:8px" aria-label="Technical body and hand reference from existing recorded skeletal motion"></canvas><p id="terminalFeedback" role="status"></p></div><label id="hintSetup">Mission rehearsal difficulty <select id="difficulty"><option value="normal">Normal</option><option value="medium">Medium</option><option value="difficult">Difficult</option></select></label><section id="notes"><p id="hintBudget"></p><button id="boyHint">Read Eli’s notes</button><p id="hintText" aria-live="polite"></p></section><p id="status"></p><h2>Field journal clues</h2><p id="journal"></p><details id="objectiveJournal"><summary>Completed main objectives</summary><ol id="objectiveHistory"></ol></details><div id="recovery"><button id="retry" disabled>Restore checkpoint</button><button id="voice">Voice preview: off</button><button id="repairSound">Mechanical sound: off</button><button id="environmentSound" aria-pressed="false">Environment sound: off</button></div><h2 style="margin-top:16px">Objective map preview</h2><div id="mapSelect"><button id="atlasView">Atlas</button><button id="playerView">Jack’s map</button></div><div id="frameMap"><img id="objectiveArtwork" src="../atlas-art/aged.webp" alt="Existing Ashford Valley atlas artwork" onerror="this.style.visibility='hidden'"><div id="ring"></div></div><p id="mapCaption"></p><h2 style="margin-top:16px">Event history</h2><ul id="log"></ul></section></div>
+<div id="tokenRack" class="token-rack"></div><div class="terminal-actions"><button id="rotateToken">Rotate selected 90°</button><button id="removeToken">Remove selected</button></div><canvas id="skeletalReference" width="520" height="245" style="display:none;width:100%;height:auto;border:1px solid #35463d;margin-top:8px" aria-label="Technical body and hand reference from existing recorded skeletal motion"></canvas><p id="terminalFeedback" role="status"></p></div><label id="hintSetup">Mission rehearsal difficulty <select id="difficulty"><option value="normal">Normal</option><option value="medium">Medium</option><option value="difficult">Difficult</option></select></label><section id="notes"><p id="hintBudget"></p><button id="boyHint">Read Eli’s notes</button><p id="hintText" aria-live="polite"></p></section><p id="status"></p><h2>Field journal clues</h2><p id="journal"></p><details id="objectiveJournal"><summary>Completed main objectives</summary><ol id="objectiveHistory"></ol></details><p id="damSaveStatus" class="note" role="status"></p><div id="recovery"><button id="savePosition">Save position</button><button id="retry" disabled>Restore checkpoint</button><button id="voice">Voice preview: off</button><button id="repairSound">Mechanical sound: off</button><button id="environmentSound" aria-pressed="false">Environment sound: off</button></div><h2 style="margin-top:16px">Objective map preview</h2><div id="mapSelect"><button id="atlasView">Atlas</button><button id="playerView">Jack’s map</button></div><div id="frameMap"><img id="objectiveArtwork" src="../atlas-art/aged.webp" alt="Existing Ashford Valley atlas artwork" onerror="this.style.visibility='hidden'"><div id="ring"></div></div><p id="mapCaption"></p><h2 style="margin-top:16px">Event history</h2><ul id="log"></ul></section></div>
 <p class="note">Move with arrows / WASD or touch; E or Interact uses the nearby objective. R22b candidate road approach and aerial contact; combat remains interaction-based, not weapon physics. Geometry is schematic, not calibrated or a new atlas. Voice preview uses optional device speech synthesis for scratch dialogue; no audio assets generated.</p>
 </main><script src="../m19-postbattle/asset.js"></script><script src="../m19-postbattle/renderer.js"></script><script>
 'use strict';
@@ -562,9 +562,9 @@ const narrativeGuidance=createM19Guidance(createObjectiveGuidance(m19ObjectiveDa
 const objectives={home:'Answer Walter’s radio call',travel:'Meet Walter at Hawthorne Dam',talk:'Inspect the dam with Walter',warning:'Protect Walter and Eli',combat:'Protect Walter and Eli',after:'Protect Walter and Eli',tag:'Protect Walter and Eli',cross:'Repair Dam Communications',puzzle:'Repair Dam Communications',ack:'Repair Dam Communications',return:'Return to the near-bank forecourt',farewell:'Confirm the medical transport lead and say goodbye',done:'Mission complete · Follow the medical transport lead',failed:'Mission failed'};
 const copy=x=>JSON.parse(JSON.stringify(x));
 function say(v){s.line=v;s.history.push(v);if(speech&&window.speechSynthesis){speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(v);u.rate=v.startsWith('WATCHER')?.86:.97;u.pitch=v.startsWith('WATCHER')?.72:1;speechSynthesis.speak(u)}}
-function save(){checkpoint=copy(s);checkpointPresence=presence.snapshot()}
-function fail(reason){if(s.completed||s.failed)return;powerMotion=null;s.failedFrom=s.stage;s.failed=true;s.stage='failed';say('Mission failed — '+reason);update()}
-function restore(){powerMotion=null;if(!checkpoint)return;s=copy(checkpoint);if(['cross','puzzle','ack','return','farewell','done'].includes(s.stage))presence.restoreSnapshot(checkpointPresence,s);else presence.reset(s);if(postbattle)postbattle.reset();view3D=false;timer=0;speechSynthesisSafe();update()}
+function save(){checkpoint=copy(s);checkpointPresence=presence.snapshot();persistDam()}
+function fail(reason){if(s.completed||s.failed)return;powerMotion=null;s.failedFrom=s.stage;s.failed=true;s.stage='failed';say('Mission failed — '+reason);persistDam();update()}
+function restore(){powerMotion=null;if(!checkpoint)return;s=copy(checkpoint);if(['cross','puzzle','ack','return','farewell','done'].includes(s.stage))presence.restoreSnapshot(checkpointPresence,s);else presence.reset(s);if(postbattle)postbattle.reset();view3D=false;timer=0;speechSynthesisSafe();persistDam();update()}
 function speechSynthesisSafe(){if(window.speechSynthesis)speechSynthesis.cancel()}
 const near=(p,r=30)=>metricNear(s.pos,p,r);
 function walkable(x,y){return metricWalkable(x,y)}
@@ -631,7 +631,7 @@ function interruptInspection(reason){
 }
 function advanceDialogue(){const d=s.dialogue; if(!d||sceneActionBlocked())return;
  if(d.id==='bench'&&d.index===1)s.cluePresented=true; const lines=sceneLines(d.id);if(d.index+1<lines.length){d.index++;say(lines[d.index]);return} if(d.id==='inspection'){interruptInspection('fast-advance');return} if(d.id==='farewell'&&!(s.link&&s.supply&&s.carrier&&Object.values(s.protected).every(Boolean)))return;s.dialogue=null;s.stage=d.next;
-if(d.id==='bench'){if(!s.cluePresented)throw Error('BANK A clue not presented');s.tag=true;s.repair=true;save()}if(d.id==='far'){s.farTag=true;save()}if(d.id==='ack'){if(!te.ack(s.terminal))throw Error('Acknowledgement without green');s.localTest=false;s.link=true;s.repair=false;save()}if(d.id==='workerBrief'){s.workerBriefed=true}if(['recognized','introduction'].includes(d.id))save();if(d.id==='postbattle'){s.inspectionResumed=true}if(d.id==='supplies'){s.supply=true;save()}if(d.id==='farewell'){s.completed=true;s.committed=false;s.handoff=closingHandoff();if(!s.handoff)throw Error('Invalid M19 completion handoff');say('Mission complete — return to Refuge and follow the medical transport lead.');save()}}
+if(d.id==='radio')save();if(d.id==='bench'){if(!s.cluePresented)throw Error('BANK A clue not presented');s.tag=true;s.repair=true;save()}if(d.id==='far'){s.farTag=true;save()}if(d.id==='ack'){if(!te.ack(s.terminal))throw Error('Acknowledgement without green');s.localTest=false;s.link=true;s.repair=false;save()}if(d.id==='workerBrief'){s.workerBriefed=true}if(['recognized','introduction'].includes(d.id))save();if(d.id==='postbattle'){s.inspectionResumed=true}if(d.id==='supplies'){s.supply=true;save()}if(d.id==='farewell'){s.completed=true;s.committed=false;s.handoff=closingHandoff();if(!s.handoff)throw Error('Invalid M19 completion handoff');say('Mission complete — return to Refuge and follow the medical transport lead.');save()}}
 function protectionStatus(){
  const people=presence.shelterStatus(),threatsCleared=!s.enemy.some(Boolean),survivors=Object.values(s.protected).every(Boolean);
  return {...people,threatsCleared,survivors,ready:people.ready&&threatsCleared&&survivors&&!s.failed};
@@ -684,7 +684,7 @@ function readHint(mode=s.hintMode){
  if(note===null)return null;
  s.hintNotes.push(note);
  // Preserve discovered knowledge only; do not save unsolved token arrangement, power or player position.
- if(checkpoint){checkpoint.terminal.hints=s.terminal.hints;checkpoint.hintNotes=copy(s.hintNotes)}
+ if(checkpoint){checkpoint.terminal.hints=s.terminal.hints;checkpoint.hintNotes=copy(s.hintNotes);persistDam()}
  renderHints();return note;
 }
 function mapPresentation(){return M19ObjectiveMap.stateFor(mapModel,s,s.mapView==='Atlas'?'atlas':'player')}
@@ -753,7 +753,7 @@ function renderGuidance(){
  const journalKey=v.completed.map(x=>x.id).join(',');
  if(journalKey!==objectiveJournalKey){objectiveJournalKey=journalKey;$('objectiveHistory').replaceChildren(...v.completed.map(n=>{const li=document.createElement('li');li.textContent=n.text;return li}))}
 }
-function update(){ presence.tick(s,0,powerBusy());sync3D(); $('line').style.whiteSpace='pre-line';renderGuidance();$('objective').classList.toggle('warn',s.failed);$('line').textContent=s.line;$('status').textContent=(s.committed?'Site boundary active':'Site boundary inactive')+' · '+(s.tag?'A ○ ═':'A undiscovered')+' · '+(s.farTag?'B △ ≡':'B undiscovered')+' · '+(s.localTest?'Local test only':s.link?'Link restored':'Link offline');$('journal').textContent=(s.tag?'BANK A: circle, two bars. ':'BANK A: not recorded. ')+(s.farTag?'BANK B: triangle, three bars.':'BANK B: not recorded.');$('journal').textContent+=' · Tokens: near '+countBank('near')+'/4; far '+countBank('far')+'/5.';if(s.carrierJournal)$('journal').textContent+=' · Refuge identified a medical transport vehicle; identification number and destination not specified in this prototype.';if(s.handoff)$('journal').textContent+=' · Both banks acknowledged; supply readiness confirmed. Return to Refuge to corroborate the medical transport lead. No destination confirmed.';renderTerminal();renderMap();$('retry').disabled=!s.failed||!checkpoint;$('action').disabled=s.failed||s.completed||s.stage==='warning'||s.stage==='combat'&&!s.enemy.some(Boolean)||sceneActionBlocked()||!!pickupLabel()||s.stage==='puzzle'&&!nearbyProp()&&!s.dialogue;$('action').textContent=pickupLabel()||sceneActionLabel()||(s.dialogue?'Continue dialogue':({home:'Answer radio',travel:'Speak to Walter',talk:'Inspect / continue',combat:s.enemy.some(Boolean)?'Resolve nearby machine':'Shelter evacuation in progress',after:'Speak at shelter',tag:'Read tag with Eli',cross:'Inspect relay plaque',return:'Confirm supplies',farewell:'Say goodbye'})[s.stage]||'Interact');lastInteraction='';updateInteraction();$('log').replaceChildren(...s.history.slice(-7).map(v=>{const li=document.createElement('li');li.textContent=v;return li}));}
+function update(){ $('damSaveStatus').textContent=damSaveMessage; presence.tick(s,0,powerBusy());sync3D(); $('line').style.whiteSpace='pre-line';renderGuidance();$('objective').classList.toggle('warn',s.failed);$('line').textContent=s.line;$('status').textContent=(s.committed?'Site boundary active':'Site boundary inactive')+' · '+(s.tag?'A ○ ═':'A undiscovered')+' · '+(s.farTag?'B △ ≡':'B undiscovered')+' · '+(s.localTest?'Local test only':s.link?'Link restored':'Link offline');$('journal').textContent=(s.tag?'BANK A: circle, two bars. ':'BANK A: not recorded. ')+(s.farTag?'BANK B: triangle, three bars.':'BANK B: not recorded.');$('journal').textContent+=' · Tokens: near '+countBank('near')+'/4; far '+countBank('far')+'/5.';if(s.carrierJournal)$('journal').textContent+=' · Refuge identified a medical transport vehicle; identification number and destination not specified in this prototype.';if(s.handoff)$('journal').textContent+=' · Both banks acknowledged; supply readiness confirmed. Return to Refuge to corroborate the medical transport lead. No destination confirmed.';renderTerminal();renderMap();$('retry').disabled=!s.failed||!checkpoint;$('action').disabled=s.failed||s.completed||s.stage==='warning'||s.stage==='combat'&&!s.enemy.some(Boolean)||sceneActionBlocked()||!!pickupLabel()||s.stage==='puzzle'&&!nearbyProp()&&!s.dialogue;$('action').textContent=pickupLabel()||sceneActionLabel()||(s.dialogue?'Continue dialogue':({home:'Answer radio',travel:'Speak to Walter',talk:'Inspect / continue',combat:s.enemy.some(Boolean)?'Resolve nearby machine':'Shelter evacuation in progress',after:'Speak at shelter',tag:'Read tag with Eli',cross:'Inspect relay plaque',return:'Confirm supplies',farewell:'Say goodbye'})[s.stage]||'Interact');lastInteraction='';updateInteraction();$('log').replaceChildren(...s.history.slice(-7).map(v=>{const li=document.createElement('li');li.textContent=v;return li}));}
 function dot(x,y,c,t){ctx.fillStyle=c;ctx.beginPath();ctx.arc(x,y,8,0,Math.PI*2);ctx.fill();ctx.fillStyle='#e9f0ed';ctx.font='12px system-ui';ctx.textAlign='center';ctx.fillText(t,x,y-12)}
 // Local follow camera renders the measured geometry; not a new atlas.
 // Local prop silhouettes only; no remote token pins or new physical footprint.
@@ -805,8 +805,161 @@ function paint(){
  if(s.stage==='home'||s.failed){ctx.fillStyle='#101719e8';ctx.fillRect(0,0,W,H);ctx.fillStyle='#e6eeeb';ctx.font='24px system-ui';ctx.textAlign='center';ctx.fillText(s.failed?'MISSION FAILED':'MERCER RESIDENCE',450,207);ctx.font='16px system-ui';ctx.fillText(s.failed?'Restore the last valid checkpoint.':'Answer Walter’s radio call.',450,239)}
 }
 
-let keys=new Set(),last=performance.now();const keymap={ArrowUp:'up',w:'up',ArrowDown:'down',s:'down',ArrowLeft:'left',a:'left',ArrowRight:'right',d:'right'};addEventListener('keydown',e=>{if(['SELECT','INPUT'].includes(document.activeElement.tagName))return;if(keymap[e.key]){e.preventDefault();keys.add(keymap[e.key])}else if(e.key==='e'){e.preventDefault();action()}});addEventListener('keyup',e=>keys.delete(keymap[e.key]));addEventListener('blur',()=>keys.clear());document.querySelectorAll('[data-key]').forEach(b=>{b.onpointerdown=e=>{e.preventDefault();b.setPointerCapture(e.pointerId);keys.add(b.dataset.key)};b.onpointerup=b.onpointercancel=b.onlostpointercapture=()=>keys.delete(b.dataset.key)});$('action').onclick=action;$('repairSound').onclick=()=>{$('repairSound').textContent='Mechanical sound: '+(sfx.enable()?'on':'off')};$('terminalPower').onclick=powerTerminal;$('rotateToken').onclick=()=>{rotateToken();renderTerminal()};$('removeToken').onclick=()=>{removeToken();renderTerminal()};$('difficulty').onchange=()=>{setHintMode($('difficulty').value);renderHints()};$('boyHint').onclick=()=>{readHint();renderHints()};$('atlasView').onclick=()=>{s.mapView='Atlas';renderMap()};$('playerView').onclick=()=>{s.mapView='Jack’s map';renderMap()};$('restart').onclick=()=>{powerMotion=null;s=reset();presence.reset(s);if(postbattle)postbattle.reset();view3D=false;checkpoint=null;checkpointPresence=null;timer=0;speechSynthesisSafe();update()};$('retry').onclick=restore;$('environmentSound').onclick=()=>zoneAudio.toggle();$('view3D').onclick=()=>{if(postbattle?.active(s)){view3D=!view3D;last3D=0;sync3D();paint()}};$('orbitLeft').onclick=()=>{if(view3D){postbattle.turn(-Math.PI/8);last3D=0;paint()}};$('orbitRight').onclick=()=>{if(view3D){postbattle.turn(Math.PI/8);last3D=0;paint()}};if(typeof document.addEventListener==='function')document.addEventListener('visibilitychange',()=>zoneAudio.visibility(!!document.hidden));$('voice').onclick=()=>{speech=!speech;$('voice').textContent='Voice preview: '+(speech?'on':'off');if(!speech)speechSynthesisSafe()};
-function frame(now){let dt=Math.min(45,now-last);last=now;let v=dt*.003;if(keys.has('up'))move(0,v);if(keys.has('down'))move(0,-v);if(keys.has('left'))move(-v,0);if(keys.has('right'))move(v,0);encounterTick(dt/1000);powerTick(now);advancePresence(dt/1000);zoneAudio.tick(presenceMix(geometry,s),dt/1000);paint();requestAnimationFrame(frame)}update();requestAnimationFrame(frame);
+// R25: objective save contract, isolated namespace. Not a production campaign save adapter.
+// Only trusted scene producers may authorize changes. Storage is single-writer;
+// structural validation is not anti-tamper authentication or a world-state save.
+(function(root,factory){if(typeof module!=='undefined'&&module.exports)module.exports=factory;else root.createObjectivePersistence=factory})(typeof globalThis!=='undefined'?globalThis:this,function createObjectivePersistence({data,presenter,storage,slot,graphRevision,authorize=()=>false}){
+ const fail=m=>{throw Error(m)},copy=x=>JSON.parse(JSON.stringify(x)),validId=x=>typeof x==='string'&&/^[A-Za-z0-9][A-Za-z0-9_.:-]{0,119}$/.test(x);
+ if(!validId(slot)||!validId(graphRevision)||!storage||!presenter)fail('Invalid save configuration');
+ const nodes=data.nodes,by=new Map(nodes.map(n=>[n.id,n])),main=nodes.filter(n=>n.mode!=='optional'),idx=new Map(main.map((n,i)=>[n.id,i]));
+ if(!main.length||by.size!==nodes.length||main.some((n,i)=>n.activationAfter!==(main[i-1]?.id??null)||n.next!==(main[i+1]?.id??null)))fail('Invalid objective graph');
+ // Compatibility fingerprint detects accidental graph changes even with a reused revision label.
+ // Not a signature or integrity protection against deliberate file edits.
+ let fingerprint=2166136261;for(const c of JSON.stringify(data.nodes)){fingerprint=Math.imul(fingerprint^c.charCodeAt(0),16777619)>>>0}
+ const graphFingerprint=fingerprint.toString(16);
+ const key='dead-signal.objectives.rehearsal.v1.'+slot;
+ const permittedAnchor=(a,at)=>idx.has(at)&&main.slice(0,idx.get(at)+1).some(n=>n.marker?.anchor===a);
+ const sideAllowed=(id,at)=>by.get(id)?.mode==='optional'&&idx.has(at)&&by.get(id).mission<=by.get(at).mission;
+ const unique=(a,field)=>Array.isArray(a)&&new Set(a.map(x=>x?.[field])).size===a.length;
+ function validate(s){
+  if(!s||s.schema!==1||s.slot!==slot||s.graphRevision!==graphRevision||s.graphFingerprint!==graphFingerprint||!Number.isSafeInteger(s.revision)||s.revision<0||!idx.has(s.active))fail('Invalid or incompatible objective save');
+  const i=idx.get(s.active);
+  if(!Array.isArray(s.completed)||s.completed.length!==i||s.completed.some((id,j)=>id!==main[j].id))fail('Invalid committed objective prefix');
+  if(!unique(s.discovered,'id')||s.discovered.some(x=>!x||!permittedAnchor(x.id,x.at)||idx.get(x.at)>i))fail('Invalid marker discovery');
+  if(!unique(s.sides,'id')||s.sides.some(x=>!x||!sideAllowed(x.id,x.at)||idx.get(x.at)>i)||!(s.selectedSide===null||s.sides.some(x=>x.id===s.selectedSide)))fail('Invalid side tracking');
+  if(!unique(s.evidence,'id')||s.evidence.some(x=>!x||!validId(x.id)||!idx.has(x.at)||idx.get(x.at)>i||!['independent','objective_success'].includes(x.kind)||(x.kind==='objective_success'&&idx.get(x.at)>=i)))fail('Invalid evidence record');
+  if(s.checkpoint!==null&&(!s.checkpoint||s.checkpoint.active!==s.active||!validId(s.checkpoint.worldRef)))fail('Invalid checkpoint association');
+  return s;
+ }
+ let state=null,raw=null;
+ function read(){return storage.getItem(key)}
+ function begin(){if(state)fail('Slot already open');if(read()!==null)fail('Slot exists; load explicitly');return commit({schema:1,slot,graphRevision,graphFingerprint,revision:0,active:main[0].id,completed:[],discovered:[],sides:[],selectedSide:null,evidence:[],checkpoint:null},null)}
+ function load(){state=null;raw=null;const r=read();if(r===null)fail('No objective save');let s;try{s=validate(JSON.parse(r))}catch(e){fail('Cannot load objective save: '+e.message)}state=copy(s);raw=r;return snapshot()}
+ function current(){if(!state)fail('Open a save first');return state}
+ function snapshot(){return copy(current())}
+ function commit(next,expected=raw){
+  validate(next);const value=JSON.stringify(next);
+  if(read()!==expected)fail('Stale objective save; reload');
+  storage.setItem(key,value);if(read()!==value)fail('Save not confirmed; reload');
+  state=copy(next);raw=value;return snapshot();
+ }
+ function change(kind,payload,mutate){
+  const s=current();if(authorize(kind,copy(s),copy(payload))!==true)fail('Unverified gameplay producer: '+kind);
+  const next=copy(s);mutate(next);next.revision++;return commit(next);
+ }
+ function advance(event,{evidence=[]}={}){
+  const s=current(),node=by.get(s.active);
+  if(!node.next||event!==node.completionEvent)fail('Out-of-order or unsupported objective completion');
+  if(!Array.isArray(evidence)||new Set(evidence).size!==evidence.length||evidence.some(id=>!validId(id)||s.evidence.some(x=>x.id===id)))fail('Invalid completion evidence');
+  return change('complete',{event,evidence},n=>{n.completed.push(s.active);n.active=node.next;n.checkpoint=null;n.evidence.push(...evidence.map(id=>({id,at:s.active,kind:'objective_success'})))});
+ }
+ function discover(id){const s=current();if(!permittedAnchor(id,s.active))fail('Undiscovered future or unknown anchor');if(s.discovered.some(x=>x.id===id))return snapshot();return change('discover',{id},n=>n.discovered.push({id,at:s.active}))}
+ function acceptSide(id){const s=current();if(!sideAllowed(id,s.active))fail('Unavailable side objective');if(s.sides.some(x=>x.id===id))return snapshot();return change('acceptSide',{id},n=>n.sides.push({id,at:s.active}))}
+ function selectSide(id){const s=current();if(id!==null&&!s.sides.some(x=>x.id===id))fail('Side objective not accepted');if(id===s.selectedSide)return snapshot();const n=copy(s);n.selectedSide=id;n.revision++;return commit(n)}
+ function secureIndependent(id){const s=current();if(!validId(id)||s.evidence.some(x=>x.id===id))fail('Invalid or duplicate evidence');return change('secureIndependent',{id},n=>n.evidence.push({id,at:s.active,kind:'independent'}))}
+ function checkpoint(worldRef){if(!validId(worldRef))fail('Invalid world snapshot reference');return change('checkpoint',{worldRef},n=>{n.checkpoint={active:n.active,worldRef}})}
+ function retry(policy){
+  const s=current();if(!['safe_local','encounter','critical_traversal'].includes(policy)||authorize('retry',copy(s),{policy})!==true)fail('Unverified retry policy');
+  if(policy==='safe_local')return {policy,active:s.active,worldRef:null};
+  if(!s.checkpoint)fail('Matching authored world checkpoint required');
+  return {policy,active:s.active,worldRef:s.checkpoint.worldRef};
+ }
+ function present({cinematic=false}={}){const s=current();return presenter.present({active:s.active,completed:s.completed,knownAnchors:s.discovered.map(x=>x.id),acceptedSides:s.sides.map(x=>x.id),selectedSide:s.selectedSide,cinematic})}
+ return {begin,load,snapshot,advance,discover,acceptSide,selectSide,secureIndependent,checkpoint,retry,present};
+});
+
+// Isolated Hawthorne Dam checkpoint store. One local record for progress,
+// resume snapshot and the separate authored failure/retry checkpoint.
+// No campaign migration, world geometry mutation or mid-animation resume.
+(function(root,factory){if(typeof module!=='undefined'&&module.exports)module.exports=factory(require('./persistence.js'),require('./guidance.js'));else root.createM19LinkedSave=factory(root.createObjectivePersistence,root.createObjectiveGuidance)})(typeof globalThis!=='undefined'?globalThis:this,function(createPersistence,createGuidance){
+ const ids=['M19-O01','M19-O02','M19-O03','M19-O04','M19-O05','M19-O06','M20-O01'];
+ const active={home:ids[0],travel:ids[1],talk:ids[2],warning:ids[3],combat:ids[3],after:ids[3],tag:ids[3],cross:ids[4],puzzle:ids[4],ack:ids[4],return:ids[5],farewell:ids[5],done:ids[6]};
+ const fail=m=>{throw Error(m)},copy=x=>JSON.parse(JSON.stringify(x));
+ return function({storage,data,validateWorld,validatePresence,id='review'}){
+  if(!storage||!/^[-a-zA-Z0-9_]{1,40}$/.test(id)||JSON.stringify(data.nodes.map(n=>n.id))!==JSON.stringify(ids))fail('Invalid dam rehearsal save configuration');
+  const key='dead-signal-m19-linked-v1:'+id,presenter=createGuidance(data);let expected=storage.getItem(key);
+  const known=i=>i===0?['Home']:i===6?['Home','Dam','Rail']:['Home','Dam'];
+  function open(raw){let value=raw,allow=null;const mem={getItem:()=>value,setItem:(_k,v)=>value=v};
+   const ledger=createPersistence({data,presenter,storage:mem,slot:'m19-linked-'+id,graphRevision:'R27-M19-1',authorize:(kind,_s,p)=>allow?.kind===kind&&JSON.stringify(p)===JSON.stringify(allow.p)});
+   if(raw===null)ledger.begin();else ledger.load();
+   function doIt(kind,p,fn){allow={kind,p};try{return fn()}finally{allow=null}}
+   return {ledger,doIt,raw:()=>value};
+  }
+  function worldIndex(w){if(!validateWorld(w))fail('Invalid Dam world state');const i=ids.indexOf(active[w.stage]);if(i<0)fail('Invalid Dam objective stage');return i}
+  function pair(p){if(!p||!validatePresence(p.presence))fail('Invalid actor checkpoint');return worldIndex(p.world)}
+  function compatible(a,b){return a.terminal.found.length===b.terminal.found.length&&a.terminal.found.every(x=>b.terminal.found.includes(x))&&a.terminal.hints===b.terminal.hints&&JSON.stringify(a.hintNotes)===JSON.stringify(b.hintNotes)&&a.eliHistory===b.eliHistory&&a.hintMode===b.hintMode&&a.link===b.link&&a.completed===b.completed}
+  function parse(raw){if(raw===null)return null;const e=JSON.parse(raw);
+   if(e?.version!==1||!Number.isSafeInteger(e.generation)||e.generation<1||typeof e.objectives!=='string')fail('Invalid linked Dam record');
+   const i=pair(e.retry),j=pair(e.resume);if(i!==j||!compatible(e.retry.world,e.resume.world))fail('Retry and resume progress do not match');
+   const l=open(e.objectives).ledger,s=l.snapshot();
+   if(s.active!==ids[i]||s.checkpoint?.worldRef!=='dam-retry-'+e.generation||JSON.stringify(s.discovered.map(x=>x.id))!==JSON.stringify(known(i))||s.sides.length||s.evidence.length)fail('Dam world and objective checkpoint disagree');
+   return e;
+  }
+  function write(retry,resume=retry){
+   if(storage.getItem(key)!==expected)fail('Stale linked Dam record; reload');
+   const old=parse(expected),i=pair(retry),j=pair(resume),prev=old?pair(old.retry):0;
+   if(i!==j||!compatible(retry.world,resume.world)||!old&&i!==0||i<prev||i>prev+1)fail('Unverified or out-of-order Dam progression');
+   const txn=open(old?.objectives??null),l=txn.ledger;
+   if(i!==prev){const event=data.nodes[prev].completionEvent;txn.doIt('complete',{event,evidence:[]},()=>l.advance(event))}
+   for(const k of known(i))if(!l.snapshot().discovered.some(x=>x.id===k))txn.doIt('discover',{id:k},()=>l.discover(k));
+   const generation=(old?.generation??0)+1,worldRef='dam-retry-'+generation;
+   txn.doIt('checkpoint',{worldRef},()=>l.checkpoint(worldRef));
+   const next=JSON.stringify({version:1,generation,retry,resume,objectives:txn.raw()});
+   parse(next);if(storage.getItem(key)!==expected)fail('Stale linked Dam record');
+   storage.setItem(key,next);if(storage.getItem(key)!==next)fail('Dam save not confirmed');expected=next;
+  }
+  function inspect(){if(storage.getItem(key)!==expected)fail('Stale linked Dam record; reload');const e=parse(expected);if(!e)return null;const l=open(e.objectives).ledger;return {retry:copy(e.retry),resume:copy(e.resume),objectives:l.snapshot(),view:l.present()}}
+  function reset(){if(storage.getItem(key)!==expected)fail('Stale linked Dam record; reload');storage.removeItem(key);if(storage.getItem(key)!==null)fail('Dam reset not confirmed');expected=null}
+  return {write,inspect,reset};
+ };
+});
+
+// Browser runtime bridge; uses authored checkpoints, never changes existing
+// failure rollback. Manual save is offered only at safe stable moments.
+let damLinked=null,damSaveMessage='Checkpoint storage unavailable; this session remains playable.';
+const damStages=['home','travel','talk','warning','combat','after','tag','cross','puzzle','ack','return','farewell','done'];
+function validateDamWorld(w){
+ if(!w||!damStages.includes(w.stage)||w.failed!==false||w.failedFrom!==null||!Number.isFinite(w.pos?.x)||!Number.isFinite(w.pos?.y)||!walkable(w.pos.x,w.pos.y))return false;
+ const i=damStages.indexOf(w.stage),t=w.terminal,known=terminalData.tokens.map(t=>t.id);
+ if(!['committed','watcher','tag','cluePresented','farTag','link','supply','carrier','completed','localTest','repair','workerBriefed','inspectionResumed','notice'].every(k=>typeof w[k]==='boolean'))return false;
+ if(!Array.isArray(w.enemy)||w.enemy.length!==3||!w.enemy.every(x=>typeof x==='boolean')||!['Jack','Walter','Eli'].every(k=>w.protected?.[k]===true))return false;
+ if(w.committed!==(i>=2&&i<12)||w.completed!==(i===12)||w.link!==(i>=10)||w.tag!==(i>=7)||w.farTag!==(i>=8)||w.repair!==(i>=7&&i<=9)||w.localTest!==(i===9)||w.supply!==(i>=11))return false;
+ if(i>=5&&w.enemy.some(Boolean)||i<4&&!w.watcher||i>=4&&w.watcher||i<7&&w.cluePresented||i>=7&&!w.cluePresented)return false;
+ if(!['helped','met','unknown'].includes(w.eliHistory)||!Object.hasOwn(hintLimits,w.hintMode)||!['Atlas','Jack’s map'].includes(w.mapView)||!Array.isArray(w.history)||!w.history.every(x=>typeof x==='string')||typeof w.line!=='string')return false;
+ if(!t||!Array.isArray(t.found)||new Set(t.found).size!==t.found.length||!t.found.every(x=>known.includes(x))||!Array.isArray(t.cells)||t.cells.length!==9||!t.cells.every(x=>x===null||t.found.includes(x))||new Set(t.cells.filter(Boolean)).size!==t.cells.filter(Boolean).length||!t.turns||Object.keys(t.turns).length!==t.found.length||!t.found.every(x=>Number.isInteger(t.turns[x])&&t.turns[x]>=0&&t.turns[x]<=3))return false;
+ if(typeof t.power!=='boolean'||typeof t.ack!=='boolean'||t.ack!==w.link||t.result!==(t.power?(te.valid(t)?'green':'red'):'off')||w.link&&(!t.power||t.result!=='green')||w.localTest&&(!t.power||t.result!=='green')||i<7&&t.found.length||i<8&&t.cells.some(Boolean))return false;
+ if(!Number.isInteger(t.hints)||t.hints<0||t.hints>hintLimits[w.hintMode]||!Array.isArray(w.hintNotes)||w.hintNotes.length!==t.hints||!w.hintNotes.every(x=>typeof x==='string')||(w.selected!==null&&!t.found.includes(w.selected)))return false;
+ if(w.dialogue!==null){const d=w.dialogue,route={radio:['home','travel'],workerBrief:['travel','travel'],recognized:['talk','talk'],introduction:['talk','talk'],inspection:['talk','warning'],postbattle:['after','tag'],bench:['tag','cross'],far:['cross','puzzle'],ack:['ack','return'],supplies:['return','farewell'],farewell:['farewell','done']};if(!d||!Object.hasOwn(scenes,d.id)||route[d.id]?.[0]!==w.stage||route[d.id]?.[1]!==d.next||!Number.isInteger(d.index)||d.index<0||d.index>=scenes[d.id].length+(d.id==='postbattle'?w.deferredInspection?.lines?.length??0:d.id==='supplies'&&w.eliHistory==='helped'?4:0))return false}
+ if(w.carrier!==!!w.carrierJournal||w.carrier&&(w.carrierJournal.source!=='Refuge'||w.carrierJournal.identifier!==null||w.carrierJournal.destination!==null)||i===12&&(!w.carrier||!w.carrierJournal||w.handoff?.completedMission!==19||w.handoff?.next?.objective!=='Return to Refuge'||w.handoff?.next?.actionableFamilyEvidence!==false||w.handoff?.next?.identifier!==null||w.handoff?.next?.destination!==null)||i<12&&w.handoff!==null)return false;
+ return true;
+}
+const finitePoint=p=>Array.isArray(p)&&p.length===2&&p.every(Number.isFinite);
+function validateDamPresence(p){
+ if(!p||!p.actors||!['Walter','Eli','Worker A','Worker B'].every(n=>{const a=p.actors[n];return a?.name===n&&finitePoint(a.pos)&&finitePoint(a.goal)&&Array.isArray(a.route)&&a.route.every(finitePoint)&&Number.isInteger(a.index)&&a.index>=0&&a.index<=a.route.length&&['delay','speed','heading','phase','gesture','breath'].every(k=>Number.isFinite(a[k]))})||!p.jack||!['phase','weight','heading','speed'].every(k=>Number.isFinite(p.jack[k]))||!Number.isFinite(p.time)||!Number.isFinite(p.pointProgress)||!Number.isFinite(p.resyncs))return false;
+ return damStages.includes(p.stage)&&typeof p.jack.mode==='string';
+}
+function damPair(w,p){return {world:copy(w),presence:copy(p)}}
+function persistDam(retry=checkpoint,resume=checkpoint,resumePresence=checkpointPresence){
+ if(!damLinked||!retry)return false;
+ try{damLinked.write(damPair(retry,checkpointPresence),damPair(resume,resumePresence));damSaveMessage='Last linked checkpoint saved.';return true}catch(e){damSaveMessage='Checkpoint not saved; last confirmed record retained. '+e.message;return false}
+}
+function saveDamPosition(){
+ if(!checkpoint||s.failed||s.dialogue||powerBusy()||!['travel','after','tag','cross','puzzle','return','farewell','done'].includes(s.stage)){damSaveMessage='Save position is available between conversations and interactions, outside active combat.';update();return false}
+ const ok=persistDam(checkpoint,s,presence.snapshot());update();return ok;
+}
+function initDamLinked(){
+ try{if(!window.localStorage)return;damLinked=createM19LinkedSave({storage:window.localStorage,data:m19ObjectiveData,validateWorld:validateDamWorld,validatePresence:validateDamPresence});const saved=damLinked.inspect();
+  if(saved){s=copy(saved.resume.world);checkpoint=copy(saved.retry.world);checkpointPresence=copy(saved.retry.presence);presence.restoreSnapshot(saved.resume.presence,s);damSaveMessage='Linked rehearsal restored.';if(s.stage==='home'){s.eliHistory=initialEliHistory();checkpoint.eliHistory=s.eliHistory;persistDam()}}
+  else{damLinked.write(damPair(s,presence.snapshot()));damSaveMessage='New linked rehearsal checkpoint saved.'}
+ }catch(e){damSaveMessage='Unable to open linked checkpoint; existing record preserved. '+e.message}
+}
+function clearDamLinked(){
+ if(!damLinked)return true;
+ try{damLinked.reset();return true}catch(e){damSaveMessage='Unable to reset checkpoint; reload first. '+e.message;update();return false}
+}
+
+let keys=new Set(),last=performance.now();const keymap={ArrowUp:'up',w:'up',ArrowDown:'down',s:'down',ArrowLeft:'left',a:'left',ArrowRight:'right',d:'right'};addEventListener('keydown',e=>{if(['SELECT','INPUT'].includes(document.activeElement.tagName))return;if(keymap[e.key]){e.preventDefault();keys.add(keymap[e.key])}else if(e.key==='e'){e.preventDefault();action()}});addEventListener('keyup',e=>keys.delete(keymap[e.key]));addEventListener('blur',()=>keys.clear());document.querySelectorAll('[data-key]').forEach(b=>{b.onpointerdown=e=>{e.preventDefault();b.setPointerCapture(e.pointerId);keys.add(b.dataset.key)};b.onpointerup=b.onpointercancel=b.onlostpointercapture=()=>keys.delete(b.dataset.key)});$('action').onclick=action;$('savePosition').onclick=saveDamPosition;$('repairSound').onclick=()=>{$('repairSound').textContent='Mechanical sound: '+(sfx.enable()?'on':'off')};$('terminalPower').onclick=powerTerminal;$('rotateToken').onclick=()=>{rotateToken();renderTerminal()};$('removeToken').onclick=()=>{removeToken();renderTerminal()};$('difficulty').onchange=()=>{setHintMode($('difficulty').value);renderHints()};$('boyHint').onclick=()=>{readHint();renderHints()};$('atlasView').onclick=()=>{s.mapView='Atlas';renderMap()};$('playerView').onclick=()=>{s.mapView='Jack’s map';renderMap()};$('restart').onclick=()=>{if(!clearDamLinked())return;powerMotion=null;s=reset();presence.reset(s);if(postbattle)postbattle.reset();view3D=false;checkpoint=null;checkpointPresence=null;timer=0;speechSynthesisSafe();if(damLinked){try{damLinked.write(damPair(s,presence.snapshot()));damSaveMessage='New linked rehearsal checkpoint saved.'}catch(e){damSaveMessage='New rehearsal not saved. '+e.message}}update()};$('retry').onclick=restore;$('environmentSound').onclick=()=>zoneAudio.toggle();$('view3D').onclick=()=>{if(postbattle?.active(s)){view3D=!view3D;last3D=0;sync3D();paint()}};$('orbitLeft').onclick=()=>{if(view3D){postbattle.turn(-Math.PI/8);last3D=0;paint()}};$('orbitRight').onclick=()=>{if(view3D){postbattle.turn(Math.PI/8);last3D=0;paint()}};if(typeof document.addEventListener==='function')document.addEventListener('visibilitychange',()=>zoneAudio.visibility(!!document.hidden));$('voice').onclick=()=>{speech=!speech;$('voice').textContent='Voice preview: '+(speech?'on':'off');if(!speech)speechSynthesisSafe()};
+function frame(now){let dt=Math.min(45,now-last);last=now;let v=dt*.003;if(keys.has('up'))move(0,v);if(keys.has('down'))move(0,-v);if(keys.has('left'))move(-v,0);if(keys.has('right'))move(v,0);encounterTick(dt/1000);powerTick(now);advancePresence(dt/1000);zoneAudio.tick(presenceMix(geometry,s),dt/1000);paint();requestAnimationFrame(frame)}initDamLinked();update();requestAnimationFrame(frame);
 // Explicit test hooks for the isolated prototype; not part of production controls.
-window.m19test={setEliHistory,setHintMode,objectiveView,sceneLines:id=>copy(sceneLines(id)),state:()=>copy(s),handoff:()=>copy(s.handoff),move,action,powerTerminal,powerTick,powerBusy,contactState:()=>powerMotion?copy(powerMotion):null,skeletalSample,contactSample:ms=>powerMotion?contactProjection.sample(powerMotion,contactTiming[powerMotion.kind],ms):null,presenceState:()=>presence.snapshot(),view3DState:()=>({active:view3D,available:!!postbattle&&postbattle.active(s)}),presenceTick:advancePresence,protectionStatus,workshopStatus:presence.workshopStatus,plaqueStatus:presence.plaqueStatus,relayStatus:presence.relayStatus,forecourtStatus:presence.forecourtStatus,clueProgress:presence.clueProgress,presenceMix:()=>presenceMix(geometry,s),ringState,mapPresentation,encounterTick,encounterSample:t=>({ground:roster.map((e,i)=>groundContact(i,t)),observer:observerContact(t)}),encounterState:()=>({elapsed:s.encounterElapsed,ground:s.encounterElapsed===null?[]:roster.map((e,i)=>({name:e.name,pos:groundContact(i,s.encounterElapsed),active:s.enemy[i]})),observer:s.encounterElapsed===null?null:observerContact(s.encounterElapsed),destroyedBy:s.watcherDestroyedBy}),selectToken,rotateToken,placeToken,removeToken,hint:readHint,nearbyProp,warnStep,death,restore,reset:()=>{$('restart').click()},walkable,metricNear,metricExit,positions:spots,roster,tokenProps};
+window.m19test={setEliHistory,setHintMode,objectiveView,saveDamPosition,linkedState:()=>damLinked?.inspect()??null,sceneLines:id=>copy(sceneLines(id)),state:()=>copy(s),handoff:()=>copy(s.handoff),move,action,powerTerminal,powerTick,powerBusy,contactState:()=>powerMotion?copy(powerMotion):null,skeletalSample,contactSample:ms=>powerMotion?contactProjection.sample(powerMotion,contactTiming[powerMotion.kind],ms):null,presenceState:()=>presence.snapshot(),view3DState:()=>({active:view3D,available:!!postbattle&&postbattle.active(s)}),presenceTick:advancePresence,protectionStatus,workshopStatus:presence.workshopStatus,plaqueStatus:presence.plaqueStatus,relayStatus:presence.relayStatus,forecourtStatus:presence.forecourtStatus,clueProgress:presence.clueProgress,presenceMix:()=>presenceMix(geometry,s),ringState,mapPresentation,encounterTick,encounterSample:t=>({ground:roster.map((e,i)=>groundContact(i,t)),observer:observerContact(t)}),encounterState:()=>({elapsed:s.encounterElapsed,ground:s.encounterElapsed===null?[]:roster.map((e,i)=>({name:e.name,pos:groundContact(i,s.encounterElapsed),active:s.enemy[i]})),observer:s.encounterElapsed===null?null:observerContact(s.encounterElapsed),destroyedBy:s.watcherDestroyedBy}),selectToken,rotateToken,placeToken,removeToken,hint:readHint,nearbyProp,warnStep,death,restore,reset:()=>{$('restart').click()},walkable,metricNear,metricExit,positions:spots,roster,tokenProps};
 </script></body></html>

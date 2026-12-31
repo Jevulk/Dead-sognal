@@ -21,7 +21,7 @@ test('M19 R22r latest prototype: real controls, native browser canvas, complete 
  await page.mouse.move(box.x+box.width/2,box.y+box.height/2);await page.mouse.down();
  await expect.poll(()=>page.evaluate(()=>window.m19test.state().pos.x)).toBeGreaterThan(before.x+.15);
  await page.mouse.up();const released=await page.evaluate(()=>window.m19test.state().pos);
- await page.waitForTimeout(250);expect(await page.evaluate(()=>window.m19test.state().pos)).toEqual(released);
+ await page.waitForTimeout(250);expect(await page.evaluate(()=>window.m19test.state().pos)).toEqual(released);await page.locator('#savePosition').tap();await expect(page.locator('#damSaveStatus')).toContainText('Last linked checkpoint saved');await page.reload();expect(await page.evaluate(()=>window.m19test.state().pos)).toEqual(released);expect(await page.evaluate(()=>window.m19test.linkedState().objectives.active)).toBe('M19-O02');
  await expect(page.locator('#objective')).toHaveText('Meet Walter at Hawthorne Dam');await expect(page.locator('#guidanceDirection')).toContainText('Walter');
  // Test hooks step along actual collision-checked coordinates, not teleportation or a human playtime claim.
  const first=await page.evaluate(()=>{
@@ -92,7 +92,7 @@ test('M19 R22r latest prototype: real controls, native browser canvas, complete 
  expect(result.done).toBe('done');expect(result.ring).toBe('hidden');
  await expect(page.locator('#objective')).toHaveText('Return to Refuge');await expect(page.locator('#guidanceDetail')).toContainText('Mission 19 complete');await page.locator('#objectiveJournal summary').tap();await expect(page.locator('#objectiveHistory li')).toHaveCount(6);
  expect(result.history.some(x=>x.includes('Refuge found a match. One of the medical transports.'))).toBe(true);
- expect(result.carrierPremature).toBe(false);
+ expect(result.carrierPremature).toBe(false);await page.reload();await expect(page.locator('#objective')).toHaveText('Return to Refuge');expect(await page.evaluate(()=>window.m19test.state().terminal.ack)).toBe(true);expect(await page.evaluate(()=>window.m19test.linkedState().objectives.active)).toBe('M20-O01');
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1)).toBe(true);
  expect(errors).toEqual([]);
 });

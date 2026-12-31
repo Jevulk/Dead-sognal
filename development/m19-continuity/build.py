@@ -401,4 +401,18 @@ change("const jackVisual={...motion.jack,pos:[s.pos.x,s.pos.y],name:'Jack'};", "
 # current destination is available without exposing any extra coordinates.
 change(":'No active communications search ring.')}", ":'No active communications search ring.');const g=objectiveView();if(!g.failed&&g.main?.anchor) $('mapCaption').textContent+=' · Main story: '+({Home:'Mercer residence',Dam:'Hawthorne Dam',Rail:'Refuge'}[g.main.anchor]||g.main.anchor)}")
 change("window.m19test={setEliHistory,setHintMode,", "window.m19test={setEliHistory,setHintMode,objectiveView,")
+# R27 linked checkpoint: persist committed objective + world, separate safe resume from death retry.
+change("function save(){checkpoint=copy(s);checkpointPresence=presence.snapshot()}", "function save(){checkpoint=copy(s);checkpointPresence=presence.snapshot();persistDam()}")
+change("if(d.id==='bench'){if(!s.cluePresented)", "if(d.id==='radio')save();if(d.id==='bench'){if(!s.cluePresented)")
+change("say('Mission failed — '+reason);update()", "say('Mission failed — '+reason);persistDam();update()")
+change("timer=0;speechSynthesisSafe();update()}\nfunction speechSynthesisSafe", "timer=0;speechSynthesisSafe();persistDam();update()}\nfunction speechSynthesisSafe")
+change("checkpoint.hintNotes=copy(s.hintNotes)}", "checkpoint.hintNotes=copy(s.hintNotes);persistDam()}")
+change('<div id="recovery">','<p id="damSaveStatus" class="note" role="status"></p><div id="recovery"><button id="savePosition">Save position</button>')
+change("function update(){ presence.tick(s,0,powerBusy());", "function update(){ $('damSaveStatus').textContent=damSaveMessage; presence.tick(s,0,powerBusy());")
+change("let keys=new Set(),last=performance.now();",(root.parent/'objectives/persistence.js').read_text()+"\n"+(root.parent/'objectives/m19-linked-save.js').read_text()+"\n"+(root/'linked-runtime.js').read_text()+"\nlet keys=new Set(),last=performance.now();")
+change("$('action').onclick=action;", "$('action').onclick=action;$('savePosition').onclick=saveDamPosition;")
+change("$('restart').onclick=()=>{powerMotion=null;", "$('restart').onclick=()=>{if(!clearDamLinked())return;powerMotion=null;")
+change("checkpointPresence=null;timer=0;speechSynthesisSafe();update()};$('retry')", "checkpointPresence=null;timer=0;speechSynthesisSafe();if(damLinked){try{damLinked.write(damPair(s,presence.snapshot()));damSaveMessage='New linked rehearsal checkpoint saved.'}catch(e){damSaveMessage='New rehearsal not saved. '+e.message}}update()};$('retry')")
+change("}update();requestAnimationFrame(frame);", "}initDamLinked();update();requestAnimationFrame(frame);")
+change("window.m19test={setEliHistory,setHintMode,objectiveView,", "window.m19test={setEliHistory,setHintMode,objectiveView,saveDamPosition,linkedState:()=>damLinked?.inspect()??null,")
 (root/'index.html').write_text(s)

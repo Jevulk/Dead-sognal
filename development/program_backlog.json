@@ -1712,6 +1712,24 @@
           "previous_R25_gates": "all four succeeded",
           "browser": "updated mobile spec syntax checked; real browser gate pending"
         }
+      },
+      "acceptance_r27": {
+        "revision": "R27",
+        "status": "isolated M19 linked retry/resume implemented and tested; production blocked",
+        "source": "development/objectives/m19-linked-save.js",
+        "runtime": "development/m19-continuity/linked-runtime.js",
+        "test": "development/m19-continuity/test.cjs",
+        "evidence": "development/objectives/m19-linked-evidence.json",
+        "summary": "R27 connects the M19 actual isolated Hawthorne Dam checkpoint logic to R25 objective persistence, using a separate linked rehearsal slot. One verified single-writer local-storage record holds the scoped six objective completions and immediate M20 preview, authored retry world/actor snapshot and separate safe resume world/actor snapshot. Existing checkpoint gates and death/site-abandonment failure stay authoritative; radio completion now also persists the travel objective. Safe explicit 'Save position' between dialogues and interactions can resume Jack's position, recovered pieces, unsolved terminal placement/rotation, and actor state; no manual save during warning/combat, failure, dialogue, or unfinished contact animation. Committed token pickup detent, bank markings, existing hint budget and both-bank acknowledgment remain authoritative; hints update the retry record, not uncommitted puzzle arrangement. On death or explicit retry, discard the manual-resume arrangement and persist the authored checkpoint; preserve committed token pickups and notes under existing rules. Green local test alone is not repair success; both-bank acknowledgment and supplies/farewell completion are required for next objective. Reload at home rereads the existing M7 memory handoff; once progressing, save retains earned history. Stale, incompatible, structurally corrupt or unconfirmed writes reject; prior confirmed storage remains when writes fail and in-session gameplay continues with visible status. Single-writer local rehearsal, no production campaign save migration, multi-tab atomicity, unrestricted save-anywhere, anti-tamper security, physical device test or live publication. No changes to approved geometry, puzzle rules, story, dialogue, atlas/player-map markers, artwork, marketing, sponsorship or costs.",
+        "verification": {
+          "normal": 27307,
+          "medium": 27305,
+          "difficult": 27303,
+          "canon_artifact_checks": 14,
+          "previous_R26_gates": "all four succeeded: preflight, canon, mobile browser, command center refresh",
+          "browser": "updated spec syntax checked; real browser quality gate pending"
+        },
+        "scope": "Existing M19 isolated walkthrough; M20 immediate Refuge objective preview only."
       }
     },
     {
@@ -1872,6 +1890,24 @@
           "previous_R25_gates": "all four succeeded",
           "browser": "updated mobile spec syntax checked; real browser gate pending"
         }
+      },
+      "acceptance_r27": {
+        "revision": "R27",
+        "status": "isolated M19 linked retry/resume implemented and tested; production blocked",
+        "source": "development/objectives/m19-linked-save.js",
+        "runtime": "development/m19-continuity/linked-runtime.js",
+        "test": "development/m19-continuity/test.cjs",
+        "evidence": "development/objectives/m19-linked-evidence.json",
+        "summary": "R27 connects the M19 actual isolated Hawthorne Dam checkpoint logic to R25 objective persistence, using a separate linked rehearsal slot. One verified single-writer local-storage record holds the scoped six objective completions and immediate M20 preview, authored retry world/actor snapshot and separate safe resume world/actor snapshot. Existing checkpoint gates and death/site-abandonment failure stay authoritative; radio completion now also persists the travel objective. Safe explicit 'Save position' between dialogues and interactions can resume Jack's position, recovered pieces, unsolved terminal placement/rotation, and actor state; no manual save during warning/combat, failure, dialogue, or unfinished contact animation. Committed token pickup detent, bank markings, existing hint budget and both-bank acknowledgment remain authoritative; hints update the retry record, not uncommitted puzzle arrangement. On death or explicit retry, discard the manual-resume arrangement and persist the authored checkpoint; preserve committed token pickups and notes under existing rules. Green local test alone is not repair success; both-bank acknowledgment and supplies/farewell completion are required for next objective. Reload at home rereads the existing M7 memory handoff; once progressing, save retains earned history. Stale, incompatible, structurally corrupt or unconfirmed writes reject; prior confirmed storage remains when writes fail and in-session gameplay continues with visible status. Single-writer local rehearsal, no production campaign save migration, multi-tab atomicity, unrestricted save-anywhere, anti-tamper security, physical device test or live publication. No changes to approved geometry, puzzle rules, story, dialogue, atlas/player-map markers, artwork, marketing, sponsorship or costs.",
+        "verification": {
+          "normal": 27307,
+          "medium": 27305,
+          "difficult": 27303,
+          "canon_artifact_checks": 14,
+          "previous_R26_gates": "all four succeeded: preflight, canon, mobile browser, command center refresh",
+          "browser": "updated spec syntax checked; real browser quality gate pending"
+        },
+        "scope": "Existing M19 isolated walkthrough; M20 immediate Refuge objective preview only."
       }
     },
     {
@@ -1974,6 +2010,24 @@
           "previous_R25_gates": "all four succeeded",
           "browser": "updated mobile spec syntax checked; real browser gate pending"
         }
+      },
+      "acceptance_r27": {
+        "revision": "R27",
+        "status": "isolated M19 linked retry/resume implemented and tested; production blocked",
+        "source": "development/objectives/m19-linked-save.js",
+        "runtime": "development/m19-continuity/linked-runtime.js",
+        "test": "development/m19-continuity/test.cjs",
+        "evidence": "development/objectives/m19-linked-evidence.json",
+        "summary": "R27 connects the M19 actual isolated Hawthorne Dam checkpoint logic to R25 objective persistence, using a separate linked rehearsal slot. One verified single-writer local-storage record holds the scoped six objective completions and immediate M20 preview, authored retry world/actor snapshot and separate safe resume world/actor snapshot. Existing checkpoint gates and death/site-abandonment failure stay authoritative; radio completion now also persists the travel objective. Safe explicit 'Save position' between dialogues and interactions can resume Jack's position, recovered pieces, unsolved terminal placement/rotation, and actor state; no manual save during warning/combat, failure, dialogue, or unfinished contact animation. Committed token pickup detent, bank markings, existing hint budget and both-bank acknowledgment remain authoritative; hints update the retry record, not uncommitted puzzle arrangement. On death or explicit retry, discard the manual-resume arrangement and persist the authored checkpoint; preserve committed token pickups and notes under existing rules. Green local test alone is not repair success; both-bank acknowledgment and supplies/farewell completion are required for next objective. Reload at home rereads the existing M7 memory handoff; once progressing, save retains earned history. Stale, incompatible, structurally corrupt or unconfirmed writes reject; prior confirmed storage remains when writes fail and in-session gameplay continues with visible status. Single-writer local rehearsal, no production campaign save migration, multi-tab atomicity, unrestricted save-anywhere, anti-tamper security, physical device test or live publication. No changes to approved geometry, puzzle rules, story, dialogue, atlas/player-map markers, artwork, marketing, sponsorship or costs.",
+        "verification": {
+          "normal": 27307,
+          "medium": 27305,
+          "difficult": 27303,
+          "canon_artifact_checks": 14,
+          "previous_R26_gates": "all four succeeded: preflight, canon, mobile browser, command center refresh",
+          "browser": "updated spec syntax checked; real browser quality gate pending"
+        },
+        "scope": "Existing M19 isolated walkthrough; M20 immediate Refuge objective preview only."
       }
     },
     {
@@ -2079,6 +2133,24 @@
           "previous_R25_gates": "all four succeeded",
           "browser": "updated mobile spec syntax checked; real browser gate pending"
         }
+      },
+      "acceptance_r27": {
+        "revision": "R27",
+        "status": "isolated M19 linked retry/resume implemented and tested; production blocked",
+        "source": "development/objectives/m19-linked-save.js",
+        "runtime": "development/m19-continuity/linked-runtime.js",
+        "test": "development/m19-continuity/test.cjs",
+        "evidence": "development/objectives/m19-linked-evidence.json",
+        "summary": "R27 connects the M19 actual isolated Hawthorne Dam checkpoint logic to R25 objective persistence, using a separate linked rehearsal slot. One verified single-writer local-storage record holds the scoped six objective completions and immediate M20 preview, authored retry world/actor snapshot and separate safe resume world/actor snapshot. Existing checkpoint gates and death/site-abandonment failure stay authoritative; radio completion now also persists the travel objective. Safe explicit 'Save position' between dialogues and interactions can resume Jack's position, recovered pieces, unsolved terminal placement/rotation, and actor state; no manual save during warning/combat, failure, dialogue, or unfinished contact animation. Committed token pickup detent, bank markings, existing hint budget and both-bank acknowledgment remain authoritative; hints update the retry record, not uncommitted puzzle arrangement. On death or explicit retry, discard the manual-resume arrangement and persist the authored checkpoint; preserve committed token pickups and notes under existing rules. Green local test alone is not repair success; both-bank acknowledgment and supplies/farewell completion are required for next objective. Reload at home rereads the existing M7 memory handoff; once progressing, save retains earned history. Stale, incompatible, structurally corrupt or unconfirmed writes reject; prior confirmed storage remains when writes fail and in-session gameplay continues with visible status. Single-writer local rehearsal, no production campaign save migration, multi-tab atomicity, unrestricted save-anywhere, anti-tamper security, physical device test or live publication. No changes to approved geometry, puzzle rules, story, dialogue, atlas/player-map markers, artwork, marketing, sponsorship or costs.",
+        "verification": {
+          "normal": 27307,
+          "medium": 27305,
+          "difficult": 27303,
+          "canon_artifact_checks": 14,
+          "previous_R26_gates": "all four succeeded: preflight, canon, mobile browser, command center refresh",
+          "browser": "updated spec syntax checked; real browser quality gate pending"
+        },
+        "scope": "Existing M19 isolated walkthrough; M20 immediate Refuge objective preview only."
       }
     },
     {
@@ -3290,6 +3362,24 @@
           "previous_R25_gates": "all four succeeded",
           "browser": "updated mobile spec syntax checked; real browser gate pending"
         }
+      },
+      "acceptance_r27": {
+        "revision": "R27",
+        "status": "isolated M19 linked retry/resume implemented and tested; production blocked",
+        "source": "development/objectives/m19-linked-save.js",
+        "runtime": "development/m19-continuity/linked-runtime.js",
+        "test": "development/m19-continuity/test.cjs",
+        "evidence": "development/objectives/m19-linked-evidence.json",
+        "summary": "R27 connects the M19 actual isolated Hawthorne Dam checkpoint logic to R25 objective persistence, using a separate linked rehearsal slot. One verified single-writer local-storage record holds the scoped six objective completions and immediate M20 preview, authored retry world/actor snapshot and separate safe resume world/actor snapshot. Existing checkpoint gates and death/site-abandonment failure stay authoritative; radio completion now also persists the travel objective. Safe explicit 'Save position' between dialogues and interactions can resume Jack's position, recovered pieces, unsolved terminal placement/rotation, and actor state; no manual save during warning/combat, failure, dialogue, or unfinished contact animation. Committed token pickup detent, bank markings, existing hint budget and both-bank acknowledgment remain authoritative; hints update the retry record, not uncommitted puzzle arrangement. On death or explicit retry, discard the manual-resume arrangement and persist the authored checkpoint; preserve committed token pickups and notes under existing rules. Green local test alone is not repair success; both-bank acknowledgment and supplies/farewell completion are required for next objective. Reload at home rereads the existing M7 memory handoff; once progressing, save retains earned history. Stale, incompatible, structurally corrupt or unconfirmed writes reject; prior confirmed storage remains when writes fail and in-session gameplay continues with visible status. Single-writer local rehearsal, no production campaign save migration, multi-tab atomicity, unrestricted save-anywhere, anti-tamper security, physical device test or live publication. No changes to approved geometry, puzzle rules, story, dialogue, atlas/player-map markers, artwork, marketing, sponsorship or costs.",
+        "verification": {
+          "normal": 27307,
+          "medium": 27305,
+          "difficult": 27303,
+          "canon_artifact_checks": 14,
+          "previous_R26_gates": "all four succeeded: preflight, canon, mobile browser, command center refresh",
+          "browser": "updated spec syntax checked; real browser quality gate pending"
+        },
+        "scope": "Existing M19 isolated walkthrough; M20 immediate Refuge objective preview only."
       }
     },
     {
@@ -3874,6 +3964,24 @@
           "artwork and marketing",
           "sponsorship"
         ]
+      },
+      "acceptance_r27": {
+        "revision": "R27",
+        "status": "isolated M19 linked retry/resume implemented and tested; production blocked",
+        "source": "development/objectives/m19-linked-save.js",
+        "runtime": "development/m19-continuity/linked-runtime.js",
+        "test": "development/m19-continuity/test.cjs",
+        "evidence": "development/objectives/m19-linked-evidence.json",
+        "summary": "R27 connects the M19 actual isolated Hawthorne Dam checkpoint logic to R25 objective persistence, using a separate linked rehearsal slot. One verified single-writer local-storage record holds the scoped six objective completions and immediate M20 preview, authored retry world/actor snapshot and separate safe resume world/actor snapshot. Existing checkpoint gates and death/site-abandonment failure stay authoritative; radio completion now also persists the travel objective. Safe explicit 'Save position' between dialogues and interactions can resume Jack's position, recovered pieces, unsolved terminal placement/rotation, and actor state; no manual save during warning/combat, failure, dialogue, or unfinished contact animation. Committed token pickup detent, bank markings, existing hint budget and both-bank acknowledgment remain authoritative; hints update the retry record, not uncommitted puzzle arrangement. On death or explicit retry, discard the manual-resume arrangement and persist the authored checkpoint; preserve committed token pickups and notes under existing rules. Green local test alone is not repair success; both-bank acknowledgment and supplies/farewell completion are required for next objective. Reload at home rereads the existing M7 memory handoff; once progressing, save retains earned history. Stale, incompatible, structurally corrupt or unconfirmed writes reject; prior confirmed storage remains when writes fail and in-session gameplay continues with visible status. Single-writer local rehearsal, no production campaign save migration, multi-tab atomicity, unrestricted save-anywhere, anti-tamper security, physical device test or live publication. No changes to approved geometry, puzzle rules, story, dialogue, atlas/player-map markers, artwork, marketing, sponsorship or costs.",
+        "verification": {
+          "normal": 27307,
+          "medium": 27305,
+          "difficult": 27303,
+          "canon_artifact_checks": 14,
+          "previous_R26_gates": "all four succeeded: preflight, canon, mobile browser, command center refresh",
+          "browser": "updated spec syntax checked; real browser quality gate pending"
+        },
+        "scope": "Existing M19 isolated walkthrough; M20 immediate Refuge objective preview only."
       }
     },
     {
@@ -4038,6 +4146,24 @@
           "artwork and marketing",
           "sponsorship"
         ]
+      },
+      "acceptance_r27": {
+        "revision": "R27",
+        "status": "isolated M19 linked retry/resume implemented and tested; production blocked",
+        "source": "development/objectives/m19-linked-save.js",
+        "runtime": "development/m19-continuity/linked-runtime.js",
+        "test": "development/m19-continuity/test.cjs",
+        "evidence": "development/objectives/m19-linked-evidence.json",
+        "summary": "R27 connects the M19 actual isolated Hawthorne Dam checkpoint logic to R25 objective persistence, using a separate linked rehearsal slot. One verified single-writer local-storage record holds the scoped six objective completions and immediate M20 preview, authored retry world/actor snapshot and separate safe resume world/actor snapshot. Existing checkpoint gates and death/site-abandonment failure stay authoritative; radio completion now also persists the travel objective. Safe explicit 'Save position' between dialogues and interactions can resume Jack's position, recovered pieces, unsolved terminal placement/rotation, and actor state; no manual save during warning/combat, failure, dialogue, or unfinished contact animation. Committed token pickup detent, bank markings, existing hint budget and both-bank acknowledgment remain authoritative; hints update the retry record, not uncommitted puzzle arrangement. On death or explicit retry, discard the manual-resume arrangement and persist the authored checkpoint; preserve committed token pickups and notes under existing rules. Green local test alone is not repair success; both-bank acknowledgment and supplies/farewell completion are required for next objective. Reload at home rereads the existing M7 memory handoff; once progressing, save retains earned history. Stale, incompatible, structurally corrupt or unconfirmed writes reject; prior confirmed storage remains when writes fail and in-session gameplay continues with visible status. Single-writer local rehearsal, no production campaign save migration, multi-tab atomicity, unrestricted save-anywhere, anti-tamper security, physical device test or live publication. No changes to approved geometry, puzzle rules, story, dialogue, atlas/player-map markers, artwork, marketing, sponsorship or costs.",
+        "verification": {
+          "normal": 27307,
+          "medium": 27305,
+          "difficult": 27303,
+          "canon_artifact_checks": 14,
+          "previous_R26_gates": "all four succeeded: preflight, canon, mobile browser, command center refresh",
+          "browser": "updated spec syntax checked; real browser quality gate pending"
+        },
+        "scope": "Existing M19 isolated walkthrough; M20 immediate Refuge objective preview only."
       }
     },
     {
@@ -4237,6 +4363,24 @@
           "artwork and marketing",
           "sponsorship"
         ]
+      },
+      "acceptance_r27": {
+        "revision": "R27",
+        "status": "isolated M19 linked retry/resume implemented and tested; production blocked",
+        "source": "development/objectives/m19-linked-save.js",
+        "runtime": "development/m19-continuity/linked-runtime.js",
+        "test": "development/m19-continuity/test.cjs",
+        "evidence": "development/objectives/m19-linked-evidence.json",
+        "summary": "R27 connects the M19 actual isolated Hawthorne Dam checkpoint logic to R25 objective persistence, using a separate linked rehearsal slot. One verified single-writer local-storage record holds the scoped six objective completions and immediate M20 preview, authored retry world/actor snapshot and separate safe resume world/actor snapshot. Existing checkpoint gates and death/site-abandonment failure stay authoritative; radio completion now also persists the travel objective. Safe explicit 'Save position' between dialogues and interactions can resume Jack's position, recovered pieces, unsolved terminal placement/rotation, and actor state; no manual save during warning/combat, failure, dialogue, or unfinished contact animation. Committed token pickup detent, bank markings, existing hint budget and both-bank acknowledgment remain authoritative; hints update the retry record, not uncommitted puzzle arrangement. On death or explicit retry, discard the manual-resume arrangement and persist the authored checkpoint; preserve committed token pickups and notes under existing rules. Green local test alone is not repair success; both-bank acknowledgment and supplies/farewell completion are required for next objective. Reload at home rereads the existing M7 memory handoff; once progressing, save retains earned history. Stale, incompatible, structurally corrupt or unconfirmed writes reject; prior confirmed storage remains when writes fail and in-session gameplay continues with visible status. Single-writer local rehearsal, no production campaign save migration, multi-tab atomicity, unrestricted save-anywhere, anti-tamper security, physical device test or live publication. No changes to approved geometry, puzzle rules, story, dialogue, atlas/player-map markers, artwork, marketing, sponsorship or costs.",
+        "verification": {
+          "normal": 27307,
+          "medium": 27305,
+          "difficult": 27303,
+          "canon_artifact_checks": 14,
+          "previous_R26_gates": "all four succeeded: preflight, canon, mobile browser, command center refresh",
+          "browser": "updated spec syntax checked; real browser quality gate pending"
+        },
+        "scope": "Existing M19 isolated walkthrough; M20 immediate Refuge objective preview only."
       }
     },
     {
