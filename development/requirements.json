@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "21793f384dab8e8464ebdf28153093eb31d29b71",
+  "source_blob": "b013f46362d6dbd3b54898bf3066ca44fa70869a",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -9309,7 +9309,11 @@
         "state": "draft",
         "partial_automation": "testing/mobile.spec.cjs#TEST-DS-REFUGE-02"
       },
-      "evidence": []
+      "evidence": [],
+      "source_reconciliation_r30": {
+        "source": "development/M20_EVIDENCE_RECONCILIATION_R30.md",
+        "status": "recovered source review; proposed acceptance gates only; no status promotion"
+      }
     },
     {
       "id": "DS-REFUGE-03",
@@ -9470,7 +9474,11 @@
         "expected": "Compare assisted and skipped saves. Only earned dialogue refers to Jack’s help. A different path still delivers the essential family lead.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "source_reconciliation_r30": {
+        "source": "development/M20_EVIDENCE_RECONCILIATION_R30.md",
+        "status": "recovered source review; proposed acceptance gates only; no status promotion"
+      }
     },
     {
       "id": "DS-REFUGE-07",
@@ -9916,7 +9924,11 @@
         "method": "Scenario review and device playtest",
         "expected": "Declare finite encounter rosters and authorized difficulty variants before activation. Compare alert, retreat, repeat entry and checkpoint reload against roster and committed losses. Reject arbitrary replacements, duplicates and endless waves. Validate designed reinforcements and physical convoy replenishment against WP-01–12 and story precedence."
       },
-      "evidence": []
+      "evidence": [],
+      "source_reconciliation_r30": {
+        "source": "development/M20_EVIDENCE_RECONCILIATION_R30.md",
+        "status": "recovered source review; proposed acceptance gates only; no status promotion"
+      }
     },
     {
       "id": "DS-HUNT-02",
@@ -10943,6 +10955,10 @@
           "new_browser": "updated spec syntax checked; latest CI and physical device pending"
         },
         "scope": "M20-O01 regional map arrival rehearsal and bounded opening review; no final principal mission staging or physical travel"
+      },
+      "source_reconciliation_r30": {
+        "source": "development/M20_EVIDENCE_RECONCILIATION_R30.md",
+        "status": "recovered source review; proposed acceptance gates only; no status promotion"
       }
     },
     {
@@ -11067,6 +11083,10 @@
           "new_browser": "updated spec syntax checked; latest CI and physical device pending"
         },
         "scope": "M20-O01 regional map arrival rehearsal and bounded opening review; no final principal mission staging or physical travel"
+      },
+      "source_reconciliation_r30": {
+        "source": "development/M20_EVIDENCE_RECONCILIATION_R30.md",
+        "status": "recovered source review; proposed acceptance gates only; no status promotion"
       }
     },
     {
@@ -12040,6 +12060,10 @@
           "new_browser": "updated spec syntax checked; latest CI and physical device pending"
         },
         "scope": "M20-O01 regional map arrival rehearsal and bounded opening review; no final principal mission staging or physical travel"
+      },
+      "source_reconciliation_r30": {
+        "source": "development/M20_EVIDENCE_RECONCILIATION_R30.md",
+        "status": "recovered source review; proposed acceptance gates only; no status promotion"
       }
     },
     {
@@ -15497,6 +15521,10 @@
           "new_browser": "updated spec syntax checked; latest CI and physical device pending"
         },
         "scope": "M20-O01 regional map arrival rehearsal and bounded opening review; no final principal mission staging or physical travel"
+      },
+      "source_reconciliation_r30": {
+        "source": "development/M20_EVIDENCE_RECONCILIATION_R30.md",
+        "status": "recovered source review; proposed acceptance gates only; no status promotion"
       }
     }
   ],

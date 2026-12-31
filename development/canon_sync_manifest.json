@@ -2895,5 +2895,32 @@
       "new_browser": "updated spec syntax checked; latest CI and physical device pending"
     },
     "scope": "M20-O01 regional map arrival rehearsal and bounded opening review; no final principal mission staging or physical travel"
+  },
+  "campaignM20EvidenceReconciliationR30": {
+    "revision": "R30",
+    "status": "source reconciliation completed; creative candidate requires approval; production blocked",
+    "source": "development/M20_EVIDENCE_RECONCILIATION_R30.md",
+    "ownerApproval": "pending for proposed transport proof, recovery, delivery and staging",
+    "recoveredSources": [
+      "Story Lock v1.23 B78",
+      "Story Lock v1.24 B85/B87",
+      "Story Lock v1.25 B92–95",
+      "Story Lock v1.29 B127",
+      "Seven-Year Campaign Review (draft)",
+      "Campaign Review 01 (draft)",
+      "2026-12-22 conversation recovery"
+    ],
+    "verified": [
+      "R29 four GitHub push gates passed",
+      "current M19–M21 narrative order and knowledge gates checked against recovered Story Locks",
+      "historical atlas scene 18 Dam/Rail/Home and Refuge anchor retained; no new geometry"
+    ],
+    "blocked": [
+      "exact stable vehicle ID, proof provenance and next movement opportunity",
+      "recording delivery chain and playback equipment/staging",
+      "enemy motivation, exact machine identity and trigger, yard geometry and dialogue",
+      "production gameplay, physical iPhone and private site verification"
+    ],
+    "scope": "Documentary reconciliation only. No change to canonical objective graph, geography, mission runtime, dialogue, art, marketing or sponsorship. Proposed creative details are not approved."
   }
 }

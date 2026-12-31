@@ -381,7 +381,11 @@
       "milestone": "M2",
       "action": "Tie depot power and the radio to finding Claire and Emma. Show why blocked routes make people fear HAVEN.",
       "acceptance": "Check launch, pack and radio completion. Distinguish demo completion from finding family. No future faction, camp or treatment reveal.",
-      "coverage": "Partial Brookhaven text and regression case only. Campaign acceptance pending."
+      "coverage": "Partial Brookhaven text and regression case only. Campaign acceptance pending.",
+      "source_reconciliation_r30": {
+        "source": "development/M20_EVIDENCE_RECONCILIATION_R30.md",
+        "status": "design source review completed; creative approval and implementation pending"
+      }
     },
     {
       "id": "ENG-DS-REFUGE-03",
@@ -454,7 +458,11 @@
       "milestone": "M4",
       "action": "After assistance a resident offers to listen for Claire and Emma. On return a recognizable person remembers the repair.",
       "acceptance": "Compare assisted and skipped saves. Only earned dialogue refers to Jack’s help. A different path still delivers the essential family lead.",
-      "coverage": "Planned campaign work. No gameplay verification yet."
+      "coverage": "Planned campaign work. No gameplay verification yet.",
+      "source_reconciliation_r30": {
+        "source": "development/M20_EVIDENCE_RECONCILIATION_R30.md",
+        "status": "design source review completed; creative approval and implementation pending"
+      }
     },
     {
       "id": "ENG-DS-REFUGE-07",
@@ -656,7 +664,11 @@
         "F01"
       ],
       "coverage": "Manual checks pending",
-      "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#DS-HUNT-01"
+      "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#DS-HUNT-01",
+      "source_reconciliation_r30": {
+        "source": "development/M20_EVIDENCE_RECONCILIATION_R30.md",
+        "status": "design source review completed; creative approval and implementation pending"
+      }
     },
     {
       "id": "ENG-DS-HUNT-02",
@@ -1766,6 +1778,10 @@
           "new_browser": "updated spec syntax checked; latest CI and physical device pending"
         },
         "scope": "M20-O01 regional map arrival rehearsal and bounded opening review; no final principal mission staging or physical travel"
+      },
+      "source_reconciliation_r30": {
+        "source": "development/M20_EVIDENCE_RECONCILIATION_R30.md",
+        "status": "design source review completed; creative approval and implementation pending"
       }
     },
     {
@@ -1980,6 +1996,10 @@
           "new_browser": "updated spec syntax checked; latest CI and physical device pending"
         },
         "scope": "M20-O01 regional map arrival rehearsal and bounded opening review; no final principal mission staging or physical travel"
+      },
+      "source_reconciliation_r30": {
+        "source": "development/M20_EVIDENCE_RECONCILIATION_R30.md",
+        "status": "design source review completed; creative approval and implementation pending"
       }
     },
     {
@@ -2330,6 +2350,10 @@
           "new_browser": "updated spec syntax checked; latest CI and physical device pending"
         },
         "scope": "M20-O01 regional map arrival rehearsal and bounded opening review; no final principal mission staging or physical travel"
+      },
+      "source_reconciliation_r30": {
+        "source": "development/M20_EVIDENCE_RECONCILIATION_R30.md",
+        "status": "design source review completed; creative approval and implementation pending"
       }
     },
     {
@@ -4877,6 +4901,10 @@
           "new_browser": "updated spec syntax checked; latest CI and physical device pending"
         },
         "scope": "M20-O01 regional map arrival rehearsal and bounded opening review; no final principal mission staging or physical travel"
+      },
+      "source_reconciliation_r30": {
+        "source": "development/M20_EVIDENCE_RECONCILIATION_R30.md",
+        "status": "design source review completed; creative approval and implementation pending"
       }
     }
   ],
