@@ -2248,7 +2248,11 @@
       "acceptanceReview": {
         "source": "development/M19_ACCEPTANCE_RECONCILIATION_R22Q.md",
         "status": "12 cases reviewed; isolated walkthrough and native proxy verified; production blocked",
-        "priority": "P0 warning interruption, M7 history and production mission integration; exact transport provenance before M20"
+        "priority": "P0 warning interruption, M7 history and production mission integration; exact transport provenance before M20",
+        "interruptionR22r": {
+          "evidence": "development/m19-continuity/interruption-evidence.json",
+          "status": "isolated correction verified; production pending"
+        }
       }
     }
   ],

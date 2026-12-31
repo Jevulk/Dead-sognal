@@ -329,4 +329,35 @@ change("return {water:x>=0&&x<=200?.60:.22,machine:.07};", """const localForecou
 change("Follow the engraved line. The marks facing one another should agree.","Follow the engraved line. The marks facing each other should agree.")
 change("Check the little index notch on each piece against its socket. A piece can fit but be turned wrong.","Check the little notches. A piece can fit but still be turned the wrong way.")
 
+
+# R22r: live inspection interruption, preserve the unfinished exact dialogue.
+change("warningIndex:0,encounterElapsed:null,", "warningIndex:0,encounterElapsed:null,inspectionElapsed:null,deferredInspection:null,inspectionResumed:false,")
+change("function sceneLines(id){", """function sceneLines(id){
+ if(id==='postbattle'&&s.deferredInspection)return [...scenes.postbattle.slice(0,8),...s.deferredInspection.lines,...scenes.postbattle.slice(8)];
+ """)
+change("s.dialogue={id,index:0,next};say(sceneLines(id)[0]);", "s.dialogue={id,index:0,next};if(id==='inspection')s.inspectionElapsed=0;say(sceneLines(id)[0]);")
+change("function advanceDialogue(){", """// Prototype timing, not a new narrative date or locked cinematic duration.
+const INSPECTION_ALERT_DELAY=5;
+function interruptInspection(reason){
+ const d=s.dialogue;if(s.stage!=='talk'||d?.id!=='inspection'||s.deferredInspection)return false;
+ // The current authored line may have been cut short: replay it once in shelter with the rest.
+ s.deferredInspection={fromIndex:d.index,lines:scenes.inspection.slice(d.index),reason};
+ s.dialogue=null;s.stage='warning';s.warningIndex=0;s.encounterElapsed=0;s.inspectionElapsed=null;
+ speechSynthesisSafe();save();timer=0;update();return true;
+}
+function advanceDialogue(){""")
+change("if(d.id==='farewell'&&!(s.link", "if(d.id==='inspection'){interruptInspection('fast-advance');return} if(d.id==='farewell'&&!(s.link")
+change("if(d.id==='inspection'){s.warningIndex=0;s.encounterElapsed=0;save();timer=0}", "if(d.id==='postbattle'){s.inspectionResumed=true}")
+change("if(s.failed||s.completed||s.encounterElapsed===null)return;\n s.encounterElapsed=Math.min(ENCOUNTER_END,s.encounterElapsed+Math.max(0,dt));", """if(s.failed||s.completed)return;
+ dt=Math.max(0,Number.isFinite(dt)?dt:0);
+ if(s.stage==='talk'&&s.dialogue?.id==='inspection'){
+  const remaining=INSPECTION_ALERT_DELAY-s.inspectionElapsed;
+  if(dt<remaining){s.inspectionElapsed+=dt;return}
+  dt-=remaining;if(!interruptInspection('elapsed'))return;
+ }
+ if(s.encounterElapsed===null)return;
+ s.encounterElapsed=Math.min(ENCOUNTER_END,s.encounterElapsed+dt);""")
+change("if(s.stage==='after')return !near(spots.shelter);", "if(s.stage==='warning')return true;\n if(s.stage==='after')return !near(spots.shelter);")
+change("function sceneActionLabel(){", "function sceneActionLabel(){\n if(s.stage==='warning')return 'Watcher warning in progress';")
+
 (root/'index.html').write_text(s)

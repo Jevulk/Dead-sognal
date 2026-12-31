@@ -1,7 +1,7 @@
 const {test,expect}=require('@playwright/test');
 const data=require('../development/m19-terminal/terminal.json'),engine=require('../development/m19-terminal/engine.js')(data);
 const solution=engine.solve(); // test-only independent solver; never in the player-facing interface.
-test('M19 R22q latest prototype: real controls, native browser canvas, complete mission state and map parity',async({page})=>{
+test('M19 R22r latest prototype: real controls, native browser canvas, complete mission state and map parity',async({page})=>{
  test.setTimeout(90000);
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto('/development/m19-continuity/index.html');
@@ -33,7 +33,7 @@ test('M19 R22q latest prototype: real controls, native browser canvas, complete 
   const finish=()=>{for(let i=0;i<40&&t.state().dialogue;i++)t.action();assert(!t.state().dialogue,'dialogue incomplete')};
   window.__m19Acceptance={go,finish,assert};
   go(...t.positions.walter);t.action();finish();assert(t.state().committed&&t.state().stage==='talk','commit gate');
-  t.action();finish();assert(t.state().stage==='warning','warning stage');assert(t.encounterState().ground.length===3&&t.encounterState().observer!==null,'roster');
+  t.action();t.action();assert(t.state().dialogue.id==='inspection','inspection active');t.encounterTick(4.5);assert(t.state().stage==='talk','inspection ongoing');t.encounterTick(.5);assert(t.state().stage==='warning'&&!t.state().dialogue&&t.state().deferredInspection.fromIndex===1,'warning interrupts active inspection');assert(t.encounterState().ground.length===3&&t.encounterState().observer!==null,'roster');
   t.death('Eli');assert(t.state().failed,'protected death');t.restore();assert(t.state().watcher&&t.state().stage==='warning','pre-event restore');
   for(let i=0;i<6;i++)t.warnStep();assert(t.state().watcherDestroyedBy==='Sentinel 1','destruction attribution');t.encounterTick(60);
   assert(t.encounterState().observer===null&&t.state().enemy.filter(Boolean).length===3,'observer independent');
@@ -45,7 +45,7 @@ test('M19 R22q latest prototype: real controls, native browser canvas, complete 
  await page.locator('#view3D').tap();await expect(page.locator('#postbattleCanvas')).toBeVisible();
  expect(await page.evaluate(()=>document.getElementById('postbattleCanvas').getContext('2d').getImageData(450,230,1,1).data[3])).toBeGreaterThan(0);
  const beforeOrbit=await page.evaluate(()=>window.m19test.state());await page.locator('#orbitLeft').tap();expect(await page.evaluate(()=>window.m19test.state())).toEqual(beforeOrbit);
- await page.evaluate(()=>{const t=window.m19test,{go,finish,assert}=window.__m19Acceptance;t.action();finish();assert(t.state().stage==='tag','postbattle dialogue');go(...t.positions.walter);t.action();assert(!t.state().dialogue&&!t.workshopStatus().ready,'no workshop teleport');for(let i=0;i<1500&&!t.workshopStatus().ready;i++)t.presenceTick(.05);assert(t.workshopStatus().ready,'workshop arrival');t.action();t.action();assert(t.state().dialogue.index===1&&t.clueProgress()===0,'clue pose starts');t.action();assert(t.state().dialogue.index===1&&!t.state().cluePresented,'no skipped clue gesture');for(let i=0;i<10;i++)t.presenceTick(.05);assert(t.clueProgress()===1,'clue gesture presented');t.action();finish();assert(t.state().cluePresented&&t.ringState()==='search'&&t.mapPresentation().local==='search','repair gate')});
+ await page.evaluate(()=>{const t=window.m19test,{go,finish,assert}=window.__m19Acceptance;t.action();finish();assert(t.state().stage==='tag'&&t.state().inspectionResumed,'postbattle and deferred inspection dialogue');go(...t.positions.walter);t.action();assert(!t.state().dialogue&&!t.workshopStatus().ready,'no workshop teleport');for(let i=0;i<1500&&!t.workshopStatus().ready;i++)t.presenceTick(.05);assert(t.workshopStatus().ready,'workshop arrival');t.action();t.action();assert(t.state().dialogue.index===1&&t.clueProgress()===0,'clue pose starts');t.action();assert(t.state().dialogue.index===1&&!t.state().cluePresented,'no skipped clue gesture');for(let i=0;i<10;i++)t.presenceTick(.05);assert(t.clueProgress()===1,'clue gesture presented');t.action();finish();assert(t.state().cluePresented&&t.ringState()==='search'&&t.mapPresentation().local==='search','repair gate')});
  await expect(page.locator('#ring')).toBeVisible();
  let placement=await page.locator('#ring').evaluate(e=>[e.style.left,e.style.top,e.style.width,e.style.height]);
  await page.locator('#atlasView').tap();expect(await page.locator('#ring').evaluate(e=>[e.style.left,e.style.top,e.style.width,e.style.height])).toEqual(placement);

@@ -436,7 +436,7 @@ if(typeof module!=='undefined')module.exports={createZoneAudio,drawLivingEnviron
 
 const presence=createPresence(geometry,metricWalkable);
 const tokenProps=schematicTokenProps.map(t=>({...t,xy:geometry.props.find(p=>p.id===t.id).xy}));
-function reset(){return {stage:'home',pos:{x:spots.entry[0],y:spots.entry[1]},committed:false,watcher:true,enemy:[true,true,true],protected:{Jack:true,Walter:true,Eli:true},tag:false,cluePresented:false,farTag:false,link:false,supply:false,carrier:false,carrierJournal:null,handoff:null,eliHistory:"unknown",workerBriefed:false,completed:false,failed:false,history:[],line:'Incoming radio call from Walter.',warningIndex:0,encounterElapsed:null,watcherDestroyedBy:null,dialogue:null,localTest:false,repair:false,terminal:te.fresh(),selected:null,notice:false,mapView:"Jack’s map",hintMode:"normal",hintNotes:[]}}
+function reset(){return {stage:'home',pos:{x:spots.entry[0],y:spots.entry[1]},committed:false,watcher:true,enemy:[true,true,true],protected:{Jack:true,Walter:true,Eli:true},tag:false,cluePresented:false,farTag:false,link:false,supply:false,carrier:false,carrierJournal:null,handoff:null,eliHistory:"unknown",workerBriefed:false,completed:false,failed:false,history:[],line:'Incoming radio call from Walter.',warningIndex:0,encounterElapsed:null,inspectionElapsed:null,deferredInspection:null,inspectionResumed:false,watcherDestroyedBy:null,dialogue:null,localTest:false,repair:false,terminal:te.fresh(),selected:null,notice:false,mapView:"Jack’s map",hintMode:"normal",hintNotes:[]}}
 let s=reset(), checkpoint=null,checkpointPresence=null, speech=false,timer=0;presence.reset(s);
 const zoneAudio=createZoneAudio(path=>new Audio(path),$('environmentSound'));
 let postbattle=null,view3D=false,last3D=0;
@@ -472,10 +472,13 @@ function move(dx,dy){
  if(s.repair||['after','tag','return','farewell'].includes(s.stage))updateInteraction();if(postbattle&&(view3D||s.stage==='after'))sync3D();
 }
 function currentTarget(){switch(s.stage){case'travel':case'talk':case'tag':return spots.walter;case'combat':{let i=s.enemy.findIndex(Boolean);return i<0?spots.shelter:groundContact(i,s.encounterElapsed)}case'after':return spots.shelter;case'cross':return null;case'puzzle':case'ack':return mapPresentation().local==='terminal'?spots.relay:null;case'return':case'farewell':return spots.forecourt;default:return null}}
-function sceneLines(id){if(id==='supplies'&&s.eliHistory==='helped')return [scenes.supplies[0],"Eli: When we met, my mom was scared. I was too.","Eli: I never said thank you.","Jack: You were eight. You didn't have to.","Eli: I know. I just wanted to.",...scenes.supplies.slice(2)];return scenes[id]}
+function sceneLines(id){
+ if(id==='postbattle'&&s.deferredInspection)return [...scenes.postbattle.slice(0,8),...s.deferredInspection.lines,...scenes.postbattle.slice(8)];
+ if(id==='supplies'&&s.eliHistory==='helped')return [scenes.supplies[0],"Eli: When we met, my mom was scared. I was too.","Eli: I never said thank you.","Jack: You were eight. You didn't have to.","Eli: I know. I just wanted to.",...scenes.supplies.slice(2)];return scenes[id]}
 function setEliHistory(v){if(s.committed||!['home','travel'].includes(s.stage)||!['helped','met','unknown'].includes(v))return false;s.eliHistory=v;return true}
-function beginDialogue(id,next){s.dialogue={id,index:0,next};say(sceneLines(id)[0]);if(id==='farewell'){s.carrier=true;s.carrierJournal={source:'Refuge',status:'authored medical transport reference received',identifier:null,destination:null};save()}}
+function beginDialogue(id,next){s.dialogue={id,index:0,next};if(id==='inspection')s.inspectionElapsed=0;say(sceneLines(id)[0]);if(id==='farewell'){s.carrier=true;s.carrierJournal={source:'Refuge',status:'authored medical transport reference received',identifier:null,destination:null};save()}}
 function sceneActionBlocked(){
+ if(s.stage==='warning')return true;
  if(s.stage==='after')return !near(spots.shelter);
  if(s.stage==='cross'&&s.dialogue?.id==='far')return !near(spots.plaque,13)||!presence.plaqueStatus().ready;
  if(s.stage==='cross'&&near(spots.plaque,13)&&!nearbyProp())return !presence.plaqueStatus().ready;
@@ -485,6 +488,7 @@ function sceneActionBlocked(){
  return false;
 }
 function sceneActionLabel(){
+ if(s.stage==='warning')return 'Watcher warning in progress';
  if(s.stage==='tag'){
   if(!presence.workshopStatus().ready)return 'Walter and Eli are returning to the workshop';
   if(!near(spots.walter))return 'Return to Walter and Eli';
@@ -503,9 +507,18 @@ function closingHandoff(){
  if(!s.completed||s.stage!=='done'||s.failed||s.committed||s.dialogue||!s.link||s.localTest||!s.supply||!s.carrier||!s.carrierJournal||s.carrierJournal.source!=='Refuge'||!s.terminal.ack||!s.terminal.power||s.terminal.result!=='green'||!te.valid(s.terminal)||!Object.values(s.protected).every(Boolean))return null;
  return {schema:1,completedMission:19,world:{hawthorneDamCommunications:'both-banks-acknowledged',supplies:'readiness-confirmed',walter:'alive',eli:'alive'},next:{objective:'Return to Refuge',lead:'medical transport',source:'Refuge',identificationConfirmed:true,identifier:null,destination:null,schedule:null,facilityMarker:null,actionableFamilyEvidence:false}};
 }
+// Prototype timing, not a new narrative date or locked cinematic duration.
+const INSPECTION_ALERT_DELAY=5;
+function interruptInspection(reason){
+ const d=s.dialogue;if(s.stage!=='talk'||d?.id!=='inspection'||s.deferredInspection)return false;
+ // The current authored line may have been cut short: replay it once in shelter with the rest.
+ s.deferredInspection={fromIndex:d.index,lines:scenes.inspection.slice(d.index),reason};
+ s.dialogue=null;s.stage='warning';s.warningIndex=0;s.encounterElapsed=0;s.inspectionElapsed=null;
+ speechSynthesisSafe();save();timer=0;update();return true;
+}
 function advanceDialogue(){const d=s.dialogue; if(!d||sceneActionBlocked())return;
- if(d.id==='bench'&&d.index===1)s.cluePresented=true; const lines=sceneLines(d.id);if(d.index+1<lines.length){d.index++;say(lines[d.index]);return} if(d.id==='farewell'&&!(s.link&&s.supply&&s.carrier&&Object.values(s.protected).every(Boolean)))return;s.dialogue=null;s.stage=d.next;
-if(d.id==='bench'){if(!s.cluePresented)throw Error('BANK A clue not presented');s.tag=true;s.repair=true;save()}if(d.id==='far'){s.farTag=true;save()}if(d.id==='ack'){if(!te.ack(s.terminal))throw Error('Acknowledgement without green');s.localTest=false;s.link=true;s.repair=false;save()}if(d.id==='workerBrief'){s.workerBriefed=true}if(['recognized','introduction'].includes(d.id))save();if(d.id==='inspection'){s.warningIndex=0;s.encounterElapsed=0;save();timer=0}if(d.id==='supplies'){s.supply=true;save()}if(d.id==='farewell'){s.completed=true;s.committed=false;s.handoff=closingHandoff();if(!s.handoff)throw Error('Invalid M19 completion handoff');say('Mission complete — return to Refuge and follow the medical transport lead.');save()}}
+ if(d.id==='bench'&&d.index===1)s.cluePresented=true; const lines=sceneLines(d.id);if(d.index+1<lines.length){d.index++;say(lines[d.index]);return} if(d.id==='inspection'){interruptInspection('fast-advance');return} if(d.id==='farewell'&&!(s.link&&s.supply&&s.carrier&&Object.values(s.protected).every(Boolean)))return;s.dialogue=null;s.stage=d.next;
+if(d.id==='bench'){if(!s.cluePresented)throw Error('BANK A clue not presented');s.tag=true;s.repair=true;save()}if(d.id==='far'){s.farTag=true;save()}if(d.id==='ack'){if(!te.ack(s.terminal))throw Error('Acknowledgement without green');s.localTest=false;s.link=true;s.repair=false;save()}if(d.id==='workerBrief'){s.workerBriefed=true}if(['recognized','introduction'].includes(d.id))save();if(d.id==='postbattle'){s.inspectionResumed=true}if(d.id==='supplies'){s.supply=true;save()}if(d.id==='farewell'){s.completed=true;s.committed=false;s.handoff=closingHandoff();if(!s.handoff)throw Error('Invalid M19 completion handoff');say('Mission complete — return to Refuge and follow the medical transport lead.');save()}}
 function protectionStatus(){
  const people=presence.shelterStatus(),threatsCleared=!s.enemy.some(Boolean),survivors=Object.values(s.protected).every(Boolean);
  return {...people,threatsCleared,survivors,ready:people.ready&&threatsCleared&&survivors&&!s.failed};
@@ -597,8 +610,15 @@ function pickupLabel(){return powerMotion?.kind==='pickup'?'Recovering token…'
 function updateInteraction(){let t=nearbyProp(),key=[s.stage,!!s.dialogue,t?.id,canOperate(),near(spots.relay,13),sceneActionBlocked(),sceneActionLabel(),pickupLabel()].join('|');if(key===lastInteraction)return;lastInteraction=key;renderTerminal();$('action').disabled=s.failed||s.completed||s.stage==='warning'||s.stage==='combat'&&!s.enemy.some(Boolean)||sceneActionBlocked()||!!pickupLabel()||s.stage==='puzzle'&&!t&&!s.dialogue;$('action').textContent=pickupLabel()||sceneActionLabel()||(s.dialogue?'Continue dialogue':t?'Inspect '+t.name:s.stage==='cross'?'Inspect relay plaque':s.stage==='puzzle'?'Search nearby props':s.stage==='tag'?'Read tag with Eli':s.stage==='after'?'Speak at shelter':s.stage==='return'?'Confirm supplies':s.stage==='farewell'?'Say goodbye':$('action').textContent)}
 function renderMap(){const p=mapPresentation(),r=$('ring'),art=$('objectiveArtwork');r.style.display=p.regional==='search'?'block':'none';r.style.left=p.left+'%';r.style.top=p.top+'%';r.style.width=p.width+'%';r.style.height=p.height+'%';r.style.aspectRatio='auto';art.style.clipPath=p.clip;art.style.opacity=p.artworkVisible?'1':'0';$('atlasView').setAttribute('aria-pressed',String(s.mapView==='Atlas'));$('playerView').setAttribute('aria-pressed',String(s.mapView!=='Atlas'));$('mapCaption').textContent=s.mapView+' · '+(p.regional==='search'?'Repair Dam Communications — general dam area; exact relay undisclosed on regional map.':!p.artworkVisible?'Dam vicinity undiscovered.':'No active communications search ring.')}
 function encounterTick(dt){
- if(s.failed||s.completed||s.encounterElapsed===null)return;
- s.encounterElapsed=Math.min(ENCOUNTER_END,s.encounterElapsed+Math.max(0,dt));
+ if(s.failed||s.completed)return;
+ dt=Math.max(0,Number.isFinite(dt)?dt:0);
+ if(s.stage==='talk'&&s.dialogue?.id==='inspection'){
+  const remaining=INSPECTION_ALERT_DELAY-s.inspectionElapsed;
+  if(dt<remaining){s.inspectionElapsed+=dt;return}
+  dt-=remaining;if(!interruptInspection('elapsed'))return;
+ }
+ if(s.encounterElapsed===null)return;
+ s.encounterElapsed=Math.min(ENCOUNTER_END,s.encounterElapsed+dt);
  if(s.stage!=='warning')return;
  let prior=s.warningIndex;
  while(s.warningIndex<warnings.length&&s.encounterElapsed>=WARNING_AT[s.warningIndex])say(warnings[s.warningIndex++]);

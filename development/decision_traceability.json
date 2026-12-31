@@ -1828,6 +1828,11 @@
           "component": "floor plan",
           "location": "development/m19-floorplan/hawthorne-dam-floorplan-r2.png",
           "status": "conceptual game schematic; not calibrated atlas geometry"
+        },
+        {
+          "component": "R22r playable interruption",
+          "location": "development/m19-continuity/interruption-evidence.json",
+          "status": "isolated prototype tested; existing approved design preserved; production and positional audio pending"
         }
       ],
       "contradictions": [

@@ -215,4 +215,21 @@ replace("const grid=.25", `const approvedHintRows=fs.readFileSync(path.join(__di
 const approvedHints=approvedHintRows.map(row=>row.match(/,"([^"]+)",Approved$/)[1]);eq(approvedHints.length,3);const hEngine=require('../m19-terminal/engine.js')(require('../m19-terminal/terminal.json')),hState=hEngine.fresh();for(let i=0;i<3;i++)eq(hEngine.hint(hState,'normal'),approvedHints[i]);const grid=.25`);
 replace("eq(state().hintNotes.length,budget);", "eq(state().hintNotes.length,budget);eq(JSON.stringify(state().hintNotes),JSON.stringify(approvedHints.slice(0,budget)));");
 
+
+ // R22r timed path, interruption replay, and no advancement during warning.
+replace("t.action();finish();eq(state().stage,'warning');eq(t.encounterState().ground.length,3);",`
+t.action();eq(state().stage,'talk');eq(state().dialogue.id,'inspection');t.action();eq(state().dialogue.index,1);
+const originalInspection=t.sceneLines('inspection');const interruptedStart=state().dialogue.index;
+t.encounterTick(4.5);eq(state().stage,'talk');eq(state().dialogue.id,'inspection');eq(state().encounterElapsed,null);
+let beforeWarningMove=state().pos;t.move(.1,0);eq(state().pos.x>beforeWarningMove.x,true);
+t.encounterTick(.5);eq(state().stage,'warning');eq(state().dialogue,null);eq(state().deferredInspection.reason,'elapsed');eq(state().deferredInspection.fromIndex,interruptedStart);eq(JSON.stringify(state().deferredInspection.lines),JSON.stringify(originalInspection.slice(interruptedStart)));eq(state().inspectionResumed,false);eq(state().encounterElapsed,0);
+const savedDeferred=JSON.stringify(state().deferredInspection);let warningHistory=JSON.stringify(state().history);t.action();eq(JSON.stringify(state().history),warningHistory);
+eq(t.encounterState().ground.length,3);`);
+replace("eq(t.encounterState().elapsed,0);eq(state().watcher,true);", "eq(t.encounterState().elapsed,0);eq(JSON.stringify(state().deferredInspection),savedDeferred);eq(state().inspectionResumed,false);eq(state().watcher,true);");
+replace("t.reset();begin();t.action();finish();restartWarning();", "t.reset();begin();t.action();t.action();t.encounterTick(5);eq(state().deferredInspection.reason,'elapsed');restartWarning();");
+replace("go(...t.positions.shelter);finish();eq(state().stage,'tag');",`
+go(...t.positions.shelter);const postLines=t.sceneLines('postbattle');eq(JSON.stringify(postLines.slice(8,8+originalInspection.length-interruptedStart)),JSON.stringify(originalInspection.slice(interruptedStart)));const preReplay=state().history.length;finish();eq(state().stage,'tag');eq(state().inspectionResumed,true);
+for(let i=0;i<originalInspection.length;i++){const count=state().history.filter(x=>x===originalInspection[i]).length;eq(count,i===interruptedStart?2:1,'authored inspection line count '+i)}
+eq(t.ringState(),'hidden');`);
+
 const file=path.join(__dirname,'test.cjs'),m=new Module(file,module);m.filename=file;m.paths=module.paths;m._compile(source,file);
