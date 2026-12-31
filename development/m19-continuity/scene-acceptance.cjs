@@ -24,6 +24,7 @@ prev=JSON.stringify(state());nodes.get('orbitLeft').click();eq(JSON.stringify(st
 t.action();eq(state().dialogue.index,1);advance(5);vm.runInContext('paint()',sandbox);snap('04-jack');
 ok(state().line.startsWith('Jack:'));let expected=state().dialogue.index;nodes.get('orbitRight').click();eq(state().dialogue.index,expected);
 t.move(.15,0);advance(1);eq(t.view3DState().active,true);finish();eq(state().stage,'tag');eq(t.view3DState().active,false);eq(t.view3DState().available,false);
+go(...t.positions.walter);t.action();eq(state().dialogue,null);for(let i=0;i<1500&&!t.workshopStatus().ready;i++)t.presenceTick(.05);eq(t.workshopStatus().ready,true);t.action();t.action();advance(10);eq(t.clueProgress(),1);eq(t.presenceState().actors.Eli.mode,'point');vm.runInContext('paint()',sandbox);ok(surfaces.map.getContext('2d').getImageData(450,230,1,1).data[3]>0);t.action();eq(state().cluePresented,true);
 t.death('Eli');eq(t.view3DState().active,false);t.restore();eq(t.view3DState().active,false);
 const canvas=createCanvas(900,465),r=createPostbattleRenderer(asset,canvas.getContext('2d'));
 let sample={stage:'after',pos:{x:-38.5,y:-29.5},dialogue:{id:'postbattle'},line:'Eli: What were those things?'};

@@ -3325,6 +3325,11 @@
           "Post-shelter actor choreography outside this gate, campaign save integration, I5/route scale, final art/audio, published game and live private Command Center not verified"
         ],
         "priorWorkflows": "Previous narrative-first commit's canon, preflight, Command Center refresh, mobile gate all completed successfully."
+      },
+      "workshop_clue_r22f": {
+        "status": "isolated prototype implementation and regression tested; production and actual browser acceptance pending",
+        "source": "development/m19-continuity/workshop-clue-evidence.json",
+        "verification": "R22f isolated workshop transition and supervised BANK A clue: 24,248 integrated assertions, 137 native canvas assertions (24 camera cases), 403 map and 2,416 terminal assertions. Walter and Eli must arrive at their existing B anchors before the bench conversation; no bench-dialogue snap. Both safe-room and bench exchanges pause progression when Jack leaves the local interaction area. Existing Eli pointing line now uses a 0.45 s technical pose aimed toward the existing bench, acknowledged before the clue can be recorded; no exact plaque transform, new dialogue, automatic token pickup or solution is added. All nine locations, geometry, atlas, chronology and existing farewell preserved. Candidate return paths Walter 38.47 m, Eli 35.69 m, Worker A 51.06 m; 616 sampled 50 ms steps to supervised bench readiness, not a prescribed wait. Pre-clue recovery preserves C2; post-clue recovery preserves clue and repair objective. Full inherited radio-to-farewell regression passes. Dynamic spacing, actual hand/note contact, emotional facial/voice animation, full I5/dam scale, production gameplay, current real browser/device and private publication remain open. Previous protection commit all four workflows passed. "
       }
     },
     {
@@ -3467,6 +3472,11 @@
           "development/m19-map/scene-acceptance.cjs",
           "testing/m19-latest.spec.cjs"
         ]
+      },
+      "workshop_clue_r22f": {
+        "status": "isolated prototype implementation and regression tested; production and actual browser acceptance pending",
+        "source": "development/m19-continuity/workshop-clue-evidence.json",
+        "verification": "R22f isolated workshop transition and supervised BANK A clue: 24,248 integrated assertions, 137 native canvas assertions (24 camera cases), 403 map and 2,416 terminal assertions. Walter and Eli must arrive at their existing B anchors before the bench conversation; no bench-dialogue snap. Both safe-room and bench exchanges pause progression when Jack leaves the local interaction area. Existing Eli pointing line now uses a 0.45 s technical pose aimed toward the existing bench, acknowledged before the clue can be recorded; no exact plaque transform, new dialogue, automatic token pickup or solution is added. All nine locations, geometry, atlas, chronology and existing farewell preserved. Candidate return paths Walter 38.47 m, Eli 35.69 m, Worker A 51.06 m; 616 sampled 50 ms steps to supervised bench readiness, not a prescribed wait. Pre-clue recovery preserves C2; post-clue recovery preserves clue and repair objective. Full inherited radio-to-farewell regression passes. Dynamic spacing, actual hand/note contact, emotional facial/voice animation, full I5/dam scale, production gameplay, current real browser/device and private publication remain open. Previous protection commit all four workflows passed. "
       }
     },
     {
@@ -3597,6 +3607,11 @@
           "development/m19-map/scene-acceptance.cjs",
           "testing/m19-latest.spec.cjs"
         ]
+      },
+      "workshop_clue_r22f": {
+        "status": "isolated prototype implementation and regression tested; production and actual browser acceptance pending",
+        "source": "development/m19-continuity/workshop-clue-evidence.json",
+        "verification": "R22f isolated workshop transition and supervised BANK A clue: 24,248 integrated assertions, 137 native canvas assertions (24 camera cases), 403 map and 2,416 terminal assertions. Walter and Eli must arrive at their existing B anchors before the bench conversation; no bench-dialogue snap. Both safe-room and bench exchanges pause progression when Jack leaves the local interaction area. Existing Eli pointing line now uses a 0.45 s technical pose aimed toward the existing bench, acknowledged before the clue can be recorded; no exact plaque transform, new dialogue, automatic token pickup or solution is added. All nine locations, geometry, atlas, chronology and existing farewell preserved. Candidate return paths Walter 38.47 m, Eli 35.69 m, Worker A 51.06 m; 616 sampled 50 ms steps to supervised bench readiness, not a prescribed wait. Pre-clue recovery preserves C2; post-clue recovery preserves clue and repair objective. Full inherited radio-to-farewell regression passes. Dynamic spacing, actual hand/note contact, emotional facial/voice animation, full I5/dam scale, production gameplay, current real browser/device and private publication remain open. Previous protection commit all four workflows passed. "
       }
     },
     {

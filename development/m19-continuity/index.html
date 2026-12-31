@@ -174,14 +174,14 @@ function createPresence(g,walkable){
  route('Worker B-plaque',wB.home,wB.plaque,[[224,-12],[215,-12]]);
  route('Worker B-relay',wB.plaque,wB.relay,[[216,-11.2],[221,-11.2]]);
  const names=['Walter','Eli','Worker A','Worker B'];
- let actors={},time=0,stage=null,scene=null,lastJack=null,jack={phase:0,weight:0,heading:0,speed:0,mode:'idle'},resyncs=0;
+ let actors={},time=0,stage=null,scene=null,lastJack=null,jack={phase:0,weight:0,heading:0,speed:0,mode:'idle'},resyncs=0,pointProgress=0;
  function target(name,s){
   if(name==='Worker B'){if(s.stage==='cross'||s.dialogue?.id==='far')return wB.plaque;if(['puzzle','ack','return','farewell','done'].includes(s.stage))return wB.relay;return wB.home}
   if(['combat','after'].includes(s.stage))return shelter[name];
   if(['return','farewell','done'].includes(s.stage))return forecourt[name];
   return name==='Worker A'?a.worker_A:workshop[name];
  }
- function reset(s){time=0;stage=s.stage;scene=s.dialogue?.id||null;lastJack=[s.pos.x,s.pos.y];jack={phase:0,weight:0,heading:0,speed:0,mode:'idle'};resyncs=0;
+ function reset(s){time=0;stage=s.stage;scene=s.dialogue?.id||null;lastJack=[s.pos.x,s.pos.y];jack={phase:0,weight:0,heading:0,speed:0,mode:'idle'};resyncs=0;pointProgress=0;
   actors=Object.fromEntries(names.map((name,i)=>[name,{name,pos:[...target(name,s)],goal:[...target(name,s)],route:[],index:0,delay:0,speed:0,phase:i*.37,heading:0,mode:'idle',gesture:0,breath:0}]))
  }
  function transition(s){
@@ -204,7 +204,7 @@ function createPresence(g,walkable){
  const speaker=s=>{let raw=s.line||'';let m=raw.match(/^(Walter|Eli|Worker A|Worker B|Jack)(?:\s*\([^)]*\))?:/);return m?m[1]:null};
  function syncDialogue(s){
   const id=s.dialogue?.id||null;if(id===scene)return;scene=id;
-  let required=id==='bench'?['Walter','Eli']:id==='far'||id==='ack'?['Worker B']:['supplies','farewell'].includes(id)?['Walter','Eli','Worker A']:[];
+  let required=id==='far'||id==='ack'?['Worker B']:['supplies','farewell'].includes(id)?['Walter','Eli','Worker A']:[];
   for(let name of required){let c=actors[name];if(dist(c.pos,c.goal)>.02){c.pos=[...c.goal];c.route=[];c.index=0;c.speed=0;resyncs++}}
  }
  function tick(s,dt,contact=false){
@@ -212,6 +212,8 @@ function createPresence(g,walkable){
   dt=Math.max(0,Math.min(.10,Number.isFinite(dt)?dt:0));time+=dt;
   if(s.stage!==stage){transition(s);stage=s.stage}syncDialogue(s);
   const speaking=speaker(s);
+  const pointing=s.stage==='tag'&&s.dialogue?.id==='bench'&&s.dialogue.index===1&&dist([s.pos.x,s.pos.y],a.workshop_bench)<=2;
+  pointProgress=pointing?Math.min(.45,pointProgress+dt):0;
   for(let c of Object.values(actors)){
    c.speed=0;
    if(c.delay>0)c.delay=Math.max(0,c.delay-dt);
@@ -224,9 +226,13 @@ function createPresence(g,walkable){
    const talk=nearby&&s.dialogue&&speaking===c.name;
    const listen=nearby&&s.dialogue&&!talk;
    c.mode=c.speed>0?'walk':talk?'speak':listen?'listen':['combat','after'].includes(s.stage)&&c.name!=='Worker B'?'shelter':'idle';
-   if((talk||listen)&&c.speed===0)c.heading=Math.atan2(s.pos.y-c.pos[1],s.pos.x-c.pos[0]);
+   if((talk||listen)&&c.speed===0){
+    const focus=listen&&actors[speaking]&&dist(c.pos,actors[speaking].pos)<3?actors[speaking].pos:[s.pos.x,s.pos.y];
+    c.heading=Math.atan2(focus[1]-c.pos[1],focus[0]-c.pos[0]);
+   }
    c.breath=.5+.5*Math.sin(time*2+c.phase);
    c.gesture=talk?.5+.5*Math.sin(time*4+c.phase):0;
+   if(pointing&&c.name==='Eli'&&c.speed===0){c.mode='point';c.heading=Math.atan2(a.workshop_bench[1]-c.pos[1],a.workshop_bench[0]-c.pos[0]);c.gesture=pointProgress/.45;}
    c.phase=(c.phase+dt*(c.speed>0?c.speed*4:.18))%(2*Math.PI);
   }
   const j=[s.pos.x,s.pos.y],d=dist(j,lastJack);if(d>.0001)jack.heading=Math.atan2(j[1]-lastJack[1],j[0]-lastJack[0]);
@@ -234,18 +240,22 @@ function createPresence(g,walkable){
   jack.phase=(jack.phase+dt*jack.speed*4)%(2*Math.PI);lastJack=j;
   jack.mode=contact?'interact':jack.weight>.10?'walk':s.dialogue?'listen':'idle';
  }
- function shelterStatus(){
-  const arrived=(name,goal,roomId)=>{
+ const arrived=(name,goal,roomId)=>{
    const c=actors[name],room=g.rooms.find(r=>r.id===roomId);
    if(!c||!room||!goal)return false;
    const [x,y]=c.pos,[x0,y0,x1,y1]=room.rect;
    return c.index>=c.route.length&&c.delay<=0&&dist(c.pos,goal)<=.02&&x>=x0&&x<=x1&&y>=y0&&y<=y1&&walkable(x,y);
   };
+ function shelterStatus(){
   const status={Walter:arrived('Walter',shelter.Walter,'E2'),Eli:arrived('Eli',shelter.Eli,'E2'),'Worker A':arrived('Worker A',shelter['Worker A'],'E2'),'Worker B':arrived('Worker B',wB.home,'DV')};
   return {...status,ready:Object.values(status).every(Boolean)};
  }
  function snapshot(){return JSON.parse(JSON.stringify({actors,jack,time,resyncs}))}
- return {reset,tick,snapshot,paths,shelterStatus}
+ function workshopStatus(){
+  const status={Walter:arrived('Walter',workshop.Walter,'B'),Eli:arrived('Eli',workshop.Eli,'B'),'Worker A':arrived('Worker A',a.worker_A,'A')};
+  return {...status,ready:status.Walter&&status.Eli};
+ }
+ return {reset,tick,snapshot,paths,shelterStatus,workshopStatus,clueProgress:()=>pointProgress/.45}
 }
 function presenceMix(g,s){
  if(s.stage==='home'||s.failed||s.completed)return {water:0,machine:0};
@@ -300,7 +310,7 @@ function drawPresence(ctx,px,py,c,color,reduce){
  ctx.beginPath();ctx.moveTo(-2,2);ctx.lineTo(-5+stretch,5);ctx.moveTo(-2,-2);ctx.lineTo(-5-stretch,-5);ctx.stroke();
  ctx.fillStyle=color;ctx.beginPath();ctx.ellipse(0,0,6+breath,5,0,0,Math.PI*2);ctx.fill();
  ctx.beginPath();ctx.arc(5,0,3.3,0,Math.PI*2);ctx.fill();
- ctx.strokeStyle=color;ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(0,4);ctx.lineTo(4+gesture-stretch,7);ctx.moveTo(0,-4);ctx.lineTo(4-stretch,-7);ctx.stroke();ctx.restore();
+ ctx.strokeStyle=color;ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(0,4);if(c.mode==='point'){let reach=reduce?1:c.gesture;ctx.lineTo(4+7*reach,7*(1-reach));}else ctx.lineTo(4+gesture-stretch,7);ctx.moveTo(0,-4);ctx.lineTo(4-stretch,-7);ctx.stroke();ctx.restore();
  if(c.mode==='speak'){ctx.strokeStyle='#e7c994';ctx.lineWidth=1.4;ctx.beginPath();ctx.arc(x,y,13,0,Math.PI*2);ctx.stroke()}
 
 }
@@ -323,7 +333,7 @@ if(typeof module!=='undefined')module.exports={createZoneAudio,drawLivingEnviron
 
 const presence=createPresence(geometry,metricWalkable);
 const tokenProps=schematicTokenProps.map(t=>({...t,xy:geometry.props.find(p=>p.id===t.id).xy}));
-function reset(){return {stage:'home',pos:{x:spots.entry[0],y:spots.entry[1]},committed:false,watcher:true,enemy:[true,true,true],protected:{Jack:true,Walter:true,Eli:true},tag:false,farTag:false,link:false,supply:false,carrier:false,carrierJournal:null,eliHistory:"unknown",workerBriefed:false,completed:false,failed:false,history:[],line:'Incoming radio call from Walter.',warningIndex:0,encounterElapsed:null,watcherDestroyedBy:null,dialogue:null,localTest:false,repair:false,terminal:te.fresh(),selected:null,notice:false,mapView:"Jack’s map",hintMode:"normal"}}
+function reset(){return {stage:'home',pos:{x:spots.entry[0],y:spots.entry[1]},committed:false,watcher:true,enemy:[true,true,true],protected:{Jack:true,Walter:true,Eli:true},tag:false,cluePresented:false,farTag:false,link:false,supply:false,carrier:false,carrierJournal:null,eliHistory:"unknown",workerBriefed:false,completed:false,failed:false,history:[],line:'Incoming radio call from Walter.',warningIndex:0,encounterElapsed:null,watcherDestroyedBy:null,dialogue:null,localTest:false,repair:false,terminal:te.fresh(),selected:null,notice:false,mapView:"Jack’s map",hintMode:"normal"}}
 let s=reset(), checkpoint=null, speech=false,timer=0;presence.reset(s);
 const zoneAudio=createZoneAudio(path=>new Audio(path),$('environmentSound'));
 let postbattle=null,view3D=false,last3D=0;
@@ -356,14 +366,29 @@ function move(dx,dy){
   s.pos={x,y};
  }
  if(s.repair&&s.pos.x>=0&&!s.notice&&countBank('near')<4){s.notice=true;say('Near-bank pieces remain. You can return for them before powering the terminal.')}
- if(s.repair)updateInteraction();if(postbattle&&(view3D||s.stage==='after'))sync3D();
+ if(s.repair||['after','tag'].includes(s.stage))updateInteraction();if(postbattle&&(view3D||s.stage==='after'))sync3D();
 }
 function currentTarget(){switch(s.stage){case'travel':case'talk':case'tag':return spots.walter;case'combat':{let i=s.enemy.findIndex(Boolean);return i<0?spots.shelter:groundContact(i,s.encounterElapsed)}case'after':return spots.shelter;case'cross':return null;case'puzzle':case'ack':return mapPresentation().local==='terminal'?spots.relay:null;case'return':case'farewell':return spots.forecourt;default:return null}}
 function sceneLines(id){if(id==='supplies'&&s.eliHistory==='helped')return [scenes.supplies[0],"Eli: When we met, my mom was scared. I was too.","Eli: I never said thank you.","Jack: You were eight. You didn't have to.","Eli: I know. I just wanted to.",...scenes.supplies.slice(2)];return scenes[id]}
 function setEliHistory(v){if(s.committed||!['home','travel'].includes(s.stage)||!['helped','met','unknown'].includes(v))return false;s.eliHistory=v;return true}
 function beginDialogue(id,next){s.dialogue={id,index:0,next};say(sceneLines(id)[0]);if(id==='farewell'){s.carrier=true;s.carrierJournal={source:'Refuge',status:'authored medical transport reference received',identifier:null,destination:null};save()}}
-function advanceDialogue(){const d=s.dialogue; if(!d)return; const lines=sceneLines(d.id);if(d.index+1<lines.length){d.index++;say(lines[d.index]);return} if(d.id==='farewell'&&!(s.link&&s.supply&&s.carrier&&Object.values(s.protected).every(Boolean)))return;s.dialogue=null;s.stage=d.next;
-if(d.id==='bench'){s.tag=true;s.repair=true;save()}if(d.id==='far'){s.farTag=true;save()}if(d.id==='ack'){if(!te.ack(s.terminal))throw Error('Acknowledgement without green');s.localTest=false;s.link=true;s.repair=false;save()}if(d.id==='workerBrief'){s.workerBriefed=true}if(['recognized','introduction'].includes(d.id))save();if(d.id==='inspection'){s.warningIndex=0;s.encounterElapsed=0;save();timer=0}if(d.id==='supplies'){s.supply=true;save()}if(d.id==='farewell'){s.completed=true;s.committed=false;say('Mission complete — return to Refuge and follow the medical transport lead.');save()}}
+function sceneActionBlocked(){
+ if(s.stage==='after')return !near(spots.shelter);
+ if(s.stage==='tag')return !near(spots.walter)||!presence.workshopStatus().ready||(s.dialogue?.id==='bench'&&s.dialogue.index===1&&presence.clueProgress()<1);
+ return false;
+}
+function sceneActionLabel(){
+ if(s.stage==='tag'){
+  if(!presence.workshopStatus().ready)return 'Walter and Eli are returning to the workshop';
+  if(!near(spots.walter))return 'Return to Walter and Eli';
+  if(s.dialogue?.id==='bench'&&s.dialogue.index===1&&presence.clueProgress()<1)return 'Eli is showing the station tag';
+ }
+ if(s.stage==='after'&&!near(spots.shelter))return 'Return to the shelter';
+ return null;
+}
+function advanceDialogue(){const d=s.dialogue; if(!d||sceneActionBlocked())return;
+ if(d.id==='bench'&&d.index===1)s.cluePresented=true; const lines=sceneLines(d.id);if(d.index+1<lines.length){d.index++;say(lines[d.index]);return} if(d.id==='farewell'&&!(s.link&&s.supply&&s.carrier&&Object.values(s.protected).every(Boolean)))return;s.dialogue=null;s.stage=d.next;
+if(d.id==='bench'){if(!s.cluePresented)throw Error('BANK A clue not presented');s.tag=true;s.repair=true;save()}if(d.id==='far'){s.farTag=true;save()}if(d.id==='ack'){if(!te.ack(s.terminal))throw Error('Acknowledgement without green');s.localTest=false;s.link=true;s.repair=false;save()}if(d.id==='workerBrief'){s.workerBriefed=true}if(['recognized','introduction'].includes(d.id))save();if(d.id==='inspection'){s.warningIndex=0;s.encounterElapsed=0;save();timer=0}if(d.id==='supplies'){s.supply=true;save()}if(d.id==='farewell'){s.completed=true;s.committed=false;say('Mission complete — return to Refuge and follow the medical transport lead.');save()}}
 function protectionStatus(){
  const people=presence.shelterStatus(),threatsCleared=!s.enemy.some(Boolean),survivors=Object.values(s.protected).every(Boolean);
  return {...people,threatsCleared,survivors,ready:people.ready&&threatsCleared&&survivors&&!s.failed};
@@ -373,16 +398,16 @@ function settleProtection(){
  s.stage='after';say('Access secured. Walter, Eli and worker A are sheltered.');save();return true;
 }
 function advancePresence(dt){
- presence.tick(s,dt,powerBusy());
- if(settleProtection())update();
+ let blocked=sceneActionBlocked();presence.tick(s,dt,powerBusy());
+ if(settleProtection()||blocked!==sceneActionBlocked())update();
 }
-function action(){if(powerBusy()||s.failed||s.completed)return;if(s.dialogue){if(s.dialogue.id==='ack'&&!near(spots.relay,13))return;if(['supplies','farewell'].includes(s.dialogue.id)&&!near(spots.forecourt,30))return;advanceDialogue();update();return}if(pickNearby()){update();return}switch(s.stage){
+function action(){if(powerBusy()||s.failed||s.completed||sceneActionBlocked())return;if(s.dialogue){if(s.dialogue.id==='ack'&&!near(spots.relay,13))return;if(['supplies','farewell'].includes(s.dialogue.id)&&!near(spots.forecourt,30))return;advanceDialogue();update();return}if(pickNearby()){update();return}switch(s.stage){
 case'home':beginDialogue('radio','travel');break;
 case'travel':if(near(spots.walter)){s.committed=true;s.stage='talk';beginDialogue(s.eliHistory==='unknown'?'introduction':'recognized','talk');save()}else if(!s.workerBriefed&&near(spots.workerA)){beginDialogue('workerBrief','travel')}break;
 case'talk':if(near(spots.walter)){beginDialogue('inspection','warning')}break;
 case'combat':{let i=roster.findIndex((e,i)=>s.enemy[i]&&near(groundContact(i,s.encounterElapsed),45));if(i>=0){s.enemy[i]=false;say(roster[i].name+' neutralized (abstract interaction test).');if(!s.enemy.some(Boolean)&&!settleProtection()){say('Ground threats cleared. Confirming everyone has reached shelter.')}}break}
 case'after':if(protectionStatus().ready&&near(spots.shelter)){beginDialogue('postbattle','tag')}break;
-case'tag':if(near(spots.walter)){beginDialogue('bench','cross')}break;
+case'tag':if(near(spots.walter)&&presence.workshopStatus().ready){beginDialogue('bench','cross')}break;
 case'cross':if(near(spots.plaque,13)){beginDialogue('far','puzzle')}break;case'puzzle':break;
 case'return':if(near(spots.forecourt)&&s.link){beginDialogue('supplies','farewell')}break;
 case'farewell':if(near(spots.forecourt)&&s.link&&s.supply&&Object.values(s.protected).every(Boolean)){beginDialogue('farewell','done')}break}update()}
@@ -407,7 +432,7 @@ $('tokenRack').replaceChildren(...s.terminal.found.map(id=>{let b=document.creat
 $('green').classList.toggle('on',s.terminal.result==='green');$('red').classList.toggle('on',s.terminal.result==='red');$('terminalPower').textContent=powered?'POWER ON':'POWER OFF';$('terminalPower').classList.toggle('lever-on',powerMotion?.throwing?powerMotion.target:powered);$('terminalPower').disabled=busy||s.stage==='ack';$('terminalPower').setAttribute('aria-busy',String(busy));$('rotateToken').disabled=busy||powered||!s.selected;$('removeToken').disabled=busy||powered||!s.selected||!s.terminal.cells.includes(s.selected);
 $('terminalFeedback').textContent=busy?(powerMotion.detent?'Releasing contact…':powerMotion.gripped?'Holding contact…':({place:'Positioning token…',rotate:'Reaching to rotate…',remove:'Reaching to remove…',power:'Reaching for switch…'}[powerMotion.kind])):s.terminal.result==='green'?'GREEN — awaiting both-bank acknowledgement':s.terminal.result==='red'?'RED — connection unsuccessful; power off and retry':'Power off · '+s.terminal.found.length+'/9 recovered'}
 let lastInteraction='';
-function updateInteraction(){let t=nearbyProp(),key=[s.stage,!!s.dialogue,t?.id,canOperate(),near(spots.relay,13)].join('|');if(key===lastInteraction)return;lastInteraction=key;renderTerminal();$('action').disabled=s.failed||s.completed||s.stage==='warning'||s.stage==='combat'&&!s.enemy.some(Boolean)||s.stage==='puzzle'&&!t&&!s.dialogue;$('action').textContent=s.dialogue?'Continue dialogue':t?'Inspect '+t.name:s.stage==='cross'?'Inspect relay plaque':s.stage==='puzzle'?'Search nearby props':$('action').textContent}
+function updateInteraction(){let t=nearbyProp(),key=[s.stage,!!s.dialogue,t?.id,canOperate(),near(spots.relay,13),sceneActionBlocked(),sceneActionLabel()].join('|');if(key===lastInteraction)return;lastInteraction=key;renderTerminal();$('action').disabled=s.failed||s.completed||s.stage==='warning'||s.stage==='combat'&&!s.enemy.some(Boolean)||sceneActionBlocked()||s.stage==='puzzle'&&!t&&!s.dialogue;$('action').textContent=sceneActionLabel()||(s.dialogue?'Continue dialogue':t?'Inspect '+t.name:s.stage==='cross'?'Inspect relay plaque':s.stage==='puzzle'?'Search nearby props':s.stage==='tag'?'Read tag with Eli':s.stage==='after'?'Speak at shelter':$('action').textContent)}
 function renderMap(){const p=mapPresentation(),r=$('ring'),art=$('objectiveArtwork');r.style.display=p.regional==='search'?'block':'none';r.style.left=p.left+'%';r.style.top=p.top+'%';r.style.width=p.width+'%';r.style.height=p.height+'%';r.style.aspectRatio='auto';art.style.clipPath=p.clip;art.style.opacity=p.artworkVisible?'1':'0';$('atlasView').setAttribute('aria-pressed',String(s.mapView==='Atlas'));$('playerView').setAttribute('aria-pressed',String(s.mapView!=='Atlas'));$('mapCaption').textContent=s.mapView+' · '+(p.regional==='search'?'Repair Dam Communications — general dam area; exact relay undisclosed on regional map.':!p.artworkVisible?'Dam vicinity undiscovered.':'No active communications search ring.')}
 function encounterTick(dt){
  if(s.failed||s.completed||s.encounterElapsed===null)return;
@@ -421,7 +446,7 @@ function encounterTick(dt){
 // Deterministic test hook: advance to the next authored cue, not a runtime player shortcut.
 function warnStep(){if(s.stage!=='warning')return;let next=WARNING_AT[s.warningIndex]??DESTRUCTION_AT;encounterTick(Math.max(0,next-s.encounterElapsed)+1e-7)}
 function death(person){if(s.committed&&!s.completed&&Object.hasOwn(s.protected,person)){s.protected[person]=false;fail(person+' did not survive')}}
-function update(){ presence.tick(s,0,powerBusy());sync3D(); $('line').style.whiteSpace='pre-line';$('objective').textContent=objectives[s.stage];$('objective').classList.toggle('warn',s.failed);$('line').textContent=s.line;$('status').textContent=(s.committed?'Site boundary active':'Site boundary inactive')+' · '+(s.tag?'A ○ ═':'A undiscovered')+' · '+(s.farTag?'B △ ≡':'B undiscovered')+' · '+(s.localTest?'Local test only':s.link?'Link restored':'Link offline');$('journal').textContent=(s.tag?'BANK A: circle, two bars. ':'BANK A: not recorded. ')+(s.farTag?'BANK B: triangle, three bars.':'BANK B: not recorded.');$('journal').textContent+=' · Tokens: near '+countBank('near')+'/4; far '+countBank('far')+'/5.';if(s.carrierJournal)$('journal').textContent+=' · Refuge identified a medical transport vehicle; identification number and destination not specified in this prototype.';$('notes').style.display=canSearch()?'block':'none';if(!s.terminal.hints){$('hintText').textContent='';$('difficulty').value=s.hintMode}renderTerminal();renderMap();$('retry').disabled=!s.failed||!checkpoint;$('action').disabled=s.failed||s.completed||s.stage==='warning'||s.stage==='combat'&&!s.enemy.some(Boolean)||s.stage==='puzzle'&&!nearbyProp()&&!s.dialogue;$('action').textContent=s.dialogue?'Continue dialogue':({home:'Answer radio',travel:'Speak to Walter',talk:'Inspect / continue',combat:s.enemy.some(Boolean)?'Resolve nearby machine':'Shelter evacuation in progress',after:'Speak at shelter',tag:'Read tag with Eli',cross:'Inspect relay plaque',return:'Confirm supplies',farewell:'Say goodbye'})[s.stage]||'Interact';lastInteraction='';updateInteraction();$('log').replaceChildren(...s.history.slice(-7).map(v=>{const li=document.createElement('li');li.textContent=v;return li}));}
+function update(){ presence.tick(s,0,powerBusy());sync3D(); $('line').style.whiteSpace='pre-line';$('objective').textContent=objectives[s.stage];$('objective').classList.toggle('warn',s.failed);$('line').textContent=s.line;$('status').textContent=(s.committed?'Site boundary active':'Site boundary inactive')+' · '+(s.tag?'A ○ ═':'A undiscovered')+' · '+(s.farTag?'B △ ≡':'B undiscovered')+' · '+(s.localTest?'Local test only':s.link?'Link restored':'Link offline');$('journal').textContent=(s.tag?'BANK A: circle, two bars. ':'BANK A: not recorded. ')+(s.farTag?'BANK B: triangle, three bars.':'BANK B: not recorded.');$('journal').textContent+=' · Tokens: near '+countBank('near')+'/4; far '+countBank('far')+'/5.';if(s.carrierJournal)$('journal').textContent+=' · Refuge identified a medical transport vehicle; identification number and destination not specified in this prototype.';$('notes').style.display=canSearch()?'block':'none';if(!s.terminal.hints){$('hintText').textContent='';$('difficulty').value=s.hintMode}renderTerminal();renderMap();$('retry').disabled=!s.failed||!checkpoint;$('action').disabled=s.failed||s.completed||s.stage==='warning'||s.stage==='combat'&&!s.enemy.some(Boolean)||sceneActionBlocked()||s.stage==='puzzle'&&!nearbyProp()&&!s.dialogue;$('action').textContent=sceneActionLabel()||(s.dialogue?'Continue dialogue':({home:'Answer radio',travel:'Speak to Walter',talk:'Inspect / continue',combat:s.enemy.some(Boolean)?'Resolve nearby machine':'Shelter evacuation in progress',after:'Speak at shelter',tag:'Read tag with Eli',cross:'Inspect relay plaque',return:'Confirm supplies',farewell:'Say goodbye'})[s.stage]||'Interact');lastInteraction='';updateInteraction();$('log').replaceChildren(...s.history.slice(-7).map(v=>{const li=document.createElement('li');li.textContent=v;return li}));}
 function dot(x,y,c,t){ctx.fillStyle=c;ctx.beginPath();ctx.arc(x,y,8,0,Math.PI*2);ctx.fill();ctx.fillStyle='#e9f0ed';ctx.font='12px system-ui';ctx.textAlign='center';ctx.fillText(t,x,y-12)}
 // Local follow camera renders the measured geometry; not a new atlas.
 function paint(){
@@ -453,5 +478,5 @@ function paint(){
 let keys=new Set(),last=performance.now();const keymap={ArrowUp:'up',w:'up',ArrowDown:'down',s:'down',ArrowLeft:'left',a:'left',ArrowRight:'right',d:'right'};addEventListener('keydown',e=>{if(['SELECT','INPUT'].includes(document.activeElement.tagName))return;if(keymap[e.key]){e.preventDefault();keys.add(keymap[e.key])}else if(e.key==='e'){e.preventDefault();action()}});addEventListener('keyup',e=>keys.delete(keymap[e.key]));addEventListener('blur',()=>keys.clear());document.querySelectorAll('[data-key]').forEach(b=>{b.onpointerdown=e=>{e.preventDefault();b.setPointerCapture(e.pointerId);keys.add(b.dataset.key)};b.onpointerup=b.onpointercancel=b.onlostpointercapture=()=>keys.delete(b.dataset.key)});$('action').onclick=action;$('repairSound').onclick=()=>{$('repairSound').textContent='Mechanical sound: '+(sfx.enable()?'on':'off')};$('terminalPower').onclick=powerTerminal;$('rotateToken').onclick=()=>{rotateToken();renderTerminal()};$('removeToken').onclick=()=>{removeToken();renderTerminal()};$('difficulty').onchange=()=>{if(s.terminal.hints===0)s.hintMode=$('difficulty').value;else $('difficulty').value=s.hintMode};$('boyHint').onclick=()=>{$('hintText').textContent=readHint(s.hintMode)||'No further notes. Follow the engraved connection.';};$('atlasView').onclick=()=>{s.mapView='Atlas';renderMap()};$('playerView').onclick=()=>{s.mapView='Jack’s map';renderMap()};$('restart').onclick=()=>{powerMotion=null;s=reset();presence.reset(s);if(postbattle)postbattle.reset();view3D=false;checkpoint=null;timer=0;speechSynthesisSafe();update()};$('retry').onclick=restore;$('environmentSound').onclick=()=>zoneAudio.toggle();$('view3D').onclick=()=>{if(postbattle?.active(s)){view3D=!view3D;last3D=0;sync3D();paint()}};$('orbitLeft').onclick=()=>{if(view3D){postbattle.turn(-Math.PI/8);last3D=0;paint()}};$('orbitRight').onclick=()=>{if(view3D){postbattle.turn(Math.PI/8);last3D=0;paint()}};if(typeof document.addEventListener==='function')document.addEventListener('visibilitychange',()=>zoneAudio.visibility(!!document.hidden));$('voice').onclick=()=>{speech=!speech;$('voice').textContent='Voice preview: '+(speech?'on':'off');if(!speech)speechSynthesisSafe()};
 function frame(now){let dt=Math.min(45,now-last);last=now;let v=dt*.003;if(keys.has('up'))move(0,v);if(keys.has('down'))move(0,-v);if(keys.has('left'))move(-v,0);if(keys.has('right'))move(v,0);encounterTick(dt/1000);powerTick(now);advancePresence(dt/1000);zoneAudio.tick(presenceMix(geometry,s),dt/1000);paint();requestAnimationFrame(frame)}update();requestAnimationFrame(frame);
 // Explicit test hooks for the isolated prototype; not part of production controls.
-window.m19test={setEliHistory,sceneLines:id=>copy(sceneLines(id)),state:()=>copy(s),move,action,powerTerminal,powerTick,powerBusy,contactState:()=>powerMotion?copy(powerMotion):null,presenceState:()=>presence.snapshot(),view3DState:()=>({active:view3D,available:!!postbattle&&postbattle.active(s)}),presenceTick:advancePresence,protectionStatus,presenceMix:()=>presenceMix(geometry,s),ringState,mapPresentation,encounterTick,encounterSample:t=>({ground:roster.map((e,i)=>groundContact(i,t)),observer:observerContact(t)}),encounterState:()=>({elapsed:s.encounterElapsed,ground:s.encounterElapsed===null?[]:roster.map((e,i)=>({name:e.name,pos:groundContact(i,s.encounterElapsed),active:s.enemy[i]})),observer:s.encounterElapsed===null?null:observerContact(s.encounterElapsed),destroyedBy:s.watcherDestroyedBy}),selectToken,rotateToken,placeToken,removeToken,hint:readHint,nearbyProp,warnStep,death,restore,reset:()=>{$('restart').click()},walkable,metricNear,metricExit,positions:spots,roster,tokenProps};
+window.m19test={setEliHistory,sceneLines:id=>copy(sceneLines(id)),state:()=>copy(s),move,action,powerTerminal,powerTick,powerBusy,contactState:()=>powerMotion?copy(powerMotion):null,presenceState:()=>presence.snapshot(),view3DState:()=>({active:view3D,available:!!postbattle&&postbattle.active(s)}),presenceTick:advancePresence,protectionStatus,workshopStatus:presence.workshopStatus,clueProgress:presence.clueProgress,presenceMix:()=>presenceMix(geometry,s),ringState,mapPresentation,encounterTick,encounterSample:t=>({ground:roster.map((e,i)=>groundContact(i,t)),observer:observerContact(t)}),encounterState:()=>({elapsed:s.encounterElapsed,ground:s.encounterElapsed===null?[]:roster.map((e,i)=>({name:e.name,pos:groundContact(i,s.encounterElapsed),active:s.enemy[i]})),observer:s.encounterElapsed===null?null:observerContact(s.encounterElapsed),destroyedBy:s.watcherDestroyedBy}),selectToken,rotateToken,placeToken,removeToken,hint:readHint,nearbyProp,warnStep,death,restore,reset:()=>{$('restart').click()},walkable,metricNear,metricExit,positions:spots,roster,tokenProps};
 </script></body></html>

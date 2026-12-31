@@ -1,7 +1,7 @@
 const {test,expect}=require('@playwright/test');
 const data=require('../development/m19-terminal/terminal.json'),engine=require('../development/m19-terminal/engine.js')(data);
 const solution=engine.solve(); // test-only independent solver; never in the player-facing interface.
-test('M19 R22e2 latest prototype: real controls, native browser canvas, complete mission state and map parity',async({page})=>{
+test('M19 R22f latest prototype: real controls, native browser canvas, complete mission state and map parity',async({page})=>{
  test.setTimeout(90000);
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto('/development/m19-continuity/index.html');
@@ -43,7 +43,7 @@ test('M19 R22e2 latest prototype: real controls, native browser canvas, complete
  await page.locator('#view3D').tap();await expect(page.locator('#postbattleCanvas')).toBeVisible();
  expect(await page.evaluate(()=>document.getElementById('postbattleCanvas').getContext('2d').getImageData(450,230,1,1).data[3])).toBeGreaterThan(0);
  const beforeOrbit=await page.evaluate(()=>window.m19test.state());await page.locator('#orbitLeft').tap();expect(await page.evaluate(()=>window.m19test.state())).toEqual(beforeOrbit);
- await page.evaluate(()=>{const t=window.m19test,{go,finish,assert}=window.__m19Acceptance;t.action();finish();assert(t.state().stage==='tag','postbattle dialogue');go(...t.positions.walter);t.action();finish();assert(t.ringState()==='search'&&t.mapPresentation().local==='search','repair gate')});
+ await page.evaluate(()=>{const t=window.m19test,{go,finish,assert}=window.__m19Acceptance;t.action();finish();assert(t.state().stage==='tag','postbattle dialogue');go(...t.positions.walter);t.action();assert(!t.state().dialogue&&!t.workshopStatus().ready,'no workshop teleport');for(let i=0;i<1500&&!t.workshopStatus().ready;i++)t.presenceTick(.05);assert(t.workshopStatus().ready,'workshop arrival');t.action();t.action();assert(t.state().dialogue.index===1&&t.clueProgress()===0,'clue pose starts');t.action();assert(t.state().dialogue.index===1&&!t.state().cluePresented,'no skipped clue gesture');for(let i=0;i<10;i++)t.presenceTick(.05);assert(t.clueProgress()===1,'clue gesture presented');t.action();finish();assert(t.state().cluePresented&&t.ringState()==='search'&&t.mapPresentation().local==='search','repair gate')});
  await expect(page.locator('#ring')).toBeVisible();
  let placement=await page.locator('#ring').evaluate(e=>[e.style.left,e.style.top,e.style.width,e.style.height]);
  await page.locator('#atlasView').tap();expect(await page.locator('#ring').evaluate(e=>[e.style.left,e.style.top,e.style.width,e.style.height])).toEqual(placement);

@@ -72,4 +72,32 @@ let beforeDialogue=t.presenceState().resyncs;t.action();eq(state().dialogue.id,'
 t.death('Jack');t.restore();eq(state().stage,'after');
 console.log('Shelter paths reached in '+fastFrames+' physical 50 ms steps; early-clear and arrival-first orders checked.');
 `);
+// R22f: physical return, range-aware dialogue, gesture gate, checkpoint and unknown solution.
+replace("go(...t.positions.shelter);t.action();finish();eq(state().stage,'tag');go(...t.positions.walter);t.action();finish();eq(state().tag,true);", `
+go(...t.positions.shelter);t.action();eq(state().dialogue.id,'postbattle');
+let postIndex=state().dialogue.index;go(...t.positions.walter);t.action();eq(state().dialogue.index,postIndex);eq(nodes.get('action').disabled,true);
+go(...t.positions.shelter);finish();eq(state().stage,'tag');eq(state().tag,false);eq(t.workshopStatus().ready,false);
+go(...t.positions.walter);t.action();eq(state().dialogue,null);eq(nodes.get('action').disabled,true);eq(t.ringState(),'hidden');
+t.death('Eli');t.restore();eq(state().stage,'after');eq(t.protectionStatus().ready,true);eq(state().cluePresented,false);
+go(...t.positions.shelter);t.action();finish();go(...t.positions.walter);t.action();eq(state().dialogue,null);
+let returnFrames=0,priorReturn=t.presenceState();
+for(;returnFrames<1500&&!t.workshopStatus().ready;returnFrames++){
+ t.presenceTick(.05);let next=t.presenceState();
+ for(let n of ['Walter','Eli','Worker A','Worker B']){
+  let a=priorReturn.actors[n].pos,b=next.actors[n].pos;
+  eq(t.walkable(...b),true);eq(Math.hypot(a[0]-b[0],a[1]-b[1])<=.0625001,true,'no workshop teleport '+n);
+ }
+ eq(next.resyncs,priorReturn.resyncs,'no workshop snap');priorReturn=next;
+}
+eq(returnFrames>0&&returnFrames<1500,true);eq(nodes.get('action').disabled,false);
+let resyncBefore=t.presenceState().resyncs;t.action();eq(state().dialogue.id,'bench');eq(t.presenceState().resyncs,resyncBefore);
+t.action();eq(state().dialogue.index,1);eq(t.presenceState().actors.Eli.mode,'point');eq(t.clueProgress(),0);
+for(let i=0;i<6;i++)t.action();eq(state().dialogue.index,1);eq(state().cluePresented,false);eq(state().tag,false);eq(state().terminal.found.length,0);
+for(let i=0;i<4;i++)t.presenceTick(.05);eq(t.clueProgress()>0&&t.clueProgress()<1,true);
+go(...t.positions.shelter);t.presenceTick(.05);eq(t.clueProgress(),0);t.action();eq(state().dialogue.index,1);
+go(...t.positions.walter);for(let i=0;i<10;i++)t.presenceTick(.05);eq(t.clueProgress(),1);eq(t.presenceState().actors.Eli.mode,'point');eq(nodes.get('action').disabled,false);
+t.action();eq(state().cluePresented,true);eq(state().tag,false);eq(t.ringState(),'hidden');finish();eq(state().tag,true);eq(state().terminal.found.length,0);eq(state().stage,'cross');
+t.death('Walter');t.restore();eq(state().stage,'cross');eq(state().cluePresented,true);eq(state().tag,true);eq(state().terminal.found.length,0);
+console.log('Workshop return completed in '+returnFrames+' measured 50 ms steps; clue posture, player range and saved handoff verified.');
+`);
 const file=path.join(__dirname,'test.cjs'),m=new Module(file,module);m.filename=file;m.paths=module.paths;m._compile(source,file);

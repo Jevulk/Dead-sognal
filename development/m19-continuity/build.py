@@ -73,4 +73,58 @@ change("presenceTick:dt=>presence.tick(s,dt,powerBusy()),presenceMix:", "presenc
 
 change("s.stage==='warning'||s.stage==='puzzle'&&!t&&!s.dialogue", "s.stage==='warning'||s.stage==='combat'&&!s.enemy.some(Boolean)||s.stage==='puzzle'&&!t&&!s.dialogue")
 change("s.stage==='warning'||s.stage==='puzzle'&&!nearbyProp()&&!s.dialogue", "s.stage==='warning'||s.stage==='combat'&&!s.enemy.some(Boolean)||s.stage==='puzzle'&&!nearbyProp()&&!s.dialogue")
+
+# R22f: physical workshop return and supervised clue gesture; existing text and anchors.
+change("resyncs=0;\n function target", "resyncs=0,pointProgress=0;\n function target")
+change("resyncs=0;\n  actors=", "resyncs=0;pointProgress=0;\n  actors=")
+change("let required=id==='bench'?['Walter','Eli']:id==='far'||id==='ack'?", "let required=id==='far'||id==='ack'?")
+change("const speaking=speaker(s);\n  for(let c", """const speaking=speaker(s);
+  const pointing=s.stage==='tag'&&s.dialogue?.id==='bench'&&s.dialogue.index===1&&dist([s.pos.x,s.pos.y],a.workshop_bench)<=2;
+  pointProgress=pointing?Math.min(.45,pointProgress+dt):0;
+  for(let c""")
+change("if((talk||listen)&&c.speed===0)c.heading=Math.atan2(s.pos.y-c.pos[1],s.pos.x-c.pos[0]);", """if((talk||listen)&&c.speed===0){
+    const focus=listen&&actors[speaking]&&dist(c.pos,actors[speaking].pos)<3?actors[speaking].pos:[s.pos.x,s.pos.y];
+    c.heading=Math.atan2(focus[1]-c.pos[1],focus[0]-c.pos[0]);
+   }""")
+change("c.gesture=talk?.5+.5*Math.sin(time*4+c.phase):0;", """c.gesture=talk?.5+.5*Math.sin(time*4+c.phase):0;
+   if(pointing&&c.name==='Eli'&&c.speed===0){c.mode='point';c.heading=Math.atan2(a.workshop_bench[1]-c.pos[1],a.workshop_bench[0]-c.pos[0]);c.gesture=pointProgress/.45;}""")
+change("function shelterStatus(){\n  const arrived=", "const arrived=")
+change("  const status={Walter:arrived('Walter',shelter.Walter", " function shelterStatus(){\n  const status={Walter:arrived('Walter',shelter.Walter")
+change("return {reset,tick,snapshot,paths,shelterStatus}", """function workshopStatus(){
+  const status={Walter:arrived('Walter',workshop.Walter,'B'),Eli:arrived('Eli',workshop.Eli,'B'),'Worker A':arrived('Worker A',a.worker_A,'A')};
+  return {...status,ready:status.Walter&&status.Eli};
+ }
+ return {reset,tick,snapshot,paths,shelterStatus,workshopStatus,clueProgress:()=>pointProgress/.45}""")
+change("ctx.moveTo(0,4);ctx.lineTo(4+gesture-stretch,7);", "ctx.moveTo(0,4);if(c.mode==='point'){let reach=reduce?1:c.gesture;ctx.lineTo(4+7*reach,7*(1-reach));}else ctx.lineTo(4+gesture-stretch,7);")
+change("tag:false,farTag:false", "tag:false,cluePresented:false,farTag:false")
+change("if(s.repair)updateInteraction();if(postbattle", "if(s.repair||['after','tag'].includes(s.stage))updateInteraction();if(postbattle")
+change("function advanceDialogue(){const d=s.dialogue; if(!d)return;", """function sceneActionBlocked(){
+ if(s.stage==='after')return !near(spots.shelter);
+ if(s.stage==='tag')return !near(spots.walter)||!presence.workshopStatus().ready||(s.dialogue?.id==='bench'&&s.dialogue.index===1&&presence.clueProgress()<1);
+ return false;
+}
+function sceneActionLabel(){
+ if(s.stage==='tag'){
+  if(!presence.workshopStatus().ready)return 'Walter and Eli are returning to the workshop';
+  if(!near(spots.walter))return 'Return to Walter and Eli';
+  if(s.dialogue?.id==='bench'&&s.dialogue.index===1&&presence.clueProgress()<1)return 'Eli is showing the station tag';
+ }
+ if(s.stage==='after'&&!near(spots.shelter))return 'Return to the shelter';
+ return null;
+}
+function advanceDialogue(){const d=s.dialogue; if(!d||sceneActionBlocked())return;
+ if(d.id==='bench'&&d.index===1)s.cluePresented=true;""")
+change("if(d.id==='bench'){s.tag=true;", "if(d.id==='bench'){if(!s.cluePresented)throw Error('BANK A clue not presented');s.tag=true;")
+change("presence.tick(s,dt,powerBusy());\n if(settleProtection())update();", "let blocked=sceneActionBlocked();presence.tick(s,dt,powerBusy());\n if(settleProtection()||blocked!==sceneActionBlocked())update();")
+change("function action(){if(powerBusy()||s.failed||s.completed)return;", "function action(){if(powerBusy()||s.failed||s.completed||sceneActionBlocked())return;")
+change("case'tag':if(near(spots.walter)){beginDialogue('bench','cross')}", "case'tag':if(near(spots.walter)&&presence.workshopStatus().ready){beginDialogue('bench','cross')}")
+change("near(spots.relay,13)].join('|')", "near(spots.relay,13),sceneActionBlocked(),sceneActionLabel()].join('|')")
+change("s.stage==='combat'&&!s.enemy.some(Boolean)||s.stage==='puzzle'&&!t&&!s.dialogue", "s.stage==='combat'&&!s.enemy.some(Boolean)||sceneActionBlocked()||s.stage==='puzzle'&&!t&&!s.dialogue")
+change("s.stage==='combat'&&!s.enemy.some(Boolean)||s.stage==='puzzle'&&!nearbyProp()&&!s.dialogue", "s.stage==='combat'&&!s.enemy.some(Boolean)||sceneActionBlocked()||s.stage==='puzzle'&&!nearbyProp()&&!s.dialogue")
+change("$('action').textContent=s.dialogue?'Continue dialogue':t?", "$('action').textContent=sceneActionLabel()||(s.dialogue?'Continue dialogue':t?")
+change("s.stage==='puzzle'?'Search nearby props':$('action').textContent}", "s.stage==='puzzle'?'Search nearby props':s.stage==='tag'?'Read tag with Eli':s.stage==='after'?'Speak at shelter':$('action').textContent)}")
+change("$('action').textContent=s.dialogue?'Continue dialogue':({home:", "$('action').textContent=sceneActionLabel()||(s.dialogue?'Continue dialogue':({home:")
+change("[s.stage]||'Interact';lastInteraction=", "[s.stage]||'Interact');lastInteraction=")
+change("presenceTick:advancePresence,protectionStatus,presenceMix:", "presenceTick:advancePresence,protectionStatus,workshopStatus:presence.workshopStatus,clueProgress:presence.clueProgress,presenceMix:")
+
 (root/'index.html').write_text(s)

@@ -1,0 +1,45 @@
+{
+  "base": "dd4137bf6fd5c07163a4642e8271558ae8734b2c",
+  "status": "isolated prototype implementation and regression tested; production and actual browser acceptance pending",
+  "implementation": "development/m19-continuity/index.html",
+  "generator": "development/m19-continuity/build.py",
+  "tests": [
+    "development/m19-continuity/test.cjs",
+    "development/m19-continuity/scene-acceptance.cjs",
+    "testing/m19-latest.spec.cjs"
+  ],
+  "assertions": {
+    "integrated": 24248,
+    "nativeCanvas": 137,
+    "cameraCases": 24,
+    "sharedMap": 403,
+    "terminalEngine": 2416
+  },
+  "candidatePathMetres": {
+    "Walter": 38.474380674938345,
+    "Eli": 35.68905561029615,
+    "workerA": 51.06225774829855
+  },
+  "sampledReturnFrames50ms": 616,
+  "simulatedReturnSeconds": 30.8,
+  "clueGestureSeconds": 0.45,
+  "cases": [
+    "player can move away from playable conversation without advancing it",
+    "fast Jack arrival cannot snap NPCs or start bench conversation",
+    "collision-checked return, no sampled point jumps",
+    "Walter supervises Eli at existing bench anchor",
+    "explicit point cue must reach extension before dialogue acknowledgement",
+    "leaving clue area pauses/reset cue; no premature repair objective",
+    "no token collected by Eli; all nine player pickup and solution rules unchanged",
+    "pre-clue failure restores committed protection checkpoint; post-clue retry retains journal and objective",
+    "complete inherited radio-to-farewell prototype"
+  ],
+  "limitations": [
+    "2D technical pointing pose toward existing bench anchor, not final plaque/hand contact or final animation",
+    "no new exact BANK A plaque coordinate or approved artwork; no actual note prop animation",
+    "static path clearance does not establish dynamic crowd spacing, production gesture, facial emotion or lip sync",
+    "route dimensions are provisional existing candidate; full dam scale/I5 and final travel pacing unresolved",
+    "real browser spec syntax checked only; CI, physical iPhone, production game and private site publication not verified for this increment"
+  ],
+  "previousCommitWorkflows": "all four succeeded"
+}
