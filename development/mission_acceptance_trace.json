@@ -2023,5 +2023,23 @@
       "generated": "deterministic regenerated page SHA-256 5a58d001554191377e4794a198a0ff0aa9d1c9074d6793b7d46ffad8f381805d"
     },
     "scope": "At Refuge after verified M19 completion, R29 map arrival, both evidence summaries and gap review. Sample evidence matching with persistent local rehearsal result, working next objective. Production identity, destination, schedule, facility marker and actionable family intelligence remain unchanged. No geography, graph, chronology, art, canonical dialogue, marketing or sponsorship changes."
+  },
+  "campaign_m20_recovery_r32": {
+    "revision": "R32",
+    "status": "isolated service approach/yard recovery and playback readiness rehearsal implemented and locally tested; production blocked",
+    "source": "development/M20_RECOVERY_R32.md",
+    "implementation": "development/objectives/m20-recovery.js",
+    "entry": "development/m20-entry/index.html",
+    "tests": "development/m19-continuity/test.cjs",
+    "approval": "Owner authorized next development step; local pickup, handoff details, proposed layout, sample vehicle and interface are working design choices, not final canon approvals.",
+    "verification": {
+      "normal": 28898,
+      "medium": 28896,
+      "difficult": 28894,
+      "priorR31": "all four push workflows succeeded",
+      "generated": "exact generated page SHA-256 d27fb8fd98cf601c8ce7bba6999c0e63fe23eeb96c8b44d456b557cdbf3f16f5",
+      "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
+    },
+    "scope": "After R31 sample record match; ordered local staged approach, physical plate/seal confirmation, custody, local vehicle approach, parking and connection readiness without opening video. Existing Refuge anchor preserved; no canonical exact pickup, route, times, final dialogue, geographic edits, evidence revelation, combat or final acting. No expenditure."
   }
 }

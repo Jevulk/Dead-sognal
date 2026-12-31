@@ -397,6 +397,18 @@
           "browser": "updated spec syntax checked; latest browser workflow and physical iPhone pending",
           "generated": "deterministic regenerated page SHA-256 5a58d001554191377e4794a198a0ff0aa9d1c9074d6793b7d46ffad8f381805d"
         }
+      },
+      "acceptance_r32": {
+        "source": "development/M20_RECOVERY_R32.md",
+        "status": "isolated service approach/yard recovery and playback readiness rehearsal implemented and locally tested; production blocked",
+        "verification": {
+          "normal": 28898,
+          "medium": 28896,
+          "difficult": 28894,
+          "priorR31": "all four push workflows succeeded",
+          "generated": "exact generated page SHA-256 d27fb8fd98cf601c8ce7bba6999c0e63fe23eeb96c8b44d456b557cdbf3f16f5",
+          "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
+        }
       }
     },
     {
@@ -485,6 +497,18 @@
           "previousR30": "all four push workflows passed",
           "browser": "updated spec syntax checked; latest browser workflow and physical iPhone pending",
           "generated": "deterministic regenerated page SHA-256 5a58d001554191377e4794a198a0ff0aa9d1c9074d6793b7d46ffad8f381805d"
+        }
+      },
+      "acceptance_r32": {
+        "source": "development/M20_RECOVERY_R32.md",
+        "status": "isolated service approach/yard recovery and playback readiness rehearsal implemented and locally tested; production blocked",
+        "verification": {
+          "normal": 28898,
+          "medium": 28896,
+          "difficult": 28894,
+          "priorR31": "all four push workflows succeeded",
+          "generated": "exact generated page SHA-256 d27fb8fd98cf601c8ce7bba6999c0e63fe23eeb96c8b44d456b557cdbf3f16f5",
+          "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
         }
       }
     },
@@ -1818,6 +1842,18 @@
           "browser": "updated spec syntax checked; latest browser workflow and physical iPhone pending",
           "generated": "deterministic regenerated page SHA-256 5a58d001554191377e4794a198a0ff0aa9d1c9074d6793b7d46ffad8f381805d"
         }
+      },
+      "acceptance_r32": {
+        "source": "development/M20_RECOVERY_R32.md",
+        "status": "isolated service approach/yard recovery and playback readiness rehearsal implemented and locally tested; production blocked",
+        "verification": {
+          "normal": 28898,
+          "medium": 28896,
+          "difficult": 28894,
+          "priorR31": "all four push workflows succeeded",
+          "generated": "exact generated page SHA-256 d27fb8fd98cf601c8ce7bba6999c0e63fe23eeb96c8b44d456b557cdbf3f16f5",
+          "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
+        }
       }
     },
     {
@@ -2047,6 +2083,18 @@
           "previousR30": "all four push workflows passed",
           "browser": "updated spec syntax checked; latest browser workflow and physical iPhone pending",
           "generated": "deterministic regenerated page SHA-256 5a58d001554191377e4794a198a0ff0aa9d1c9074d6793b7d46ffad8f381805d"
+        }
+      },
+      "acceptance_r32": {
+        "source": "development/M20_RECOVERY_R32.md",
+        "status": "isolated service approach/yard recovery and playback readiness rehearsal implemented and locally tested; production blocked",
+        "verification": {
+          "normal": 28898,
+          "medium": 28896,
+          "difficult": 28894,
+          "priorR31": "all four push workflows succeeded",
+          "generated": "exact generated page SHA-256 d27fb8fd98cf601c8ce7bba6999c0e63fe23eeb96c8b44d456b557cdbf3f16f5",
+          "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
         }
       }
     },
@@ -2339,6 +2387,18 @@
           "browser": "updated spec syntax checked; latest browser workflow and physical iPhone pending",
           "generated": "deterministic regenerated page SHA-256 5a58d001554191377e4794a198a0ff0aa9d1c9074d6793b7d46ffad8f381805d"
         }
+      },
+      "acceptance_r32": {
+        "source": "development/M20_RECOVERY_R32.md",
+        "status": "isolated service approach/yard recovery and playback readiness rehearsal implemented and locally tested; production blocked",
+        "verification": {
+          "normal": 28898,
+          "medium": 28896,
+          "difficult": 28894,
+          "priorR31": "all four push workflows succeeded",
+          "generated": "exact generated page SHA-256 d27fb8fd98cf601c8ce7bba6999c0e63fe23eeb96c8b44d456b557cdbf3f16f5",
+          "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
+        }
       }
     },
     {
@@ -2425,6 +2485,18 @@
           "previousR30": "all four push workflows passed",
           "browser": "updated spec syntax checked; latest browser workflow and physical iPhone pending",
           "generated": "deterministic regenerated page SHA-256 5a58d001554191377e4794a198a0ff0aa9d1c9074d6793b7d46ffad8f381805d"
+        }
+      },
+      "acceptance_r32": {
+        "source": "development/M20_RECOVERY_R32.md",
+        "status": "isolated service approach/yard recovery and playback readiness rehearsal implemented and locally tested; production blocked",
+        "verification": {
+          "normal": 28898,
+          "medium": 28896,
+          "difficult": 28894,
+          "priorR31": "all four push workflows succeeded",
+          "generated": "exact generated page SHA-256 d27fb8fd98cf601c8ce7bba6999c0e63fe23eeb96c8b44d456b557cdbf3f16f5",
+          "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
         }
       }
     },
@@ -3667,6 +3739,18 @@
           "previousR30": "all four push workflows passed",
           "browser": "updated spec syntax checked; latest browser workflow and physical iPhone pending",
           "generated": "deterministic regenerated page SHA-256 5a58d001554191377e4794a198a0ff0aa9d1c9074d6793b7d46ffad8f381805d"
+        }
+      },
+      "acceptance_r32": {
+        "source": "development/M20_RECOVERY_R32.md",
+        "status": "isolated service approach/yard recovery and playback readiness rehearsal implemented and locally tested; production blocked",
+        "verification": {
+          "normal": 28898,
+          "medium": 28896,
+          "difficult": 28894,
+          "priorR31": "all four push workflows succeeded",
+          "generated": "exact generated page SHA-256 d27fb8fd98cf601c8ce7bba6999c0e63fe23eeb96c8b44d456b557cdbf3f16f5",
+          "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
         }
       }
     },
@@ -5000,6 +5084,18 @@
           "previousR30": "all four push workflows passed",
           "browser": "updated spec syntax checked; latest browser workflow and physical iPhone pending",
           "generated": "deterministic regenerated page SHA-256 5a58d001554191377e4794a198a0ff0aa9d1c9074d6793b7d46ffad8f381805d"
+        }
+      },
+      "acceptance_r32": {
+        "source": "development/M20_RECOVERY_R32.md",
+        "status": "isolated service approach/yard recovery and playback readiness rehearsal implemented and locally tested; production blocked",
+        "verification": {
+          "normal": 28898,
+          "medium": 28896,
+          "difficult": 28894,
+          "priorR31": "all four push workflows succeeded",
+          "generated": "exact generated page SHA-256 d27fb8fd98cf601c8ce7bba6999c0e63fe23eeb96c8b44d456b557cdbf3f16f5",
+          "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
         }
       }
     }
