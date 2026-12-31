@@ -1,0 +1,28 @@
+{
+  "iteration": "R23b",
+  "baseline": "71dc7ef737bb42c7e10d68820fcefaab7dbdcf86",
+  "requirement": "DS-HUMAN-ELI-01",
+  "owner_instruction": "Is the player required to approach the shelter area to trigger the dialogue? If not, we need to ensure he does.",
+  "technical_scope": "Provisional local exterior entrance-only proximity with both NPCs, automatically initiated when Jack approaches; exact gate bounds are not geographic canon.",
+  "tests": {
+    "isolated": 977,
+    "generated_mock_dom_and_M19_reader": 21,
+    "new_browser": "spec syntax checked; CI pending",
+    "prior_R23a_mobile_gate": {
+      "run": 53007747456,
+      "passed": 123,
+      "result": "success"
+    }
+  },
+  "canon_correction": {
+    "prior_failed_job": 164129595699,
+    "reason": "full recovered M07-E06 implementation/test status changed in error",
+    "resolution": "restore original source-recovery statuses; separate scoped prototype evidence"
+  },
+  "remaining": [
+    "final geometry and actual production M7 event wiring",
+    "production save integration",
+    "physical iPhone and live publication"
+  ],
+  "summary": "R23b — owner clarification: Jack must physically approach the existing freight-hall shelter entrance to trigger Eli and Mother's first dialogue. The provisional E06 rehearsal places both outside the open loading door and requires Jack inside its exterior approach region and within conversational range of both. Movement into the valid region begins the original dialogue automatically; remote interaction, old staging location, off-door positions, interior or behind-wall positions do not qualify. Authored prior mission prerequisites still required; departure/farewell and actual sheltered arrival gates unchanged. V2 rehearsal checkpoint records the approach and does not silently upgrade old V1 rehearsal saves; V1 storage left intact, production saves unaffected. Candidate local approach bounds and range are technical, not final floorplan or new atlas marker; exact approved dialogue, geography, chronology, artwork, puzzle and marketing unchanged. 977 isolated movement/state assertions and 21 exact page/mock DOM/M19 reader assertions passed; new mobile test syntax checked. Prior R23a mobile gate passed 123 tests including the prior E06 walkthrough on iPhone WebKit landscape, portrait and Android Chromium. R23a canon failure traced to M07-E06 source-recovery status incorrectly implying prototype test execution of the full recovered scene. Restored full scene implementationStatus 'not verified', testStatus 'not executed'; scoped prototype verification recorded separately. New browser/device, production and live publication acceptance pending. No additional spending."
+}

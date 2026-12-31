@@ -8,7 +8,7 @@ function tick(dx,dy,n){for(let i=0;i<n;i++){g.tick(dx,dy,.05);const s=st();for(c
 function advance(){eq(g.action(),true)}
 function reopen(){let s=st();g=create({storage,prior,id:'one'});eq(st(),s)}
 eq(g.action(),false);eq(g.dawnEvent({serviceDoorExposed:true,vehicleLanesBlocked:true}),false);eq(g.finishDawn(),false);eq(g.handoff(session),false);
-tick(1,0,12);advance();eq(st().phase,'meeting');eq(st().line,0);reopen();advance();reopen();advance();eq(st().history.met,true);eq(st().phase,'escort');eq(st().history.safe,false);
+tick(1,0,12);eq(st().phase,'approach');eq(st().approached,false);eq(g.action(),false);tick(1,0,50);eq(st().phase,'meeting');eq(st().line,0);eq(st().approached,true);eq(g.inApproach(st().jack),true);reopen();advance();reopen();advance();eq(st().history.met,true);eq(st().phase,'escort');eq(st().history.safe,false);
 eq(g.action(),false);eq(g.handoff(session),false);
 tick(0,-1,35);tick(1,0,85);eq(st().jack.x<9,true);eq(st().history.safe,false); // wall cannot be crossed outside door
 tick(0,1,35); // back toward open door
@@ -23,6 +23,17 @@ eq(g.finishDawn(),false);eq(g.dawnEvent({serviceDoorExposed:false,vehicleLanesBl
 eq(g.dawnEvent({serviceDoorExposed:true,vehicleLanesBlocked:true}),true);eq(st().phase,'dawn');eq(st().line,8);eq(H.historyForM19(st().history),'met');reopen();eq(g.finishDawn(),true);eq(st().phase,'complete');reopen();eq(g.handoff(session),true);eq(H.read(session),'helped');eq(g.finishDawn(),false);
 let another=create({storage,prior,id:'two'});eq(another.state().history,H.initial());eq(another.handoff(session),false);
 let missing=create({storage,prior:{...prior,route12Amendment:false},id:'one'});eq(missing.state().phase,'approach');eq(missing.action(),false);
-const completed=st();storage.setItem('dead-signal-m7-e06-rehearsal-v1:one',JSON.stringify({...completed,eli:{x:4,y:6}}));g=create({storage,prior,id:'one'});eq(st().phase,'approach');eq(g.handoff(session),false);
-storage.setItem('dead-signal-m7-e06-rehearsal-v1:one','{broken');g=create({storage,prior,id:'one'});eq(st().phase,'approach');g.reset();eq(st().history,H.initial());
+// Reject remote, behind-wall, interior, and missing prerequisite triggers.
+const fixture=create({storage,prior,id:'negative'}).state();
+for(const jack of [{x:6.5,y:6},{x:8,y:3},{x:10,y:6},{x:13,y:6}]){
+ storage.setItem('dead-signal-m7-e06-rehearsal-v2:negative',JSON.stringify({...fixture,jack}));
+ const no=create({storage,prior,id:'negative'});eq(no.action(),false);no.tick(0,0,.05);eq(no.state().phase,'approach');eq(no.state().approached,false);
+}
+storage.setItem('dead-signal-m7-e06-rehearsal-v2:negative',JSON.stringify({...fixture,jack:{x:7.5,y:6}}));
+const noPrior=create({storage,prior:{...prior,localPower:false},id:'negative'});noPrior.tick(.1,0,.05);eq(noPrior.action(),false);eq(noPrior.state().phase,'approach');
+const completed=st();
+storage.setItem('dead-signal-m7-e06-rehearsal-v1:legacy',JSON.stringify({...completed,version:1}));eq(create({storage,prior,id:'legacy'}).state().phase,'approach');
+storage.setItem('dead-signal-m7-e06-rehearsal-v2:negative',JSON.stringify({...completed,approached:false}));eq(create({storage,prior,id:'negative'}).state().phase,'approach');
+storage.setItem('dead-signal-m7-e06-rehearsal-v2:one',JSON.stringify({...completed,eli:{x:4,y:6}}));g=create({storage,prior,id:'one'});eq(st().phase,'approach');eq(g.handoff(session),false);
+storage.setItem('dead-signal-m7-e06-rehearsal-v2:one','{broken');g=create({storage,prior,id:'one'});eq(st().phase,'approach');g.reset();eq(st().history,H.initial());
 console.log('PASS '+checks+' M7 physical movement, collision, dialogue, checkpoint and earned M19 history assertions');

@@ -2,16 +2,16 @@ const {test,expect}=require('@playwright/test');
 test('M7 E06 shelter rehearsal: real controls, collision, durable checkpoint and M19 handoff',async({page})=>{
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto('/development/eli-arc/index.html');
- await page.evaluate(()=>{localStorage.removeItem('dead-signal-m7-e06-rehearsal-v1:review');sessionStorage.removeItem(createEliHistory().storageKey)});
+ await page.evaluate(()=>{localStorage.removeItem('dead-signal-m7-e06-rehearsal-v2:review');sessionStorage.removeItem(createEliHistory().storageKey)});
  await page.reload();const state=()=>page.evaluate(()=>game.state());
- await expect(page.locator('#objective')).toHaveText('Meet Eli and his mother');
+ await expect(page.locator('#objective')).toHaveText('Approach the shelter entrance to meet Eli and his mother');
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBe(true);
  // The on-screen button must move Jack and stop on release.
  const right=page.locator('[data-key=right]');await right.scrollIntoViewIfNeeded();let box=await right.boundingBox();expect(box).not.toBeNull();
  await page.mouse.move(box.x+box.width/2,box.y+box.height/2);await page.mouse.down();await expect.poll(async()=> (await state()).jack.x).toBeGreaterThan(2.25);await page.mouse.up();
  let pos=(await state()).jack;await page.waitForTimeout(160);expect((await state()).jack).toEqual(pos);
  const step=(dx,dy,n)=>page.evaluate(([x,y,num])=>{for(let i=0;i<num;i++)game.tick(x,y,.05);render()},[dx,dy,n]);
- await step(1,0,8);await page.locator('#action').click();
+ await step(1,0,8);await expect(page.locator('#action')).toBeDisabled();expect((await state()).phase).toBe('approach');await step(1,0,60);expect((await state()).approached).toBe(true);expect(await page.evaluate(()=>game.inApproach(game.state().jack))).toBe(true);
  await expect(page.locator('#line')).toContainText("We don't know where we're supposed to go.");
  await page.locator('#action').click();await page.reload();await expect(page.locator('#line')).toContainText("Let's get you somewhere safe.");
  await page.locator('#action').click();await expect(page.locator('#objective')).toHaveText('Help Eli and his mother reach safety');

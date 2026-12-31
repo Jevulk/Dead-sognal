@@ -2540,11 +2540,11 @@
         "clips": 29,
         "frames": 1039,
         "bones": 31,
-        "sourceMaxWristM": 0.000015292744555771518,
-        "sourceMaxGripM": 0.000024909303733823318,
-        "sourceMaxSwitchPadM": 0.00004784413767418028,
+        "sourceMaxWristM": 1.5292744555771518e-05,
+        "sourceMaxGripM": 2.4909303733823318e-05,
+        "sourceMaxSwitchPadM": 4.784413767418028e-05,
         "sourceMinReachMarginM": 0.01722038697332251,
-        "componentQuantizationMaxM": 0.000049993705749429296,
+        "componentQuantizationMaxM": 4.9993705749429296e-05,
         "decodedFrameAssertions": 5226,
         "integratedAssertions": 24843,
         "nativeCanvasDistinctFrames": 5
@@ -2765,6 +2765,11 @@
       "prototype": "development/eli-arc/index.html",
       "status": "isolated playable encounter and checkpoint handoff tested; production blocked",
       "summary": "R23a: recovered Story-Lock v1.37 B151 lines 225–249 and current canonical atlas pins Bay/Depot/Shelter (Depot [244,456], Shelter [276,448] in the 780×520 artwork). Freight hall beside dispatch, open loading door and overnight recovery retained. Earlier optional-stranger wording is superseded only by the explicit required Eli encounter approval. Implemented an isolated playable E06 encounter using candidate 18×12 local units, collision-checked opening, proximity conversation, physically followed separate Mother/Eli positions, simultaneous sheltered arrival with Jack, exact approved dialogue rows 162–167, optional local movement before existing rest, distinct pre-rest/dawn checkpoints and an explicit simulated recovery event. Prior local power, Route 12 amendment, Ashford approach and blocked vehicle lanes are declared fixture inputs, required by event adapter; no claim that prior gameplay was implemented. Completed history is saved per rehearsal slot in localStorage, then explicitly transferred to M19's existing session reader via review link; this is not a campaign skip or production save integration. 807 movement/dialogue/state assertions and 18 exact generated page/mock DOM/actual M19 reader assertions passed locally. Browser spec added to existing mobile quality gate and syntax checked; local Chromium executable missing, physical iPhone and production acceptance open. No new map, final proportions, character art, dialogue, mission timing, marketing, sponsorship, expenses or publication."
+    },
+    "eli_r23b": {
+      "source": "development/eli-arc/approach-evidence.json",
+      "status": "owner clarification implemented and tested in isolated E06; production blocked",
+      "summary": "R23b — owner clarification: Jack must physically approach the existing freight-hall shelter entrance to trigger Eli and Mother's first dialogue. The provisional E06 rehearsal places both outside the open loading door and requires Jack inside its exterior approach region and within conversational range of both. Movement into the valid region begins the original dialogue automatically; remote interaction, old staging location, off-door positions, interior or behind-wall positions do not qualify. Authored prior mission prerequisites still required; departure/farewell and actual sheltered arrival gates unchanged. V2 rehearsal checkpoint records the approach and does not silently upgrade old V1 rehearsal saves; V1 storage left intact, production saves unaffected. Candidate local approach bounds and range are technical, not final floorplan or new atlas marker; exact approved dialogue, geography, chronology, artwork, puzzle and marketing unchanged. 977 isolated movement/state assertions and 21 exact page/mock DOM/M19 reader assertions passed; new mobile test syntax checked. Prior R23a mobile gate passed 123 tests including the prior E06 walkthrough on iPhone WebKit landscape, portrait and Android Chromium. R23a canon failure traced to M07-E06 source-recovery status incorrectly implying prototype test execution of the full recovered scene. Restored full scene implementationStatus 'not verified', testStatus 'not executed'; scoped prototype verification recorded separately. New browser/device, production and live publication acceptance pending. No additional spending."
     }
   }
 }
