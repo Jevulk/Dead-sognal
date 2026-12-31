@@ -2822,5 +2822,24 @@
       "new_CI": "added to existing mobile regression; pending push"
     },
     "scope": "single-writer rehearsal save contract; no production gameplay completion claims"
+  },
+  "campaignObjectiveM7LinkedR26": {
+    "revision": "R26",
+    "status": "M7 actual isolated encounter linked checkpoint implemented and tested; production blocked",
+    "source": "development/objectives/m7-linked-save.js",
+    "test": "development/objectives/m7-linked-save.test.cjs",
+    "evidence": "development/objectives/m7-linked-evidence.json",
+    "summary": "R26 links the actual M7 E06 shelter rehearsal's encounter save path to R25 objective persistence. One single-writer local-storage record contains the validated world snapshot (Jack/Eli/mother positions, dialogue, prior authored milestone flags, earned Eli memory), ordered scoped objective prefix, known Shelter anchor, and matching world-checkpoint reference. Save on existing encounter state transitions/dialogue and explicit Save checkpoint button; free-roam movement is not itself progress, and explicit save restores exact position and pinned objective. The actual shelter approach, physical safe arrival, farewell, optional exploration, rest, explicit simulated dawn and completion events remain authoritative. Only adjacent validated rehearsal phases may commit. The first E06 node starts an isolated slice, last M8 entry is preview-only, and no preceding campaign objectives or M8 gameplay are invented. Existing V2 rehearsal storage is not migrated/overwritten; new linked slot deliberately starts separately. Both halves validate on reload, stale or corrupt saves reject writes, storage failure retains last committed snapshot and visibly marks session unsaved; explicit reset affects only linked rehearsal. Existing M19 review link transfers only earned Eli history and only after confirmed linked state, not campaign progress. No change to M19 persistence, actual production world-save/restoration, multi-tab atomicity, story dialogue, atlas/player-map positions, art, marketing, sponsorship or costs. Production M7 prior prerequisites and dawn producer still fixtures; M19 world checkpoint linkage, other mission producers and physical iPhone/live publication pending.",
+    "scope": "M7 E06 isolated only; M8 handoff preview and existing M19 earned-memory test link; no M19 world save integration",
+    "verification": {
+      "linked_actual_checks": 149,
+      "generated_page_mock_dom_and_M19_reader": 31,
+      "graph_assertions": 1482,
+      "persistence_assertions": 1809,
+      "history_assertions": 56,
+      "canon_artifact_tests": 14,
+      "previous_R25_gates": "all four succeeded",
+      "browser": "updated mobile spec syntax checked; real browser gate pending"
+    }
   }
 }

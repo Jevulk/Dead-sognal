@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "85c205a53df326daec86f4e76e8eadce47a21689",
+  "source_blob": "5a401aadf26d4fd9eb9931d9609ffd96b99d624f",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -10885,7 +10885,7 @@
       "source_clause": "Main objective remains visible during gameplay, advances automatically and cannot be untracked; hide HUD during cinematics. Every required playable main-story step must have a clear actionable objective, known destination or next step, a success gate and explicit next objective/handoff. During permitted free roaming, keep the main objective pinned, with guidance to resume; do not advance from roaming, opening journal/map or selecting a side objective. Restore objective and guidance after valid save/reload and cinematics. Do not expose undiscovered locations or override mission-specific commitment rules.",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "R25 isolated objective persistence contract verified; trusted production scene producers and coordinated world save/respawn/marker and physical-device acceptance pending.",
+      "blocker": "R26 M7 E06 linked objective/world checkpoint verified in isolated rehearsal; M19 and remaining production scene producers, coordinated campaign persistence/respawn and device acceptance pending.",
       "assignment": {
         "id": "ENG-DS-PLAY-01",
         "action": "Implement and validate: Main objective ownership Every required playable main-story step must have a clear actionable objective, known destination or next step, a success gate and explicit next objective/handoff. During permitted free roaming, keep the main objective pinned, with guidance to resume; do not advance from roaming, opening journal/map or selecting a side objective. Restore objective and guidance after valid save/reload and cinematics. Do not expose undiscovered locations or override mission-specific commitment rules.",
@@ -10901,7 +10901,8 @@
       "evidence": [
         "development/objectives/evidence.json",
         "development/objectives/m19-evidence.json",
-        "development/objectives/persistence-evidence.json"
+        "development/objectives/persistence-evidence.json",
+        "development/objectives/m7-linked-evidence.json"
       ],
       "feature": "Main objective ownership",
       "acceptance": "Given: Active gameplay and cinematic. When: Complete a scene, attempt to untrack, enter/leave cinematic. Then: Exactly one visible main objective in gameplay; advances once; hidden in cinematic. Negative control: Attempt untrack; no disappearing main or duplicate transition. Free-roam and return negative control: current main persists, points to known next step; advance only after authored success; post-handoff next objective restores.",
@@ -10979,7 +10980,7 @@
       "source_clause": "Field journal records active main and accepted side missions, priority, completed history, notes and clues; preserve tracking across saves and seasons without revealing puzzle solutions.",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "R25 isolated objective persistence contract verified; trusted production scene producers and coordinated world save/respawn/marker and physical-device acceptance pending.",
+      "blocker": "R26 M7 E06 linked objective/world checkpoint verified in isolated rehearsal; M19 and remaining production scene producers, coordinated campaign persistence/respawn and device acceptance pending.",
       "assignment": {
         "id": "ENG-DS-PLAY-03",
         "action": "Implement and validate: Journal persistence",
@@ -10999,7 +11000,8 @@
       "evidence": [
         "development/objectives/evidence.json",
         "development/objectives/m19-evidence.json",
-        "development/objectives/persistence-evidence.json"
+        "development/objectives/persistence-evidence.json",
+        "development/objectives/m7-linked-evidence.json"
       ],
       "feature": "Journal persistence",
       "acceptance": "Given: Main/side missions at mixed statuses. When: Save, load, advance season, inspect journal. Then: Accepted, priority, completed, notes and clues retain state; no puzzle solutions. Negative control: Unaccepted mission and undiscovered clue absent; no duplicate history.",
@@ -11065,7 +11067,7 @@
       "source_clause": "Free exploration, ordinary travel and unplanned battles use safe local respawn; active encounters use encounter-specific checkpoints; critical traversal may restart at mission start. Tracking a main objective alone does not create a checkpoint.",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "R25 isolated objective persistence contract verified; trusted production scene producers and coordinated world save/respawn/marker and physical-device acceptance pending.",
+      "blocker": "R26 M7 E06 linked objective/world checkpoint verified in isolated rehearsal; M19 and remaining production scene producers, coordinated campaign persistence/respawn and device acceptance pending.",
       "assignment": {
         "id": "ENG-DS-PLAY-05",
         "action": "Implement and validate: Context-selective respawn",
@@ -11081,7 +11083,8 @@
       "evidence": [
         "development/objectives/evidence.json",
         "development/objectives/m19-evidence.json",
-        "development/objectives/persistence-evidence.json"
+        "development/objectives/persistence-evidence.json",
+        "development/objectives/m7-linked-evidence.json"
       ],
       "feature": "Context-selective respawn",
       "acceptance": "Given: Tracked main objective; free roam, encounter and critical traversal. When: Trigger death separately in each context. Then: Safe local respawn for free roam; designated encounter checkpoint; critical traversal may use mission start. Negative control: Tracking main alone never selects checkpoint; no unrelated rollback.",
@@ -11109,7 +11112,7 @@
       "source_clause": "Retain equipment, ammunition, resources, independent secured clues, completed objectives and committed world progress. Mission-critical evidence commits on successful objective completion or extraction; unsecured evidence must be reacquired after death or capture.",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "R25 isolated objective persistence contract verified; trusted production scene producers and coordinated world save/respawn/marker and physical-device acceptance pending.",
+      "blocker": "R26 M7 E06 linked objective/world checkpoint verified in isolated rehearsal; M19 and remaining production scene producers, coordinated campaign persistence/respawn and device acceptance pending.",
       "assignment": {
         "id": "ENG-DS-PLAY-06",
         "action": "Implement and validate: Committed-state retention",
@@ -11150,7 +11153,8 @@
       "evidence": [
         "development/objectives/evidence.json",
         "development/objectives/m19-evidence.json",
-        "development/objectives/persistence-evidence.json"
+        "development/objectives/persistence-evidence.json",
+        "development/objectives/m7-linked-evidence.json"
       ],
       "feature": "Committed-state retention",
       "acceptance": "Given: Secured inventory/progress and unsecured mission evidence. When: Die or be captured before extraction; retry; complete extraction. Then: Committed inventory/resources/clues/objectives/world persist; unsecured mission-critical evidence is reacquired; committed evidence never duplicates. Negative control: Compare committed and unsecured evidence across failure, retry and success.",

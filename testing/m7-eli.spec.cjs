@@ -2,7 +2,7 @@ const {test,expect}=require('@playwright/test');
 test('M7 E06 shelter rehearsal: real controls, collision, durable checkpoint and M19 handoff',async({page})=>{
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto('/development/eli-arc/index.html');
- await page.evaluate(()=>{localStorage.removeItem('dead-signal-m7-e06-rehearsal-v2:review');sessionStorage.removeItem(createEliHistory().storageKey)});
+ await page.evaluate(()=>{localStorage.removeItem('dead-signal-m7-e06-linked-v1:review');sessionStorage.removeItem(createEliHistory().storageKey)});
  await page.reload();const state=()=>page.evaluate(()=>game.state());
  await expect(page.locator('#objective')).toHaveText('Approach the shelter entrance to meet Eli and his mother');
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBe(true);
@@ -21,7 +21,7 @@ test('M7 E06 shelter rehearsal: real controls, collision, durable checkpoint and
  for(let i=0;i<4;i++)await page.locator('#action').click();
  expect((await state()).phase).toBe('free');expect((await state()).history.completed).toBe(false);
  await expect(page.locator('#objective')).toHaveText('Return to the loading door when ready to rest');
- await step(0,1,20);await expect(page.locator('#objective')).toHaveText('Return to the loading door when ready to rest');await expect(page.locator('#direction')).not.toBeEmpty();await step(0,-1,20);
+ await step(0,1,20);await expect(page.locator('#objective')).toHaveText('Return to the loading door when ready to rest');await expect(page.locator('#direction')).not.toBeEmpty();const roaming=(await state()).jack;await page.locator('#saveNow').click();await expect(page.locator('#save')).toContainText('Linked world and objective checkpoint saved');await page.reload();expect((await state()).jack).toEqual(roaming);expect(await page.evaluate(()=>linked.inspect().objectives.active)).toBe('M07-O10');await step(0,-1,20);await page.locator('#saveNow').click();
  await page.reload();await expect(page.locator('#objective')).toHaveText('Return to the loading door when ready to rest');
  await page.locator('#journal summary').click();expect(await page.locator('#completedList li').count()).toBe(4);await page.locator('#journal summary').click();
  await page.evaluate(()=>{for(let i=0;i<50&&game.state().jack.x>10.15;i++)game.tick(-1,0,.05);render()});

@@ -86,5 +86,6 @@
   function handoff(session){return s.phase==='complete'&&saved&&H.write(session,s.history)}
   return {state:()=>copy(s),tick,action,dawnEvent,finishDawn,handoff,save,saved:()=>saved,reset(){s=start();save()},layout,lines,walkable,safe,inApproach,canMeet:()=>s.phase==='approach'&&ready(prior)&&canMeet(s)};
  }
+ create.validateState=valid;
  return create;
 });

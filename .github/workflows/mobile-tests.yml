@@ -25,6 +25,7 @@ jobs:
           node testing/check_depot_route.cjs
           node development/m19-map/test.cjs
           node development/objectives/persistence.test.cjs
+          node development/objectives/m7-linked-save.test.cjs
           node development/eli-arc/test.cjs
           node development/m19-continuity/test.cjs
           node development/m19-map/map-test.cjs
