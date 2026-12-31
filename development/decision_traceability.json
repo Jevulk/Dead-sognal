@@ -2343,6 +2343,11 @@
           "component": "dialogue",
           "location": "development/dialogue_reconciled.csv",
           "status": "seven approved workshop/hint lines appended"
+        },
+        {
+          "component": "R22o forecourt performance rehearsal",
+          "location": "development/m19-continuity/farewell-performance-evidence.json",
+          "status": "technical proxy independently tested; approved design unchanged; final likeness and production pending"
         }
       ],
       "contradictions": [

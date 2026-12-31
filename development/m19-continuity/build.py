@@ -316,4 +316,9 @@ change("s.completed=true;s.committed=false;say('Mission complete — return to R
 change("renderTerminal();renderMap();$('retry')", "if(s.handoff)$('journal').textContent+=' · Both banks acknowledged; supply readiness confirmed. Return to Refuge to corroborate the medical transport lead. No destination confirmed.';renderTerminal();renderMap();$('retry')")
 change("state:()=>copy(s),move,action", "state:()=>copy(s),handoff:()=>copy(s.handoff),move,action")
 
+
+# R22o: reuse the existing floor/rig for the optional forecourt rehearsal.
+change('"3D safe-room view";','(s.stage===\'after\'? "3D safe-room view":"3D forecourt view");')
+change('aria-label="3D technical postbattle safe-room scene"','aria-label="3D technical shelter and forecourt rehearsal"')
+
 (root/'index.html').write_text(s)
