@@ -1025,5 +1025,27 @@
       "knowledge": "no puzzle solution, unseen exact location or permanent geographic change; no early objective",
       "map_parity": "source overlay for both views; production consumers and private publication not yet integrated"
     }
+  },
+  "chronologyOverrides": {
+    "source": "development/mission_continuity.json#transitionPolicy/m19ToM20",
+    "legacyScene17": {
+      "mission": 19,
+      "approvedDate": "2048-08",
+      "approvedSeason": "Late summer",
+      "historicalSeason": "Autumn",
+      "policy": "Use approved date for current campaign labels; preserve original source sceneRoutes/artwork/coordinates and geographyRevision."
+    },
+    "legacyScene18": {
+      "mission": 20,
+      "principalOperation": "2049-08",
+      "approvedSeason": "Late summer",
+      "bridgePhases": "2048–49 opening investigation before principal operation"
+    },
+    "legacyScene19": {
+      "mission": 21,
+      "approvedYear": 2049,
+      "sequence": "immediately after evidence-wall deduction"
+    },
+    "renderedVerification": "pending; atlas and player-map labels must use canonical chronology; no geography change."
   }
 }

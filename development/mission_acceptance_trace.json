@@ -1245,6 +1245,66 @@
         "M19 worker safe arrival, early-interception protection contract, I5 and measured route scale; real browser/iPhone, production and private publication.",
         "M17 Ethan terminology reconciliation and M20 exact vehicle identification, evidence origin/schedule, vehicle/recorder design and recovery staging; no date or route changed."
       ]
+    },
+    "august_transition": {
+      "approval": "Owner: Okay. Lock it in and let’s proceed. Following recommendation August 2048 to August 2049.",
+      "decision": "DEC-M19-M20-AUGUST-LOCK",
+      "source": "development/M19_M20_TRANSITION_LOCK.md",
+      "mission19": {
+        "date": "2048-08",
+        "season": "late summer",
+        "status": "approved"
+      },
+      "mission20": {
+        "principalOperation": "2049-08",
+        "season": "late summer",
+        "title": "Against All Odds",
+        "status": "approved calendar and bridge direction only; full M20 design gated on Mission 19 completion"
+      },
+      "elapsedMonths": 12,
+      "mission21": {
+        "year": 2049,
+        "sequence": "Immediately after actionable facility deduction, no additional time jump."
+      },
+      "scope": "Investigation bridge belongs to M20 opening package, not a new numbered mission; immediate return to Refuge after M19 then fall 2048, winter 2048–49, spring 2049, late summer main operation. 30–45 minute working target; individual mechanics, precise dates and any storyboard/locations remain draft. Existing approved 2042–2048 chronology, seven-year separation, M19 outcome and finale remain unchanged.",
+      "knowledgeGates": [
+        "M19: verified medical transport identification only, no location or footage; exact ID/source proof required in production.",
+        "Bridge: corroborated identifying evidence and next opportunity, no family location, live contact or footage.",
+        "Refuge: after designated sabotaged-machine battle, video auto-plays while escape blocked; Breaker/Responder assistance follows, then home evidence-wall puzzle.",
+        "Only wall deduction identifies actionable facility; immediately launch rescue, direct contact only at proximity."
+      ],
+      "draftPhasePlan": [
+        {
+          "period": "August–fall 2048",
+          "location": "Refuge existing records/contact infrastructure",
+          "goal": "Corroborate stable vehicle identity versus temporary fleet markings using existing Ethan/transfer records; reject wrong matches; journal records source and missing schedule.",
+          "estimatedMinutes": [
+            10,
+            15
+          ]
+        },
+        {
+          "period": "Winter 2048–49",
+          "location": "Existing Refuge supply network and previously established corridors (exact placement pending)",
+          "goal": "Follow up corroborated supply reports, investigate an obsolete assignment without falsely marking the facility; maintain season-consistent routes; no invented mandatory fight or timer.",
+          "estimatedMinutes": [
+            8,
+            12
+          ]
+        },
+        {
+          "period": "Spring–August 2049",
+          "location": "Refuge existing supply coordination and investigation (exact route pending)",
+          "goal": "Resolve a credible next movement opportunity from corroborated records; locate the transport only when evidence supports it. Start existing principal operation in August.",
+          "estimatedMinutes": [
+            12,
+            18
+          ]
+        }
+      ],
+      "requirement": "DS-M19-M20-CALENDAR-01",
+      "test": "TEST-DS-M19-M20-CALENDAR-01",
+      "implementation": "design record only; acceptance pending"
     }
   }
 }

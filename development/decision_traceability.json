@@ -2444,6 +2444,54 @@
         "TEST-DS-HUMAN-ELI-01",
         "TEST-DS-M19-REPAIR-01"
       ]
+    },
+    {
+      "id": "DEC-M19-M20-AUGUST-LOCK",
+      "decision": "Mission 19 Both Banks takes place in August 2048, and Mission 20 Against All Odds commences its principal transport recovery operation in August 2049. The intervening playable investigation and seasonal transitions account for approximately twelve months without adding a numbered mission or artificially delaying Jack after actionable family-location evidence. Mission 21 Bring Them Home follows the evidence-wall deduction immediately in 2049.",
+      "approval_evidence": {
+        "reference": "Owner: Okay. Lock it in and let’s proceed. In response to August 2048 to August 2049 and 30–45 min working investigation approach."
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+      "mission_scene_links": [
+        "development/M19_M20_TRANSITION_LOCK.md",
+        "development/mission_continuity.json"
+      ],
+      "requirement_ids": [
+        "DS-M19-M20-CALENDAR-01",
+        "DS-WORLD-16-SEASONAL-019",
+        "DS-M19-REPAIR-01"
+      ],
+      "impact_assessment": "Supersedes only legacy season label and unresolved M19–20 date; no spatial change, no early family reveal, exact investigative scene staging draft; preserves approved continuous rescue after wall deduction.",
+      "affected_artifacts": [
+        "master",
+        "requirements",
+        "storyline",
+        "missions",
+        "dialogue",
+        "characters",
+        "atlas",
+        "game_map",
+        "art_audio",
+        "engineering",
+        "tests",
+        "command_center",
+        "marketing_pitch"
+      ],
+      "artifact_links": [
+        {
+          "component": "calendar and draft bridge",
+          "location": "development/M19_M20_TRANSITION_LOCK.md",
+          "status": "recorded; implementation pending"
+        }
+      ],
+      "contradictions": [
+        "Legacy atlas scene 17 autumn label superseded by August 2048; original recovered spatial source preserved."
+      ],
+      "verification": "data consistency checks only; runtime and publication pending",
+      "implementation": "approved calendar and bridge direction recorded; actual scenes not implemented",
+      "tests": [
+        "TEST-DS-M19-M20-CALENDAR-01"
+      ]
     }
   ],
   "dialogue_audit": {

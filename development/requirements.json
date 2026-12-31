@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "7ffb1690a3e910cd2d45ca9de3fdfe08f1046787",
+  "source_blob": "62683f800eedd21e9223469bef46d3ba533de84a",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -15239,6 +15239,33 @@
         "development/eli-arc/README.md",
         "development/eli-arc/test.cjs",
         "development/m19-continuity/test.cjs"
+      ]
+    },
+    {
+      "id": "DS-M19-M20-CALENDAR-01",
+      "source": "Owner-approved August 2048–August 2049 chronology",
+      "source_clause": "Mission 19 Both Banks takes place in August 2048, and Mission 20 Against All Odds commences its principal transport recovery operation in August 2049. The intervening playable investigation and seasonal transitions account for approximately twelve months without adding a numbered mission or artificially delaying Jack after actionable family-location evidence. Mission 21 Bring Them Home follows the evidence-wall deduction immediately in 2049.",
+      "source_reference": "development/M19_M20_TRANSITION_LOCK.md",
+      "mission": 19,
+      "classification": "mission_specific",
+      "status": "blocked",
+      "blocker": "Bridge content, production implementation, exact vehicle verification, human/device acceptance and publication pending.",
+      "feature": "DS-M19-M20-CALENDAR-01",
+      "acceptance": "Verify August 2048 and August 2049 anchors, ordered fall/winter/spring progress with persistent evidence and world state, no unexplained idle year, no premature footage or facility marker, automatic video after the designated Refuge battle, immediate rescue after the wall puzzle, unchanged earlier missions and original atlas spatial data.",
+      "assignment": {
+        "id": "ENG-DS-M19-M20-CALENDAR-01",
+        "state": "draft",
+        "action": "Mission 19 Both Banks takes place in August 2048, and Mission 20 Against All Odds commences its principal transport recovery operation in August 2049. The intervening playable investigation and seasonal transitions account for approximately twelve months without adding a numbered mission or artificially delaying Jack after actionable family-location evidence. Mission 21 Bring Them Home follows the evidence-wall deduction immediately in 2049.",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-M19-M20-CALENDAR-01",
+        "state": "draft",
+        "method": "calendar/knowledge gate contract and planned full campaign acceptance",
+        "expected": "Verify August 2048 and August 2049 anchors, ordered fall/winter/spring progress with persistent evidence and world state, no unexplained idle year, no premature footage or facility marker, automatic video after the designated Refuge battle, immediate rescue after the wall puzzle, unchanged earlier missions and original atlas spatial data."
+      },
+      "evidence": [
+        "development/M19_M20_TRANSITION_LOCK.md"
       ]
     }
   ],
