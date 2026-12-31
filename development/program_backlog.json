@@ -3346,6 +3346,11 @@
         "evidence": "development/m19-continuity/environment-performance-evidence.json",
         "status": "technical prototype tested; production open",
         "summary": "R22p: R22o all four GitHub gates passed. Improve optional forecourt technical rendering with neutral diffuse sky/lighting, reuse all existing exported adjacent floor meshes and walls, shared wall/body triangle depth order and soft ground patches derived from each actual posed foot (fades if lifted). No new collision geometry, art, character design, time of day, weather canon, map location, dialogue or mission state. Existing opt-in water/wind and machine roomtone tracks retain their established zone mix; local supplies/farewell dialogue within three meters of the forecourt anchor gently lowers water to 72% and machinery to 65% of normal zone gain, releases on exit, and ends at zero on mission completion. Existing crossfade, user opt-in and hidden-page pause preserved. Native technical screenshot inspected; 234 native scene/ambient assertions, 32 camera cases, exact-script walkthrough Normal 27,013, Medium 27,011, Difficult 27,009. Mock media lifecycle and gain targets tested, not actual audibility. Browser spec updated and syntax checked; latest mobile CI pending. Basic proxy materials and background only, approximated painter occlusion and non-production CPU renderer; no final photorealism, vegetation/water mesh animation, real voice mix, or physical device benchmark. No additional spending."
+      },
+      "acceptance_r22q": {
+        "source": "development/M19_ACCEPTANCE_RECONCILIATION_R22Q.md",
+        "status": "reviewed; production blocked",
+        "findings": "02: Partial — P0 — Finite ground/aerial proxy warning and destruction order, player movement retained. Current inspection dialogue finishes before warning clock starts; R6 calls for interruption of ongoing walk-and-talk, deferred unfinished lines, positional warning and no overlaps. No forced cutscene approved. 03: Isolated tested — Sampled shelter routes, early-clear/arrival-first gate, safe people and finite threats; worker B retained, observer retreat permitted. Real combat AI/collision/aim, final models and machine behavior not integrated."
       }
     },
     {
@@ -3432,6 +3437,11 @@
         "evidence": "development/m19-continuity/handoff-evidence.json",
         "status": "isolated tested; campaign adapter open",
         "summary": "R22n: R22m mobile, preflight, canon and Command Center workflows all passed. Add isolated mission completion handoff in checkpoint state, emitted only after the existing farewell, acknowledged valid green terminal, supply readiness, Refuge report and survivor gates. Handoff retains both-bank communications restoration, supply readiness (not delivery), Walter/Eli alive, Return to Refuge and confirmed medical transport identification; identifier, destination, schedule and facility marker remain null, actionable family evidence false. No new mission, date, clue, route, dialogue, map pin, art or final cinematic. Full exact-script tests: Normal 27,013, Medium 27,011, Difficult 27,009; no handoff at green, ack, supplies or in-progress farewell, death/retry, defensive copy, checkpoint replay, post-completion exit and restart verified. Browser test extended and syntax checked; latest CI, actual campaign consumption/save-game persistence across sessions, human playtest, final acting/art/audio and site publication unverified. No additional spending."
+      },
+      "acceptance_r22q": {
+        "source": "development/M19_ACCEPTANCE_RECONCILIATION_R22Q.md",
+        "status": "reviewed; production blocked",
+        "findings": "04: Isolated partial — Both road exits fail after commitment; pre/post-commit attempts safe, both banks accessible. Actual free-roam exit/travel and authored near-exit reminder not implemented in local rehearsal. 05: Isolated tested — Independent Jack/Walter/Eli failure, recovery, wrong puzzle retry; no extra worker-specific fail rule. Production save persistence and neutral failure presentation remain. 10: Isolated tested — Committed losses/outcomes and closing arrival progress retained in prototype; real campaign persistence across save/reload/revisit not verified."
       }
     },
     {
@@ -3559,6 +3569,11 @@
         "evidence": "development/m19-continuity/environment-performance-evidence.json",
         "status": "technical prototype tested; production open",
         "summary": "R22p: R22o all four GitHub gates passed. Improve optional forecourt technical rendering with neutral diffuse sky/lighting, reuse all existing exported adjacent floor meshes and walls, shared wall/body triangle depth order and soft ground patches derived from each actual posed foot (fades if lifted). No new collision geometry, art, character design, time of day, weather canon, map location, dialogue or mission state. Existing opt-in water/wind and machine roomtone tracks retain their established zone mix; local supplies/farewell dialogue within three meters of the forecourt anchor gently lowers water to 72% and machinery to 65% of normal zone gain, releases on exit, and ends at zero on mission completion. Existing crossfade, user opt-in and hidden-page pause preserved. Native technical screenshot inspected; 234 native scene/ambient assertions, 32 camera cases, exact-script walkthrough Normal 27,013, Medium 27,011, Difficult 27,009. Mock media lifecycle and gain targets tested, not actual audibility. Browser spec updated and syntax checked; latest mobile CI pending. Basic proxy materials and background only, approximated painter occlusion and non-production CPU renderer; no final photorealism, vegetation/water mesh animation, real voice mix, or physical device benchmark. No additional spending."
+      },
+      "acceptance_r22q": {
+        "source": "development/M19_ACCEPTANCE_RECONCILIATION_R22Q.md",
+        "status": "reviewed; production blocked",
+        "findings": "06: Isolated partial — P0 dependency — Existing shelter/workshop dialogue and physical clue gesture, truthful recognized/helped/unknown variants. M7 required encounter and persistent actual history not wired; no invented gratitude from unknown data. 08: Isolated tested — Power detent, red retry, green local test, two-way acknowledgment, no early link; actual persistent regional network/world service not bound. 09: Isolated tested; provenance open — Physical arrivals, local dialogue, supply readiness, medical transport report and farewell, scoped handoff only after success. Exact vehicle identity and proof from existing records unresolved; no actual delivery claim."
       }
     },
     {
@@ -3630,6 +3645,11 @@
           "development/m19-map/scene-acceptance.cjs",
           "testing/m19-latest.spec.cjs"
         ]
+      },
+      "acceptance_r22q": {
+        "source": "development/M19_ACCEPTANCE_RECONCILIATION_R22Q.md",
+        "status": "reviewed; production blocked",
+        "findings": "01: Partial — Working Mercer radio lines and post-call objective; local rehearsal begins at dam site, actual Mercer wake/radio/travel, independent relay coverage and home continuity unbound."
       }
     },
     {
@@ -3694,6 +3714,11 @@
         "status": "isolated prototype implementation and regression tested; production and actual browser acceptance pending",
         "source": "development/m19-continuity/workshop-clue-evidence.json",
         "verification": "R22f isolated workshop transition and supervised BANK A clue: 24,248 integrated assertions, 137 native canvas assertions (24 camera cases), 403 map and 2,416 terminal assertions. Walter and Eli must arrive at their existing B anchors before the bench conversation; no bench-dialogue snap. Both safe-room and bench exchanges pause progression when Jack leaves the local interaction area. Existing Eli pointing line now uses a 0.45 s technical pose aimed toward the existing bench, acknowledged before the clue can be recorded; no exact plaque transform, new dialogue, automatic token pickup or solution is added. All nine locations, geometry, atlas, chronology and existing farewell preserved. Candidate return paths Walter 38.47 m, Eli 35.69 m, Worker A 51.06 m; 616 sampled 50 ms steps to supervised bench readiness, not a prescribed wait. Pre-clue recovery preserves C2; post-clue recovery preserves clue and repair objective. Full inherited radio-to-farewell regression passes. Dynamic spacing, actual hand/note contact, emotional facial/voice animation, full I5/dam scale, production gameplay, current real browser/device and private publication remain open. Previous protection commit all four workflows passed. "
+      },
+      "acceptance_r22q": {
+        "source": "development/M19_ACCEPTANCE_RECONCILIATION_R22Q.md",
+        "status": "reviewed; production blocked",
+        "findings": "11: Source and isolated parity tested — Canonical shared Dam anchor, general discovery ring and local discovery; August 2048 chronology override preserves original art/coordinates. Root game uses shared geography but no M19 objective flow; production/command-center rendered date and objective parity open."
       }
     },
     {
@@ -3852,6 +3877,11 @@
         "evidence": "development/m19-continuity/closing-presence-evidence.json",
         "status": "isolated prototype tested; production open",
         "summary": "R22m isolated closing sequence: Worker B reaches plaque and relay by walking the existing routes; local arrival and Jack range gate dialogue progression. Walter, Eli and Worker A must physically reach forecourt before supplies/farewell; early actions cannot commit supply or evidence. Closing checkpoints preserve route progress and actor positions, not reset/snap. Jack faces local conversation partner including Eli in the existing farewell. Existing geometry, atlas/player map, dialogue, hint rules, token solution, acknowledgements and Refuge handoff unchanged. Exact integrated assertions Normal 26,983, Medium 26,981, Difficult 26,979; route arrivals measured 209/135/222 50ms samples; native canvas scene 147 assertions. Previous R22l four GitHub workflows passed. Latest browser spec syntax checked; latest CI, physical iPhone, production, final animation/audio and private site verification pending. No additional spending."
+      },
+      "acceptance_r22q": {
+        "source": "development/M19_ACCEPTANCE_RECONCILIATION_R22Q.md",
+        "status": "reviewed; production blocked",
+        "findings": "07: Isolated tested, human acceptance pending — Nine physical token positions, both tags, orientation/order, global lamps, wall-mounted industrial candidate; R22q restores exact approved hint lines. Human solve challenge, eye-height on final Jack, real fixture grips and accessible controls outstanding. 08: Isolated tested — Power detent, red retry, green local test, two-way acknowledgment, no early link; actual persistent regional network/world service not bound."
       }
     },
     {
@@ -3868,7 +3898,12 @@
       "acceptance": "Test out-of-order safe/meet/farewell rejection, completion gate, retry/reload and M19 recognition, no fabricated history from missing/legacy data, and human/device scene acceptance.",
       "action": "In Mission 7 Jack must meet eight-year-old Eli and his mother, help them reach the existing dispatch shelter and complete the goodbye before Mission 7 completion; persist the true encounter outcome across checkpoints and years. Optional 2045 age-11 Refuge callback; Mission 19 age-14 recognition and genuine gratitude follow earned history, supervised clue and player-only puzzle unchanged.",
       "verification": "14 isolated history contract assertions; 9377 integrated mission assertions; 127 native canvas assertions and 24 camera cases. Browser syntax checked; no browser/device execution verified.",
-      "release": "not published"
+      "release": "not published",
+      "acceptance_r22q": {
+        "source": "development/M19_ACCEPTANCE_RECONCILIATION_R22Q.md",
+        "status": "reviewed; production blocked",
+        "findings": "06: Isolated partial — P0 dependency — Existing shelter/workshop dialogue and physical clue gesture, truthful recognized/helped/unknown variants. M7 required encounter and persistent actual history not wired; no invented gratitude from unknown data."
+      }
     },
     {
       "id": "ENG-DS-M19-M20-CALENDAR-01",
@@ -3889,6 +3924,11 @@
         "evidence": "development/m19-continuity/handoff-evidence.json",
         "status": "isolated tested; campaign adapter open",
         "summary": "R22n: R22m mobile, preflight, canon and Command Center workflows all passed. Add isolated mission completion handoff in checkpoint state, emitted only after the existing farewell, acknowledged valid green terminal, supply readiness, Refuge report and survivor gates. Handoff retains both-bank communications restoration, supply readiness (not delivery), Walter/Eli alive, Return to Refuge and confirmed medical transport identification; identifier, destination, schedule and facility marker remain null, actionable family evidence false. No new mission, date, clue, route, dialogue, map pin, art or final cinematic. Full exact-script tests: Normal 27,013, Medium 27,011, Difficult 27,009; no handoff at green, ack, supplies or in-progress farewell, death/retry, defensive copy, checkpoint replay, post-completion exit and restart verified. Browser test extended and syntax checked; latest CI, actual campaign consumption/save-game persistence across sessions, human playtest, final acting/art/audio and site publication unverified. No additional spending."
+      },
+      "acceptance_r22q": {
+        "source": "development/M19_ACCEPTANCE_RECONCILIATION_R22Q.md",
+        "status": "reviewed; production blocked",
+        "findings": "09: Isolated tested; provenance open — Physical arrivals, local dialogue, supply readiness, medical transport report and farewell, scoped handoff only after success. Exact vehicle identity and proof from existing records unresolved; no actual delivery claim. 12: Source and isolated tested — No premature Claire/Emma location, video, live call, schedule or facility pin; immediate return Refuge; 2049 spring flexible. No M20 calendar filler, no new sponsorship footage. Full downstream production binding open."
       }
     }
   ],

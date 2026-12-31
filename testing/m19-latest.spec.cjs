@@ -1,7 +1,7 @@
 const {test,expect}=require('@playwright/test');
 const data=require('../development/m19-terminal/terminal.json'),engine=require('../development/m19-terminal/engine.js')(data);
 const solution=engine.solve(); // test-only independent solver; never in the player-facing interface.
-test('M19 R22p latest prototype: real controls, native browser canvas, complete mission state and map parity',async({page})=>{
+test('M19 R22q latest prototype: real controls, native browser canvas, complete mission state and map parity',async({page})=>{
  test.setTimeout(90000);
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto('/development/m19-continuity/index.html');
@@ -62,7 +62,7 @@ test('M19 R22p latest prototype: real controls, native browser canvas, complete 
   assert(t.state().hintMode==='difficult'&&document.querySelector('#difficulty').disabled,'difficulty locked');
   assert(t.hint('normal')===null,'no mode bypass');
   const beforeHint=JSON.stringify(t.state().terminal.cells);document.querySelector('#boyHint').click();
-  assert(t.state().terminal.hints===1&&t.state().hintNotes.length===1,'one difficult note');
+  assert(t.state().terminal.hints===1&&t.state().hintNotes.length===1&&t.state().hintNotes[0]==='Start with the two bank marks Walter showed us.','one approved difficult note');
   assert(document.querySelector('#boyHint').disabled&&t.hint('difficult')===null,'hint budget exhausted');
   assert(JSON.stringify(t.state().terminal.cells)===beforeHint&&t.state().terminal.result==='off','hint does not solve');
 

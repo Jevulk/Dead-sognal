@@ -2066,7 +2066,7 @@
       "title": "Both Banks",
       "year": 2048,
       "location": "Hawthorne Dam",
-      "verification": "detailed mission review pending",
+      "verification": "R22q 12-case integrated acceptance review recorded; isolated runtime verified, production and creative acceptance open",
       "season": "summer",
       "approvedDesignDirection": {
         "decision": "DEC-M19-WALL-MOUNT-R11-20261229",
@@ -2244,7 +2244,12 @@
       },
       "month": "August",
       "calendarDate": "2048-08",
-      "calendarApproval": "DEC-M19-M20-AUGUST-LOCK"
+      "calendarApproval": "DEC-M19-M20-AUGUST-LOCK",
+      "acceptanceReview": {
+        "source": "development/M19_ACCEPTANCE_RECONCILIATION_R22Q.md",
+        "status": "12 cases reviewed; isolated walkthrough and native proxy verified; production blocked",
+        "priority": "P0 warning interruption, M7 history and production mission integration; exact transport provenance before M20"
+      }
     }
   ],
   "mapPolicy": "Preserve approved geography; atlas and player map updated together; no inferred coordinates",

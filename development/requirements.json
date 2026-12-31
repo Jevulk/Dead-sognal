@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "c65d349a09ca304212d5c576e75dd15c106ec5a1",
+  "source_blob": "89a5a981d30dc209be746a583ead93f7c72ff152",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -15001,7 +15001,7 @@
       "scene_evidence_id": "M19-R6-02,03",
       "classification": "mission_specific",
       "status": "blocked",
-      "blocker": "R21 local 3D postbattle view and existing mission state tested; final skinned/photoreal assets, dynamic collision, production choreography/audio, complete skeletal runtime and physical-device acceptance pending. R22e2 isolated arrival gate now implemented/tested; production and browser/device acceptance still open. R22f workshop/clue prototype tested; production contact, final choreography and device acceptance pending.",
+      "blocker": "R22q: 02: Partial — P0 — Finite ground/aerial proxy warning and destruction order, player movement retained. Current inspection dialogue finishes before warning clock starts; R6 calls for interruption of ongoing walk-and-talk, deferred unfinished lines, positional warning and no overlaps. No forced cutscene approved. 03: Isolated tested — Sampled shelter routes, early-clear/arrival-first gate, safe people and finite threats; worker B retained, observer retreat permitted. Real combat AI/collision/aim, final models and machine behavior not integrated. Production acceptance remains blocked; see development/M19_ACCEPTANCE_RECONCILIATION_R22Q.md. Earlier isolated desktop/mobile CI is not physical iPhone or campaign acceptance.",
       "feature": "DS-M19-PLAYABLE-01",
       "acceptance": "Test warning and subtitle order, unrestricted camera/movement, finite roster, exterior origin, protected NPC withdrawal, interior and permitted exterior play, and cleared access. Protection completion is permitted only when finite ground threats are cleared, Jack/Walter/Eli survive, Walter/Eli/Worker A physically reach their existing E2 shelter anchors via collision-checked paths, and Worker B remains available in the safe far-bank vestibule. Before these conditions, keep the protection objective active and prevent postbattle dialogue/C2; do not teleport actors, impose a wait timer, add a worker death failure, or require pursuing a retreating Observer. Verify fast threat-clear before arrival, normal arrival, Jack waiting at shelter, protected-person death or site departure before C2, and checkpoint retry.",
       "assignment": {
@@ -15054,7 +15054,7 @@
       "scene_evidence_id": "M19-R6-04,05,10",
       "classification": "mission_specific",
       "status": "blocked",
-      "blocker": "R14 integrated measured-layout logic tested; browser/device, production animation and gameplay, final collision and human acceptance pending. R22e2 isolated arrival gate now implemented/tested; production and browser/device acceptance still open.",
+      "blocker": "R22q: 04: Isolated partial — Both road exits fail after commitment; pre/post-commit attempts safe, both banks accessible. Actual free-roam exit/travel and authored near-exit reminder not implemented in local rehearsal. 05: Isolated tested — Independent Jack/Walter/Eli failure, recovery, wrong puzzle retry; no extra worker-specific fail rule. Production save persistence and neutral failure presentation remain. 10: Isolated tested — Committed losses/outcomes and closing arrival progress retained in prototype; real campaign persistence across save/reload/revisit not verified. Production acceptance remains blocked; see development/M19_ACCEPTANCE_RECONCILIATION_R22Q.md. Earlier isolated desktop/mobile CI is not physical iPhone or campaign acceptance.",
       "feature": "DS-M19-FAILURE-01",
       "acceptance": "Test precommit free exploration, both-bank movement, all outer exits before and after completion, each actor death separately, checkpoint persistence, and nonlethal wrong puzzle retries.",
       "assignment": {
@@ -15088,7 +15088,7 @@
       "scene_evidence_id": "M19-R6-06,07,08,09",
       "classification": "mission_specific",
       "status": "blocked",
-      "blocker": "R14 integrated measured-layout logic tested; browser/device, production animation and gameplay, final collision and human acceptance pending. R22f workshop/clue prototype tested; production contact, final choreography and device acceptance pending.",
+      "blocker": "R22q: 06: Isolated partial — P0 dependency — Existing shelter/workshop dialogue and physical clue gesture, truthful recognized/helped/unknown variants. M7 required encounter and persistent actual history not wired; no invented gratitude from unknown data. 08: Isolated tested — Power detent, red retry, green local test, two-way acknowledgment, no early link; actual persistent regional network/world service not bound. 09: Isolated tested; provenance open — Physical arrivals, local dialogue, supply readiness, medical transport report and farewell, scoped handoff only after success. Exact vehicle identity and proof from existing records unresolved; no actual delivery claim. Production acceptance remains blocked; see development/M19_ACCEPTANCE_RECONCILIATION_R22Q.md. Earlier isolated desktop/mobile CI is not physical iPhone or campaign acceptance.",
       "feature": "DS-M19-REPAIR-01",
       "acceptance": "Test postcombat dialogue positions and state, distinct accessible clue marks for two banks, correct and wrong pairs, retries, difficulty hints, no premature link, supplies or carrier ID, and farewell completion.",
       "assignment": {
@@ -15100,7 +15100,7 @@
       "test": {
         "id": "TEST-DS-M19-REPAIR-01",
         "state": "draft",
-        "method": "Planned scripted/manual graybox acceptance; measured-layout integrated mission logic regression; R22f physical return, local dialogue range, supervised tag gesture and checkpoint regression; R22g exact candidate metric geometry sampled navigation and hypothetical I5 comparison; R22h contextual timed pickup, inventory commit, powered denial and recovery regression; R22i 29 source references, fixture projection and four starting turns, detent/retry and hint policy regression; R22j regenerated R19, decoded actual skeletal reference and scheduler regression; R22k continuous elbow-pole/wrist-angle screen, preserved contact endpoints and explicit fallback; R22l exact absolute phase deadlines, fractional WebKit regression, locked difficulty and hint knowledge recovery across all three profiles; R22m physical closing arrival/range, in-flight checkpoint and local facing regression; R22n gated completion handoff, checkpoint replay, unknown lead fields; R22o native technical forecourt performance and non-mutating optional view; R22p partial isolated forecourt lighting/contact shadows, local ambient target and mocked lifecycle checks",
+        "method": "Planned scripted/manual graybox acceptance; measured-layout integrated mission logic regression; R22f physical return, local dialogue range, supervised tag gesture and checkpoint regression; R22g exact candidate metric geometry sampled navigation and hypothetical I5 comparison; R22h contextual timed pickup, inventory commit, powered denial and recovery regression; R22i 29 source references, fixture projection and four starting turns, detent/retry and hint policy regression; R22j regenerated R19, decoded actual skeletal reference and scheduler regression; R22k continuous elbow-pole/wrist-angle screen, preserved contact endpoints and explicit fallback; R22l exact absolute phase deadlines, fractional WebKit regression, locked difficulty and hint knowledge recovery across all three profiles; R22m physical closing arrival/range, in-flight checkpoint and local facing regression; R22n gated completion handoff, checkpoint replay, unknown lead fields; R22o native technical forecourt performance and non-mutating optional view; R22p partial isolated forecourt lighting/contact shadows, local ambient target and mocked lifecycle checks; R22q exact CSV-approved hint parity across three profiles",
         "expected": "Test postcombat dialogue positions and state, distinct accessible clue marks for two banks, correct and wrong pairs, retries, difficulty hints, no premature link, supplies or carrier ID, and farewell completion."
       },
       "evidence": [
@@ -15130,7 +15130,7 @@
       "scene_evidence_id": "M19-R6-01,12",
       "classification": "mission_specific",
       "status": "blocked",
-      "blocker": "R14 integrated measured-layout logic tested; browser/device, production animation and gameplay, final collision and human acceptance pending.",
+      "blocker": "R22q: 01: Partial — Working Mercer radio lines and post-call objective; local rehearsal begins at dam site, actual Mercer wake/radio/travel, independent relay coverage and home continuity unbound. Production acceptance remains blocked; see development/M19_ACCEPTANCE_RECONCILIATION_R22Q.md. Earlier isolated desktop/mobile CI is not physical iPhone or campaign acceptance.",
       "feature": "DS-M19-OPENING-01",
       "acceptance": "Test available radio source, approved home sequence, objective creation after call, normal travel before commitment, and no unearned family lead.",
       "assignment": {
@@ -15162,7 +15162,7 @@
       "scene_evidence_id": null,
       "classification": "mission_specific",
       "status": "blocked",
-      "blocker": "R14 integrated measured-layout logic tested; browser/device, production animation and gameplay, final collision and human acceptance pending. R22e2 isolated arrival gate now implemented/tested; production and browser/device acceptance still open. R22f workshop/clue prototype tested; production contact, final choreography and device acceptance pending.",
+      "blocker": "R22q: 11: Source and isolated parity tested — Canonical shared Dam anchor, general discovery ring and local discovery; August 2048 chronology override preserves original art/coordinates. Root game uses shared geography but no M19 objective flow; production/command-center rendered date and objective parity open. Production acceptance remains blocked; see development/M19_ACCEPTANCE_RECONCILIATION_R22Q.md. Earlier isolated desktop/mobile CI is not physical iPhone or campaign acceptance.",
       "feature": "DS-M19-OBJECTIVE-02",
       "acceptance": "Test no premature objective or ring, same shared anchor and stage in both map consumers, precise local marker after discovery, and removal after verified link; preserve unchanged geography and checkpoint rules.",
       "assignment": {
@@ -15199,7 +15199,7 @@
       "scene_evidence_id": null,
       "classification": "mission_specific",
       "status": "blocked",
-      "blocker": "R20 isolated living environment and timed mission state tested; final skinned/photoreal assets, dynamic collision, skeletal runtime playback, production choreography/audio, human and physical device acceptance pending.",
+      "blocker": "R22q: 07: Isolated tested, human acceptance pending — Nine physical token positions, both tags, orientation/order, global lamps, wall-mounted industrial candidate; R22q restores exact approved hint lines. Human solve challenge, eye-height on final Jack, real fixture grips and accessible controls outstanding. 08: Isolated tested — Power detent, red retry, green local test, two-way acknowledgment, no early link; actual persistent regional network/world service not bound. Production acceptance remains blocked; see development/M19_ACCEPTANCE_RECONCILIATION_R22Q.md. Earlier isolated desktop/mobile CI is not physical iPhone or campaign acceptance.",
       "feature": "DS-M19-PUZZLE-02",
       "acceptance": "Verify nine unique discoverable tokens in mapped props, precise sequence/orientation, no validation while off, red on incorrect/incomplete power-on, green only on valid power-on, manual retry, no auto-placement or hint solution, two-way acknowledgment, preserved checkpoint/mission/map gates; human difficulty, physical UI and production acceptance pending. Verify wall mounting, eye-height calibration, clear door and standing interaction, independent plaque, prop and map parity.",
       "assignment": {
@@ -15211,7 +15211,7 @@
       "test": {
         "id": "TEST-DS-M19-PUZZLE-02",
         "state": "draft",
-        "method": "Integrated logic, terminal and metric navigation checks; planned actual device/game acceptance; independent saved-file skeletal grip/seat/rotation test; switch detent, interruption, input lock and ack tests; measured-layout integrated mission logic regression; R18 reopened full-body contact and isolated existing-engine event adapter checks; R19 reopened 29 action clips and 260 exact-script timed mission assertions; R20 exact-script 260 mission assertions and render-only presence/audio state checks; R22g exact candidate metric geometry sampled navigation and hypothetical I5 comparison; R22h contextual timed pickup, inventory commit, powered denial and recovery regression; R22i 29 source references, fixture projection and four starting turns, detent/retry and hint policy regression; R22j regenerated R19, decoded actual skeletal reference and scheduler regression; R22k continuous elbow-pole/wrist-angle screen, preserved contact endpoints and explicit fallback; R22l exact absolute phase deadlines, fractional WebKit regression, locked difficulty and hint knowledge recovery across all three profiles; R22m physical closing arrival/range, in-flight checkpoint and local facing regression",
+        "method": "Integrated logic, terminal and metric navigation checks; planned actual device/game acceptance; independent saved-file skeletal grip/seat/rotation test; switch detent, interruption, input lock and ack tests; measured-layout integrated mission logic regression; R18 reopened full-body contact and isolated existing-engine event adapter checks; R19 reopened 29 action clips and 260 exact-script timed mission assertions; R20 exact-script 260 mission assertions and render-only presence/audio state checks; R22g exact candidate metric geometry sampled navigation and hypothetical I5 comparison; R22h contextual timed pickup, inventory commit, powered denial and recovery regression; R22i 29 source references, fixture projection and four starting turns, detent/retry and hint policy regression; R22j regenerated R19, decoded actual skeletal reference and scheduler regression; R22k continuous elbow-pole/wrist-angle screen, preserved contact endpoints and explicit fallback; R22l exact absolute phase deadlines, fractional WebKit regression, locked difficulty and hint knowledge recovery across all three profiles; R22m physical closing arrival/range, in-flight checkpoint and local facing regression; R22q exact CSV-approved hint parity across three profiles",
         "expected": "Verify nine unique discoverable tokens in mapped props, precise sequence/orientation, no validation while off, red on incorrect/incomplete power-on, green only on valid power-on, manual retry, no auto-placement or hint solution, two-way acknowledgment, preserved checkpoint/mission/map gates; human difficulty, physical UI and production acceptance pending. Verify wall mounting, eye-height calibration, clear door and standing interaction, independent plaque, prop and map parity."
       },
       "evidence": [
@@ -15245,7 +15245,7 @@
       "mission": 7,
       "classification": "mission_specific",
       "status": "blocked",
-      "blocker": "Isolated state contract tested; production scene/save integration, character art, choreography and human/device acceptance pending.",
+      "blocker": "R22q: 06: Isolated partial — P0 dependency — Existing shelter/workshop dialogue and physical clue gesture, truthful recognized/helped/unknown variants. M7 required encounter and persistent actual history not wired; no invented gratitude from unknown data. Production acceptance remains blocked; see development/M19_ACCEPTANCE_RECONCILIATION_R22Q.md. Earlier isolated desktop/mobile CI is not physical iPhone or campaign acceptance.",
       "feature": "DS-HUMAN-ELI-01",
       "acceptance": "Test out-of-order safe/meet/farewell rejection, completion gate, retry/reload and M19 recognition, no fabricated history from missing/legacy data, and human/device scene acceptance.",
       "assignment": {
@@ -15274,7 +15274,7 @@
       "mission": 19,
       "classification": "mission_specific",
       "status": "blocked",
-      "blocker": "Bridge content, production implementation, exact vehicle verification, human/device acceptance and publication pending.",
+      "blocker": "R22q: 09: Isolated tested; provenance open — Physical arrivals, local dialogue, supply readiness, medical transport report and farewell, scoped handoff only after success. Exact vehicle identity and proof from existing records unresolved; no actual delivery claim. 12: Source and isolated tested — No premature Claire/Emma location, video, live call, schedule or facility pin; immediate return Refuge; 2049 spring flexible. No M20 calendar filler, no new sponsorship footage. Full downstream production binding open. Production acceptance remains blocked; see development/M19_ACCEPTANCE_RECONCILIATION_R22Q.md. Earlier isolated desktop/mobile CI is not physical iPhone or campaign acceptance.",
       "feature": "DS-M19-M20-CALENDAR-01",
       "acceptance": "Verify the unchanged August 2048 M19 anchor, natural chronological seasonal progression, persistent evidence and world state, no calendar-filler requirement, no premature footage or facility marker, automatic video after the designated Refuge battle, immediate rescue after the wall puzzle, unchanged earlier missions and original atlas spatial data. Reconcile the final M20/M21 season when the story staging is ready.",
       "assignment": {

@@ -209,4 +209,10 @@ const serialized=JSON.stringify(handoff);handoff.next.destination='mutated copy'
 `);
 replace("console.log('PASS '+checks", "eq(t.handoff().next.objective,'Return to Refuge');t.reset();eq(t.handoff(),null);console.log('PASS '+checks");
 
+
+ // R22q: independent extraction of exact approved dialogue register rows.
+replace("const grid=.25", `const approvedHintRows=fs.readFileSync(path.join(__dirname,'../dialogue_reconciled.csv'),'utf8').split(/\\r?\\n/).filter(line=>/^15[9],19,|^16[01],19,/.test(line));
+const approvedHints=approvedHintRows.map(row=>row.match(/,"([^"]+)",Approved$/)[1]);eq(approvedHints.length,3);const hEngine=require('../m19-terminal/engine.js')(require('../m19-terminal/terminal.json')),hState=hEngine.fresh();for(let i=0;i<3;i++)eq(hEngine.hint(hState,'normal'),approvedHints[i]);const grid=.25`);
+replace("eq(state().hintNotes.length,budget);", "eq(state().hintNotes.length,budget);eq(JSON.stringify(state().hintNotes),JSON.stringify(approvedHints.slice(0,budget)));");
+
 const file=path.join(__dirname,'test.cjs'),m=new Module(file,module);m.filename=file;m.paths=module.paths;m._compile(source,file);

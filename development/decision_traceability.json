@@ -2353,6 +2353,11 @@
           "component": "R22p environment and ambience rehearsal",
           "location": "development/m19-continuity/environment-performance-evidence.json",
           "status": "technical proxy independently tested; existing design preserved; actual audio, final art and production pending"
+        },
+        {
+          "component": "R22q acceptance review and approved hint parity",
+          "location": "development/M19_ACCEPTANCE_RECONCILIATION_R22Q.md",
+          "status": "technical audit and exact hint correction; production acceptance open"
         }
       ],
       "contradictions": [

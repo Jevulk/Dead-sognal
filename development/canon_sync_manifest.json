@@ -482,6 +482,10 @@
           "record": "development/P0_RECONCILIATION_BATCH_11.md",
           "status": "24 detailed late-mission/strategic requirement reviews plus source anchor links; no implementation or geographic change",
           "currentInventory": 589
+        },
+        "m19R22q": {
+          "source": "development/M19_ACCEPTANCE_RECONCILIATION_R22Q.md",
+          "status": "exact CSV hint parity corrected in active engine and latest generated prototype"
         }
       }
     },
@@ -664,6 +668,10 @@
           "source": "development/M19_M20_TRANSITION_LOCK.md",
           "geography_revision": "3dfc341494e0df8481ef11e4710fb144278f71b4e0d4eb5d45c7754cce997140",
           "status": "canonical date override recorded; rendered consumer and publication pending; original artwork and routes unchanged"
+        },
+        "m19R22q": {
+          "source": "development/M19_ACCEPTANCE_RECONCILIATION_R22Q.md",
+          "status": "unchanged master geography, isolated ring parity; production rendered chronology/overlay still open"
         }
       }
     },
@@ -759,6 +767,10 @@
           "source": "development/M19_M20_TRANSITION_LOCK.md",
           "geography_revision": "3dfc341494e0df8481ef11e4710fb144278f71b4e0d4eb5d45c7754cce997140",
           "status": "canonical date override recorded; rendered consumer and publication pending; original artwork and routes unchanged"
+        },
+        "m19R22q": {
+          "source": "development/M19_ACCEPTANCE_RECONCILIATION_R22Q.md",
+          "status": "unchanged master geography, isolated ring parity; production rendered chronology/overlay still open"
         }
       }
     },
@@ -1867,6 +1879,10 @@
           "source": "development/M19_M20_TRANSITION_LOCK.md",
           "geography_revision": "3dfc341494e0df8481ef11e4710fb144278f71b4e0d4eb5d45c7754cce997140",
           "status": "canonical date override recorded; rendered consumer and publication pending; original artwork and routes unchanged"
+        },
+        "m19R22q": {
+          "source": "development/M19_ACCEPTANCE_RECONCILIATION_R22Q.md",
+          "status": "snapshot refresh and private site publication distinct; prior artifact verified metadata"
         }
       }
     }
@@ -2637,6 +2653,99 @@
     "environment_r22p": {
       "evidence": "development/m19-continuity/environment-performance-evidence.json",
       "summary": "R22p: R22o all four GitHub gates passed. Improve optional forecourt technical rendering with neutral diffuse sky/lighting, reuse all existing exported adjacent floor meshes and walls, shared wall/body triangle depth order and soft ground patches derived from each actual posed foot (fades if lifted). No new collision geometry, art, character design, time of day, weather canon, map location, dialogue or mission state. Existing opt-in water/wind and machine roomtone tracks retain their established zone mix; local supplies/farewell dialogue within three meters of the forecourt anchor gently lowers water to 72% and machinery to 65% of normal zone gain, releases on exit, and ends at zero on mission completion. Existing crossfade, user opt-in and hidden-page pause preserved. Native technical screenshot inspected; 234 native scene/ambient assertions, 32 camera cases, exact-script walkthrough Normal 27,013, Medium 27,011, Difficult 27,009. Mock media lifecycle and gain targets tested, not actual audibility. Browser spec updated and syntax checked; latest mobile CI pending. Basic proxy materials and background only, approximated painter occlusion and non-production CPU renderer; no final photorealism, vegetation/water mesh animation, real voice mix, or physical device benchmark. No additional spending."
+    },
+    "acceptance_r22q": {
+      "source": "development/M19_ACCEPTANCE_RECONCILIATION_R22Q.md",
+      "baseline": "5564f04e671dab78e02c4bbef1b076a5832968f3",
+      "status": "12 cases reviewed; isolated walkthrough and native proxy verified; production blocked",
+      "cases": [
+        {
+          "id": "01",
+          "area": "Opening",
+          "status": "Partial",
+          "findings": "Working Mercer radio lines and post-call objective; local rehearsal begins at dam site, actual Mercer wake/radio/travel, independent relay coverage and home continuity unbound."
+        },
+        {
+          "id": "02",
+          "area": "Watcher warning",
+          "status": "Partial — P0",
+          "findings": "Finite ground/aerial proxy warning and destruction order, player movement retained. Current inspection dialogue finishes before warning clock starts; R6 calls for interruption of ongoing walk-and-talk, deferred unfinished lines, positional warning and no overlaps. No forced cutscene approved."
+        },
+        {
+          "id": "03",
+          "area": "Protection",
+          "status": "Isolated tested",
+          "findings": "Sampled shelter routes, early-clear/arrival-first gate, safe people and finite threats; worker B retained, observer retreat permitted. Real combat AI/collision/aim, final models and machine behavior not integrated."
+        },
+        {
+          "id": "04",
+          "area": "Boundary",
+          "status": "Isolated partial",
+          "findings": "Both road exits fail after commitment; pre/post-commit attempts safe, both banks accessible. Actual free-roam exit/travel and authored near-exit reminder not implemented in local rehearsal."
+        },
+        {
+          "id": "05",
+          "area": "Deaths and retries",
+          "status": "Isolated tested",
+          "findings": "Independent Jack/Walter/Eli failure, recovery, wrong puzzle retry; no extra worker-specific fail rule. Production save persistence and neutral failure presentation remain."
+        },
+        {
+          "id": "06",
+          "area": "Postbattle and Eli",
+          "status": "Isolated partial — P0 dependency",
+          "findings": "Existing shelter/workshop dialogue and physical clue gesture, truthful recognized/helped/unknown variants. M7 required encounter and persistent actual history not wired; no invented gratitude from unknown data."
+        },
+        {
+          "id": "07",
+          "area": "Puzzle",
+          "status": "Isolated tested, human acceptance pending",
+          "findings": "Nine physical token positions, both tags, orientation/order, global lamps, wall-mounted industrial candidate; R22q restores exact approved hint lines. Human solve challenge, eye-height on final Jack, real fixture grips and accessible controls outstanding."
+        },
+        {
+          "id": "08",
+          "area": "Acknowledgment",
+          "status": "Isolated tested",
+          "findings": "Power detent, red retry, green local test, two-way acknowledgment, no early link; actual persistent regional network/world service not bound."
+        },
+        {
+          "id": "09",
+          "area": "Supplies and farewell",
+          "status": "Isolated tested; provenance open",
+          "findings": "Physical arrivals, local dialogue, supply readiness, medical transport report and farewell, scoped handoff only after success. Exact vehicle identity and proof from existing records unresolved; no actual delivery claim."
+        },
+        {
+          "id": "10",
+          "area": "Checkpoints",
+          "status": "Isolated tested",
+          "findings": "Committed losses/outcomes and closing arrival progress retained in prototype; real campaign persistence across save/reload/revisit not verified."
+        },
+        {
+          "id": "11",
+          "area": "Atlas/map",
+          "status": "Source and isolated parity tested",
+          "findings": "Canonical shared Dam anchor, general discovery ring and local discovery; August 2048 chronology override preserves original art/coordinates. Root game uses shared geography but no M19 objective flow; production/command-center rendered date and objective parity open."
+        },
+        {
+          "id": "12",
+          "area": "Knowledge/release",
+          "status": "Source and isolated tested",
+          "findings": "No premature Claire/Emma location, video, live call, schedule or facility pin; immediate return Refuge; 2049 spring flexible. No M20 calendar filler, no new sponsorship footage. Full downstream production binding open."
+        }
+      ],
+      "tests": {
+        "normal": 27018,
+        "medium": 27016,
+        "difficult": 27014,
+        "native": 234,
+        "priorGitHub": [
+          52904784539,
+          52904784545,
+          52904784535,
+          52904784602
+        ],
+        "priorDashboardArtifact": 18305141300
+      },
+      "next": "P0 warning interruption, M7 history and production mission integration; exact transport provenance before M20"
     }
   }
 }

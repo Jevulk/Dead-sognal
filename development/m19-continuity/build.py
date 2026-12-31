@@ -325,4 +325,8 @@ change('aria-label="3D technical postbattle safe-room scene"','aria-label="3D te
 # R22p: reduce existing environmental ambience slightly during local forecourt lines.
 change("return {water:x>=0&&x<=200?.60:.22,machine:.07};", """const localForecourt=['supplies','farewell'].includes(s.dialogue?.id)&&['return','farewell'].includes(s.stage)&&Math.hypot(x-g.anchors.farewell[0],y-g.anchors.farewell[1])<=3;\n return {water:(x>=0&&x<=200?.60:.22)*(localForecourt?.72:1),machine:.07*(localForecourt?.65:1)};""")
 
+# R22q reconciliation: exact approved dialogue register rows 160–161 supersede early working hint phrasing.
+change("Follow the engraved line. The marks facing one another should agree.","Follow the engraved line. The marks facing each other should agree.")
+change("Check the little index notch on each piece against its socket. A piece can fit but be turned wrong.","Check the little notches. A piece can fit but still be turned the wrong way.")
+
 (root/'index.html').write_text(s)

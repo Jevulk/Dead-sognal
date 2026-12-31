@@ -1,0 +1,36 @@
+# Mission 19 — Both Banks: integrated acceptance and reconciliation (R22q)
+
+Baseline `5564f04e671dab78e02c4bbef1b076a5832968f3` (develop). August 2048, Hawthorne Dam. This is a technical acceptance **review**, not final creative approval or release clearance.
+
+R22q Mission 19 acceptance reconciliation: previous R22p exact push mobile, canon, preflight and Command Center snapshot gates succeeded; generated artifact 18305141300 (not private-site publication). All 12 R6 cases reviewed; six mission-specific and two cross-mission requirements remain blocked for production. Correct two active hint strings to exact approved CSV rows 160–161; shared terminal engine and generated latest prototype now agree; independent test reads rows 159–161 and confirms each difficulty receives approved notes only. Exact integrated assertions Normal 27,018, Medium 27,016, Difficult 27,014; native scene/audio-mock 234. Browser spec extended and syntax checked. R6 early working wording retained as historical provenance. No new dialogue, geographic edits, dates, art, sponsor content or expenses. Priority P0: wire required M7 history, implement warning interruption and deferred dialogue, design exact medical transport evidence provenance and production campaign adapter; do not start principal M20 story staging until M19 narrative dependencies resolved. Human, final graphics/audio, device and private site verification remain open.
+
+## Twelve-case acceptance matrix
+
+| R6 case | Player experience | Status | Findings and remaining work |
+|---|---|---|---|
+| 01 | Opening | Partial | Working Mercer radio lines and post-call objective; local rehearsal begins at dam site, actual Mercer wake/radio/travel, independent relay coverage and home continuity unbound. |
+| 02 | Watcher warning | Partial — P0 | Finite ground/aerial proxy warning and destruction order, player movement retained. Current inspection dialogue finishes before warning clock starts; R6 calls for interruption of ongoing walk-and-talk, deferred unfinished lines, positional warning and no overlaps. No forced cutscene approved. |
+| 03 | Protection | Isolated tested | Sampled shelter routes, early-clear/arrival-first gate, safe people and finite threats; worker B retained, observer retreat permitted. Real combat AI/collision/aim, final models and machine behavior not integrated. |
+| 04 | Boundary | Isolated partial | Both road exits fail after commitment; pre/post-commit attempts safe, both banks accessible. Actual free-roam exit/travel and authored near-exit reminder not implemented in local rehearsal. |
+| 05 | Deaths and retries | Isolated tested | Independent Jack/Walter/Eli failure, recovery, wrong puzzle retry; no extra worker-specific fail rule. Production save persistence and neutral failure presentation remain. |
+| 06 | Postbattle and Eli | Isolated partial — P0 dependency | Existing shelter/workshop dialogue and physical clue gesture, truthful recognized/helped/unknown variants. M7 required encounter and persistent actual history not wired; no invented gratitude from unknown data. |
+| 07 | Puzzle | Isolated tested, human acceptance pending | Nine physical token positions, both tags, orientation/order, global lamps, wall-mounted industrial candidate; R22q restores exact approved hint lines. Human solve challenge, eye-height on final Jack, real fixture grips and accessible controls outstanding. |
+| 08 | Acknowledgment | Isolated tested | Power detent, red retry, green local test, two-way acknowledgment, no early link; actual persistent regional network/world service not bound. |
+| 09 | Supplies and farewell | Isolated tested; provenance open | Physical arrivals, local dialogue, supply readiness, medical transport report and farewell, scoped handoff only after success. Exact vehicle identity and proof from existing records unresolved; no actual delivery claim. |
+| 10 | Checkpoints | Isolated tested | Committed losses/outcomes and closing arrival progress retained in prototype; real campaign persistence across save/reload/revisit not verified. |
+| 11 | Atlas/map | Source and isolated parity tested | Canonical shared Dam anchor, general discovery ring and local discovery; August 2048 chronology override preserves original art/coordinates. Root game uses shared geography but no M19 objective flow; production/command-center rendered date and objective parity open. |
+| 12 | Knowledge/release | Source and isolated tested | No premature Claire/Emma location, video, live call, schedule or facility pin; immediate return Refuge; 2049 spring flexible. No M20 calendar filler, no new sponsorship footage. Full downstream production binding open. |
+
+## Priority reconciliation queue
+
+- **P0 narrative/technical:** required M7 earned Eli encounter (meet, actual safe arrival, goodbye) and production save adapter; warning interrupts existing inspection dialogue and resumes/defer remaining approved content safely, no cutscene; exact stable medical transport identification/provenance through existing Refuge/Ethan/transfer records, no destination or new network fabricated. Integrate mission start/exit, campaign checkpoint and persistent regional service against current game baseline. Keep all six M19 and both cross-mission engineering requirements blocked for production until evidenced.
+- **P1 acceptance:** human puzzle difficulty/clarity, actual hardware and mobile controls, approach-boundary reminder without nagging, full contextual combat/choreography, world-map overlay and seasonal label in actual consumers; validate existing machine model/asset lineage. Exact working dialogue outside approved CSV rows awaits human creative acceptance without reopening approved story direction.
+- **P2 production fidelity:** final Jack/Eli/Walter and machine art, realistic motion, environment/lighting/vegetation/water, actual positional audio/mix and lip sync. No sponsor use of technical proxies as real gameplay. Keep separate sponsorship backlog, no expenses. 
+
+## Synchronization
+
+- Master, mission continuity, requirements, semantic queue, backlog, decision/acceptance trace and canon manifest updated using existing IDs; source history and approvals retained. No atlas coordinates or game map edits warranted. Root campaign does not yet consume M19 local runtime/handoff.
+- Existing unified dashboard checked-in snapshot predates R22p evidence although GitHub refresh artifact was generated (run 52904784535). Refresh existing four-tab sources, without changing interface or exposure. A workflow snapshot is not a live private-site publish; do not infer automatic site deployment from successful checks.
+- Tests and evidence: development/m19-continuity/test.cjs, development/m19-continuity/scene-acceptance.cjs, testing/m19-latest.spec.cjs, development/m19-terminal/engine.js, development/dialogue_reconciled.csv, development/M19_PLAYABLE_SCENE_R6.md, development/M19_M20_TRANSITION_LOCK.md, development/ashford_geography.json, development/mission_continuity.json, previous R22p environment-performance-evidence.json. R22p workflows: 52904784539, 52904784545, 52904784535, 52904784602.
+
+**Next development priority:** solve the P0 narrative integration gap before spending further iterations polishing proxies; no new date, enemy, route or user approval inferred. No principal Mission 20 design progression yet.
