@@ -201,7 +201,8 @@ change("(kind==='seat'?720:245)", "({seat:720,turn:470,withdraw:340,switch:245,p
 
 # R22j: actual captured joint samples; scheduler drives frame selection, never semantic state.
 samples=json.loads((root/'skeletal-samples.json').read_text())
-change("const contactTiming=", (root/'skeletal-player.js').read_text()+"\nconst skeletalPlayer=createSkeletalPlayer("+json.dumps(samples,separators=(',',':'))+");\nconst contactTiming=")
+posture=json.loads((root/'posture-refinement.json').read_text())
+change("const contactTiming=", (root/'skeletal-player.js').read_text()+"\nconst skeletalPlayer=createSkeletalPlayer("+json.dumps(samples,separators=(',',':'))+","+json.dumps({"clips":{k:{"offsetDegrees":v["offsetDegrees"]} for k,v in posture["clips"].items()}},separators=(',',':'))+");\nconst contactTiming=")
 change('<p id="terminalFeedback" role="status">', '<canvas id="skeletalReference" width="520" height="245" style="display:none;width:100%;height:auto;border:1px solid #35463d;margin-top:8px" aria-label="Technical body and hand reference from existing recorded skeletal motion"></canvas><p id="terminalFeedback" role="status">')
 change("else paintContact(elapsed)", "else {paintContact(elapsed);paintSkeletal(elapsed)}")
 change("function renderTerminal(){contactCoin=null;", """function skeletalSample(elapsed){

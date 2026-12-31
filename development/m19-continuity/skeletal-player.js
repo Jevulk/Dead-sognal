@@ -1,5 +1,5 @@
 /* Actual sampled R19 bone endpoints. Reference playback only, not a skinned avatar. */
-function createSkeletalPlayer(data){
+function createSkeletalPlayer(data,posture=null){
  const alphabet='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/',cache=new Map();
  function decode(id){
   if(cache.has(id))return cache.get(id);
@@ -19,7 +19,27 @@ function createSkeletalPlayer(data){
  function sample(m,t,ms){
   const id=m.binding.clip,f=frameFor(m,t,ms);if(f===null)return null;
   const a=decode(id),lo=Math.floor(f)-1,hi=Math.min(data.clips[id].frames-1,lo+1),k=f-1-lo;
-  return {id,frame:f,coords:Array.from({length:data.stride},(_,i)=>a[lo*data.stride+i]*(1-k)+a[hi*data.stride+i]*k)};
+  const coords=Array.from({length:data.stride},(_,i)=>a[lo*data.stride+i]*(1-k)+a[hi*data.stride+i]*k);
+  const offsets=posture?.clips[id]?.offsetDegrees;
+  if(offsets&&offsets.length!==data.clips[id].frames)throw Error('Posture sample count mismatch');
+  let degrees=offsets?offsets[lo]*(1-k)+offsets[hi]*k:0;
+  if(degrees){
+   const u=data.body.indexOf('upper_arm.L')*6,l=data.body.indexOf('forearm.L')*6;
+   const sh=coords.slice(u,u+3),el=coords.slice(u+3,u+6),wr=coords.slice(l+3,l+6),delta=wr.map((x,i)=>x-sh[i]),len=Math.hypot(...delta);
+   if(len>1e-8){
+    const axis=delta.map(x=>x/len),v=el.map((x,i)=>x-sh[i]),dot=v.reduce((a,x,i)=>a+x*axis[i],0),cross=[axis[1]*v[2]-axis[2]*v[1],axis[2]*v[0]-axis[0]*v[2],axis[0]*v[1]-axis[1]*v[0]];
+    function elbow(deg){const t=deg*Math.PI/180,c=Math.cos(t),si=Math.sin(t);return v.map((x,i)=>sh[i]+x*c+cross[i]*si+axis[i]*dot*(1-c));}
+    const palm=(data.body.length+data.hand.indexOf('palm.L'))*6,pd=coords.slice(palm+3,palm+6).map((x,i)=>x-coords[palm+i]);
+    function bend(e){const f=wr.map((x,i)=>x-e[i]);return Math.acos(Math.max(-1,Math.min(1,f.reduce((a,x,i)=>a+x*pd[i],0)/Math.hypot(...f)/Math.hypot(...pd))))*180/Math.PI}
+    const ceiling=bend(el)+.05+1e-9;
+    // Guard subframe interpolation: scale the candidate toward the original elbow only if bend regresses.
+    if(bend(elbow(degrees))>ceiling){let low=0,high=1;for(let i=0;i<24;i++){let mid=(low+high)/2;if(bend(elbow(degrees*mid))<=ceiling)low=mid;else high=mid;}degrees*=low;}
+    const refined=elbow(degrees);
+    // Same two endpoints; rotate only elbow about shoulder-to-wrist axis.
+    for(let i=0;i<3;i++){coords[u+3+i]=refined[i];coords[l+i]=refined[i];}
+   }
+  }
+  return {id,frame:f,coords,postureOffsetDegrees:degrees};
  }
  function draw(ctx,s,initial){
   const w=520,h=245,body=data.body.length,hand=data.hand.length,p=s.coords,anchor=initial.coords.slice((body+hand)*6,(body+hand)*6+3);

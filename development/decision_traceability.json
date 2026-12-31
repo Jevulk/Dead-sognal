@@ -2268,6 +2268,11 @@
           "component": "Owner R22i lock and R22j skeletal reference",
           "location": "development/m19-continuity/skeletal-playback-evidence.json",
           "status": "contact prototype direction approved; actual sampled reference tested; final art and production pending"
+        },
+        {
+          "component": "Owner R22j lock and R22k posture refinement",
+          "location": "development/m19-continuity/posture-evidence.json",
+          "status": "R22j reference direction approved; R22k isolated refinement tested, final art and production pending"
         }
       ],
       "contradictions": [

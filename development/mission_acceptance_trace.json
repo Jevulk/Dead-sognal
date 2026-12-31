@@ -1560,6 +1560,47 @@
         "Source R19 has stiff stance and staged tokens; no actual production hand reach from inventory."
       ],
       "preserved": "Existing mission chronology, dialogue, map, puzzle logic, token positions, story and sponsorship unchanged."
+    },
+    "posture_r22k": {
+      "base": "0e8fc715c7ba14e54fab6e5fc4404a9a6a0b2916",
+      "approval": "Owner lock R22j technical reference direction; no production/final art approval",
+      "previousWorkflows": "All four R22j workflows passed",
+      "status": "isolated source-preserving candidate posture refinement implemented and tested; production blocked",
+      "source": "development/m19-continuity/skeletal-samples.json",
+      "sourceBlob": "d84208d61be5228d56bf0de81ae07af49fecf986",
+      "generator": "development/m19-continuity/posture-refine.py",
+      "data": "development/m19-continuity/posture-refinement.json",
+      "runtime": "development/m19-continuity/skeletal-player.js",
+      "tests": [
+        "development/m19-continuity/posture-test.cjs",
+        "development/m19-continuity/skeletal-test.cjs",
+        "development/m19-continuity/test.cjs",
+        "testing/m19-latest.spec.cjs"
+      ],
+      "summary": {
+        "clips": 29,
+        "refinedClips": 19,
+        "unchangedClips": 10,
+        "frames": 1039,
+        "baselineMeanBendDegrees": 41.62901340438485,
+        "refinedMeanBendDegrees": 37.54333396438593,
+        "baselineMaxBendDegrees": 79.5654355488385,
+        "refinedMaxBendDegrees": 76.29155181791707,
+        "alternativeCases": 81,
+        "alternativesPassed": 0
+      },
+      "independent": {
+        "postureChecks": 42793,
+        "sourceFrames": 1039,
+        "interpolatedSamples": 3030,
+        "sourceAssertions": 5226,
+        "integratedAssertions": 24852,
+        "maxInterpolatedRegressionDegrees": 0.047701243581581565,
+        "maxElbowDisplacementM": 0.12847353582916668,
+        "failedBlindRetargetReachCases": 37,
+        "nativeCanvasComparison": "passed"
+      },
+      "note": "Owner locked R22j actual skeletal reference direction, not final skin or naturalism; prior R22j canon, preflight, mobile browser and Command Center refresh workflows all passed. R22k screened all 81 nonbaseline token starting-angle/action/socket combinations using source hand rotation and two-bone reach; 37 had unreachable frames, remaining cases exceeded the conservative 90-degree wrist proxy screen. None is promoted to skeletal playback; logical controls remain unchanged and fallback is retained. A bounded continuous elbow-pole search on 29 existing R19 clips improves 19 clips, retains 10 unchanged, and preserves all source hand/fixture endpoints, shoulder/wrist centers, arm segment lengths, feet, stance, puzzle and timing. Whole-library mean forearm-to-palm angle reduced from 41.629 to 37.543 degrees; worst from 79.565 to 76.292 degrees. Quarter-frame screening and a runtime subframe bend guard avoid abrupt correction; 42,793 independent posture checks across 1,039 source and 3,030 interpolated samples passed, plus 5,226 source sample assertions, 24,852 integrated mission assertions and native canvas comparison; updated browser spec syntax checked. This is kinematic centerline refinement under candidate engineering limits, not clinical joint ranges, final natural-looking wrist/finger articulation, mesh collision, signed forearm twist, production blending or gameplay/photoreal skin certification. Stiff high-socket turns and switch grip still need new authored hand/regrip/stance candidates. Physical iPhone, human puzzle playtest, sound listening, latest real browser and live publication pending. No new costs or changes to approved geography, puzzle, narrative, dialogue, artwork, sponsorship or chronology."
     }
   }
 }
