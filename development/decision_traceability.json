@@ -2273,6 +2273,11 @@
           "component": "Owner R22j lock and R22k posture refinement",
           "location": "development/m19-continuity/posture-evidence.json",
           "status": "R22j reference direction approved; R22k isolated refinement tested, final art and production pending"
+        },
+        {
+          "component": "R22l timing repair and difficulty/hint policy",
+          "location": "development/m19-continuity/hint-timing-evidence.json",
+          "status": "prior mobile defect reproduced; fix independently tested in isolated prototype; new browser and production pending"
         }
       ],
       "contradictions": [

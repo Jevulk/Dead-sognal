@@ -218,4 +218,42 @@ function paintSkeletal(elapsed){
 function renderTerminal(){contactCoin=null;paintSkeletal(powerMotion?Math.max(0,powerMotion.last-powerMotion.start):0);""")
 change("contactSample:ms=>powerMotion?", "skeletalSample,contactSample:ms=>powerMotion?")
 
+
+# R22l: exact absolute contact deadlines (fractional monotonic clock safe).
+change("if(elapsed>=t.grip&&!m.gripped)", "if(now>=m.start+t.grip&&!m.gripped)")
+change("elapsed>=t.throwing&&!m.throwing", "now>=m.start+t.throwing&&!m.throwing")
+change("if(elapsed>=t.commit&&!m.detent)", "if(now>=m.start+t.commit&&!m.detent)")
+change("if(elapsed>=t.end){powerMotion=null;update()}", "if(now>=m.start+t.end){powerMotion=null;update()}")
+
+# R22l: campaign difficulty rehearsed before the radio call, never a mid-puzzle toggle.
+change('hintMode:"normal"}}','hintMode:"normal",hintNotes:[]}}')
+change('<section id="notes"><label>Hint difficulty <select id="difficulty"><option value="normal">Normal</option><option value="medium">Medium</option><option value="difficult">Difficult</option></select></label><button id="boyHint">Read Eli’s notes</button>', '<label id="hintSetup">Mission rehearsal difficulty <select id="difficulty"><option value="normal">Normal</option><option value="medium">Medium</option><option value="difficult">Difficult</option></select></label><section id="notes"><p id="hintBudget"></p><button id="boyHint">Read Eli’s notes</button>')
+change("function readHint(mode){return !powerBusy()&&canSearch()&&!s.terminal.power?te.hint(s.terminal,mode):null}", """const hintLimits=Object.freeze({normal:3,medium:2,difficult:1});
+function setHintMode(mode){
+ if(s.stage!=='home'||s.dialogue||!Object.hasOwn(hintLimits,mode))return false;
+ s.hintMode=mode;renderHints();return true;
+}
+function hintAvailable(){return !powerBusy()&&canSearch()&&!s.terminal.power&&s.terminal.hints<hintLimits[s.hintMode]}
+function renderHints(){
+ const setup=s.stage==='home'&&!s.dialogue;
+ $('hintSetup').style.display=setup?'block':'none';$('difficulty').disabled=!setup;$('difficulty').value=s.hintMode;
+ $('notes').style.display=canSearch()?'block':'none';
+ $('boyHint').disabled=!hintAvailable();
+ $('hintBudget').textContent=s.hintMode[0].toUpperCase()+s.hintMode.slice(1)+' · '+(hintLimits[s.hintMode]-s.terminal.hints)+' optional notes remaining';
+ $('hintText').style.whiteSpace='pre-line';$('hintText').textContent=s.hintNotes.join(String.fromCharCode(10));
+}
+function readHint(mode=s.hintMode){
+ if(mode!==s.hintMode||!hintAvailable())return null;
+ const note=te.hint(s.terminal,s.hintMode);
+ if(note===null)return null;
+ s.hintNotes.push(note);
+ // Preserve discovered knowledge only; do not save unsolved token arrangement, power or player position.
+ if(checkpoint){checkpoint.terminal.hints=s.terminal.hints;checkpoint.hintNotes=copy(s.hintNotes)}
+ renderHints();return note;
+}""")
+change("function renderTerminal(){contactCoin=null;paintSkeletal", "function renderTerminal(){contactCoin=null;renderHints();paintSkeletal")
+change("$('notes').style.display=canSearch()?'block':'none';if(!s.terminal.hints){$('hintText').textContent='';$('difficulty').value=s.hintMode}renderTerminal();", "renderTerminal();")
+change("$('difficulty').onchange=()=>{if(s.terminal.hints===0)s.hintMode=$('difficulty').value;else $('difficulty').value=s.hintMode};$('boyHint').onclick=()=>{$('hintText').textContent=readHint(s.hintMode)||'No further notes. Follow the engraved connection.';};", "$('difficulty').onchange=()=>{setHintMode($('difficulty').value);renderHints()};$('boyHint').onclick=()=>{readHint();renderHints()};")
+change("window.m19test={setEliHistory,", "window.m19test={setEliHistory,setHintMode,")
+
 (root/'index.html').write_text(s)

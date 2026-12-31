@@ -1601,6 +1601,46 @@
         "nativeCanvasComparison": "passed"
       },
       "note": "Owner locked R22j actual skeletal reference direction, not final skin or naturalism; prior R22j canon, preflight, mobile browser and Command Center refresh workflows all passed. R22k screened all 81 nonbaseline token starting-angle/action/socket combinations using source hand rotation and two-bone reach; 37 had unreachable frames, remaining cases exceeded the conservative 90-degree wrist proxy screen. None is promoted to skeletal playback; logical controls remain unchanged and fallback is retained. A bounded continuous elbow-pole search on 29 existing R19 clips improves 19 clips, retains 10 unchanged, and preserves all source hand/fixture endpoints, shoulder/wrist centers, arm segment lengths, feet, stance, puzzle and timing. Whole-library mean forearm-to-palm angle reduced from 41.629 to 37.543 degrees; worst from 79.565 to 76.292 degrees. Quarter-frame screening and a runtime subframe bend guard avoid abrupt correction; 42,793 independent posture checks across 1,039 source and 3,030 interpolated samples passed, plus 5,226 source sample assertions, 24,852 integrated mission assertions and native canvas comparison; updated browser spec syntax checked. This is kinematic centerline refinement under candidate engineering limits, not clinical joint ranges, final natural-looking wrist/finger articulation, mesh collision, signed forearm twist, production blending or gameplay/photoreal skin certification. Stiff high-socket turns and switch grip still need new authored hand/regrip/stance candidates. Physical iPhone, human puzzle playtest, sound listening, latest real browser and live publication pending. No new costs or changes to approved geography, puzzle, narrative, dialogue, artwork, sponsorship or chronology."
+    },
+    "hint_timing_r22l": {
+      "base": "471df14111819c1c59b3255d7cd79de9626ced3c",
+      "ownerAuthorization": "Proceed after R22k; no final approval inferred",
+      "priorWorkflows": {
+        "canon": "success",
+        "preflight": "success",
+        "commandCenterRefresh": "success",
+        "mobile": "failure",
+        "run": 52897553386,
+        "job": 163764234700,
+        "passed": 116,
+        "failed": 1,
+        "failure": "iPhone WebKit portrait pickup committed assertion"
+      },
+      "rootCause": "relative subtraction can be an ulp below phase at exact absolute deadline",
+      "mutation": {
+        "startMs": 1000.1,
+        "commitMs": 650,
+        "oldElapsed": 649.9999999999999,
+        "oldComparisonExit": 1,
+        "failure": "finishPickup expected inventory 1, actual 0"
+      },
+      "implementation": "development/m19-continuity/index.html",
+      "generator": "development/m19-continuity/build.py",
+      "tests": [
+        "development/m19-continuity/test.cjs",
+        "testing/m19-latest.spec.cjs"
+      ],
+      "independent": {
+        "normal": 24909,
+        "medium": 24907,
+        "difficult": 24905,
+        "allThreeCompleteMission": true,
+        "sourceSyntax": "pass",
+        "browserSpecSyntax": "pass",
+        "oldComparisonMutation": "reproduced pickup failure"
+      },
+      "scope": "No changed gameplay content or dates. Isolated rehearsal locks difficulty before radio and preserves hint knowledge only; production campaign binding/human difficulty and browser/device acceptance remain open.",
+      "note": "Owner authorized proceeding after R22k; no final animation or naturalism approval inferred. R22k canon, preflight and Command Center refresh passed; mobile gate run 52897553386 failed on iPhone-WebKit portrait pickup commit (116 tests passed, one failed). R22l reproduced old failure with fractional monotonic start 1000.1 ms: (start+650)-start is 649.9999999999999; relative comparison delayed commit. Compare absolute now against the same start+phase deadline for grip, throw, commit and release; original timings, input locks, checkpoint policy and fixture/skeletal playback unchanged. Mutation reintroducing only old commit comparison reproduced the actual pickup count assertion; corrected code passes exact boundary and before-boundary checks. Isolated M19 rehearsal now selects Normal/Medium/Difficult before radio dialogue (production campaign difficulty handoff remains future); lock during mission, existing approved authored notes limited to 3/2/1, only while searching and power off, no concurrent contact/dialogue, mode bypass denied. Prior notes remain readable and consumed hint knowledge persists through checkpoint recovery without saving uncommitted token arrangements. Hint content, nine token positions, order, orientations, power global red/green, acknowledgement, farewell and medical-transport storyline preserved. Full exact-script radio-to-farewell tests passed Normal 24,909, Medium 24,907, Difficult 24,905 assertions (including fractional pickup/power boundaries, hint budget, mode lock and recovery). Updated real browser spec selects Difficult and tests hint limits/no solution; syntax and generated script checked. No local browser binary/physical iPhone test; latest CI pending, human difficulty and full production campaign binding not yet verified. No additional spending."
     }
   }
 }

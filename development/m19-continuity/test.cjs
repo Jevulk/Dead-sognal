@@ -141,4 +141,30 @@ for(let p of t.tokenProps.filter(p=>!state().terminal.found.includes(p.id))){eq(
 }
 eq(new Set(state().terminal.found).size,9);eq(state().history.filter(x=>x.startsWith('Recovered service token')).length,9);
 `);
+
+// R22l: reproduce the WebKit exact-boundary error with a fractional monotonic clock.
+replace("const sandbox={document,window:{},performance:{now:()=>0}", "let testClock=0;const testMode=process.env.M19_HINT_MODE||'normal';const sandbox={document,window:{},performance:{now:()=>testClock}");
+replace("function finishPickup(p,count){","function finishPickup(p,count){const start=t.contactState().start;");
+for(const n of [279,280,649,650,949,950]){
+ // Only within finishPickup, not other zero-clock paths.
+ const a=source.indexOf("function finishPickup("),b=source.indexOf("let firstProp=",a);
+ source=source.slice(0,a)+source.slice(a,b).split("t.powerTick("+n+")").join("t.powerTick(start+"+n+")")+source.slice(b);
+}
+replace("let n=startPickup(p);finishPickup(p,n);t.action();","testClock=1000.1;eq((testClock+650)-testClock<650,true);let n=startPickup(p);finishPickup(p,n);testClock=0;t.action();");
+// Select the rehearsal profile before the radio; the production campaign owns this choice.
+replace("function begin(){t.action();","function begin(){eq(t.setHintMode(testMode),true);eq(nodes.get('difficulty').disabled,false);t.action();eq(t.setHintMode('bad'),false);eq(nodes.get('difficulty').disabled,true);");
+replace("t.hint('normal'),null);\n t.powerTick(start+649)", "t.hint(testMode),null);\n t.powerTick(start+649)");
+replace("go(...t.positions.relay);eq(t.hint('normal')!==null,true);eq(t.hint('normal')!==null,true);eq(t.hint('normal')!==null,true);eq(t.hint('normal'),null);", `
+go(...t.positions.relay);eq(state().hintMode,testMode);eq(nodes.get('difficulty').disabled,true);
+const wrongMode=testMode==='normal'?'difficult':'normal';eq(t.setHintMode(wrongMode),false);eq(t.hint(wrongMode),null);eq(state().terminal.hints,0);
+nodes.get('difficulty').value=wrongMode;nodes.get('difficulty').onchange();eq(nodes.get('difficulty').value,testMode);
+eq(t.selectToken(state().terminal.found[0]),true);eq(t.placeToken(0),true);
+let arrangement=JSON.stringify(state().terminal.cells);nodes.get('boyHint').click();
+eq(state().terminal.hints,1);eq(state().hintNotes.length,1);eq(JSON.stringify(state().terminal.cells),arrangement);eq(state().terminal.result,'off');let firstNote=state().hintNotes[0];
+t.death('Jack');t.restore();eq(state().hintMode,testMode);eq(state().terminal.hints,1);eq(state().hintNotes[0],firstNote);eq(state().terminal.cells.every(x=>x===null),true);eq(state().terminal.found.length,9);
+go(...t.positions.relay);const budget={normal:3,medium:2,difficult:1}[testMode];
+for(let i=1;i<budget;i++){eq(t.hint(testMode)!==null,true);eq(state().terminal.hints,i+1)}
+eq(t.hint(testMode),null);eq(nodes.get('boyHint').disabled,true);eq(state().hintNotes.length,budget);eq(nodes.get('hintText').textContent,state().hintNotes.join('\\n'));eq(state().terminal.cells.every(x=>x===null),true);
+testClock=1000.1;const ts=testClock;eq(t.powerTerminal(),true);t.powerTick(ts+279);eq(t.contactState().gripped,false);t.powerTick(ts+280);eq(t.contactState().gripped,true);t.powerTick(ts+420);eq(t.contactState().throwing,true);t.powerTick(ts+559);eq(state().terminal.result,'off');t.powerTick(ts+560);eq(state().terminal.result,'red');eq(t.hint(testMode),null);t.powerTick(ts+800);eq(t.powerBusy(),false);testClock=0;eq(completePower(),true);eq(state().terminal.result,'off');
+`);
 const file=path.join(__dirname,'test.cjs'),m=new Module(file,module);m.filename=file;m.paths=module.paths;m._compile(source,file);

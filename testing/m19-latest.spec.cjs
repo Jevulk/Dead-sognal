@@ -1,11 +1,13 @@
 const {test,expect}=require('@playwright/test');
 const data=require('../development/m19-terminal/terminal.json'),engine=require('../development/m19-terminal/engine.js')(data);
 const solution=engine.solve(); // test-only independent solver; never in the player-facing interface.
-test('M19 R22k latest prototype: real controls, native browser canvas, complete mission state and map parity',async({page})=>{
+test('M19 R22l latest prototype: real controls, native browser canvas, complete mission state and map parity',async({page})=>{
  test.setTimeout(90000);
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto('/development/m19-continuity/index.html');
  await expect(page.locator('#objective')).toHaveText('Answer Walter’s radio call');
+ await page.locator('#difficulty').selectOption('difficult');
+ expect(await page.evaluate(()=>window.m19test.state().hintMode)).toBe('difficult');
  await expect(page.locator('#map')).toBeVisible();
  await expect(page.locator('#objectiveArtwork')).toHaveCSS('opacity','0');
  await expect.poll(()=>page.locator('#objectiveArtwork').evaluate(e=>e.complete&&e.naturalWidth>0)).toBe(true);
@@ -56,6 +58,13 @@ test('M19 R22k latest prototype: real controls, native browser canvas, complete 
   go(...t.positions.plaque);t.action();finish();assert(t.state().farTag&&t.mapPresentation().local==='terminal','local discovery gate');
   for(let p of t.tokenProps.filter(p=>p.bank==='far'))pickup(p)
   assert(t.state().terminal.found.length===9,'token collection');go(...t.positions.relay);
+  assert(t.state().hintMode==='difficult'&&document.querySelector('#difficulty').disabled,'difficulty locked');
+  assert(t.hint('normal')===null,'no mode bypass');
+  const beforeHint=JSON.stringify(t.state().terminal.cells);document.querySelector('#boyHint').click();
+  assert(t.state().terminal.hints===1&&t.state().hintNotes.length===1,'one difficult note');
+  assert(document.querySelector('#boyHint').disabled&&t.hint('difficult')===null,'hint budget exhausted');
+  assert(JSON.stringify(t.state().terminal.cells)===beforeHint&&t.state().terminal.result==='off','hint does not solve');
+
   contact(t.powerTerminal);assert(t.state().terminal.result==='red'&&!t.state().failed,'incomplete power retry');contact(t.powerTerminal);
   for(let [i,[id,r]] of sol.entries()){
    assert(t.selectToken(id),'token select');assert(t.placeToken(i),'place request');
