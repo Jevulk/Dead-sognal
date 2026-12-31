@@ -1,7 +1,7 @@
 const {test,expect}=require('@playwright/test');
 const data=require('../development/m19-terminal/terminal.json'),engine=require('../development/m19-terminal/engine.js')(data);
 const solution=engine.solve(); // test-only independent solver; never in the player-facing interface.
-test('M19 R22f latest prototype: real controls, native browser canvas, complete mission state and map parity',async({page})=>{
+test('M19 R22h latest prototype: real controls, native browser canvas, complete mission state and map parity',async({page})=>{
  test.setTimeout(90000);
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto('/development/m19-continuity/index.html');
@@ -52,9 +52,9 @@ test('M19 R22f latest prototype: real controls, native browser canvas, complete 
  const result=await page.evaluate(sol=>{
   const t=window.m19test,{go,finish,assert}=window.__m19Acceptance;
   const contact=(fn,...args)=>{assert(fn(...args),'contact rejected');const m=t.contactState();assert(m,'missing contact');t.powerTick(m.start+2000);assert(!t.powerBusy(),'contact not released')};
-  for(let p of t.tokenProps.filter(p=>p.bank==='near')){go(...p.xy);t.action()}
+  const pickup=p=>{go(...p.xy);const n=t.state().terminal.found.length;t.action();const m=t.contactState();assert(m?.kind==='pickup'&&m.payload.id===p.id,'pickup started');t.powerTick(m.start+280);assert(t.state().terminal.found.length===n,'no precontact inventory');t.powerTick(m.start+650);assert(t.state().terminal.found.length===n+1,'pickup committed');t.powerTick(m.start+950);assert(!t.powerBusy(),'pickup released')};for(let p of t.tokenProps.filter(p=>p.bank==='near'))pickup(p)
   go(...t.positions.plaque);t.action();finish();assert(t.state().farTag&&t.mapPresentation().local==='terminal','local discovery gate');
-  for(let p of t.tokenProps.filter(p=>p.bank==='far')){go(...p.xy);t.action()}
+  for(let p of t.tokenProps.filter(p=>p.bank==='far'))pickup(p)
   assert(t.state().terminal.found.length===9,'token collection');go(...t.positions.relay);
   contact(t.powerTerminal);assert(t.state().terminal.result==='red'&&!t.state().failed,'incomplete power retry');contact(t.powerTerminal);
   for(let [i,[id,r]] of sol.entries()){assert(t.selectToken(id),'token select');contact(t.placeToken,i);for(let j=0;j<r;j++)contact(t.rotateToken)}

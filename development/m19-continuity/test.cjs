@@ -100,4 +100,28 @@ t.action();eq(state().cluePresented,true);eq(state().tag,false);eq(t.ringState()
 t.death('Walter');t.restore();eq(state().stage,'cross');eq(state().cluePresented,true);eq(state().tag,true);eq(state().terminal.found.length,0);
 console.log('Workshop return completed in '+returnFrames+' measured 50 ms steps; clue posture, player range and saved handoff verified.');
 `);
+// R22h: timed pickups, world/inventory atomicity, input locks and failure recovery.
+replace("for(let p of t.tokenProps.filter(p=>p.bank==='near').slice(0,3)){eq(t.walkable(...p.xy),true);go(...p.xy);eq(t.nearbyProp().id,p.id);t.action();let n=state().terminal.found.length;t.action();eq(state().terminal.found.length,n)}", `
+function startPickup(p){go(...p.xy);eq(t.nearbyProp().id,p.id);let count=state().terminal.found.length;t.action();eq(t.powerBusy(),true);eq(t.contactState().kind,'pickup');eq(t.contactState().payload.id,p.id);eq(nodes.get('action').disabled,true);eq(state().terminal.found.length,count);return count}
+function finishPickup(p,count){
+ t.powerTick(279);eq(t.contactState().gripped,false);eq(state().terminal.found.length,count);
+ t.powerTick(280);eq(t.contactState().gripped,true);eq(state().terminal.found.includes(p.id),false);
+ let pos=JSON.stringify(state().pos);t.move(.15,0);eq(JSON.stringify(state().pos),pos);t.action();eq(t.contactState().payload.id,p.id);eq(t.powerTerminal(),false);eq(t.hint('normal'),null);
+ t.powerTick(649);eq(state().terminal.found.length,count);t.powerTick(650);eq(state().terminal.found.length,count+1);eq(state().terminal.found.includes(p.id),true);eq(t.contactState().detent,true);
+ t.powerTick(650);eq(state().terminal.found.length,count+1);t.powerTick(949);eq(t.powerBusy(),true);t.powerTick(950);eq(t.powerBusy(),false);eq(state().terminal.found.length,count+1);
+}
+let firstProp=t.tokenProps.find(p=>p.bank==='near'),firstCount=startPickup(firstProp);t.powerTick(280);t.death('Jack');eq(t.powerBusy(),false);t.powerTick(950);eq(state().terminal.found.length,firstCount);t.restore();eq(state().terminal.found.includes(firstProp.id),false);
+for(let p of t.tokenProps.filter(p=>p.bank==='near').slice(0,3)){eq(t.walkable(...p.xy),true);let n=startPickup(p);finishPickup(p,n);t.action();eq(state().terminal.found.length,n+1);eq(t.powerBusy(),false)}
+`);
+replace("eq(t.powerBusy(),false);eq(completePower(),true);eq(state().terminal.result,'off');", `
+eq(t.powerBusy(),false);let poweredProp=t.tokenProps.find(p=>!state().terminal.found.includes(p.id)&&p.bank==='far');go(...poweredProp.xy);let poweredCount=state().terminal.found.length;t.action();eq(t.powerBusy(),false);eq(state().terminal.found.length,poweredCount);eq(state().terminal.power,true);go(...t.positions.relay);eq(completePower(),true);eq(state().terminal.result,'off');
+`);
+replace("for(let p of t.tokenProps.filter(p=>!state().terminal.found.includes(p.id))){eq(t.walkable(...p.xy),true);go(...p.xy);eq(t.nearbyProp().id,p.id);t.action()}", `
+let retryOnce=true;
+for(let p of t.tokenProps.filter(p=>!state().terminal.found.includes(p.id))){eq(t.walkable(...p.xy),true);let n=startPickup(p);
+ if(retryOnce){t.powerTick(650);eq(state().terminal.found.length,n+1);t.death('Walter');t.restore();eq(t.powerBusy(),false);eq(state().terminal.found.includes(p.id),true);eq(state().terminal.found.length,n+1);retryOnce=false;}
+ else finishPickup(p,n);
+}
+eq(new Set(state().terminal.found).size,9);eq(state().history.filter(x=>x.startsWith('Recovered service token')).length,9);
+`);
 const file=path.join(__dirname,'test.cjs'),m=new Module(file,module);m.filename=file;m.paths=module.paths;m._compile(source,file);

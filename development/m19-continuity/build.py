@@ -127,4 +127,48 @@ change("$('action').textContent=s.dialogue?'Continue dialogue':({home:", "$('act
 change("[s.stage]||'Interact';lastInteraction=", "[s.stage]||'Interact');lastInteraction=")
 change("presenceTick:advancePresence,protectionStatus,presenceMix:", "presenceTick:advancePresence,protectionStatus,workshopStatus:presence.workshopStatus,clueProgress:presence.clueProgress,presenceMix:")
 
+
+# R22h: contextual pickup using the existing contact scheduler. No new token/prop coordinates.
+change("const contactTiming={place:", "const contactTiming={pickup:{grip:280,commit:650,end:950},place:")
+change("function contactAllowed(kind,p){\n if(!canOperate()", """function contactAllowed(kind,p){
+ if(kind==='pickup'){
+  const t=tokenProps.find(t=>t.id===p.id);
+  return !!t&&canSearch()&&!s.terminal.power&&!s.terminal.ack&&!s.terminal.found.includes(t.id)&&near(t.xy,12);
+ }
+ if(!canOperate()""")
+change("if(m.kind==='place')ok=te.place", "if(m.kind==='pickup')ok=te.find(s.terminal,p.id);\n  if(m.kind==='place')ok=te.place")
+change("m.detent=true;sfx.cue(m.kind==='power'?'switch':'seat');", """m.detent=true;sfx.cue(m.kind==='pickup'?'pickup':m.kind==='power'?'switch':'seat');
+  if(m.kind==='pickup'){const t=tokenProps.find(t=>t.id===p.id);say('Recovered service token from '+t.name+'.');save()}""")
+change("if(!te.find(s.terminal,t.id))return false;say('Recovered service token from '+t.name+'.');sfx.cue('pickup');save();return true", "if(!startContact('pickup',{id:t.id}))return false;say('Inspecting '+t.name+'.');return true")
+change("({place:'Positioning token…',", "({pickup:'Recovering token…',place:'Positioning token…',")
+change("function updateInteraction(){let t=nearbyProp(),key=", """function pickupLabel(){return powerMotion?.kind==='pickup'?'Recovering token…':null}
+function updateInteraction(){let t=nearbyProp(),key=""")
+change("sceneActionBlocked(),sceneActionLabel()].join('|')", "sceneActionBlocked(),sceneActionLabel(),pickupLabel()].join('|')")
+change("sceneActionBlocked()||s.stage==='puzzle'&&!t&&!s.dialogue", "sceneActionBlocked()||!!pickupLabel()||s.stage==='puzzle'&&!t&&!s.dialogue")
+change("sceneActionBlocked()||s.stage==='puzzle'&&!nearbyProp()&&!s.dialogue", "sceneActionBlocked()||!!pickupLabel()||s.stage==='puzzle'&&!nearbyProp()&&!s.dialogue")
+change("$('action').textContent=sceneActionLabel()||(s.dialogue?'Continue dialogue':t?", "$('action').textContent=pickupLabel()||sceneActionLabel()||(s.dialogue?'Continue dialogue':t?")
+change("$('action').textContent=sceneActionLabel()||(s.dialogue?'Continue dialogue':({home:", "$('action').textContent=pickupLabel()||sceneActionLabel()||(s.dialogue?'Continue dialogue':({home:")
+change("function paint(){", """// Local prop silhouettes only; no remote token pins or new physical footprint.
+function drawSearchProp(ctx,px,py,t){
+ const x=px(t.xy[0]),y=py(t.xy[1]),n=t.name.toLowerCase();
+ if(x<0||x>900||y<0||y>465)return;
+ ctx.save();ctx.translate(x,y);ctx.lineWidth=1;ctx.strokeStyle='#aaa79a';ctx.fillStyle='#505750';
+ if(n.includes('tin')){ctx.beginPath();ctx.ellipse(0,0,6,4,0,0,Math.PI*2);ctx.fill();ctx.stroke()}
+ else if(n.includes('pouch')){ctx.beginPath();ctx.ellipse(0,0,6,4,.2,0,Math.PI*2);ctx.fill();ctx.stroke();ctx.beginPath();ctx.moveTo(-4,0);ctx.lineTo(4,0);ctx.stroke()}
+ else {ctx.fillRect(-7,-4,14,8);ctx.strokeRect(-7,-4,14,8);ctx.beginPath();ctx.moveTo(-3,0);ctx.lineTo(3,0);ctx.stroke()}
+ const active=powerMotion?.kind==='pickup'&&powerMotion.payload.id===t.id;
+ if(active&&powerMotion.gripped&&!powerMotion.detent){ctx.fillStyle='#bcb9aa';ctx.strokeStyle='#65665d';ctx.beginPath();ctx.arc(0,0,3,0,Math.PI*2);ctx.fill();ctx.stroke()}
+ else if(canSearch()&&!s.terminal.found.includes(t.id)&&near(t.xy,12)){ctx.strokeStyle='#d1c3a5';ctx.strokeRect(-9,-6,18,12)}
+ ctx.restore();
+}
+function paint(){""")
+change("if(canSearch())for(let t of tokenProps)if(!s.terminal.found.includes(t.id)&&near(t.xy,35))mark(t.xy,'#b8b0a1','');", "for(let t of tokenProps)if(near(t.xy,35))drawSearchProp(ctx,px,py,t);")
+change("const jackVisual={...motion.jack,pos:[s.pos.x,s.pos.y],name:'Jack'};", """const jackVisual={...motion.jack,pos:[s.pos.x,s.pos.y],name:'Jack'};
+ if(powerMotion?.kind==='pickup'){
+  const p=tokenProps.find(t=>t.id===powerMotion.payload.id),dx=p.xy[0]-s.pos.x,dy=p.xy[1]-s.pos.y;
+  if(Math.hypot(dx,dy)>.01)jackVisual.heading=Math.atan2(dy,dx);
+  jackVisual.mode='pickup';jackVisual.gesture=powerMotion.gripped&&!powerMotion.detent?1:0;
+ }""")
+change("if(c.mode==='point'){let reach=reduce?1:c.gesture;", "if(c.mode==='point'||c.mode==='pickup'){let reach=reduce?1:c.gesture;")
+
 (root/'index.html').write_text(s)

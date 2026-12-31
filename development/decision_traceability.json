@@ -2082,6 +2082,11 @@
           "component": "scale design",
           "location": "development/m19-scale/layout.json",
           "status": "candidate dimensions; not approved or implemented"
+        },
+        {
+          "component": "R22g retained-layout approval",
+          "location": "development/m19-continuity/README.md",
+          "status": "Owner: Lock it in and proceed. Retain E1 layout; no I5 addition; numeric scale still provisional."
         }
       ],
       "contradictions": [

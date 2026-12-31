@@ -48,9 +48,13 @@ function repairSounds(){
 
 const sfx=repairSounds();
 let powerMotion=null;
-const contactTiming={place:{grip:375,commit:1042,end:1500},rotate:{grip:375,commit:1042,end:1500},remove:{grip:458,commit:1125,end:1500},power:{grip:280,throwing:420,commit:560,end:800}};
+const contactTiming={pickup:{grip:280,commit:650,end:950},place:{grip:375,commit:1042,end:1500},rotate:{grip:375,commit:1042,end:1500},remove:{grip:458,commit:1125,end:1500},power:{grip:280,throwing:420,commit:560,end:800}};
 const powerBusy=()=>powerMotion!==null; // existing movement and action locks cover every interaction
 function contactAllowed(kind,p){
+ if(kind==='pickup'){
+  const t=tokenProps.find(t=>t.id===p.id);
+  return !!t&&canSearch()&&!s.terminal.power&&!s.terminal.ack&&!s.terminal.found.includes(t.id)&&near(t.xy,12);
+ }
  if(!canOperate()||s.terminal.ack)return false;
  if(kind==='power')return true;
  if(s.terminal.power||!s.terminal.found.includes(p.id))return false;
@@ -72,12 +76,14 @@ function powerTick(now){
  if(m.kind==='power'&&elapsed>=t.throwing&&!m.throwing){m.throwing=true;renderTerminal()}
  if(elapsed>=t.commit&&!m.detent){
   let ok=false,p=m.payload;
+  if(m.kind==='pickup')ok=te.find(s.terminal,p.id);
   if(m.kind==='place')ok=te.place(s.terminal,p.slot,p.id);
   if(m.kind==='rotate')ok=te.rotate(s.terminal,p.id);
   if(m.kind==='remove')ok=te.remove(s.terminal,p.slot);
   if(m.kind==='power')ok=te.toggle(s.terminal);
   if(!ok){powerMotion=null;update();return}
-  m.detent=true;sfx.cue(m.kind==='power'?'switch':'seat');
+  m.detent=true;sfx.cue(m.kind==='pickup'?'pickup':m.kind==='power'?'switch':'seat');
+  if(m.kind==='pickup'){const t=tokenProps.find(t=>t.id===p.id);say('Recovered service token from '+t.name+'.');save()}
   if(m.kind==='power'&&s.terminal.result==='green'){s.localTest=true;s.stage='ack';beginDialogue('ack','return')}
   update();
  }
@@ -310,7 +316,7 @@ function drawPresence(ctx,px,py,c,color,reduce){
  ctx.beginPath();ctx.moveTo(-2,2);ctx.lineTo(-5+stretch,5);ctx.moveTo(-2,-2);ctx.lineTo(-5-stretch,-5);ctx.stroke();
  ctx.fillStyle=color;ctx.beginPath();ctx.ellipse(0,0,6+breath,5,0,0,Math.PI*2);ctx.fill();
  ctx.beginPath();ctx.arc(5,0,3.3,0,Math.PI*2);ctx.fill();
- ctx.strokeStyle=color;ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(0,4);if(c.mode==='point'){let reach=reduce?1:c.gesture;ctx.lineTo(4+7*reach,7*(1-reach));}else ctx.lineTo(4+gesture-stretch,7);ctx.moveTo(0,-4);ctx.lineTo(4-stretch,-7);ctx.stroke();ctx.restore();
+ ctx.strokeStyle=color;ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(0,4);if(c.mode==='point'||c.mode==='pickup'){let reach=reduce?1:c.gesture;ctx.lineTo(4+7*reach,7*(1-reach));}else ctx.lineTo(4+gesture-stretch,7);ctx.moveTo(0,-4);ctx.lineTo(4-stretch,-7);ctx.stroke();ctx.restore();
  if(c.mode==='speak'){ctx.strokeStyle='#e7c994';ctx.lineWidth=1.4;ctx.beginPath();ctx.arc(x,y,13,0,Math.PI*2);ctx.stroke()}
 
 }
@@ -414,7 +420,7 @@ case'farewell':if(near(spots.forecourt)&&s.link&&s.supply&&Object.values(s.prote
 function countBank(bank){return tokenProps.filter(t=>t.bank===bank&&s.terminal.found.includes(t.id)).length}
 function canSearch(){return s.repair&&!s.failed&&!s.dialogue&&['cross','puzzle'].includes(s.stage)}
 function nearbyProp(){return canSearch()?tokenProps.filter(t=>!s.terminal.found.includes(t.id)&&near(t.xy,12)).sort((a,b)=>Math.hypot(s.pos.x-a.xy[0],s.pos.y-a.xy[1])-Math.hypot(s.pos.x-b.xy[0],s.pos.y-b.xy[1]))[0]:null}
-function pickNearby(){let t=nearbyProp();if(!t)return false;if(s.terminal.power){say('Switch the relay off before collecting further tokens.');return true}if(!te.find(s.terminal,t.id))return false;say('Recovered service token from '+t.name+'.');sfx.cue('pickup');save();return true}
+function pickNearby(){let t=nearbyProp();if(!t)return false;if(s.terminal.power){say('Switch the relay off before collecting further tokens.');return true}if(!startContact('pickup',{id:t.id}))return false;say('Inspecting '+t.name+'.');return true}
 function canOperate(){return s.stage==='puzzle'&&s.tag&&s.farTag&&!s.failed&&!s.dialogue&&near(spots.relay,13)}
 function selectToken(id){if(powerBusy()||!canOperate()||s.terminal.power||!s.terminal.found.includes(id))return false;s.selected=id;return true}
 function placeToken(i){return startContact('place',{slot:i,id:s.selected})}
@@ -430,9 +436,10 @@ function renderTerminal(){let show=canOperate()||s.stage==='ack'&&near(spots.rel
 $('terminalSlots').replaceChildren(...terminalData.slots.map((slot,i)=>{let b=document.createElement('button'),id=s.terminal.cells[i];b.className='slot'+(id?' filled':'');b.style.left=slot.xy[0]+'%';b.style.top=slot.xy[1]+'%';b.disabled=powered||busy;b.setAttribute('aria-label','Socket '+(i+1)+(id?' occupied: '+glyph[terminalData.tokens.find(t=>t.id===id).inGlyph]+' to '+glyph[terminalData.tokens.find(t=>t.id===id).outGlyph]+' rotated '+s.terminal.turns[id]*90+' degrees':' empty'));if(id)b.append(coin(id));else b.textContent='·';b.onclick=()=>{if(s.selected&&s.selected!==id)placeToken(i);else if(id)selectToken(id);renderTerminal()};return b}));
 $('tokenRack').replaceChildren(...s.terminal.found.map(id=>{let b=document.createElement('button'),t=terminalData.tokens.find(t=>t.id===id);b.textContent=glyph[t.inGlyph]+' → '+glyph[t.outGlyph]+' '+(s.terminal.turns[id]*90)+'°'+(s.terminal.cells.includes(id)?' · seated':'');b.setAttribute('aria-pressed',String(id===s.selected));b.disabled=powered||busy;b.onclick=()=>{selectToken(id);renderTerminal()};return b}));
 $('green').classList.toggle('on',s.terminal.result==='green');$('red').classList.toggle('on',s.terminal.result==='red');$('terminalPower').textContent=powered?'POWER ON':'POWER OFF';$('terminalPower').classList.toggle('lever-on',powerMotion?.throwing?powerMotion.target:powered);$('terminalPower').disabled=busy||s.stage==='ack';$('terminalPower').setAttribute('aria-busy',String(busy));$('rotateToken').disabled=busy||powered||!s.selected;$('removeToken').disabled=busy||powered||!s.selected||!s.terminal.cells.includes(s.selected);
-$('terminalFeedback').textContent=busy?(powerMotion.detent?'Releasing contact…':powerMotion.gripped?'Holding contact…':({place:'Positioning token…',rotate:'Reaching to rotate…',remove:'Reaching to remove…',power:'Reaching for switch…'}[powerMotion.kind])):s.terminal.result==='green'?'GREEN — awaiting both-bank acknowledgement':s.terminal.result==='red'?'RED — connection unsuccessful; power off and retry':'Power off · '+s.terminal.found.length+'/9 recovered'}
+$('terminalFeedback').textContent=busy?(powerMotion.detent?'Releasing contact…':powerMotion.gripped?'Holding contact…':({pickup:'Recovering token…',place:'Positioning token…',rotate:'Reaching to rotate…',remove:'Reaching to remove…',power:'Reaching for switch…'}[powerMotion.kind])):s.terminal.result==='green'?'GREEN — awaiting both-bank acknowledgement':s.terminal.result==='red'?'RED — connection unsuccessful; power off and retry':'Power off · '+s.terminal.found.length+'/9 recovered'}
 let lastInteraction='';
-function updateInteraction(){let t=nearbyProp(),key=[s.stage,!!s.dialogue,t?.id,canOperate(),near(spots.relay,13),sceneActionBlocked(),sceneActionLabel()].join('|');if(key===lastInteraction)return;lastInteraction=key;renderTerminal();$('action').disabled=s.failed||s.completed||s.stage==='warning'||s.stage==='combat'&&!s.enemy.some(Boolean)||sceneActionBlocked()||s.stage==='puzzle'&&!t&&!s.dialogue;$('action').textContent=sceneActionLabel()||(s.dialogue?'Continue dialogue':t?'Inspect '+t.name:s.stage==='cross'?'Inspect relay plaque':s.stage==='puzzle'?'Search nearby props':s.stage==='tag'?'Read tag with Eli':s.stage==='after'?'Speak at shelter':$('action').textContent)}
+function pickupLabel(){return powerMotion?.kind==='pickup'?'Recovering token…':null}
+function updateInteraction(){let t=nearbyProp(),key=[s.stage,!!s.dialogue,t?.id,canOperate(),near(spots.relay,13),sceneActionBlocked(),sceneActionLabel(),pickupLabel()].join('|');if(key===lastInteraction)return;lastInteraction=key;renderTerminal();$('action').disabled=s.failed||s.completed||s.stage==='warning'||s.stage==='combat'&&!s.enemy.some(Boolean)||sceneActionBlocked()||!!pickupLabel()||s.stage==='puzzle'&&!t&&!s.dialogue;$('action').textContent=pickupLabel()||sceneActionLabel()||(s.dialogue?'Continue dialogue':t?'Inspect '+t.name:s.stage==='cross'?'Inspect relay plaque':s.stage==='puzzle'?'Search nearby props':s.stage==='tag'?'Read tag with Eli':s.stage==='after'?'Speak at shelter':$('action').textContent)}
 function renderMap(){const p=mapPresentation(),r=$('ring'),art=$('objectiveArtwork');r.style.display=p.regional==='search'?'block':'none';r.style.left=p.left+'%';r.style.top=p.top+'%';r.style.width=p.width+'%';r.style.height=p.height+'%';r.style.aspectRatio='auto';art.style.clipPath=p.clip;art.style.opacity=p.artworkVisible?'1':'0';$('atlasView').setAttribute('aria-pressed',String(s.mapView==='Atlas'));$('playerView').setAttribute('aria-pressed',String(s.mapView!=='Atlas'));$('mapCaption').textContent=s.mapView+' · '+(p.regional==='search'?'Repair Dam Communications — general dam area; exact relay undisclosed on regional map.':!p.artworkVisible?'Dam vicinity undiscovered.':'No active communications search ring.')}
 function encounterTick(dt){
  if(s.failed||s.completed||s.encounterElapsed===null)return;
@@ -446,9 +453,22 @@ function encounterTick(dt){
 // Deterministic test hook: advance to the next authored cue, not a runtime player shortcut.
 function warnStep(){if(s.stage!=='warning')return;let next=WARNING_AT[s.warningIndex]??DESTRUCTION_AT;encounterTick(Math.max(0,next-s.encounterElapsed)+1e-7)}
 function death(person){if(s.committed&&!s.completed&&Object.hasOwn(s.protected,person)){s.protected[person]=false;fail(person+' did not survive')}}
-function update(){ presence.tick(s,0,powerBusy());sync3D(); $('line').style.whiteSpace='pre-line';$('objective').textContent=objectives[s.stage];$('objective').classList.toggle('warn',s.failed);$('line').textContent=s.line;$('status').textContent=(s.committed?'Site boundary active':'Site boundary inactive')+' · '+(s.tag?'A ○ ═':'A undiscovered')+' · '+(s.farTag?'B △ ≡':'B undiscovered')+' · '+(s.localTest?'Local test only':s.link?'Link restored':'Link offline');$('journal').textContent=(s.tag?'BANK A: circle, two bars. ':'BANK A: not recorded. ')+(s.farTag?'BANK B: triangle, three bars.':'BANK B: not recorded.');$('journal').textContent+=' · Tokens: near '+countBank('near')+'/4; far '+countBank('far')+'/5.';if(s.carrierJournal)$('journal').textContent+=' · Refuge identified a medical transport vehicle; identification number and destination not specified in this prototype.';$('notes').style.display=canSearch()?'block':'none';if(!s.terminal.hints){$('hintText').textContent='';$('difficulty').value=s.hintMode}renderTerminal();renderMap();$('retry').disabled=!s.failed||!checkpoint;$('action').disabled=s.failed||s.completed||s.stage==='warning'||s.stage==='combat'&&!s.enemy.some(Boolean)||sceneActionBlocked()||s.stage==='puzzle'&&!nearbyProp()&&!s.dialogue;$('action').textContent=sceneActionLabel()||(s.dialogue?'Continue dialogue':({home:'Answer radio',travel:'Speak to Walter',talk:'Inspect / continue',combat:s.enemy.some(Boolean)?'Resolve nearby machine':'Shelter evacuation in progress',after:'Speak at shelter',tag:'Read tag with Eli',cross:'Inspect relay plaque',return:'Confirm supplies',farewell:'Say goodbye'})[s.stage]||'Interact');lastInteraction='';updateInteraction();$('log').replaceChildren(...s.history.slice(-7).map(v=>{const li=document.createElement('li');li.textContent=v;return li}));}
+function update(){ presence.tick(s,0,powerBusy());sync3D(); $('line').style.whiteSpace='pre-line';$('objective').textContent=objectives[s.stage];$('objective').classList.toggle('warn',s.failed);$('line').textContent=s.line;$('status').textContent=(s.committed?'Site boundary active':'Site boundary inactive')+' · '+(s.tag?'A ○ ═':'A undiscovered')+' · '+(s.farTag?'B △ ≡':'B undiscovered')+' · '+(s.localTest?'Local test only':s.link?'Link restored':'Link offline');$('journal').textContent=(s.tag?'BANK A: circle, two bars. ':'BANK A: not recorded. ')+(s.farTag?'BANK B: triangle, three bars.':'BANK B: not recorded.');$('journal').textContent+=' · Tokens: near '+countBank('near')+'/4; far '+countBank('far')+'/5.';if(s.carrierJournal)$('journal').textContent+=' · Refuge identified a medical transport vehicle; identification number and destination not specified in this prototype.';$('notes').style.display=canSearch()?'block':'none';if(!s.terminal.hints){$('hintText').textContent='';$('difficulty').value=s.hintMode}renderTerminal();renderMap();$('retry').disabled=!s.failed||!checkpoint;$('action').disabled=s.failed||s.completed||s.stage==='warning'||s.stage==='combat'&&!s.enemy.some(Boolean)||sceneActionBlocked()||!!pickupLabel()||s.stage==='puzzle'&&!nearbyProp()&&!s.dialogue;$('action').textContent=pickupLabel()||sceneActionLabel()||(s.dialogue?'Continue dialogue':({home:'Answer radio',travel:'Speak to Walter',talk:'Inspect / continue',combat:s.enemy.some(Boolean)?'Resolve nearby machine':'Shelter evacuation in progress',after:'Speak at shelter',tag:'Read tag with Eli',cross:'Inspect relay plaque',return:'Confirm supplies',farewell:'Say goodbye'})[s.stage]||'Interact');lastInteraction='';updateInteraction();$('log').replaceChildren(...s.history.slice(-7).map(v=>{const li=document.createElement('li');li.textContent=v;return li}));}
 function dot(x,y,c,t){ctx.fillStyle=c;ctx.beginPath();ctx.arc(x,y,8,0,Math.PI*2);ctx.fill();ctx.fillStyle='#e9f0ed';ctx.font='12px system-ui';ctx.textAlign='center';ctx.fillText(t,x,y-12)}
 // Local follow camera renders the measured geometry; not a new atlas.
+// Local prop silhouettes only; no remote token pins or new physical footprint.
+function drawSearchProp(ctx,px,py,t){
+ const x=px(t.xy[0]),y=py(t.xy[1]),n=t.name.toLowerCase();
+ if(x<0||x>900||y<0||y>465)return;
+ ctx.save();ctx.translate(x,y);ctx.lineWidth=1;ctx.strokeStyle='#aaa79a';ctx.fillStyle='#505750';
+ if(n.includes('tin')){ctx.beginPath();ctx.ellipse(0,0,6,4,0,0,Math.PI*2);ctx.fill();ctx.stroke()}
+ else if(n.includes('pouch')){ctx.beginPath();ctx.ellipse(0,0,6,4,.2,0,Math.PI*2);ctx.fill();ctx.stroke();ctx.beginPath();ctx.moveTo(-4,0);ctx.lineTo(4,0);ctx.stroke()}
+ else {ctx.fillRect(-7,-4,14,8);ctx.strokeRect(-7,-4,14,8);ctx.beginPath();ctx.moveTo(-3,0);ctx.lineTo(3,0);ctx.stroke()}
+ const active=powerMotion?.kind==='pickup'&&powerMotion.payload.id===t.id;
+ if(active&&powerMotion.gripped&&!powerMotion.detent){ctx.fillStyle='#bcb9aa';ctx.strokeStyle='#65665d';ctx.beginPath();ctx.arc(0,0,3,0,Math.PI*2);ctx.fill();ctx.stroke()}
+ else if(canSearch()&&!s.terminal.found.includes(t.id)&&near(t.xy,12)){ctx.strokeStyle='#d1c3a5';ctx.strokeRect(-9,-6,18,12)}
+ ctx.restore();
+}
 function paint(){
  if(view3D&&postbattle?.active(s)){let motion=presence.snapshot();if(motion.time-last3D>=.05||last3D===0){postbattle.render(s,motion,reducedMotion());last3D=motion.time}return;}
  if(view3D||postbattle?.active(s))sync3D();
@@ -467,10 +487,15 @@ function paint(){
    const o=observerContact(s.encounterElapsed);if(o)mark(o,'#ffc17c','Observer · aerial');
    if(['warning','combat'].includes(s.stage)){ctx.fillStyle='#f5d1ae';ctx.font='13px system-ui';ctx.textAlign='left';ctx.fillText('Ground: '+s.enemy.filter(Boolean).length+' · Aerial: '+(o?'1 (unarmed)':'departed'),12,39)}
  }
- if(canSearch())for(let t of tokenProps)if(!s.terminal.found.includes(t.id)&&near(t.xy,35))mark(t.xy,'#b8b0a1','');
+ for(let t of tokenProps)if(near(t.xy,35))drawSearchProp(ctx,px,py,t);
  if(s.farTag)mark(spots.plaque,'#d5c6a3','BANK B');
  let target=currentTarget();if(target){ctx.strokeStyle='#e8bf79';ctx.beginPath();ctx.arc(px(target[0]),py(target[1]),10,0,Math.PI*2);ctx.stroke()}
- const jackVisual={...motion.jack,pos:[s.pos.x,s.pos.y],name:'Jack'};drawPresence(ctx,px,py,jackVisual,'#60cde3',reduced);drawPresenceLabels(ctx,px,py,[jackVisual,...Object.values(motion.actors)]);
+ const jackVisual={...motion.jack,pos:[s.pos.x,s.pos.y],name:'Jack'};
+ if(powerMotion?.kind==='pickup'){
+  const p=tokenProps.find(t=>t.id===powerMotion.payload.id),dx=p.xy[0]-s.pos.x,dy=p.xy[1]-s.pos.y;
+  if(Math.hypot(dx,dy)>.01)jackVisual.heading=Math.atan2(dy,dx);
+  jackVisual.mode='pickup';jackVisual.gesture=powerMotion.gripped&&!powerMotion.detent?1:0;
+ }drawPresence(ctx,px,py,jackVisual,'#60cde3',reduced);drawPresenceLabels(ctx,px,py,[jackVisual,...Object.values(motion.actors)]);
  ctx.fillStyle='#e6eeeb';ctx.font='14px system-ui';ctx.textAlign='left';ctx.fillText('Local living graybox · 1m = '+scale+'px',12,20);
  if(s.stage==='home'||s.failed){ctx.fillStyle='#101719e8';ctx.fillRect(0,0,W,H);ctx.fillStyle='#e6eeeb';ctx.font='24px system-ui';ctx.textAlign='center';ctx.fillText(s.failed?'MISSION FAILED':'MERCER RESIDENCE',450,207);ctx.font='16px system-ui';ctx.fillText(s.failed?'Restore the last valid checkpoint.':'Answer Walter’s radio call.',450,239)}
 }

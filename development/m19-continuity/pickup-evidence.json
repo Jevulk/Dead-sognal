@@ -1,0 +1,39 @@
+{
+  "base": "659c5bfc26579583daed64f5730d09f078a79ad4",
+  "ownerLock": "Owner: Lock it in and proceed after navigation report; retain existing layout, no I5 addition. Candidate dimensions and actual player pacing remain provisional.",
+  "status": "prototype contact and environmental prop presentation implemented and tested; final skeletal, visual and production acceptance pending",
+  "implementation": "development/m19-continuity/index.html",
+  "generator": "development/m19-continuity/build.py",
+  "tests": [
+    "development/m19-continuity/test.cjs",
+    "development/m19-continuity/scene-acceptance.cjs",
+    "testing/m19-latest.spec.cjs"
+  ],
+  "assertions": {
+    "integrated": 24448,
+    "nativeCanvas": 147,
+    "cameraCases": 24,
+    "sharedMap": 403,
+    "terminalEngine": 2416
+  },
+  "pickupContactMs": {
+    "grip": 280,
+    "inventoryCommit": 650,
+    "release": 950
+  },
+  "cases": [
+    "local muted prop silhouettes reflect existing container names; no remote token pins",
+    "inspect at original wall-checked interaction range; no movement or repeat action during contact",
+    "inventory and sound only at committed pickup; before-grip and before-commit checks",
+    "precommit protected death restores without token; postcommit death retains token",
+    "powered terminal blocks further pickup",
+    "nine unique tokens recovered by player; existing hint, orientation, power, acknowledgement, farewell and map rules unchanged",
+    "native canvas pixel-change check for prop/grip/after stages"
+  ],
+  "limitations": [
+    "technical timing and 2D prop/arm silhouettes, not actual 3D mesh grip, final artwork, pouch animation or photorealism",
+    "interaction radius unchanged; final character reach, hand contact, door/drawer motion and collision pending",
+    "updated real-browser spec syntax checked; new workflow/browser/device and live publication pending"
+  ],
+  "previousWorkflows": "R22g audit commit: all four completed successfully"
+}
