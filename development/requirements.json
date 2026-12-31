@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "5c7e702287808aefd9cbddce22c5fb8d2dbef14e",
+  "source_blob": "21793f384dab8e8464ebdf28153093eb31d29b71",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -10904,7 +10904,8 @@
         "development/objectives/persistence-evidence.json",
         "development/objectives/m7-linked-evidence.json",
         "development/objectives/m19-linked-evidence.json",
-        "development/objectives/m20-entry-evidence.json"
+        "development/objectives/m20-entry-evidence.json",
+        "development/objectives/m20-travel-evidence.json"
       ],
       "feature": "Main objective ownership",
       "acceptance": "Given: Active gameplay and cinematic. When: Complete a scene, attempt to untrack, enter/leave cinematic. Then: Exactly one visible main objective in gameplay; advances once; hidden in cinematic. Negative control: Attempt untrack; no disappearing main or duplicate transition. Free-roam and return negative control: current main persists, points to known next step; advance only after authored success; post-handoff next objective restores.",
@@ -10924,6 +10925,24 @@
         "inventory": "development/objectives/campaign.json",
         "status": "approved guidance policy; working source-linked objective inventory; M7 isolated implementation tested; production blocked",
         "summary": "R24 owner direction: every main objective must be detailed and linked in a continuous sequence; free exploration should always retain a pinned actionable return-to-main-story direction. Reconciled existing DS-PLAY-01/02/03/05/06 without changing approved mission-specific failure/escort/commitment, chronology, narrative, or geography. Created source-backed 97-node campaign objective inventory (96 ordered main/transition nodes, one optional M7 radio node) spanning recovered Missions 1–19 and established M20 Refuge entry. Approved/recovered exact strings retained, other wording and activation/success conditions working or source-review blocked; event names planned, only isolated M07-E06 runtime integrated. M20 evidence chain beyond Refuge and M21+ details not completed or invented. Read-only presenter pins active known objective, hides during cinematics, filters journal to completed predecessors, optional side never replaces main. E06 now renders sticky HUD, current local navigation target and route via the existing doorway, action detail, completed journal, free-roam loading-door return cue, distinct rest transition and M8 south service-door handoff preview; no M8 production level loaded. M19 link remains test shortcut only. 1,482 graph/source/guidance assertions, 977 real E06 movement/state assertions, 28 generated page and actual M19 reader assertions passed; browser spec updated and syntax checked. Previous R23b four GitHub gates passed. Local values are candidate staging; no new atlas points, exact final objective text approval, production campaign save, device or live publication acceptance. No additional spending."
+      },
+      "acceptance_r29": {
+        "revision": "R29",
+        "status": "isolated regional traversal and constrained evidence review implemented and locally tested; production blocked",
+        "source": "development/objectives/m20-travel.js",
+        "entry": "development/m20-entry/index.html",
+        "test": "development/m19-continuity/test.cjs",
+        "evidence": "development/objectives/m20-travel-evidence.json",
+        "summary": "R29 extends R28 with isolated schematic regional travel from the existing Hawthorne Dam pin via Spillway to Refuge, using only the existing reversed Spill Dam and Rail Spill atlas polylines. No geographic edit, new road, map pin, artwork, calendar interval or physical distance/time assigned. R28 remains the read-only verified M19 checkpoint consumer; travel uses its own source-bound single-writer local rehearsal record and never writes the M19 checkpoint. The main Return to Refuge objective stays pinned until actual arrival at the existing Refuge atlas endpoint (32 normalized movement increments, not physical units). Both map modes use identical geometry. Scoped rehearsal completion and a working unnumbered corroboration objective persist after travel/reload, including backtracking; evidence review only at Refuge. The player reviews the existing Refuge report and Ethan distinction before recording missing verification; no identifier, destination, schedule, facility marker, new dialogue or family evidence manufactured. The next principal evidence-chain step remains blocked pending recovered sources; no new canonical objective ID or campaign graph change. August 2048 departure and provisional spring 2049 principal context preserved without forced arrival season. This is not walkable 3D, full open-world navigation, production campaign save or validated physical iPhone/live publication. No additional expenses.",
+        "verification": {
+          "normal": 27528,
+          "medium": 27526,
+          "difficult": 27524,
+          "canon_artifact_checks": 14,
+          "previous_R28_gates": "all four succeeded",
+          "new_browser": "updated spec syntax checked; latest CI and physical device pending"
+        },
+        "scope": "M20-O01 regional map arrival rehearsal and bounded opening review; no final principal mission staging or physical travel"
       }
     },
     {
@@ -11005,7 +11024,8 @@
         "development/objectives/persistence-evidence.json",
         "development/objectives/m7-linked-evidence.json",
         "development/objectives/m19-linked-evidence.json",
-        "development/objectives/m20-entry-evidence.json"
+        "development/objectives/m20-entry-evidence.json",
+        "development/objectives/m20-travel-evidence.json"
       ],
       "feature": "Journal persistence",
       "acceptance": "Given: Main/side missions at mixed statuses. When: Save, load, advance season, inspect journal. Then: Accepted, priority, completed, notes and clues retain state; no puzzle solutions. Negative control: Unaccepted mission and undiscovered clue absent; no duplicate history.",
@@ -11029,6 +11049,24 @@
         "inventory": "development/objectives/campaign.json",
         "status": "approved guidance policy; working source-linked objective inventory; M7 isolated implementation tested; production blocked",
         "summary": "R24 owner direction: every main objective must be detailed and linked in a continuous sequence; free exploration should always retain a pinned actionable return-to-main-story direction. Reconciled existing DS-PLAY-01/02/03/05/06 without changing approved mission-specific failure/escort/commitment, chronology, narrative, or geography. Created source-backed 97-node campaign objective inventory (96 ordered main/transition nodes, one optional M7 radio node) spanning recovered Missions 1–19 and established M20 Refuge entry. Approved/recovered exact strings retained, other wording and activation/success conditions working or source-review blocked; event names planned, only isolated M07-E06 runtime integrated. M20 evidence chain beyond Refuge and M21+ details not completed or invented. Read-only presenter pins active known objective, hides during cinematics, filters journal to completed predecessors, optional side never replaces main. E06 now renders sticky HUD, current local navigation target and route via the existing doorway, action detail, completed journal, free-roam loading-door return cue, distinct rest transition and M8 south service-door handoff preview; no M8 production level loaded. M19 link remains test shortcut only. 1,482 graph/source/guidance assertions, 977 real E06 movement/state assertions, 28 generated page and actual M19 reader assertions passed; browser spec updated and syntax checked. Previous R23b four GitHub gates passed. Local values are candidate staging; no new atlas points, exact final objective text approval, production campaign save, device or live publication acceptance. No additional spending."
+      },
+      "acceptance_r29": {
+        "revision": "R29",
+        "status": "isolated regional traversal and constrained evidence review implemented and locally tested; production blocked",
+        "source": "development/objectives/m20-travel.js",
+        "entry": "development/m20-entry/index.html",
+        "test": "development/m19-continuity/test.cjs",
+        "evidence": "development/objectives/m20-travel-evidence.json",
+        "summary": "R29 extends R28 with isolated schematic regional travel from the existing Hawthorne Dam pin via Spillway to Refuge, using only the existing reversed Spill Dam and Rail Spill atlas polylines. No geographic edit, new road, map pin, artwork, calendar interval or physical distance/time assigned. R28 remains the read-only verified M19 checkpoint consumer; travel uses its own source-bound single-writer local rehearsal record and never writes the M19 checkpoint. The main Return to Refuge objective stays pinned until actual arrival at the existing Refuge atlas endpoint (32 normalized movement increments, not physical units). Both map modes use identical geometry. Scoped rehearsal completion and a working unnumbered corroboration objective persist after travel/reload, including backtracking; evidence review only at Refuge. The player reviews the existing Refuge report and Ethan distinction before recording missing verification; no identifier, destination, schedule, facility marker, new dialogue or family evidence manufactured. The next principal evidence-chain step remains blocked pending recovered sources; no new canonical objective ID or campaign graph change. August 2048 departure and provisional spring 2049 principal context preserved without forced arrival season. This is not walkable 3D, full open-world navigation, production campaign save or validated physical iPhone/live publication. No additional expenses.",
+        "verification": {
+          "normal": 27528,
+          "medium": 27526,
+          "difficult": 27524,
+          "canon_artifact_checks": 14,
+          "previous_R28_gates": "all four succeeded",
+          "new_browser": "updated spec syntax checked; latest CI and physical device pending"
+        },
+        "scope": "M20-O01 regional map arrival rehearsal and bounded opening review; no final principal mission staging or physical travel"
       }
     },
     {
@@ -11161,7 +11199,8 @@
         "development/objectives/persistence-evidence.json",
         "development/objectives/m7-linked-evidence.json",
         "development/objectives/m19-linked-evidence.json",
-        "development/objectives/m20-entry-evidence.json"
+        "development/objectives/m20-entry-evidence.json",
+        "development/objectives/m20-travel-evidence.json"
       ],
       "feature": "Committed-state retention",
       "acceptance": "Given: Secured inventory/progress and unsecured mission evidence. When: Die or be captured before extraction; retry; complete extraction. Then: Committed inventory/resources/clues/objectives/world persist; unsecured mission-critical evidence is reacquired; committed evidence never duplicates. Negative control: Compare committed and unsecured evidence across failure, retry and success.",
@@ -11183,6 +11222,24 @@
         "inventory": "development/objectives/campaign.json",
         "status": "approved guidance policy; working source-linked objective inventory; M7 isolated implementation tested; production blocked",
         "summary": "R24 owner direction: every main objective must be detailed and linked in a continuous sequence; free exploration should always retain a pinned actionable return-to-main-story direction. Reconciled existing DS-PLAY-01/02/03/05/06 without changing approved mission-specific failure/escort/commitment, chronology, narrative, or geography. Created source-backed 97-node campaign objective inventory (96 ordered main/transition nodes, one optional M7 radio node) spanning recovered Missions 1–19 and established M20 Refuge entry. Approved/recovered exact strings retained, other wording and activation/success conditions working or source-review blocked; event names planned, only isolated M07-E06 runtime integrated. M20 evidence chain beyond Refuge and M21+ details not completed or invented. Read-only presenter pins active known objective, hides during cinematics, filters journal to completed predecessors, optional side never replaces main. E06 now renders sticky HUD, current local navigation target and route via the existing doorway, action detail, completed journal, free-roam loading-door return cue, distinct rest transition and M8 south service-door handoff preview; no M8 production level loaded. M19 link remains test shortcut only. 1,482 graph/source/guidance assertions, 977 real E06 movement/state assertions, 28 generated page and actual M19 reader assertions passed; browser spec updated and syntax checked. Previous R23b four GitHub gates passed. Local values are candidate staging; no new atlas points, exact final objective text approval, production campaign save, device or live publication acceptance. No additional spending."
+      },
+      "acceptance_r29": {
+        "revision": "R29",
+        "status": "isolated regional traversal and constrained evidence review implemented and locally tested; production blocked",
+        "source": "development/objectives/m20-travel.js",
+        "entry": "development/m20-entry/index.html",
+        "test": "development/m19-continuity/test.cjs",
+        "evidence": "development/objectives/m20-travel-evidence.json",
+        "summary": "R29 extends R28 with isolated schematic regional travel from the existing Hawthorne Dam pin via Spillway to Refuge, using only the existing reversed Spill Dam and Rail Spill atlas polylines. No geographic edit, new road, map pin, artwork, calendar interval or physical distance/time assigned. R28 remains the read-only verified M19 checkpoint consumer; travel uses its own source-bound single-writer local rehearsal record and never writes the M19 checkpoint. The main Return to Refuge objective stays pinned until actual arrival at the existing Refuge atlas endpoint (32 normalized movement increments, not physical units). Both map modes use identical geometry. Scoped rehearsal completion and a working unnumbered corroboration objective persist after travel/reload, including backtracking; evidence review only at Refuge. The player reviews the existing Refuge report and Ethan distinction before recording missing verification; no identifier, destination, schedule, facility marker, new dialogue or family evidence manufactured. The next principal evidence-chain step remains blocked pending recovered sources; no new canonical objective ID or campaign graph change. August 2048 departure and provisional spring 2049 principal context preserved without forced arrival season. This is not walkable 3D, full open-world navigation, production campaign save or validated physical iPhone/live publication. No additional expenses.",
+        "verification": {
+          "normal": 27528,
+          "medium": 27526,
+          "difficult": 27524,
+          "canon_artifact_checks": 14,
+          "previous_R28_gates": "all four succeeded",
+          "new_browser": "updated spec syntax checked; latest CI and physical device pending"
+        },
+        "scope": "M20-O01 regional map arrival rehearsal and bounded opening review; no final principal mission staging or physical travel"
       }
     },
     {
@@ -11950,7 +12007,8 @@
         "state": "draft"
       },
       "evidence": [
-        "development/objectives/m20-entry-evidence.json"
+        "development/objectives/m20-entry-evidence.json",
+        "development/objectives/m20-travel-evidence.json"
       ],
       "feature": "Shared geography synchronization",
       "acceptance": "Given: Approved geography revision and both existing map consumers. When: Compare the design atlas and Jack map against the same geographically changed fixture. Then: Same geography revision, routes and landmarks; unchanged approved art unless authorized; player visibility is discovery-gated. Negative control: Stale map revision or independently altered coordinates fails comparison; no future undiscovered locations exposed.",
@@ -11964,6 +12022,24 @@
         "negative_control": "Stale map revision or independently altered coordinates fails comparison; no future undiscovered locations exposed",
         "dependencies": [],
         "remaining": "Private published atlas revision verification, playable world-coordinate calibration and mission-specific map tests pending"
+      },
+      "acceptance_r29": {
+        "revision": "R29",
+        "status": "isolated regional traversal and constrained evidence review implemented and locally tested; production blocked",
+        "source": "development/objectives/m20-travel.js",
+        "entry": "development/m20-entry/index.html",
+        "test": "development/m19-continuity/test.cjs",
+        "evidence": "development/objectives/m20-travel-evidence.json",
+        "summary": "R29 extends R28 with isolated schematic regional travel from the existing Hawthorne Dam pin via Spillway to Refuge, using only the existing reversed Spill Dam and Rail Spill atlas polylines. No geographic edit, new road, map pin, artwork, calendar interval or physical distance/time assigned. R28 remains the read-only verified M19 checkpoint consumer; travel uses its own source-bound single-writer local rehearsal record and never writes the M19 checkpoint. The main Return to Refuge objective stays pinned until actual arrival at the existing Refuge atlas endpoint (32 normalized movement increments, not physical units). Both map modes use identical geometry. Scoped rehearsal completion and a working unnumbered corroboration objective persist after travel/reload, including backtracking; evidence review only at Refuge. The player reviews the existing Refuge report and Ethan distinction before recording missing verification; no identifier, destination, schedule, facility marker, new dialogue or family evidence manufactured. The next principal evidence-chain step remains blocked pending recovered sources; no new canonical objective ID or campaign graph change. August 2048 departure and provisional spring 2049 principal context preserved without forced arrival season. This is not walkable 3D, full open-world navigation, production campaign save or validated physical iPhone/live publication. No additional expenses.",
+        "verification": {
+          "normal": 27528,
+          "medium": 27526,
+          "difficult": 27524,
+          "canon_artifact_checks": 14,
+          "previous_R28_gates": "all four succeeded",
+          "new_browser": "updated spec syntax checked; latest CI and physical device pending"
+        },
+        "scope": "M20-O01 regional map arrival rehearsal and bounded opening review; no final principal mission staging or physical travel"
       }
     },
     {
@@ -15259,8 +15335,27 @@
         "development/m19-continuity/workshop-clue-evidence.json",
         "development/objectives/m19-evidence.json",
         "development/objectives/m19-linked-evidence.json",
-        "development/objectives/m20-entry-evidence.json"
-      ]
+        "development/objectives/m20-entry-evidence.json",
+        "development/objectives/m20-travel-evidence.json"
+      ],
+      "acceptance_r29": {
+        "revision": "R29",
+        "status": "isolated regional traversal and constrained evidence review implemented and locally tested; production blocked",
+        "source": "development/objectives/m20-travel.js",
+        "entry": "development/m20-entry/index.html",
+        "test": "development/m19-continuity/test.cjs",
+        "evidence": "development/objectives/m20-travel-evidence.json",
+        "summary": "R29 extends R28 with isolated schematic regional travel from the existing Hawthorne Dam pin via Spillway to Refuge, using only the existing reversed Spill Dam and Rail Spill atlas polylines. No geographic edit, new road, map pin, artwork, calendar interval or physical distance/time assigned. R28 remains the read-only verified M19 checkpoint consumer; travel uses its own source-bound single-writer local rehearsal record and never writes the M19 checkpoint. The main Return to Refuge objective stays pinned until actual arrival at the existing Refuge atlas endpoint (32 normalized movement increments, not physical units). Both map modes use identical geometry. Scoped rehearsal completion and a working unnumbered corroboration objective persist after travel/reload, including backtracking; evidence review only at Refuge. The player reviews the existing Refuge report and Ethan distinction before recording missing verification; no identifier, destination, schedule, facility marker, new dialogue or family evidence manufactured. The next principal evidence-chain step remains blocked pending recovered sources; no new canonical objective ID or campaign graph change. August 2048 departure and provisional spring 2049 principal context preserved without forced arrival season. This is not walkable 3D, full open-world navigation, production campaign save or validated physical iPhone/live publication. No additional expenses.",
+        "verification": {
+          "normal": 27528,
+          "medium": 27526,
+          "difficult": 27524,
+          "canon_artifact_checks": 14,
+          "previous_R28_gates": "all four succeeded",
+          "new_browser": "updated spec syntax checked; latest CI and physical device pending"
+        },
+        "scope": "M20-O01 regional map arrival rehearsal and bounded opening review; no final principal mission staging or physical travel"
+      }
     },
     {
       "id": "DS-M19-PUZZLE-02",
@@ -15382,8 +15477,27 @@
       },
       "evidence": [
         "development/M19_M20_TRANSITION_LOCK.md",
-        "development/objectives/m20-entry-evidence.json"
-      ]
+        "development/objectives/m20-entry-evidence.json",
+        "development/objectives/m20-travel-evidence.json"
+      ],
+      "acceptance_r29": {
+        "revision": "R29",
+        "status": "isolated regional traversal and constrained evidence review implemented and locally tested; production blocked",
+        "source": "development/objectives/m20-travel.js",
+        "entry": "development/m20-entry/index.html",
+        "test": "development/m19-continuity/test.cjs",
+        "evidence": "development/objectives/m20-travel-evidence.json",
+        "summary": "R29 extends R28 with isolated schematic regional travel from the existing Hawthorne Dam pin via Spillway to Refuge, using only the existing reversed Spill Dam and Rail Spill atlas polylines. No geographic edit, new road, map pin, artwork, calendar interval or physical distance/time assigned. R28 remains the read-only verified M19 checkpoint consumer; travel uses its own source-bound single-writer local rehearsal record and never writes the M19 checkpoint. The main Return to Refuge objective stays pinned until actual arrival at the existing Refuge atlas endpoint (32 normalized movement increments, not physical units). Both map modes use identical geometry. Scoped rehearsal completion and a working unnumbered corroboration objective persist after travel/reload, including backtracking; evidence review only at Refuge. The player reviews the existing Refuge report and Ethan distinction before recording missing verification; no identifier, destination, schedule, facility marker, new dialogue or family evidence manufactured. The next principal evidence-chain step remains blocked pending recovered sources; no new canonical objective ID or campaign graph change. August 2048 departure and provisional spring 2049 principal context preserved without forced arrival season. This is not walkable 3D, full open-world navigation, production campaign save or validated physical iPhone/live publication. No additional expenses.",
+        "verification": {
+          "normal": 27528,
+          "medium": 27526,
+          "difficult": 27524,
+          "canon_artifact_checks": 14,
+          "previous_R28_gates": "all four succeeded",
+          "new_browser": "updated spec syntax checked; latest CI and physical device pending"
+        },
+        "scope": "M20-O01 regional map arrival rehearsal and bounded opening review; no final principal mission staging or physical travel"
+      }
     }
   ],
   "approved_decisions": [
