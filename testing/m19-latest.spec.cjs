@@ -94,7 +94,7 @@ test('M19 R22r latest prototype: real controls, native browser canvas, complete 
  expect(result.history.some(x=>x.includes('Refuge found a match. One of the medical transports.'))).toBe(true);
  expect(result.carrierPremature).toBe(false);await page.reload();await expect(page.locator('#objective')).toHaveText('Return to Refuge');expect(await page.evaluate(()=>window.m19test.state().terminal.ack)).toBe(true);expect(await page.evaluate(()=>window.m19test.linkedState().objectives.active)).toBe('M20-O01');
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1)).toBe(true);
- expect(errors).toEqual([]);
+ await page.locator('#refugeContinuation a').tap();await expect(page).toHaveURL(/m20-entry\/index.html/);await expect(page.locator('#objective')).toHaveText('Return to Refuge');await expect(page.locator('#ready')).toBeVisible();const pin=await page.locator('#pin').evaluate(e=>[e.style.left,e.style.top]);await page.locator('#atlasMap').tap();expect(await page.locator('#pin').evaluate(e=>[e.style.left,e.style.top])).toEqual(pin);await page.reload();await expect(page.locator('#objective')).toHaveText('Return to Refuge');expect(errors).toEqual([]);
 });
 
 test('M19 R22s reads earned history from isolated checkpoint across reloads',async({page})=>{

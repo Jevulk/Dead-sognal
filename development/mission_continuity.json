@@ -2411,6 +2411,11 @@
           "scope": "isolated M19 checkpoint and safe resume; M20 preview only",
           "status": "isolated integrated tested; production not verified",
           "evidence": "development/objectives/m19-linked-evidence.json"
+        },
+        "receiverR28": {
+          "scope": "read-only M20 entry receiving rehearsal",
+          "status": "isolated tested; actual arrival pending",
+          "evidence": "development/objectives/m20-entry-evidence.json"
         }
       }
     }
@@ -2657,6 +2662,24 @@
         "browser": "updated spec syntax checked; real browser quality gate pending"
       },
       "scope": "Existing M19 isolated walkthrough; M20 immediate Refuge objective preview only."
+    },
+    "m20ReceiverR28": {
+      "revision": "R28",
+      "status": "isolated read-only M20 entry receiver implemented and tested; arrival/gameplay not implemented",
+      "source": "development/objectives/m20-entry.js",
+      "entry": "development/m20-entry/index.html",
+      "test": "development/m19-continuity/test.cjs",
+      "evidence": "development/objectives/m20-entry-evidence.json",
+      "summary": "R28 delivers a read-only receiving rehearsal at development/m20-entry/index.html, linked from Mission 19 only after the actual R27 linked checkpoint confirms the completed farewell. Receiver reopens the same single-writer M19 record (no additional save, no recreated world), verifies six exact completed objective IDs, terminal solution and two-bank acknowledgment, supply readiness, all protected survivors, constrained Refuge transport report and both world snapshots. Only the existing M20-O01 Return to Refuge objective is exposed. Exact transport identification number, schedule, destination and facility marker remain null; no actionable family-location evidence, no Refuge arrival credit, no new dialogue/combat/roads/pins. Existing geography Rail/Refuge [334,337] in the 780x520 atlas is shared by both displayed map modes using existing aged atlas reference, not an arrival-season rendering or changed map artwork. August 2048 departure context preserved, spring 2049 remains provisional, no forced gap, no new seasonal scene or exact duration. M19 save graph unchanged so existing R27 save compatibility remains intact. Direct receiver open without verified committed completion, malformed/mismatched evidence or changed anchor blocks progress and does not mutate source. Actual generated M19 and receiving page tested in mock DOM and source-linked walkthrough; production travel to Refuge, M20 principal investigation and final dialogue/season staging, production campaign save and real physical iPhone/live publication remain pending. Prior R27 four push gates passed. No expenses.",
+      "verification": {
+        "normal": 27400,
+        "medium": 27398,
+        "difficult": 27396,
+        "canon_artifact_checks": 14,
+        "previous_R27_gates": "all four succeeded",
+        "new_browser": "updated browser spec syntax checked; real browser gate pending"
+      },
+      "scope": "M19 committed checkpoint to M20-O01 Refuge direction; no actual M20 arrival or world simulation"
     }
   },
   "geography": {

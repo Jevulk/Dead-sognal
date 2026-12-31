@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "d38bd9ca1f864ad2e279eed5d6bee55a7a63188d",
+  "source_blob": "5c7e702287808aefd9cbddce22c5fb8d2dbef14e",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -10903,7 +10903,8 @@
         "development/objectives/m19-evidence.json",
         "development/objectives/persistence-evidence.json",
         "development/objectives/m7-linked-evidence.json",
-        "development/objectives/m19-linked-evidence.json"
+        "development/objectives/m19-linked-evidence.json",
+        "development/objectives/m20-entry-evidence.json"
       ],
       "feature": "Main objective ownership",
       "acceptance": "Given: Active gameplay and cinematic. When: Complete a scene, attempt to untrack, enter/leave cinematic. Then: Exactly one visible main objective in gameplay; advances once; hidden in cinematic. Negative control: Attempt untrack; no disappearing main or duplicate transition. Free-roam and return negative control: current main persists, points to known next step; advance only after authored success; post-handoff next objective restores.",
@@ -11003,7 +11004,8 @@
         "development/objectives/m19-evidence.json",
         "development/objectives/persistence-evidence.json",
         "development/objectives/m7-linked-evidence.json",
-        "development/objectives/m19-linked-evidence.json"
+        "development/objectives/m19-linked-evidence.json",
+        "development/objectives/m20-entry-evidence.json"
       ],
       "feature": "Journal persistence",
       "acceptance": "Given: Main/side missions at mixed statuses. When: Save, load, advance season, inspect journal. Then: Accepted, priority, completed, notes and clues retain state; no puzzle solutions. Negative control: Unaccepted mission and undiscovered clue absent; no duplicate history.",
@@ -11158,7 +11160,8 @@
         "development/objectives/m19-evidence.json",
         "development/objectives/persistence-evidence.json",
         "development/objectives/m7-linked-evidence.json",
-        "development/objectives/m19-linked-evidence.json"
+        "development/objectives/m19-linked-evidence.json",
+        "development/objectives/m20-entry-evidence.json"
       ],
       "feature": "Committed-state retention",
       "acceptance": "Given: Secured inventory/progress and unsecured mission evidence. When: Die or be captured before extraction; retry; complete extraction. Then: Committed inventory/resources/clues/objectives/world persist; unsecured mission-critical evidence is reacquired; committed evidence never duplicates. Negative control: Compare committed and unsecured evidence across failure, retry and success.",
@@ -11946,7 +11949,9 @@
         "expected": "Given: Approved geography revision and both existing map consumers. When: Compare the design atlas and Jack map against the same geographically changed fixture. Then: Same geography revision, routes and landmarks; unchanged approved art unless authorized; player visibility is discovery-gated. Negative control: Stale map revision or independently altered coordinates fails comparison; no future undiscovered locations exposed.",
         "state": "draft"
       },
-      "evidence": [],
+      "evidence": [
+        "development/objectives/m20-entry-evidence.json"
+      ],
       "feature": "Shared geography synchronization",
       "acceptance": "Given: Approved geography revision and both existing map consumers. When: Compare the design atlas and Jack map against the same geographically changed fixture. Then: Same geography revision, routes and landmarks; unchanged approved art unless authorized; player visibility is discovery-gated. Negative control: Stale map revision or independently altered coordinates fails comparison; no future undiscovered locations exposed.",
       "engineering_review": {
@@ -15179,7 +15184,8 @@
         "development/m19-continuity/posture-evidence.json",
         "development/m19-continuity/hint-timing-evidence.json",
         "development/objectives/m19-evidence.json",
-        "development/objectives/m19-linked-evidence.json"
+        "development/objectives/m19-linked-evidence.json",
+        "development/objectives/m20-entry-evidence.json"
       ],
       "reconciliation_note": "Explicit required Eli M7 encounter is sole exception to optional human arcs. Medical transport terminology per development/eli-arc/README.md; no production closure."
     },
@@ -15252,7 +15258,8 @@
         "development/m19-continuity/safe-arrival-evidence.json",
         "development/m19-continuity/workshop-clue-evidence.json",
         "development/objectives/m19-evidence.json",
-        "development/objectives/m19-linked-evidence.json"
+        "development/objectives/m19-linked-evidence.json",
+        "development/objectives/m20-entry-evidence.json"
       ]
     },
     {
@@ -15374,7 +15381,8 @@
         "expected": "Verify the unchanged August 2048 M19 anchor, natural chronological seasonal progression, persistent evidence and world state, no calendar-filler requirement, no premature footage or facility marker, automatic video after the designated Refuge battle, immediate rescue after the wall puzzle, unchanged earlier missions and original atlas spatial data. Reconcile the final M20/M21 season when the story staging is ready."
       },
       "evidence": [
-        "development/M19_M20_TRANSITION_LOCK.md"
+        "development/M19_M20_TRANSITION_LOCK.md",
+        "development/objectives/m20-entry-evidence.json"
       ]
     }
   ],
