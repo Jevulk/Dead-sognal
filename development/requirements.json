@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "59bb59dc8c935ce840ef85c8febd58e314760cdc",
+  "source_blob": "d7880d03bb8a2b6a591a1ce273c11e2c31ddefb1",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -9311,7 +9311,8 @@
       },
       "evidence": [
         "development/M20_IDENTIFICATION_R31.md",
-        "development/M20_RECOVERY_R32.md"
+        "development/M20_RECOVERY_R32.md",
+        "development/M20_ENCOUNTER_R33.md"
       ],
       "source_reconciliation_r30": {
         "source": "development/M20_EVIDENCE_RECONCILIATION_R30.md",
@@ -9338,6 +9339,18 @@
           "difficult": 28894,
           "priorR31": "all four push workflows succeeded",
           "generated": "exact generated page SHA-256 d27fb8fd98cf601c8ce7bba6999c0e63fe23eeb96c8b44d456b557cdbf3f16f5",
+          "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
+        }
+      },
+      "acceptance_r33": {
+        "source": "development/M20_ENCOUNTER_R33.md",
+        "status": "isolated finite encounter and automatic recording-presentation rehearsal implemented and locally tested; production blocked",
+        "verification": {
+          "normal": 28962,
+          "medium": 28960,
+          "difficult": 28958,
+          "priorR32": "all four push workflows succeeded",
+          "generated": "exact generated page SHA-256 23d69aad6ef0ba4f1758d860e23bd39c332a59bcc14c062bf160665b5ac8dc01",
           "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
         }
       }
@@ -9503,7 +9516,8 @@
       },
       "evidence": [
         "development/M20_IDENTIFICATION_R31.md",
-        "development/M20_RECOVERY_R32.md"
+        "development/M20_RECOVERY_R32.md",
+        "development/M20_ENCOUNTER_R33.md"
       ],
       "source_reconciliation_r30": {
         "source": "development/M20_EVIDENCE_RECONCILIATION_R30.md",
@@ -9530,6 +9544,18 @@
           "difficult": 28894,
           "priorR31": "all four push workflows succeeded",
           "generated": "exact generated page SHA-256 d27fb8fd98cf601c8ce7bba6999c0e63fe23eeb96c8b44d456b557cdbf3f16f5",
+          "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
+        }
+      },
+      "acceptance_r33": {
+        "source": "development/M20_ENCOUNTER_R33.md",
+        "status": "isolated finite encounter and automatic recording-presentation rehearsal implemented and locally tested; production blocked",
+        "verification": {
+          "normal": 28962,
+          "medium": 28960,
+          "difficult": 28958,
+          "priorR32": "all four push workflows succeeded",
+          "generated": "exact generated page SHA-256 23d69aad6ef0ba4f1758d860e23bd39c332a59bcc14c062bf160665b5ac8dc01",
           "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
         }
       }
@@ -9978,10 +10004,24 @@
         "method": "Scenario review and device playtest",
         "expected": "Declare finite encounter rosters and authorized difficulty variants before activation. Compare alert, retreat, repeat entry and checkpoint reload against roster and committed losses. Reject arbitrary replacements, duplicates and endless waves. Validate designed reinforcements and physical convoy replenishment against WP-01–12 and story precedence."
       },
-      "evidence": [],
+      "evidence": [
+        "development/M20_ENCOUNTER_R33.md"
+      ],
       "source_reconciliation_r30": {
         "source": "development/M20_EVIDENCE_RECONCILIATION_R30.md",
         "status": "recovered source review; proposed acceptance gates only; no status promotion"
+      },
+      "acceptance_r33": {
+        "source": "development/M20_ENCOUNTER_R33.md",
+        "status": "isolated finite encounter and automatic recording-presentation rehearsal implemented and locally tested; production blocked",
+        "verification": {
+          "normal": 28962,
+          "medium": 28960,
+          "difficult": 28958,
+          "priorR32": "all four push workflows succeeded",
+          "generated": "exact generated page SHA-256 23d69aad6ef0ba4f1758d860e23bd39c332a59bcc14c062bf160665b5ac8dc01",
+          "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
+        }
       }
     },
     {
@@ -10973,7 +11013,8 @@
         "development/objectives/m20-entry-evidence.json",
         "development/objectives/m20-travel-evidence.json",
         "development/M20_IDENTIFICATION_R31.md",
-        "development/M20_RECOVERY_R32.md"
+        "development/M20_RECOVERY_R32.md",
+        "development/M20_ENCOUNTER_R33.md"
       ],
       "feature": "Main objective ownership",
       "acceptance": "Given: Active gameplay and cinematic. When: Complete a scene, attempt to untrack, enter/leave cinematic. Then: Exactly one visible main objective in gameplay; advances once; hidden in cinematic. Negative control: Attempt untrack; no disappearing main or duplicate transition. Free-roam and return negative control: current main persists, points to known next step; advance only after authored success; post-handoff next objective restores.",
@@ -11037,6 +11078,18 @@
           "difficult": 28894,
           "priorR31": "all four push workflows succeeded",
           "generated": "exact generated page SHA-256 d27fb8fd98cf601c8ce7bba6999c0e63fe23eeb96c8b44d456b557cdbf3f16f5",
+          "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
+        }
+      },
+      "acceptance_r33": {
+        "source": "development/M20_ENCOUNTER_R33.md",
+        "status": "isolated finite encounter and automatic recording-presentation rehearsal implemented and locally tested; production blocked",
+        "verification": {
+          "normal": 28962,
+          "medium": 28960,
+          "difficult": 28958,
+          "priorR32": "all four push workflows succeeded",
+          "generated": "exact generated page SHA-256 23d69aad6ef0ba4f1758d860e23bd39c332a59bcc14c062bf160665b5ac8dc01",
           "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
         }
       }
@@ -11123,7 +11176,8 @@
         "development/objectives/m20-entry-evidence.json",
         "development/objectives/m20-travel-evidence.json",
         "development/M20_IDENTIFICATION_R31.md",
-        "development/M20_RECOVERY_R32.md"
+        "development/M20_RECOVERY_R32.md",
+        "development/M20_ENCOUNTER_R33.md"
       ],
       "feature": "Journal persistence",
       "acceptance": "Given: Main/side missions at mixed statuses. When: Save, load, advance season, inspect journal. Then: Accepted, priority, completed, notes and clues retain state; no puzzle solutions. Negative control: Unaccepted mission and undiscovered clue absent; no duplicate history.",
@@ -11191,6 +11245,18 @@
           "difficult": 28894,
           "priorR31": "all four push workflows succeeded",
           "generated": "exact generated page SHA-256 d27fb8fd98cf601c8ce7bba6999c0e63fe23eeb96c8b44d456b557cdbf3f16f5",
+          "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
+        }
+      },
+      "acceptance_r33": {
+        "source": "development/M20_ENCOUNTER_R33.md",
+        "status": "isolated finite encounter and automatic recording-presentation rehearsal implemented and locally tested; production blocked",
+        "verification": {
+          "normal": 28962,
+          "medium": 28960,
+          "difficult": 28958,
+          "priorR32": "all four push workflows succeeded",
+          "generated": "exact generated page SHA-256 23d69aad6ef0ba4f1758d860e23bd39c332a59bcc14c062bf160665b5ac8dc01",
           "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
         }
       }
@@ -11328,7 +11394,8 @@
         "development/objectives/m20-entry-evidence.json",
         "development/objectives/m20-travel-evidence.json",
         "development/M20_IDENTIFICATION_R31.md",
-        "development/M20_RECOVERY_R32.md"
+        "development/M20_RECOVERY_R32.md",
+        "development/M20_ENCOUNTER_R33.md"
       ],
       "feature": "Committed-state retention",
       "acceptance": "Given: Secured inventory/progress and unsecured mission evidence. When: Die or be captured before extraction; retry; complete extraction. Then: Committed inventory/resources/clues/objectives/world persist; unsecured mission-critical evidence is reacquired; committed evidence never duplicates. Negative control: Compare committed and unsecured evidence across failure, retry and success.",
@@ -11390,6 +11457,18 @@
           "difficult": 28894,
           "priorR31": "all four push workflows succeeded",
           "generated": "exact generated page SHA-256 d27fb8fd98cf601c8ce7bba6999c0e63fe23eeb96c8b44d456b557cdbf3f16f5",
+          "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
+        }
+      },
+      "acceptance_r33": {
+        "source": "development/M20_ENCOUNTER_R33.md",
+        "status": "isolated finite encounter and automatic recording-presentation rehearsal implemented and locally tested; production blocked",
+        "verification": {
+          "normal": 28962,
+          "medium": 28960,
+          "difficult": 28958,
+          "priorR32": "all four push workflows succeeded",
+          "generated": "exact generated page SHA-256 23d69aad6ef0ba4f1758d860e23bd39c332a59bcc14c062bf160665b5ac8dc01",
           "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
         }
       }
@@ -12162,7 +12241,8 @@
         "development/objectives/m20-entry-evidence.json",
         "development/objectives/m20-travel-evidence.json",
         "development/M20_IDENTIFICATION_R31.md",
-        "development/M20_RECOVERY_R32.md"
+        "development/M20_RECOVERY_R32.md",
+        "development/M20_ENCOUNTER_R33.md"
       ],
       "feature": "Shared geography synchronization",
       "acceptance": "Given: Approved geography revision and both existing map consumers. When: Compare the design atlas and Jack map against the same geographically changed fixture. Then: Same geography revision, routes and landmarks; unchanged approved art unless authorized; player visibility is discovery-gated. Negative control: Stale map revision or independently altered coordinates fails comparison; no future undiscovered locations exposed.",
@@ -12220,6 +12300,18 @@
           "difficult": 28894,
           "priorR31": "all four push workflows succeeded",
           "generated": "exact generated page SHA-256 d27fb8fd98cf601c8ce7bba6999c0e63fe23eeb96c8b44d456b557cdbf3f16f5",
+          "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
+        }
+      },
+      "acceptance_r33": {
+        "source": "development/M20_ENCOUNTER_R33.md",
+        "status": "isolated finite encounter and automatic recording-presentation rehearsal implemented and locally tested; production blocked",
+        "verification": {
+          "normal": 28962,
+          "medium": 28960,
+          "difficult": 28958,
+          "priorR32": "all four push workflows succeeded",
+          "generated": "exact generated page SHA-256 23d69aad6ef0ba4f1758d860e23bd39c332a59bcc14c062bf160665b5ac8dc01",
           "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
         }
       }
@@ -15662,7 +15754,8 @@
         "development/objectives/m20-entry-evidence.json",
         "development/objectives/m20-travel-evidence.json",
         "development/M20_IDENTIFICATION_R31.md",
-        "development/M20_RECOVERY_R32.md"
+        "development/M20_RECOVERY_R32.md",
+        "development/M20_ENCOUNTER_R33.md"
       ],
       "acceptance_r29": {
         "revision": "R29",
@@ -15707,6 +15800,18 @@
           "difficult": 28894,
           "priorR31": "all four push workflows succeeded",
           "generated": "exact generated page SHA-256 d27fb8fd98cf601c8ce7bba6999c0e63fe23eeb96c8b44d456b557cdbf3f16f5",
+          "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
+        }
+      },
+      "acceptance_r33": {
+        "source": "development/M20_ENCOUNTER_R33.md",
+        "status": "isolated finite encounter and automatic recording-presentation rehearsal implemented and locally tested; production blocked",
+        "verification": {
+          "normal": 28962,
+          "medium": 28960,
+          "difficult": 28958,
+          "priorR32": "all four push workflows succeeded",
+          "generated": "exact generated page SHA-256 23d69aad6ef0ba4f1758d860e23bd39c332a59bcc14c062bf160665b5ac8dc01",
           "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
         }
       }

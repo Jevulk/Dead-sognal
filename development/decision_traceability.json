@@ -2596,6 +2596,24 @@
           "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
         },
         "scope": "After R31 sample record match; ordered local staged approach, physical plate/seal confirmation, custody, local vehicle approach, parking and connection readiness without opening video. Existing Refuge anchor preserved; no canonical exact pickup, route, times, final dialogue, geographic edits, evidence revelation, combat or final acting. No expenditure."
+      },
+      "verification_r33": {
+        "revision": "R33",
+        "status": "isolated finite encounter and automatic recording-presentation rehearsal implemented and locally tested; production blocked",
+        "source": "development/M20_ENCOUNTER_R33.md",
+        "implementation": "development/objectives/m20-encounter.js",
+        "entry": "development/m20-entry/index.html",
+        "tests": "development/m19-continuity/test.cjs",
+        "approval": "Owner authorized development of established Against All Odds sequence; new fixture opposition count, abstract balance, trigger and draft dialogue are working design choices, not final canon approvals.",
+        "verification": {
+          "normal": 28962,
+          "medium": 28960,
+          "difficult": 28958,
+          "priorR32": "all four push workflows succeeded",
+          "generated": "exact generated page SHA-256 23d69aad6ef0ba4f1758d860e23bd39c332a59bcc14c062bf160665b5ac8dc01",
+          "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
+        },
+        "scope": "After R32 recorder readiness: finite abstract encounter; degradable cover, ordinary opposition and meaningful hindrance; same previously hostile machine reverses, reserved machine defeats and permanent failure; automatic timed text transcript and skip carry clue; reflection before Breaker/Responder; existing Mercer residence destination after completion. No actual video, final machine model, real-time combat, new facility clue, geographic change, final dialogue, scene time or costs."
       }
     },
     {
@@ -2716,6 +2734,24 @@
           "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
         },
         "scope": "After R31 sample record match; ordered local staged approach, physical plate/seal confirmation, custody, local vehicle approach, parking and connection readiness without opening video. Existing Refuge anchor preserved; no canonical exact pickup, route, times, final dialogue, geographic edits, evidence revelation, combat or final acting. No expenditure."
+      },
+      "verification_r33": {
+        "revision": "R33",
+        "status": "isolated finite encounter and automatic recording-presentation rehearsal implemented and locally tested; production blocked",
+        "source": "development/M20_ENCOUNTER_R33.md",
+        "implementation": "development/objectives/m20-encounter.js",
+        "entry": "development/m20-entry/index.html",
+        "tests": "development/m19-continuity/test.cjs",
+        "approval": "Owner authorized development of established Against All Odds sequence; new fixture opposition count, abstract balance, trigger and draft dialogue are working design choices, not final canon approvals.",
+        "verification": {
+          "normal": 28962,
+          "medium": 28960,
+          "difficult": 28958,
+          "priorR32": "all four push workflows succeeded",
+          "generated": "exact generated page SHA-256 23d69aad6ef0ba4f1758d860e23bd39c332a59bcc14c062bf160665b5ac8dc01",
+          "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
+        },
+        "scope": "After R32 recorder readiness: finite abstract encounter; degradable cover, ordinary opposition and meaningful hindrance; same previously hostile machine reverses, reserved machine defeats and permanent failure; automatic timed text transcript and skip carry clue; reflection before Breaker/Responder; existing Mercer residence destination after completion. No actual video, final machine model, real-time combat, new facility clue, geographic change, final dialogue, scene time or costs."
       }
     },
     {
@@ -2876,6 +2912,24 @@
           "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
         },
         "scope": "After R31 sample record match; ordered local staged approach, physical plate/seal confirmation, custody, local vehicle approach, parking and connection readiness without opening video. Existing Refuge anchor preserved; no canonical exact pickup, route, times, final dialogue, geographic edits, evidence revelation, combat or final acting. No expenditure."
+      },
+      "verification_r33": {
+        "revision": "R33",
+        "status": "isolated finite encounter and automatic recording-presentation rehearsal implemented and locally tested; production blocked",
+        "source": "development/M20_ENCOUNTER_R33.md",
+        "implementation": "development/objectives/m20-encounter.js",
+        "entry": "development/m20-entry/index.html",
+        "tests": "development/m19-continuity/test.cjs",
+        "approval": "Owner authorized development of established Against All Odds sequence; new fixture opposition count, abstract balance, trigger and draft dialogue are working design choices, not final canon approvals.",
+        "verification": {
+          "normal": 28962,
+          "medium": 28960,
+          "difficult": 28958,
+          "priorR32": "all four push workflows succeeded",
+          "generated": "exact generated page SHA-256 23d69aad6ef0ba4f1758d860e23bd39c332a59bcc14c062bf160665b5ac8dc01",
+          "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
+        },
+        "scope": "After R32 recorder readiness: finite abstract encounter; degradable cover, ordinary opposition and meaningful hindrance; same previously hostile machine reverses, reserved machine defeats and permanent failure; automatic timed text transcript and skip carry clue; reflection before Breaker/Responder; existing Mercer residence destination after completion. No actual video, final machine model, real-time combat, new facility clue, geographic change, final dialogue, scene time or costs."
       }
     }
   ],

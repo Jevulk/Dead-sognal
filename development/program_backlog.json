@@ -409,6 +409,18 @@
           "generated": "exact generated page SHA-256 d27fb8fd98cf601c8ce7bba6999c0e63fe23eeb96c8b44d456b557cdbf3f16f5",
           "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
         }
+      },
+      "acceptance_r33": {
+        "source": "development/M20_ENCOUNTER_R33.md",
+        "status": "isolated finite encounter and automatic recording-presentation rehearsal implemented and locally tested; production blocked",
+        "verification": {
+          "normal": 28962,
+          "medium": 28960,
+          "difficult": 28958,
+          "priorR32": "all four push workflows succeeded",
+          "generated": "exact generated page SHA-256 23d69aad6ef0ba4f1758d860e23bd39c332a59bcc14c062bf160665b5ac8dc01",
+          "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
+        }
       }
     },
     {
@@ -508,6 +520,18 @@
           "difficult": 28894,
           "priorR31": "all four push workflows succeeded",
           "generated": "exact generated page SHA-256 d27fb8fd98cf601c8ce7bba6999c0e63fe23eeb96c8b44d456b557cdbf3f16f5",
+          "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
+        }
+      },
+      "acceptance_r33": {
+        "source": "development/M20_ENCOUNTER_R33.md",
+        "status": "isolated finite encounter and automatic recording-presentation rehearsal implemented and locally tested; production blocked",
+        "verification": {
+          "normal": 28962,
+          "medium": 28960,
+          "difficult": 28958,
+          "priorR32": "all four push workflows succeeded",
+          "generated": "exact generated page SHA-256 23d69aad6ef0ba4f1758d860e23bd39c332a59bcc14c062bf160665b5ac8dc01",
           "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
         }
       }
@@ -716,6 +740,18 @@
       "source_reconciliation_r30": {
         "source": "development/M20_EVIDENCE_RECONCILIATION_R30.md",
         "status": "design source review completed; creative approval and implementation pending"
+      },
+      "acceptance_r33": {
+        "source": "development/M20_ENCOUNTER_R33.md",
+        "status": "isolated finite encounter and automatic recording-presentation rehearsal implemented and locally tested; production blocked",
+        "verification": {
+          "normal": 28962,
+          "medium": 28960,
+          "difficult": 28958,
+          "priorR32": "all four push workflows succeeded",
+          "generated": "exact generated page SHA-256 23d69aad6ef0ba4f1758d860e23bd39c332a59bcc14c062bf160665b5ac8dc01",
+          "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
+        }
       }
     },
     {
@@ -1854,6 +1890,18 @@
           "generated": "exact generated page SHA-256 d27fb8fd98cf601c8ce7bba6999c0e63fe23eeb96c8b44d456b557cdbf3f16f5",
           "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
         }
+      },
+      "acceptance_r33": {
+        "source": "development/M20_ENCOUNTER_R33.md",
+        "status": "isolated finite encounter and automatic recording-presentation rehearsal implemented and locally tested; production blocked",
+        "verification": {
+          "normal": 28962,
+          "medium": 28960,
+          "difficult": 28958,
+          "priorR32": "all four push workflows succeeded",
+          "generated": "exact generated page SHA-256 23d69aad6ef0ba4f1758d860e23bd39c332a59bcc14c062bf160665b5ac8dc01",
+          "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
+        }
       }
     },
     {
@@ -2094,6 +2142,18 @@
           "difficult": 28894,
           "priorR31": "all four push workflows succeeded",
           "generated": "exact generated page SHA-256 d27fb8fd98cf601c8ce7bba6999c0e63fe23eeb96c8b44d456b557cdbf3f16f5",
+          "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
+        }
+      },
+      "acceptance_r33": {
+        "source": "development/M20_ENCOUNTER_R33.md",
+        "status": "isolated finite encounter and automatic recording-presentation rehearsal implemented and locally tested; production blocked",
+        "verification": {
+          "normal": 28962,
+          "medium": 28960,
+          "difficult": 28958,
+          "priorR32": "all four push workflows succeeded",
+          "generated": "exact generated page SHA-256 23d69aad6ef0ba4f1758d860e23bd39c332a59bcc14c062bf160665b5ac8dc01",
           "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
         }
       }
@@ -2399,6 +2459,18 @@
           "generated": "exact generated page SHA-256 d27fb8fd98cf601c8ce7bba6999c0e63fe23eeb96c8b44d456b557cdbf3f16f5",
           "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
         }
+      },
+      "acceptance_r33": {
+        "source": "development/M20_ENCOUNTER_R33.md",
+        "status": "isolated finite encounter and automatic recording-presentation rehearsal implemented and locally tested; production blocked",
+        "verification": {
+          "normal": 28962,
+          "medium": 28960,
+          "difficult": 28958,
+          "priorR32": "all four push workflows succeeded",
+          "generated": "exact generated page SHA-256 23d69aad6ef0ba4f1758d860e23bd39c332a59bcc14c062bf160665b5ac8dc01",
+          "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
+        }
       }
     },
     {
@@ -2496,6 +2568,18 @@
           "difficult": 28894,
           "priorR31": "all four push workflows succeeded",
           "generated": "exact generated page SHA-256 d27fb8fd98cf601c8ce7bba6999c0e63fe23eeb96c8b44d456b557cdbf3f16f5",
+          "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
+        }
+      },
+      "acceptance_r33": {
+        "source": "development/M20_ENCOUNTER_R33.md",
+        "status": "isolated finite encounter and automatic recording-presentation rehearsal implemented and locally tested; production blocked",
+        "verification": {
+          "normal": 28962,
+          "medium": 28960,
+          "difficult": 28958,
+          "priorR32": "all four push workflows succeeded",
+          "generated": "exact generated page SHA-256 23d69aad6ef0ba4f1758d860e23bd39c332a59bcc14c062bf160665b5ac8dc01",
           "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
         }
       }
@@ -3750,6 +3834,18 @@
           "difficult": 28894,
           "priorR31": "all four push workflows succeeded",
           "generated": "exact generated page SHA-256 d27fb8fd98cf601c8ce7bba6999c0e63fe23eeb96c8b44d456b557cdbf3f16f5",
+          "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
+        }
+      },
+      "acceptance_r33": {
+        "source": "development/M20_ENCOUNTER_R33.md",
+        "status": "isolated finite encounter and automatic recording-presentation rehearsal implemented and locally tested; production blocked",
+        "verification": {
+          "normal": 28962,
+          "medium": 28960,
+          "difficult": 28958,
+          "priorR32": "all four push workflows succeeded",
+          "generated": "exact generated page SHA-256 23d69aad6ef0ba4f1758d860e23bd39c332a59bcc14c062bf160665b5ac8dc01",
           "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
         }
       }
@@ -5095,6 +5191,18 @@
           "difficult": 28894,
           "priorR31": "all four push workflows succeeded",
           "generated": "exact generated page SHA-256 d27fb8fd98cf601c8ce7bba6999c0e63fe23eeb96c8b44d456b557cdbf3f16f5",
+          "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
+        }
+      },
+      "acceptance_r33": {
+        "source": "development/M20_ENCOUNTER_R33.md",
+        "status": "isolated finite encounter and automatic recording-presentation rehearsal implemented and locally tested; production blocked",
+        "verification": {
+          "normal": 28962,
+          "medium": 28960,
+          "difficult": 28958,
+          "priorR32": "all four push workflows succeeded",
+          "generated": "exact generated page SHA-256 23d69aad6ef0ba4f1758d860e23bd39c332a59bcc14c062bf160665b5ac8dc01",
           "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
         }
       }
