@@ -167,4 +167,30 @@ for(let i=1;i<budget;i++){eq(t.hint(testMode)!==null,true);eq(state().terminal.h
 eq(t.hint(testMode),null);eq(nodes.get('boyHint').disabled,true);eq(state().hintNotes.length,budget);eq(nodes.get('hintText').textContent,state().hintNotes.join('\\n'));eq(state().terminal.cells.every(x=>x===null),true);
 testClock=1000.1;const ts=testClock;eq(t.powerTerminal(),true);t.powerTick(ts+279);eq(t.contactState().gripped,false);t.powerTick(ts+280);eq(t.contactState().gripped,true);t.powerTick(ts+420);eq(t.contactState().throwing,true);t.powerTick(ts+559);eq(state().terminal.result,'off');t.powerTick(ts+560);eq(state().terminal.result,'red');eq(t.hint(testMode),null);t.powerTick(ts+800);eq(t.powerBusy(),false);testClock=0;eq(completePower(),true);eq(state().terminal.result,'off');
 `);
+
+// R22m: early-arrival blocking, actual NPC paths, and checkpoint-safe closing.
+replace("go(...t.positions.plaque);eq(state().notice,true);t.action();finish();", `
+function finishArrival(status,names){
+ const before=t.presenceState().resyncs;let prior=t.presenceState(),frames=0;
+ while(!status().ready&&frames++<1500){t.presenceTick(.05);const now=t.presenceState();for(let name of names){const p=prior.actors[name].pos,q=now.actors[name].pos;eq(t.walkable(...q),true);eq(Math.hypot(q[0]-p[0],q[1]-p[1])<=.0626,true)}prior=now;}
+ eq(status().ready,true);eq(t.presenceState().resyncs,before);return frames;
+}
+go(...t.positions.plaque);eq(state().notice,true);eq(t.plaqueStatus().ready,false);eq(nodes.get('action').disabled,true);let resyncClosing=t.presenceState().resyncs;t.action();eq(state().dialogue,null);eq(state().farTag,false);
+const plaqueFrames=finishArrival(t.plaqueStatus,['Worker B']);eq(nodes.get('action').disabled,false);t.action();eq(state().dialogue.id,'far');eq(t.presenceState().resyncs,resyncClosing);go(216,-11.2);let farIndex=state().dialogue.index;t.action();eq(state().dialogue.index,farIndex);go(...t.positions.plaque);finish();
+`);
+replace("eq(state().carrier,false);finish();eq(state().link,true);", `
+eq(state().carrier,false);eq(t.relayStatus().ready,false);let ackIndex=state().dialogue.index;t.action();eq(state().dialogue.index,ackIndex);eq(state().link,false);
+const relayFrames=finishArrival(t.relayStatus,['Worker B']);go(219,-11.2);t.action();eq(state().dialogue.index,ackIndex);go(...t.positions.relay);finish();eq(state().link,true);
+`);
+replace("t.death('Jack');t.restore();eq(state().link,true);eq(state().terminal.found.length,9);go(...t.positions.forecourt);t.action();", `
+const departure=t.presenceState();t.death('Jack');t.restore();eq(state().link,true);eq(state().terminal.found.length,9);eq(t.forecourtStatus().ready,false);
+for(const n of ['Walter','Eli','Worker A'])eq(JSON.stringify(t.presenceState().actors[n].pos),JSON.stringify(departure.actors[n].pos));go(...t.positions.forecourt);eq(t.forecourtStatus().ready,false);eq(nodes.get('action').disabled,true);t.action();eq(state().dialogue,null);eq(state().supply,false);
+for(let i=0;i<10;i++)t.presenceTick(.05);eq(t.forecourtStatus().ready,false);t.death('Eli');t.restore();eq(state().link,true);eq(t.forecourtStatus().ready,false);eq(state().supply,false);go(...t.positions.forecourt);
+const courtFrames=finishArrival(t.forecourtStatus,['Walter','Eli','Worker A']);eq(nodes.get('action').disabled,false);t.action();eq(state().dialogue.id,'supplies');eq(t.presenceState().resyncs,resyncClosing);
+`);
+replace("eq(state().dialogue.id,'farewell');eq(state().completed,false);finish();", `
+eq(state().dialogue.id,'farewell');eq(state().completed,false);eq(t.forecourtStatus().ready,true);
+while(state().dialogue&&state().line!=='Eli: You coming back?')t.action();
+eq(state().line,'Eli: You coming back?');t.presenceTick(.05);eq(t.presenceState().jack.dialogueFocus,'Eli');t.action();eq(state().line,'Jack: I will.');t.presenceTick(.05);eq(t.presenceState().jack.dialogueFocus,'Eli');let farewellIndex=state().dialogue.index;go(-58,-15);t.action();eq(state().dialogue.index,farewellIndex);go(...t.positions.forecourt);finish();eq(t.presenceState().resyncs,resyncClosing);console.log('Closing arrival samples '+plaqueFrames+' plaque / '+relayFrames+' relay / '+courtFrames+' forecourt');
+`);
 const file=path.join(__dirname,'test.cjs'),m=new Module(file,module);m.filename=file;m.paths=module.paths;m._compile(source,file);

@@ -1,7 +1,7 @@
 const {test,expect}=require('@playwright/test');
 const data=require('../development/m19-terminal/terminal.json'),engine=require('../development/m19-terminal/engine.js')(data);
 const solution=engine.solve(); // test-only independent solver; never in the player-facing interface.
-test('M19 R22l latest prototype: real controls, native browser canvas, complete mission state and map parity',async({page})=>{
+test('M19 R22m latest prototype: real controls, native browser canvas, complete mission state and map parity',async({page})=>{
  test.setTimeout(90000);
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto('/development/m19-continuity/index.html');
@@ -55,7 +55,8 @@ test('M19 R22l latest prototype: real controls, native browser canvas, complete 
   const t=window.m19test,{go,finish,assert}=window.__m19Acceptance;
   const contact=(fn,...args)=>{assert(fn(...args),'contact rejected');const m=t.contactState();assert(m,'missing contact');if(m.kind==='rotate'&&m.binding.clip)assert([0,375,700,1042,1500].some(ms=>Math.abs(t.skeletalSample(ms).postureOffsetDegrees)>0),'refined baseline turn');if(m.kind==='rotate'&&!m.binding.clip)assert(t.skeletalSample(500)===null,'unsupported angle stays fallback');t.powerTick(m.start+2000);assert(!t.powerBusy(),'contact not released')};
   const pickup=p=>{go(...p.xy);const n=t.state().terminal.found.length;t.action();const m=t.contactState();assert(m?.kind==='pickup'&&m.payload.id===p.id,'pickup started');t.powerTick(m.start+280);assert(t.state().terminal.found.length===n,'no precontact inventory');t.powerTick(m.start+650);assert(t.state().terminal.found.length===n+1,'pickup committed');t.powerTick(m.start+950);assert(!t.powerBusy(),'pickup released')};for(let p of t.tokenProps.filter(p=>p.bank==='near'))pickup(p)
-  go(...t.positions.plaque);t.action();finish();assert(t.state().farTag&&t.mapPresentation().local==='terminal','local discovery gate');
+  const waitPresence=(status,name)=>{const resync=t.presenceState().resyncs;for(let i=0;i<1500&&!status().ready;i++)t.presenceTick(.05);assert(status().ready,name+' arrival');assert(t.presenceState().resyncs===resync,name+' no resync')};
+  go(...t.positions.plaque);if(!t.plaqueStatus().ready){t.action();assert(!t.state().dialogue,'plaque waits for Worker B')}waitPresence(t.plaqueStatus,'plaque');t.action();finish();assert(t.state().farTag&&t.mapPresentation().local==='terminal','local discovery gate');
   for(let p of t.tokenProps.filter(p=>p.bank==='far'))pickup(p)
   assert(t.state().terminal.found.length===9,'token collection');go(...t.positions.relay);
   assert(t.state().hintMode==='difficult'&&document.querySelector('#difficulty').disabled,'difficulty locked');
@@ -77,11 +78,11 @@ test('M19 R22l latest prototype: real controls, native browser canvas, complete 
    for(let j=0;j<r;j++)contact(t.rotateToken)
   }
   assert(t.state().terminal.result==='off','no unpowered validation');contact(t.powerTerminal);assert(t.state().terminal.result==='green'&&t.ringState()==='search'&&!t.state().link,'green not acknowledged');
-  finish();assert(t.state().link&&t.ringState()==='hidden','both bank ack');
+  if(!t.relayStatus().ready){const idx=t.state().dialogue.index;t.action();assert(t.state().dialogue.index===idx&&!t.state().link,'ack waits for Worker B')}waitPresence(t.relayStatus,'relay');finish();assert(t.state().link&&t.ringState()==='hidden','both bank ack');
   t.death('Jack');t.restore();assert(t.state().link&&t.state().terminal.found.length===9,'post-link recovery');
-  go(...t.positions.forecourt);t.action();finish();assert(t.state().supply,'supply coordination');
+  go(...t.positions.forecourt);if(!t.forecourtStatus().ready){t.action();assert(!t.state().dialogue&&!t.state().supply,'forecourt waits for group')}waitPresence(t.forecourtStatus,'forecourt');t.action();finish();assert(t.state().supply,'supply coordination');
   const carrierPremature=t.state().carrier;assert(!carrierPremature,'no carrier before message');
-  t.action();assert(t.state().carrier&&t.state().carrierJournal.source==='Refuge','carrier message gate');finish();assert(t.state().completed&&!t.state().committed,'farewell');
+  t.action();assert(t.state().carrier&&t.state().carrierJournal.source==='Refuge','carrier message gate');while(t.state().dialogue&&t.state().line!=='Eli: You coming back?')t.action();assert(t.state().line==='Eli: You coming back?','farewell beat');t.presenceTick(.05);assert(t.presenceState().jack.dialogueFocus==='Eli','Jack faces Eli');finish();assert(t.state().completed&&!t.state().committed,'farewell');
   return {done:t.state().stage,carrierPremature,ring:t.ringState(),history:t.state().history};
  },solution[0]);
  expect(result.done).toBe('done');expect(result.ring).toBe('hidden');

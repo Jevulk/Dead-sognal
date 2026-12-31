@@ -2278,6 +2278,11 @@
           "component": "R22l timing repair and difficulty/hint policy",
           "location": "development/m19-continuity/hint-timing-evidence.json",
           "status": "prior mobile defect reproduced; fix independently tested in isolated prototype; new browser and production pending"
+        },
+        {
+          "component": "R22m closing arrival and checkpoint continuity",
+          "location": "development/m19-continuity/closing-presence-evidence.json",
+          "status": "isolated prototype tested; existing approval preserved; production pending"
         }
       ],
       "contradictions": [

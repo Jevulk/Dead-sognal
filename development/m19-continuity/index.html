@@ -289,8 +289,7 @@ function createPresence(g,walkable){
  const speaker=s=>{let raw=s.line||'';let m=raw.match(/^(Walter|Eli|Worker A|Worker B|Jack)(?:\s*\([^)]*\))?:/);return m?m[1]:null};
  function syncDialogue(s){
   const id=s.dialogue?.id||null;if(id===scene)return;scene=id;
-  let required=id==='far'||id==='ack'?['Worker B']:['supplies','farewell'].includes(id)?['Walter','Eli','Worker A']:[];
-  for(let name of required){let c=actors[name];if(dist(c.pos,c.goal)>.02){c.pos=[...c.goal];c.route=[];c.index=0;c.speed=0;resyncs++}}
+  // Scene transitions no longer teleport participants; action gates wait for local arrival.
  }
  function tick(s,dt,contact=false){
   if(!stage)reset(s);if(s.failed){for(let c of Object.values(actors)){c.speed=0;c.mode='frozen'}jack.speed=0;jack.mode='frozen';return}
@@ -324,6 +323,14 @@ function createPresence(g,walkable){
   jack.speed=dt>0?Math.min(4,d/dt):0;jack.weight+=(Math.min(1,jack.speed/1.3)-jack.weight)*Math.min(1,dt*9);
   jack.phase=(jack.phase+dt*jack.speed*4)%(2*Math.PI);lastJack=j;
   jack.mode=contact?'interact':jack.weight>.10?'walk':s.dialogue?'listen':'idle';
+  jack.dialogueFocus=null;
+  if(!contact&&s.dialogue&&['far','ack','supplies','farewell'].includes(s.dialogue.id)&&jack.weight<=.10){
+   const lines=sceneLines(s.dialogue.id);
+   let focus=speaking;
+   if(focus==='Jack'){for(let i=s.dialogue.index-1;i>=0;i--){const m=lines[i].match(/^(Walter|Eli|Worker A|Worker B):/);if(m){focus=m[1];break}}}
+   const c=actors[focus];
+   if(c&&dist(c.pos,j)<3&&!/[(](?:local link test|restored test link|link test)[)]/.test(s.line||'')){jack.dialogueFocus=focus;jack.heading=Math.atan2(c.pos[1]-j[1],c.pos[0]-j[0]);}
+  }
  }
  const arrived=(name,goal,roomId)=>{
    const c=actors[name],room=g.rooms.find(r=>r.id===roomId);
@@ -335,12 +342,22 @@ function createPresence(g,walkable){
   const status={Walter:arrived('Walter',shelter.Walter,'E2'),Eli:arrived('Eli',shelter.Eli,'E2'),'Worker A':arrived('Worker A',shelter['Worker A'],'E2'),'Worker B':arrived('Worker B',wB.home,'DV')};
   return {...status,ready:Object.values(status).every(Boolean)};
  }
- function snapshot(){return JSON.parse(JSON.stringify({actors,jack,time,resyncs}))}
+ function snapshot(){return JSON.parse(JSON.stringify({actors,jack,time,resyncs,stage,scene,pointProgress}))}
+ function restoreSnapshot(saved,s){
+  if(!saved){reset(s);return;}
+  const p=JSON.parse(JSON.stringify(saved));actors=p.actors;jack=p.jack;time=p.time;resyncs=p.resyncs;stage=p.stage;scene=p.scene;pointProgress=p.pointProgress;lastJack=[s.pos.x,s.pos.y];
+ }
+ function plaqueStatus(){return {ready:arrived('Worker B',wB.plaque,'D')}}
+ function relayStatus(){return {ready:arrived('Worker B',wB.relay,'D')}}
+ function forecourtStatus(){
+  const status={Walter:arrived('Walter',forecourt.Walter,'A'),Eli:arrived('Eli',forecourt.Eli,'A'),'Worker A':arrived('Worker A',forecourt['Worker A'],'A')};
+  return {...status,ready:Object.values(status).every(Boolean)};
+ }
  function workshopStatus(){
   const status={Walter:arrived('Walter',workshop.Walter,'B'),Eli:arrived('Eli',workshop.Eli,'B'),'Worker A':arrived('Worker A',a.worker_A,'A')};
   return {...status,ready:status.Walter&&status.Eli};
  }
- return {reset,tick,snapshot,paths,shelterStatus,workshopStatus,clueProgress:()=>pointProgress/.45}
+ return {reset,tick,snapshot,restoreSnapshot,paths,shelterStatus,workshopStatus,plaqueStatus,relayStatus,forecourtStatus,clueProgress:()=>pointProgress/.45}
 }
 function presenceMix(g,s){
  if(s.stage==='home'||s.failed||s.completed)return {water:0,machine:0};
@@ -419,7 +436,7 @@ if(typeof module!=='undefined')module.exports={createZoneAudio,drawLivingEnviron
 const presence=createPresence(geometry,metricWalkable);
 const tokenProps=schematicTokenProps.map(t=>({...t,xy:geometry.props.find(p=>p.id===t.id).xy}));
 function reset(){return {stage:'home',pos:{x:spots.entry[0],y:spots.entry[1]},committed:false,watcher:true,enemy:[true,true,true],protected:{Jack:true,Walter:true,Eli:true},tag:false,cluePresented:false,farTag:false,link:false,supply:false,carrier:false,carrierJournal:null,eliHistory:"unknown",workerBriefed:false,completed:false,failed:false,history:[],line:'Incoming radio call from Walter.',warningIndex:0,encounterElapsed:null,watcherDestroyedBy:null,dialogue:null,localTest:false,repair:false,terminal:te.fresh(),selected:null,notice:false,mapView:"Jack’s map",hintMode:"normal",hintNotes:[]}}
-let s=reset(), checkpoint=null, speech=false,timer=0;presence.reset(s);
+let s=reset(), checkpoint=null,checkpointPresence=null, speech=false,timer=0;presence.reset(s);
 const zoneAudio=createZoneAudio(path=>new Audio(path),$('environmentSound'));
 let postbattle=null,view3D=false,last3D=0;
 if(typeof createPostbattleRenderer==="function"&&typeof M19_3D_ASSET!=="undefined")postbattle=createPostbattleRenderer(M19_3D_ASSET, $("postbattleCanvas").getContext("2d"));
@@ -431,9 +448,9 @@ Object.assign(scenes,{"recognized": ["Eli: Jack?", "Jack: Look at you.", "Eli: I
 const objectives={home:'Answer Walter’s radio call',travel:'Meet Walter at Hawthorne Dam',talk:'Inspect the dam with Walter',warning:'Protect Walter and Eli',combat:'Protect Walter and Eli',after:'Protect Walter and Eli',tag:'Protect Walter and Eli',cross:'Repair Dam Communications',puzzle:'Repair Dam Communications',ack:'Repair Dam Communications',return:'Return to the near-bank forecourt',farewell:'Confirm the medical transport lead and say goodbye',done:'Mission complete · Follow the medical transport lead',failed:'Mission failed'};
 const copy=x=>JSON.parse(JSON.stringify(x));
 function say(v){s.line=v;s.history.push(v);if(speech&&window.speechSynthesis){speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(v);u.rate=v.startsWith('WATCHER')?.86:.97;u.pitch=v.startsWith('WATCHER')?.72:1;speechSynthesis.speak(u)}}
-function save(){checkpoint=copy(s)}
+function save(){checkpoint=copy(s);checkpointPresence=presence.snapshot()}
 function fail(reason){if(s.completed||s.failed)return;powerMotion=null;s.failed=true;s.stage='failed';say('Mission failed — '+reason);update()}
-function restore(){powerMotion=null;if(!checkpoint)return;s=copy(checkpoint);presence.reset(s);if(postbattle)postbattle.reset();view3D=false;timer=0;speechSynthesisSafe();update()}
+function restore(){powerMotion=null;if(!checkpoint)return;s=copy(checkpoint);if(['cross','puzzle','ack','return','farewell','done'].includes(s.stage))presence.restoreSnapshot(checkpointPresence,s);else presence.reset(s);if(postbattle)postbattle.reset();view3D=false;timer=0;speechSynthesisSafe();update()}
 function speechSynthesisSafe(){if(window.speechSynthesis)speechSynthesis.cancel()}
 const near=(p,r=30)=>metricNear(s.pos,p,r);
 function walkable(x,y){return metricWalkable(x,y)}
@@ -451,7 +468,7 @@ function move(dx,dy){
   s.pos={x,y};
  }
  if(s.repair&&s.pos.x>=0&&!s.notice&&countBank('near')<4){s.notice=true;say('Near-bank pieces remain. You can return for them before powering the terminal.')}
- if(s.repair||['after','tag'].includes(s.stage))updateInteraction();if(postbattle&&(view3D||s.stage==='after'))sync3D();
+ if(s.repair||['after','tag','return','farewell'].includes(s.stage))updateInteraction();if(postbattle&&(view3D||s.stage==='after'))sync3D();
 }
 function currentTarget(){switch(s.stage){case'travel':case'talk':case'tag':return spots.walter;case'combat':{let i=s.enemy.findIndex(Boolean);return i<0?spots.shelter:groundContact(i,s.encounterElapsed)}case'after':return spots.shelter;case'cross':return null;case'puzzle':case'ack':return mapPresentation().local==='terminal'?spots.relay:null;case'return':case'farewell':return spots.forecourt;default:return null}}
 function sceneLines(id){if(id==='supplies'&&s.eliHistory==='helped')return [scenes.supplies[0],"Eli: When we met, my mom was scared. I was too.","Eli: I never said thank you.","Jack: You were eight. You didn't have to.","Eli: I know. I just wanted to.",...scenes.supplies.slice(2)];return scenes[id]}
@@ -459,6 +476,10 @@ function setEliHistory(v){if(s.committed||!['home','travel'].includes(s.stage)||
 function beginDialogue(id,next){s.dialogue={id,index:0,next};say(sceneLines(id)[0]);if(id==='farewell'){s.carrier=true;s.carrierJournal={source:'Refuge',status:'authored medical transport reference received',identifier:null,destination:null};save()}}
 function sceneActionBlocked(){
  if(s.stage==='after')return !near(spots.shelter);
+ if(s.stage==='cross'&&s.dialogue?.id==='far')return !near(spots.plaque,13)||!presence.plaqueStatus().ready;
+ if(s.stage==='cross'&&near(spots.plaque,13)&&!nearbyProp())return !presence.plaqueStatus().ready;
+ if(s.stage==='ack')return !near(spots.relay,13)||!presence.relayStatus().ready;
+ if(['return','farewell'].includes(s.stage))return !near(spots.forecourt)||!presence.forecourtStatus().ready;
  if(s.stage==='tag')return !near(spots.walter)||!presence.workshopStatus().ready||(s.dialogue?.id==='bench'&&s.dialogue.index===1&&presence.clueProgress()<1);
  return false;
 }
@@ -469,6 +490,12 @@ function sceneActionLabel(){
   if(s.dialogue?.id==='bench'&&s.dialogue.index===1&&presence.clueProgress()<1)return 'Eli is showing the station tag';
  }
  if(s.stage==='after'&&!near(spots.shelter))return 'Return to the shelter';
+ if(s.stage==='cross'&&s.dialogue?.id==='far'&&!near(spots.plaque,13))return 'Return to the relay plaque';
+ if(s.stage==='cross'&&near(spots.plaque,13)&&!nearbyProp()&&!presence.plaqueStatus().ready)return 'Worker B is approaching the plaque';
+ if(s.stage==='ack'&&!near(spots.relay,13))return 'Return to the relay';
+ if(s.stage==='ack'&&!presence.relayStatus().ready)return 'Worker B is approaching the relay';
+ if(['return','farewell'].includes(s.stage)&&!near(spots.forecourt))return 'Return to the near-bank forecourt';
+ if(['return','farewell'].includes(s.stage)&&!presence.forecourtStatus().ready)return 'Walter, Eli and the worker are gathering';
  return null;
 }
 function advanceDialogue(){const d=s.dialogue; if(!d||sceneActionBlocked())return;
@@ -493,7 +520,7 @@ case'talk':if(near(spots.walter)){beginDialogue('inspection','warning')}break;
 case'combat':{let i=roster.findIndex((e,i)=>s.enemy[i]&&near(groundContact(i,s.encounterElapsed),45));if(i>=0){s.enemy[i]=false;say(roster[i].name+' neutralized (abstract interaction test).');if(!s.enemy.some(Boolean)&&!settleProtection()){say('Ground threats cleared. Confirming everyone has reached shelter.')}}break}
 case'after':if(protectionStatus().ready&&near(spots.shelter)){beginDialogue('postbattle','tag')}break;
 case'tag':if(near(spots.walter)&&presence.workshopStatus().ready){beginDialogue('bench','cross')}break;
-case'cross':if(near(spots.plaque,13)){beginDialogue('far','puzzle')}break;case'puzzle':break;
+case'cross':if(near(spots.plaque,13)&&presence.plaqueStatus().ready){beginDialogue('far','puzzle')}break;case'puzzle':break;
 case'return':if(near(spots.forecourt)&&s.link){beginDialogue('supplies','farewell')}break;
 case'farewell':if(near(spots.forecourt)&&s.link&&s.supply&&Object.values(s.protected).every(Boolean)){beginDialogue('farewell','done')}break}update()}
 function countBank(bank){return tokenProps.filter(t=>t.bank===bank&&s.terminal.found.includes(t.id)).length}
@@ -562,7 +589,7 @@ $('green').classList.toggle('on',s.terminal.result==='green');$('red').classList
 $('terminalFeedback').textContent=busy?(powerMotion.detent?'Releasing contact…':powerMotion.gripped?'Holding contact…':({pickup:'Recovering token…',place:'Positioning token…',rotate:'Reaching to rotate…',remove:'Reaching to remove…',power:'Reaching for switch…'}[powerMotion.kind])):s.terminal.result==='green'?'GREEN — awaiting both-bank acknowledgement':s.terminal.result==='red'?'RED — connection unsuccessful; power off and retry':'Power off · '+s.terminal.found.length+'/9 recovered'}
 let lastInteraction='';
 function pickupLabel(){return powerMotion?.kind==='pickup'?'Recovering token…':null}
-function updateInteraction(){let t=nearbyProp(),key=[s.stage,!!s.dialogue,t?.id,canOperate(),near(spots.relay,13),sceneActionBlocked(),sceneActionLabel(),pickupLabel()].join('|');if(key===lastInteraction)return;lastInteraction=key;renderTerminal();$('action').disabled=s.failed||s.completed||s.stage==='warning'||s.stage==='combat'&&!s.enemy.some(Boolean)||sceneActionBlocked()||!!pickupLabel()||s.stage==='puzzle'&&!t&&!s.dialogue;$('action').textContent=pickupLabel()||sceneActionLabel()||(s.dialogue?'Continue dialogue':t?'Inspect '+t.name:s.stage==='cross'?'Inspect relay plaque':s.stage==='puzzle'?'Search nearby props':s.stage==='tag'?'Read tag with Eli':s.stage==='after'?'Speak at shelter':$('action').textContent)}
+function updateInteraction(){let t=nearbyProp(),key=[s.stage,!!s.dialogue,t?.id,canOperate(),near(spots.relay,13),sceneActionBlocked(),sceneActionLabel(),pickupLabel()].join('|');if(key===lastInteraction)return;lastInteraction=key;renderTerminal();$('action').disabled=s.failed||s.completed||s.stage==='warning'||s.stage==='combat'&&!s.enemy.some(Boolean)||sceneActionBlocked()||!!pickupLabel()||s.stage==='puzzle'&&!t&&!s.dialogue;$('action').textContent=pickupLabel()||sceneActionLabel()||(s.dialogue?'Continue dialogue':t?'Inspect '+t.name:s.stage==='cross'?'Inspect relay plaque':s.stage==='puzzle'?'Search nearby props':s.stage==='tag'?'Read tag with Eli':s.stage==='after'?'Speak at shelter':s.stage==='return'?'Confirm supplies':s.stage==='farewell'?'Say goodbye':$('action').textContent)}
 function renderMap(){const p=mapPresentation(),r=$('ring'),art=$('objectiveArtwork');r.style.display=p.regional==='search'?'block':'none';r.style.left=p.left+'%';r.style.top=p.top+'%';r.style.width=p.width+'%';r.style.height=p.height+'%';r.style.aspectRatio='auto';art.style.clipPath=p.clip;art.style.opacity=p.artworkVisible?'1':'0';$('atlasView').setAttribute('aria-pressed',String(s.mapView==='Atlas'));$('playerView').setAttribute('aria-pressed',String(s.mapView!=='Atlas'));$('mapCaption').textContent=s.mapView+' · '+(p.regional==='search'?'Repair Dam Communications — general dam area; exact relay undisclosed on regional map.':!p.artworkVisible?'Dam vicinity undiscovered.':'No active communications search ring.')}
 function encounterTick(dt){
  if(s.failed||s.completed||s.encounterElapsed===null)return;
@@ -623,8 +650,8 @@ function paint(){
  if(s.stage==='home'||s.failed){ctx.fillStyle='#101719e8';ctx.fillRect(0,0,W,H);ctx.fillStyle='#e6eeeb';ctx.font='24px system-ui';ctx.textAlign='center';ctx.fillText(s.failed?'MISSION FAILED':'MERCER RESIDENCE',450,207);ctx.font='16px system-ui';ctx.fillText(s.failed?'Restore the last valid checkpoint.':'Answer Walter’s radio call.',450,239)}
 }
 
-let keys=new Set(),last=performance.now();const keymap={ArrowUp:'up',w:'up',ArrowDown:'down',s:'down',ArrowLeft:'left',a:'left',ArrowRight:'right',d:'right'};addEventListener('keydown',e=>{if(['SELECT','INPUT'].includes(document.activeElement.tagName))return;if(keymap[e.key]){e.preventDefault();keys.add(keymap[e.key])}else if(e.key==='e'){e.preventDefault();action()}});addEventListener('keyup',e=>keys.delete(keymap[e.key]));addEventListener('blur',()=>keys.clear());document.querySelectorAll('[data-key]').forEach(b=>{b.onpointerdown=e=>{e.preventDefault();b.setPointerCapture(e.pointerId);keys.add(b.dataset.key)};b.onpointerup=b.onpointercancel=b.onlostpointercapture=()=>keys.delete(b.dataset.key)});$('action').onclick=action;$('repairSound').onclick=()=>{$('repairSound').textContent='Mechanical sound: '+(sfx.enable()?'on':'off')};$('terminalPower').onclick=powerTerminal;$('rotateToken').onclick=()=>{rotateToken();renderTerminal()};$('removeToken').onclick=()=>{removeToken();renderTerminal()};$('difficulty').onchange=()=>{setHintMode($('difficulty').value);renderHints()};$('boyHint').onclick=()=>{readHint();renderHints()};$('atlasView').onclick=()=>{s.mapView='Atlas';renderMap()};$('playerView').onclick=()=>{s.mapView='Jack’s map';renderMap()};$('restart').onclick=()=>{powerMotion=null;s=reset();presence.reset(s);if(postbattle)postbattle.reset();view3D=false;checkpoint=null;timer=0;speechSynthesisSafe();update()};$('retry').onclick=restore;$('environmentSound').onclick=()=>zoneAudio.toggle();$('view3D').onclick=()=>{if(postbattle?.active(s)){view3D=!view3D;last3D=0;sync3D();paint()}};$('orbitLeft').onclick=()=>{if(view3D){postbattle.turn(-Math.PI/8);last3D=0;paint()}};$('orbitRight').onclick=()=>{if(view3D){postbattle.turn(Math.PI/8);last3D=0;paint()}};if(typeof document.addEventListener==='function')document.addEventListener('visibilitychange',()=>zoneAudio.visibility(!!document.hidden));$('voice').onclick=()=>{speech=!speech;$('voice').textContent='Voice preview: '+(speech?'on':'off');if(!speech)speechSynthesisSafe()};
+let keys=new Set(),last=performance.now();const keymap={ArrowUp:'up',w:'up',ArrowDown:'down',s:'down',ArrowLeft:'left',a:'left',ArrowRight:'right',d:'right'};addEventListener('keydown',e=>{if(['SELECT','INPUT'].includes(document.activeElement.tagName))return;if(keymap[e.key]){e.preventDefault();keys.add(keymap[e.key])}else if(e.key==='e'){e.preventDefault();action()}});addEventListener('keyup',e=>keys.delete(keymap[e.key]));addEventListener('blur',()=>keys.clear());document.querySelectorAll('[data-key]').forEach(b=>{b.onpointerdown=e=>{e.preventDefault();b.setPointerCapture(e.pointerId);keys.add(b.dataset.key)};b.onpointerup=b.onpointercancel=b.onlostpointercapture=()=>keys.delete(b.dataset.key)});$('action').onclick=action;$('repairSound').onclick=()=>{$('repairSound').textContent='Mechanical sound: '+(sfx.enable()?'on':'off')};$('terminalPower').onclick=powerTerminal;$('rotateToken').onclick=()=>{rotateToken();renderTerminal()};$('removeToken').onclick=()=>{removeToken();renderTerminal()};$('difficulty').onchange=()=>{setHintMode($('difficulty').value);renderHints()};$('boyHint').onclick=()=>{readHint();renderHints()};$('atlasView').onclick=()=>{s.mapView='Atlas';renderMap()};$('playerView').onclick=()=>{s.mapView='Jack’s map';renderMap()};$('restart').onclick=()=>{powerMotion=null;s=reset();presence.reset(s);if(postbattle)postbattle.reset();view3D=false;checkpoint=null;checkpointPresence=null;timer=0;speechSynthesisSafe();update()};$('retry').onclick=restore;$('environmentSound').onclick=()=>zoneAudio.toggle();$('view3D').onclick=()=>{if(postbattle?.active(s)){view3D=!view3D;last3D=0;sync3D();paint()}};$('orbitLeft').onclick=()=>{if(view3D){postbattle.turn(-Math.PI/8);last3D=0;paint()}};$('orbitRight').onclick=()=>{if(view3D){postbattle.turn(Math.PI/8);last3D=0;paint()}};if(typeof document.addEventListener==='function')document.addEventListener('visibilitychange',()=>zoneAudio.visibility(!!document.hidden));$('voice').onclick=()=>{speech=!speech;$('voice').textContent='Voice preview: '+(speech?'on':'off');if(!speech)speechSynthesisSafe()};
 function frame(now){let dt=Math.min(45,now-last);last=now;let v=dt*.003;if(keys.has('up'))move(0,v);if(keys.has('down'))move(0,-v);if(keys.has('left'))move(-v,0);if(keys.has('right'))move(v,0);encounterTick(dt/1000);powerTick(now);advancePresence(dt/1000);zoneAudio.tick(presenceMix(geometry,s),dt/1000);paint();requestAnimationFrame(frame)}update();requestAnimationFrame(frame);
 // Explicit test hooks for the isolated prototype; not part of production controls.
-window.m19test={setEliHistory,setHintMode,sceneLines:id=>copy(sceneLines(id)),state:()=>copy(s),move,action,powerTerminal,powerTick,powerBusy,contactState:()=>powerMotion?copy(powerMotion):null,skeletalSample,contactSample:ms=>powerMotion?contactProjection.sample(powerMotion,contactTiming[powerMotion.kind],ms):null,presenceState:()=>presence.snapshot(),view3DState:()=>({active:view3D,available:!!postbattle&&postbattle.active(s)}),presenceTick:advancePresence,protectionStatus,workshopStatus:presence.workshopStatus,clueProgress:presence.clueProgress,presenceMix:()=>presenceMix(geometry,s),ringState,mapPresentation,encounterTick,encounterSample:t=>({ground:roster.map((e,i)=>groundContact(i,t)),observer:observerContact(t)}),encounterState:()=>({elapsed:s.encounterElapsed,ground:s.encounterElapsed===null?[]:roster.map((e,i)=>({name:e.name,pos:groundContact(i,s.encounterElapsed),active:s.enemy[i]})),observer:s.encounterElapsed===null?null:observerContact(s.encounterElapsed),destroyedBy:s.watcherDestroyedBy}),selectToken,rotateToken,placeToken,removeToken,hint:readHint,nearbyProp,warnStep,death,restore,reset:()=>{$('restart').click()},walkable,metricNear,metricExit,positions:spots,roster,tokenProps};
+window.m19test={setEliHistory,setHintMode,sceneLines:id=>copy(sceneLines(id)),state:()=>copy(s),move,action,powerTerminal,powerTick,powerBusy,contactState:()=>powerMotion?copy(powerMotion):null,skeletalSample,contactSample:ms=>powerMotion?contactProjection.sample(powerMotion,contactTiming[powerMotion.kind],ms):null,presenceState:()=>presence.snapshot(),view3DState:()=>({active:view3D,available:!!postbattle&&postbattle.active(s)}),presenceTick:advancePresence,protectionStatus,workshopStatus:presence.workshopStatus,plaqueStatus:presence.plaqueStatus,relayStatus:presence.relayStatus,forecourtStatus:presence.forecourtStatus,clueProgress:presence.clueProgress,presenceMix:()=>presenceMix(geometry,s),ringState,mapPresentation,encounterTick,encounterSample:t=>({ground:roster.map((e,i)=>groundContact(i,t)),observer:observerContact(t)}),encounterState:()=>({elapsed:s.encounterElapsed,ground:s.encounterElapsed===null?[]:roster.map((e,i)=>({name:e.name,pos:groundContact(i,s.encounterElapsed),active:s.enemy[i]})),observer:s.encounterElapsed===null?null:observerContact(s.encounterElapsed),destroyedBy:s.watcherDestroyedBy}),selectToken,rotateToken,placeToken,removeToken,hint:readHint,nearbyProp,warnStep,death,restore,reset:()=>{$('restart').click()},walkable,metricNear,metricExit,positions:spots,roster,tokenProps};
 </script></body></html>

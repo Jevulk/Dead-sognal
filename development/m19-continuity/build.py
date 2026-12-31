@@ -256,4 +256,52 @@ change("$('notes').style.display=canSearch()?'block':'none';if(!s.terminal.hints
 change("$('difficulty').onchange=()=>{if(s.terminal.hints===0)s.hintMode=$('difficulty').value;else $('difficulty').value=s.hintMode};$('boyHint').onclick=()=>{$('hintText').textContent=readHint(s.hintMode)||'No further notes. Follow the engraved connection.';};", "$('difficulty').onchange=()=>{setHintMode($('difficulty').value);renderHints()};$('boyHint').onclick=()=>{readHint();renderHints()};")
 change("window.m19test={setEliHistory,", "window.m19test={setEliHistory,setHintMode,")
 
+
+# R22m: physical presence at the closing scenes; no new locations, story or dialogue.
+change("""  let required=id==='far'||id==='ack'?['Worker B']:['supplies','farewell'].includes(id)?['Walter','Eli','Worker A']:[];
+  for(let name of required){let c=actors[name];if(dist(c.pos,c.goal)>.02){c.pos=[...c.goal];c.route=[];c.index=0;c.speed=0;resyncs++}}""",
+ """  // Scene transitions no longer teleport participants; action gates wait for local arrival.""")
+change("function snapshot(){return JSON.parse(JSON.stringify({actors,jack,time,resyncs}))}", """function snapshot(){return JSON.parse(JSON.stringify({actors,jack,time,resyncs,stage,scene,pointProgress}))}
+ function restoreSnapshot(saved,s){
+  if(!saved){reset(s);return;}
+  const p=JSON.parse(JSON.stringify(saved));actors=p.actors;jack=p.jack;time=p.time;resyncs=p.resyncs;stage=p.stage;scene=p.scene;pointProgress=p.pointProgress;lastJack=[s.pos.x,s.pos.y];
+ }
+ function plaqueStatus(){return {ready:arrived('Worker B',wB.plaque,'D')}}
+ function relayStatus(){return {ready:arrived('Worker B',wB.relay,'D')}}
+ function forecourtStatus(){
+  const status={Walter:arrived('Walter',forecourt.Walter,'A'),Eli:arrived('Eli',forecourt.Eli,'A'),'Worker A':arrived('Worker A',forecourt['Worker A'],'A')};
+  return {...status,ready:Object.values(status).every(Boolean)};
+ }""")
+change("return {reset,tick,snapshot,paths,shelterStatus,workshopStatus,clueProgress:", "return {reset,tick,snapshot,restoreSnapshot,paths,shelterStatus,workshopStatus,plaqueStatus,relayStatus,forecourtStatus,clueProgress:")
+change("let s=reset(), checkpoint=null, speech=false", "let s=reset(), checkpoint=null,checkpointPresence=null, speech=false")
+change("function save(){checkpoint=copy(s)}","function save(){checkpoint=copy(s);checkpointPresence=presence.snapshot()}")
+change("s=copy(checkpoint);presence.reset(s);","s=copy(checkpoint);if(['cross','puzzle','ack','return','farewell','done'].includes(s.stage))presence.restoreSnapshot(checkpointPresence,s);else presence.reset(s);")
+change("view3D=false;checkpoint=null;timer=0;","view3D=false;checkpoint=null;checkpointPresence=null;timer=0;")
+change("if(s.repair||['after','tag'].includes(s.stage))updateInteraction();","if(s.repair||['after','tag','return','farewell'].includes(s.stage))updateInteraction();")
+change("if(s.stage==='after')return !near(spots.shelter);", """if(s.stage==='after')return !near(spots.shelter);
+ if(s.stage==='cross'&&s.dialogue?.id==='far')return !near(spots.plaque,13)||!presence.plaqueStatus().ready;
+ if(s.stage==='cross'&&near(spots.plaque,13)&&!nearbyProp())return !presence.plaqueStatus().ready;
+ if(s.stage==='ack')return !near(spots.relay,13)||!presence.relayStatus().ready;
+ if(['return','farewell'].includes(s.stage))return !near(spots.forecourt)||!presence.forecourtStatus().ready;""")
+change("if(s.stage==='after'&&!near(spots.shelter))return 'Return to the shelter';", """if(s.stage==='after'&&!near(spots.shelter))return 'Return to the shelter';
+ if(s.stage==='cross'&&s.dialogue?.id==='far'&&!near(spots.plaque,13))return 'Return to the relay plaque';
+ if(s.stage==='cross'&&near(spots.plaque,13)&&!nearbyProp()&&!presence.plaqueStatus().ready)return 'Worker B is approaching the plaque';
+ if(s.stage==='ack'&&!near(spots.relay,13))return 'Return to the relay';
+ if(s.stage==='ack'&&!presence.relayStatus().ready)return 'Worker B is approaching the relay';
+ if(['return','farewell'].includes(s.stage)&&!near(spots.forecourt))return 'Return to the near-bank forecourt';
+ if(['return','farewell'].includes(s.stage)&&!presence.forecourtStatus().ready)return 'Walter, Eli and the worker are gathering';""")
+change("case'cross':if(near(spots.plaque,13)){", "case'cross':if(near(spots.plaque,13)&&presence.plaqueStatus().ready){")
+change("s.stage==='after'?'Speak at shelter':$('action').textContent", "s.stage==='after'?'Speak at shelter':s.stage==='return'?'Confirm supplies':s.stage==='farewell'?'Say goodbye':$('action').textContent")
+change("workshopStatus:presence.workshopStatus,clueProgress:", "workshopStatus:presence.workshopStatus,plaqueStatus:presence.plaqueStatus,relayStatus:presence.relayStatus,forecourtStatus:presence.forecourtStatus,clueProgress:")
+# Local closing dialogue facing cues; radio speakers remain at their own bank.
+change("jack.mode=contact?'interact':jack.weight>.10?'walk':s.dialogue?'listen':'idle';", """jack.mode=contact?'interact':jack.weight>.10?'walk':s.dialogue?'listen':'idle';
+  jack.dialogueFocus=null;
+  if(!contact&&s.dialogue&&['far','ack','supplies','farewell'].includes(s.dialogue.id)&&jack.weight<=.10){
+   const lines=sceneLines(s.dialogue.id);
+   let focus=speaking;
+   if(focus==='Jack'){for(let i=s.dialogue.index-1;i>=0;i--){const m=lines[i].match(/^(Walter|Eli|Worker A|Worker B):/);if(m){focus=m[1];break}}}
+   const c=actors[focus];
+   if(c&&dist(c.pos,j)<3&&!/[(](?:local link test|restored test link|link test)[)]/.test(s.line||'')){jack.dialogueFocus=focus;jack.heading=Math.atan2(c.pos[1]-j[1],c.pos[0]-j[0]);}
+  }""")
+
 (root/'index.html').write_text(s)

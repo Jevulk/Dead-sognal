@@ -1,0 +1,35 @@
+{
+  "revision": "R22m",
+  "baseline": "6f60c1a77480d2dc86bc47aba28ed2f958d779c1",
+  "scope": "isolated M19 prototype, not release",
+  "requirements": [
+    "DS-M19-REPAIR-01",
+    "DS-M19-PUZZLE-02",
+    "DS-M19-FAILURE-01"
+  ],
+  "summary": "R22m isolated closing sequence: Worker B reaches plaque and relay by walking the existing routes; local arrival and Jack range gate dialogue progression. Walter, Eli and Worker A must physically reach forecourt before supplies/farewell; early actions cannot commit supply or evidence. Closing checkpoints preserve route progress and actor positions, not reset/snap. Jack faces local conversation partner including Eli in the existing farewell. Existing geometry, atlas/player map, dialogue, hint rules, token solution, acknowledgements and Refuge handoff unchanged. Exact integrated assertions Normal 26,983, Medium 26,981, Difficult 26,979; route arrivals measured 209/135/222 50ms samples; native canvas scene 147 assertions. Previous R22l four GitHub workflows passed. Latest browser spec syntax checked; latest CI, physical iPhone, production, final animation/audio and private site verification pending. No additional spending.",
+  "tests": {
+    "normal": 26983,
+    "medium": 26981,
+    "difficult": 26979,
+    "native_canvas": 147,
+    "route_samples": {
+      "interval_ms": 50,
+      "plaque": 209,
+      "relay": 135,
+      "forecourt": 222
+    }
+  },
+  "source": [
+    "development/m19-continuity/build.py",
+    "development/m19-continuity/test.cjs",
+    "testing/m19-latest.spec.cjs"
+  ],
+  "remaining": [
+    "Latest browser workflow",
+    "physical iPhone",
+    "production campaign binding",
+    "final animation/audio and art",
+    "private site verification"
+  ]
+}
