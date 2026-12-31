@@ -20,12 +20,20 @@ test('M7 E06 shelter rehearsal: real controls, collision, durable checkpoint and
  expect((await state()).phase).toBe('farewell');expect(await page.evaluate(()=>['jack','mother','eli'].every(k=>game.safe(game.state()[k])))).toBe(true);
  for(let i=0;i<4;i++)await page.locator('#action').click();
  expect((await state()).phase).toBe('free');expect((await state()).history.completed).toBe(false);
+ await expect(page.locator('#objective')).toHaveText('Return to the loading door when ready to rest');
+ await step(0,1,20);await expect(page.locator('#objective')).toHaveText('Return to the loading door when ready to rest');await expect(page.locator('#direction')).not.toBeEmpty();await step(0,-1,20);
+ await page.reload();await expect(page.locator('#objective')).toHaveText('Return to the loading door when ready to rest');
+ await page.locator('#journal summary').click();expect(await page.locator('#completedList li').count()).toBe(4);await page.locator('#journal summary').click();
  await page.evaluate(()=>{for(let i=0;i<50&&game.state().jack.x>10.15;i++)game.tick(-1,0,.05);render()});
  for(let i=0;i<3;i++)await page.locator('#action').click();
  await expect(page.locator('#dawn')).toBeVisible();await page.reload();await expect(page.locator('#dawn')).toBeVisible();expect((await state()).preRest).toBe(true);
  await page.locator('#dawn').click();await page.reload();await expect(page.locator('#line')).toContainText("South door’s clear".replace('’',"'"));expect((await state()).history.completed).toBe(false);
  await page.locator('#finish').click();expect((await state()).history.completed).toBe(true);await page.reload();
- await expect(page.locator('#handoff')).toBeVisible();await page.locator('#handoff').click();await expect(page).toHaveURL(/m19-continuity\/index.html/);
+ await expect(page.locator('#objective')).toHaveText('Continue through the exposed south service door');await expect(page.locator('#handoff')).toBeVisible();await page.locator('#handoff').click();await expect(page).toHaveURL(/m19-continuity\/index.html/);
  expect(await page.evaluate(()=>window.m19test.state().eliHistory)).toBe('helped');
  expect(await page.evaluate(()=>window.m19test.sceneLines('supplies').some(x=>x.includes('my mom was scared')))).toBe(true);expect(errors).toEqual([]);
+});
+
+test('campaign objective graph and guidance contract',()=>{
+ require('node:child_process').execFileSync(process.execPath,[require('node:path').resolve(__dirname,'../development/objectives/test.cjs')],{stdio:'pipe'});
 });

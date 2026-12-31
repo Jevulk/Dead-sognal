@@ -1,0 +1,2099 @@
+{
+  "schema": 1,
+  "status": "source-backed working campaign objective sequence; only explicitly recorded wording approved; full production not integrated",
+  "source": "development/mission_continuity.json",
+  "rules": [
+    "One main objective, always pinned during gameplay.",
+    "Advance only on actual successful authored event; free roam and objective tracking do not complete objectives or create checkpoints.",
+    "Main objective and its known location survive save, reload, seasonal transitions and free roaming.",
+    "One optional selected side objective beneath main; untracking never clears main.",
+    "Only current known markers; no future objectives, hidden destinations or solutions.",
+    "Cinematics hide objective HUD; next playable objective resumes on valid exit.",
+    "Mission-specific commitment, protection, escort and checkpoint rules supersede unrestricted exploration."
+  ],
+  "missionChain": [
+    {
+      "mission": 1,
+      "title": "A Better Tomorrow",
+      "entry": "M01-O01",
+      "exit": "M01-O06",
+      "nextMission": 2
+    },
+    {
+      "mission": 2,
+      "title": "Four Flights",
+      "entry": "M02-O01",
+      "exit": "M02-O04",
+      "nextMission": 3
+    },
+    {
+      "mission": 3,
+      "title": "Routine Maintenance",
+      "entry": "M03-O01",
+      "exit": "M03-O03",
+      "nextMission": 4
+    },
+    {
+      "mission": 4,
+      "title": "System Failure",
+      "entry": "M04-O01",
+      "exit": "M04-O05",
+      "nextMission": 5
+    },
+    {
+      "mission": 5,
+      "title": "The Road Home",
+      "entry": "M05-O01",
+      "exit": "M05-O04",
+      "nextMission": 6
+    },
+    {
+      "mission": 6,
+      "title": "Where Are They?",
+      "entry": "M06-O01",
+      "exit": "M06-O04",
+      "nextMission": 7
+    },
+    {
+      "mission": 7,
+      "title": "The Wrong Destination",
+      "entry": "M07-O01",
+      "exit": "M07-O13",
+      "nextMission": 8
+    },
+    {
+      "mission": 8,
+      "title": "A Helping Hand",
+      "entry": "M08-O01",
+      "exit": "M08-O07",
+      "nextMission": 9
+    },
+    {
+      "mission": 9,
+      "title": "Common Enemies",
+      "entry": "M09-O01",
+      "exit": "M09-O06",
+      "nextMission": 10
+    },
+    {
+      "mission": 10,
+      "title": "Something Isn't Right",
+      "entry": "M10-O01",
+      "exit": "M10-O03",
+      "nextMission": 11
+    },
+    {
+      "mission": 11,
+      "title": "Betrayal",
+      "entry": "M11-O01",
+      "exit": "M11-O05",
+      "nextMission": 12
+    },
+    {
+      "mission": 12,
+      "title": "A Trail Gone Cold",
+      "entry": "M12-O01",
+      "exit": "M12-O06",
+      "nextMission": 13
+    },
+    {
+      "mission": 13,
+      "title": "The Extraction",
+      "entry": "M13-O01",
+      "exit": "M13-O05",
+      "nextMission": 14
+    },
+    {
+      "mission": 14,
+      "title": "A Trace of Home",
+      "entry": "M14-O01",
+      "exit": "M14-O03",
+      "nextMission": 15
+    },
+    {
+      "mission": 15,
+      "title": "The Choice",
+      "entry": "M15-O01",
+      "exit": "M15-O05",
+      "nextMission": 16
+    },
+    {
+      "mission": 16,
+      "title": "Six Answers",
+      "entry": "M16-O01",
+      "exit": "M16-O03",
+      "nextMission": 17
+    },
+    {
+      "mission": 17,
+      "title": "The Return Run",
+      "entry": "M17-O01",
+      "exit": "M17-O03",
+      "nextMission": 18
+    },
+    {
+      "mission": 18,
+      "title": "Right of Way",
+      "entry": "M18-O01",
+      "exit": "M18-O05",
+      "nextMission": 19
+    },
+    {
+      "mission": 19,
+      "title": "Both Banks",
+      "entry": "M19-O01",
+      "exit": "M19-O06",
+      "nextMission": 20
+    },
+    {
+      "mission": 20,
+      "title": "Against All Odds (handoff only)",
+      "entry": "M20-O01",
+      "exit": "M20-O01",
+      "nextMission": null
+    }
+  ],
+  "nodes": [
+    {
+      "id": "M01-O01",
+      "mission": 1,
+      "scene": "M01-S01",
+      "text": null,
+      "successEvidence": "Breakfast cinematic ends; control returned",
+      "status": "cinematic",
+      "mode": "cinematic",
+      "source": "development/CANON_DECISION_M01.md",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": null,
+      "next": "M01-O02",
+      "completionEvent": "M01-O01:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M01-O02",
+      "mission": 1,
+      "scene": "M01-S02",
+      "text": "Get ready to leave",
+      "successEvidence": "Work keys and jacket picked up; knock occurs once",
+      "status": "approved",
+      "mode": "review_only",
+      "source": "development/CANON_DECISION_M01.md",
+      "marker": {
+        "anchor": "Home",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M01-O01",
+      "next": "M01-O03",
+      "completionEvent": "M01-O02:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M01-O03",
+      "mission": 1,
+      "scene": "M01-S03",
+      "text": "Answer the front door",
+      "successEvidence": "Porch exchange completed; Claire and Emma emerge",
+      "status": "approved",
+      "mode": "review_only",
+      "source": "development/CANON_DECISION_M01.md",
+      "marker": {
+        "anchor": "Home",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M01-O02",
+      "next": "M01-O04",
+      "completionEvent": "M01-O03:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M01-O04",
+      "mission": 1,
+      "scene": "M01-S04",
+      "text": "Head to your truck",
+      "successEvidence": "Jack reaches approved truck interaction area",
+      "status": "approved",
+      "mode": "review_only",
+      "source": "development/CANON_DECISION_M01.md",
+      "marker": {
+        "anchor": "Home",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M01-O03",
+      "next": "M01-O05",
+      "completionEvent": "M01-O04:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M01-O05",
+      "mission": 1,
+      "scene": "M01-S04",
+      "text": "Enter your truck",
+      "successEvidence": "Driver door interaction begins departure",
+      "status": "approved",
+      "mode": "review_only",
+      "source": "development/CANON_DECISION_M01.md",
+      "marker": {
+        "anchor": "Home",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M01-O04",
+      "next": "M01-O06",
+      "completionEvent": "M01-O05:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M01-O06",
+      "mission": 1,
+      "scene": "M01-S05",
+      "text": null,
+      "successEvidence": "Departure and hospital arrival completed; control returned",
+      "status": "cinematic",
+      "mode": "cinematic",
+      "source": "development/CANON_DECISION_M01.md",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M01-O05",
+      "next": "M02-O01",
+      "completionEvent": "M01-O06:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M02-O01",
+      "mission": 2,
+      "scene": "M02-E01",
+      "text": "Meet Claire and Emma at the hospital entrance",
+      "successEvidence": "Reach the covered entrance with family",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "development/CANON_DECISION_M02.md",
+      "marker": {
+        "anchor": "Hospital",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M01-O06",
+      "next": "M02-O02",
+      "completionEvent": "M02-O01:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M02-O02",
+      "mission": 2,
+      "scene": "M02-E02",
+      "text": "Accompany Claire and Emma upstairs",
+      "successEvidence": "Required stair exchange and climb completed",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "development/CANON_DECISION_M02.md",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M02-O01",
+      "next": "M02-O03",
+      "completionEvent": "M02-O02:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M02-O03",
+      "mission": 2,
+      "scene": "M02-E03",
+      "text": "Accompany Emma to her examination",
+      "successEvidence": "Required exam-room interaction and scene conclude",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "development/CANON_DECISION_M02.md",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M02-O02",
+      "next": "M02-O04",
+      "completionEvent": "M02-O03:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M02-O04",
+      "mission": 2,
+      "scene": "M02-E04",
+      "text": "Leave the hospital",
+      "successEvidence": "Exterior departure and existing clues established",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "development/CANON_DECISION_M02.md",
+      "marker": {
+        "anchor": "Hospital",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M02-O03",
+      "next": "M03-O01",
+      "completionEvent": "M02-O04:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M03-O01",
+      "mission": 3,
+      "scene": "M03-E01",
+      "text": "Respond to the crossing service call",
+      "successEvidence": "Dispatch request received; arrive at crossing",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "Library DEAD_SIGNAL_Master_Game_Design.pdf; DEAD-SIGNAL-Dialogue-v1.37.csv",
+      "marker": {
+        "anchor": "Crossing",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M02-O04",
+      "next": "M03-O02",
+      "completionEvent": "M03-O01:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M03-O02",
+      "mission": 3,
+      "scene": "M03-E02",
+      "text": "Repair the crossing unit",
+      "successEvidence": "Repair and required tracking check succeed",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "Library DEAD_SIGNAL_Master_Game_Design.pdf; DEAD-SIGNAL-Dialogue-v1.37.csv",
+      "marker": {
+        "anchor": "Crossing",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M03-O01",
+      "next": "M03-O03",
+      "completionEvent": "M03-O02:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M03-O03",
+      "mission": 3,
+      "scene": "M03-E03",
+      "text": "Report the service repair",
+      "successEvidence": "Dispatch sign-off completed",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "Library DEAD_SIGNAL_Master_Game_Design.pdf; DEAD-SIGNAL-Dialogue-v1.37.csv",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M03-O02",
+      "next": "M04-O01",
+      "completionEvent": "M03-O03:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M04-O01",
+      "mission": 4,
+      "scene": "M04-E01",
+      "text": "Finish the service route",
+      "successEvidence": "Service work route completed",
+      "status": "recovered_exact",
+      "mode": "review_only",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B139",
+      "marker": {
+        "anchor": "Work",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M03-O03",
+      "next": "M04-O02",
+      "completionEvent": "M04-O01:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M04-O02",
+      "mission": 4,
+      "scene": "M04-E02",
+      "text": "Return to your truck",
+      "successEvidence": "Last cabinet serviced and dispatch call received",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B139",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M04-O01",
+      "next": "M04-O03",
+      "completionEvent": "M04-O02:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M04-O03",
+      "mission": 4,
+      "scene": "M04-E03",
+      "text": "Speak with Claire",
+      "successEvidence": "Call and permitted redial sequence complete",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B139",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M04-O02",
+      "next": "M04-O04",
+      "completionEvent": "M04-O03:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M04-O04",
+      "mission": 4,
+      "scene": "M04-E04",
+      "text": "Help the woman reach safety",
+      "successEvidence": "Cart released; woman safe; control returns",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B139",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M04-O03",
+      "next": "M04-O05",
+      "completionEvent": "M04-O04:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M04-O05",
+      "mission": 4,
+      "scene": "M04-E05",
+      "text": "Return to the crossing",
+      "successEvidence": "Truck parked at existing CPA bay",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B139",
+      "marker": {
+        "anchor": "Crossing",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M04-O04",
+      "next": "M05-O01",
+      "completionEvent": "M04-O05:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M05-O01",
+      "mission": 5,
+      "scene": "M05-E01",
+      "text": "Reach the Mercer residence",
+      "successEvidence": "Containment barrier assessed; override refused",
+      "status": "recovered_handoff",
+      "mode": "review_only",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B141",
+      "marker": {
+        "anchor": "Home",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M04-O05",
+      "next": "M05-O02",
+      "completionEvent": "M05-O01:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M05-O02",
+      "mission": 5,
+      "scene": "M05-E02",
+      "text": "Check the crossing controls",
+      "successEvidence": "Diagnostic and dispatch checks completed; access exposed",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B141",
+      "marker": {
+        "anchor": "Crossing",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M05-O01",
+      "next": "M05-O03",
+      "completionEvent": "M05-O02:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M05-O03",
+      "mission": 5,
+      "scene": "M05-E03",
+      "text": "Find a way past the crossing",
+      "successEvidence": "Traverse permitted maintenance route without requiring fire",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B141",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M05-O02",
+      "next": "M05-O04",
+      "completionEvent": "M05-O03:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M05-O04",
+      "mission": 5,
+      "scene": "M05-E04",
+      "text": "Reach the Mercer residence",
+      "successEvidence": "Reach driveway and transfer to M06",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B141",
+      "marker": {
+        "anchor": "Home",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M05-O03",
+      "next": "M06-O01",
+      "completionEvent": "M05-O04:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M06-O01",
+      "mission": 6,
+      "scene": "M06-E01",
+      "text": "Look for Claire and Emma at home",
+      "successEvidence": "Required home evidence inspected; no mandatory upstairs sweep",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B146",
+      "marker": {
+        "anchor": "Home",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M05-O04",
+      "next": "M06-O02",
+      "completionEvent": "M06-O01:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M06-O02",
+      "mission": 6,
+      "scene": "M06-E02",
+      "text": "Investigate the evacuation notice",
+      "successEvidence": "Bay lead established and retained",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B146",
+      "marker": {
+        "anchor": "Home",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M06-O01",
+      "next": "M06-O03",
+      "completionEvent": "M06-O02:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M06-O03",
+      "mission": 6,
+      "scene": "M06-E03",
+      "text": "Reach the hospital",
+      "successEvidence": "Family car located; hospital approach complete",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B146",
+      "marker": {
+        "anchor": "Hospital",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M06-O02",
+      "next": "M06-O04",
+      "completionEvent": "M06-O03:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M06-O04",
+      "mission": 6,
+      "scene": "M06-E04",
+      "text": "Find the correct departure record",
+      "successEvidence": "Unique Route 12 stub matched and secured",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B146",
+      "marker": {
+        "anchor": "Bay",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M06-O03",
+      "next": "M07-O01",
+      "completionEvent": "M06-O04:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M07-O01",
+      "mission": 7,
+      "scene": "M07-E01",
+      "text": "Find the Route 12 dispatch record",
+      "successEvidence": "Correct depot stamp matched; gain access",
+      "status": "recovered_handoff",
+      "mode": "review_only",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B151",
+      "marker": {
+        "anchor": "Depot",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M06-O04",
+      "next": "M07-O02",
+      "completionEvent": "M07-O01:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M07-O02",
+      "mission": 7,
+      "scene": "M07-E02",
+      "text": "Restore local dispatch power",
+      "successEvidence": "Local relay and printer working; regional link dark",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B151",
+      "marker": {
+        "anchor": "Depot",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M07-O01",
+      "next": "M07-O04",
+      "completionEvent": "M07-O02:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M07-O03",
+      "mission": 7,
+      "scene": "M07-E03",
+      "text": "Listen to the recovered radio message",
+      "successEvidence": "Optional first listen/reply or skip; cannot recover destination",
+      "status": "optional",
+      "mode": "optional",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B151",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": null,
+      "next": null,
+      "completionEvent": null,
+      "knowledgeGate": "Optional transcript only; no destination from replay.",
+      "failurePolicy": "Does not block main objective."
+    },
+    {
+      "id": "M07-O04",
+      "mission": 7,
+      "scene": "M07-E04",
+      "text": "Compare the Route 12 records",
+      "successEvidence": "Correct route/date and amendment identified; paper secured",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B151",
+      "marker": {
+        "anchor": "Depot",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M07-O02",
+      "next": "M07-O05",
+      "completionEvent": "M07-O04:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M07-O05",
+      "mission": 7,
+      "scene": "M07-E05",
+      "text": "Check the blocked route",
+      "successEvidence": "Obstruction confirmed and recovery crew lead established",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B151",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M07-O04",
+      "next": "M07-O06",
+      "completionEvent": "M07-O05:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M07-O06",
+      "mission": 7,
+      "scene": "M07-E06",
+      "text": "Approach the shelter entrance to meet Eli and his mother",
+      "successEvidence": "Jack reaches exterior entrance and is close enough to both",
+      "status": "prototype",
+      "mode": "playable",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B151",
+      "marker": {
+        "anchor": "Shelter",
+        "visibility": "current_known_only"
+      },
+      "runtime": "isolated_rehearsal",
+      "activationAfter": "M07-O05",
+      "next": "M07-O07",
+      "completionEvent": "M07-O06:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M07-O07",
+      "mission": 7,
+      "scene": "M07-E06",
+      "text": "Speak with Eli and his mother",
+      "successEvidence": "Opening two lines completed; escort begins",
+      "status": "prototype",
+      "mode": "playable",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B151",
+      "marker": {
+        "anchor": "Shelter",
+        "visibility": "current_known_only"
+      },
+      "runtime": "isolated_rehearsal",
+      "activationAfter": "M07-O06",
+      "next": "M07-O08",
+      "completionEvent": "M07-O07:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M07-O08",
+      "mission": 7,
+      "scene": "M07-E06",
+      "text": "Help Eli and his mother reach safety",
+      "successEvidence": "Jack and both characters physically arrive sheltered",
+      "status": "prototype",
+      "mode": "playable",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B151",
+      "marker": {
+        "anchor": "Shelter",
+        "visibility": "current_known_only"
+      },
+      "runtime": "isolated_rehearsal",
+      "activationAfter": "M07-O07",
+      "next": "M07-O09",
+      "completionEvent": "M07-O08:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M07-O09",
+      "mission": 7,
+      "scene": "M07-E06",
+      "text": "Speak with Eli",
+      "successEvidence": "Complete approved farewell dialogue",
+      "status": "prototype",
+      "mode": "playable",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B151",
+      "marker": {
+        "anchor": "Shelter",
+        "visibility": "current_known_only"
+      },
+      "runtime": "isolated_rehearsal",
+      "activationAfter": "M07-O08",
+      "next": "M07-O10",
+      "completionEvent": "M07-O09:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M07-O10",
+      "mission": 7,
+      "scene": "M07-E06",
+      "text": "Return to the loading door when ready to rest",
+      "successEvidence": "Jack returns to open loading door and initiates rest conversation",
+      "status": "prototype",
+      "mode": "playable",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B151",
+      "marker": {
+        "anchor": "Shelter",
+        "visibility": "current_known_only"
+      },
+      "runtime": "isolated_rehearsal",
+      "activationAfter": "M07-O09",
+      "next": "M07-O11",
+      "completionEvent": "M07-O10:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M07-O11",
+      "mission": 7,
+      "scene": "M07-E06",
+      "text": "Arrange to stay with the recovery crew",
+      "successEvidence": "Rest dialogue completed; pre-rest checkpoint recorded",
+      "status": "prototype",
+      "mode": "playable",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B151",
+      "marker": {
+        "anchor": "Shelter",
+        "visibility": "current_known_only"
+      },
+      "runtime": "isolated_rehearsal",
+      "activationAfter": "M07-O10",
+      "next": "M07-O12",
+      "completionEvent": "M07-O11:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M07-O12",
+      "mission": 7,
+      "scene": "M07-E06",
+      "text": null,
+      "successEvidence": "Overnight recovery ends and south service door exposed; lanes remain blocked",
+      "status": "cinematic",
+      "mode": "cinematic",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B151",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "isolated_rehearsal",
+      "activationAfter": "M07-O11",
+      "next": "M07-O13",
+      "completionEvent": "M07-O12:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M07-O13",
+      "mission": 7,
+      "scene": "M07-E06",
+      "text": "Confirm the recovery crew's progress",
+      "successEvidence": "Dawn line completed; distinct dawn checkpoint and required history committed",
+      "status": "prototype",
+      "mode": "playable",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B151",
+      "marker": {
+        "anchor": "Shelter",
+        "visibility": "current_known_only"
+      },
+      "runtime": "isolated_rehearsal",
+      "activationAfter": "M07-O12",
+      "next": "M08-O01",
+      "completionEvent": "M07-O13:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M08-O01",
+      "mission": 8,
+      "scene": "M08-E01",
+      "text": "Continue through the exposed south service door",
+      "successEvidence": "CPA access and genuine officer rescue completed",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B152",
+      "marker": {
+        "anchor": "Shelter",
+        "visibility": "current_known_only"
+      },
+      "runtime": "handoff_preview_only",
+      "activationAfter": "M07-O13",
+      "next": "M08-O02",
+      "completionEvent": "M08-O01:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M08-O02",
+      "mission": 8,
+      "scene": "M08-E02",
+      "text": "Open the maintenance walk",
+      "successEvidence": "Gate repair succeeds; pedestrian route stays open",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B152",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M08-O01",
+      "next": "M08-O03",
+      "completionEvent": "M08-O02:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M08-O03",
+      "mission": 8,
+      "scene": "M08-E03",
+      "text": "Get past the fighting below",
+      "successEvidence": "Finite encounter resolved by permitted approach",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B152",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M08-O02",
+      "next": "M08-O04",
+      "completionEvent": "M08-O03:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M08-O04",
+      "mission": 8,
+      "scene": "M08-E04",
+      "text": "Identify the receiving location",
+      "successEvidence": "Match district and receiving code; only then reveal Annex",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B152",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M08-O03",
+      "next": "M08-O05",
+      "completionEvent": "M08-O04:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M08-O05",
+      "mission": 8,
+      "scene": "M08-E05",
+      "text": "Investigate the intake records",
+      "successEvidence": "Claire signature and night-paper lead established",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B152",
+      "marker": {
+        "anchor": "Annex",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M08-O04",
+      "next": "M08-O06",
+      "completionEvent": "M08-O05:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M08-O06",
+      "mission": 8,
+      "scene": "M08-E06",
+      "text": "Find Route 12's bus",
+      "successEvidence": "Bus inspected; corrected papers and driver lead secured",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B152",
+      "marker": {
+        "anchor": "Yard",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M08-O05",
+      "next": "M08-O07",
+      "completionEvent": "M08-O06:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M08-O07",
+      "mission": 8,
+      "scene": "M08-E07",
+      "text": null,
+      "successEvidence": "Yard exit reached at source handoff; M09 active",
+      "status": "transition",
+      "mode": "transition_unverified",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B152",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M08-O06",
+      "next": "M09-O01",
+      "completionEvent": "M08-O07:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M09-O01",
+      "mission": 9,
+      "scene": "M09-E01",
+      "text": "Compare the corrected intake list with Claire's handoff",
+      "successEvidence": "Read Emma correction; van lead not confirmed family location",
+      "status": "recovered_handoff",
+      "mode": "review_only",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B154–155; Master Game Design p28; dialogue v1.37",
+      "marker": {
+        "anchor": "Annex",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M08-O07",
+      "next": "M09-O02",
+      "completionEvent": "M09-O01:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M09-O02",
+      "mission": 9,
+      "scene": "M09-E02",
+      "text": "Follow up on the dispatch record",
+      "successEvidence": "Missing audio cannot be recovered; volunteer lead obtained",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B154–155; Master Game Design p28; dialogue v1.37",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M09-O01",
+      "next": "M09-O03",
+      "completionEvent": "M09-O02:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M09-O03",
+      "mission": 9,
+      "scene": "M09-E03",
+      "text": "Speak with the volunteer",
+      "successEvidence": "Witness and offered ride established",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B154–155; Master Game Design p28; dialogue v1.37",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M09-O02",
+      "next": "M09-O04",
+      "completionEvent": "M09-O03:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M09-O04",
+      "mission": 9,
+      "scene": "M09-E04",
+      "text": "Continue toward the next lead",
+      "successEvidence": "Civilian refusal honored; no forced pickup",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B154–155; Master Game Design p28; dialogue v1.37",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M09-O03",
+      "next": "M09-O05",
+      "completionEvent": "M09-O04:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M09-O05",
+      "mission": 9,
+      "scene": "M09-E05",
+      "text": "Help the officer reach safety",
+      "successEvidence": "Reciprocal rescue performed by player",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B154–155; Master Game Design p28; dialogue v1.37",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M09-O04",
+      "next": "M09-O06",
+      "completionEvent": "M09-O05:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M09-O06",
+      "mission": 9,
+      "scene": "M09-E06",
+      "text": "Investigate the outbound record",
+      "successEvidence": "Rail shelter lead obtained; no facility location established",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "Library DEAD-SIGNAL-Story-Lock-v1.37.md B154–155; Master Game Design p28; dialogue v1.37",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M09-O05",
+      "next": "M10-O01",
+      "completionEvent": "M09-O06:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M10-O01",
+      "mission": 10,
+      "scene": "M10-E01",
+      "text": "Investigate the transfer index",
+      "successEvidence": "Transfer-index assistance completed",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M09-O06",
+      "next": "M10-O02",
+      "completionEvent": "M10-O01:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M10-O02",
+      "mission": 10,
+      "scene": "M10-E02",
+      "text": "Speak with Maya",
+      "successEvidence": "Count evidence established; not Mercer identification",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M10-O01",
+      "next": "M10-O03",
+      "completionEvent": "M10-O02:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M10-O03",
+      "mission": 10,
+      "scene": "M10-E03",
+      "text": "Return home and review the evidence",
+      "successEvidence": "Home return and evidence wall progress committed",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": "Home",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M10-O02",
+      "next": "M11-O01",
+      "completionEvent": "M10-O03:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M11-O01",
+      "mission": 11,
+      "scene": "Relief operations center",
+      "text": "Investigate the relief operation",
+      "successEvidence": "Source scene outcome and exact trigger require recovery",
+      "status": "review",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M10-O03",
+      "next": "M11-O02",
+      "completionEvent": "M11-O01:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M11-O02",
+      "mission": 11,
+      "scene": "Receiving center",
+      "text": "Continue the receiving-center investigation",
+      "successEvidence": "Source scene outcome and exact trigger require recovery",
+      "status": "review",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M11-O01",
+      "next": "M11-O03",
+      "completionEvent": "M11-O02:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M11-O03",
+      "mission": 11,
+      "scene": "Receiving-center records station",
+      "text": "Examine the receiving records",
+      "successEvidence": "Source scene outcome and exact trigger require recovery",
+      "status": "review",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M11-O02",
+      "next": "M11-O04",
+      "completionEvent": "M11-O03:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M11-O04",
+      "mission": 11,
+      "scene": "Receiving-center administrative area",
+      "text": "Investigate the administrative area",
+      "successEvidence": "Source scene outcome and exact trigger require recovery",
+      "status": "review",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M11-O03",
+      "next": "M11-O05",
+      "completionEvent": "M11-O04:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M11-O05",
+      "mission": 11,
+      "scene": "Outside receiving center",
+      "text": "Continue the investigation",
+      "successEvidence": "Source exit/handoff requires recovery",
+      "status": "review",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M11-O04",
+      "next": "M12-O01",
+      "completionEvent": "M11-O05:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M12-O01",
+      "mission": 12,
+      "scene": "Mercer residence / evidence wall",
+      "text": "Review the evidence at home",
+      "successEvidence": "Source scene outcome and exact trigger require recovery",
+      "status": "review",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": "Home",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M11-O05",
+      "next": "M12-O02",
+      "completionEvent": "M12-O01:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M12-O02",
+      "mission": 12,
+      "scene": "Corridor conflict",
+      "text": "Continue along the corridor",
+      "successEvidence": "Source encounter outcome and trigger require recovery",
+      "status": "review",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M12-O01",
+      "next": "M12-O03",
+      "completionEvent": "M12-O02:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M12-O03",
+      "mission": 12,
+      "scene": "Freight yard investigation",
+      "text": "Investigate the freight yard",
+      "successEvidence": "Source scene outcome and exact trigger require recovery",
+      "status": "review",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M12-O02",
+      "next": "M12-O04",
+      "completionEvent": "M12-O03:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M12-O04",
+      "mission": 12,
+      "scene": "Missing records",
+      "text": "Investigate the missing records",
+      "successEvidence": "Source evidence commit gate requires recovery",
+      "status": "review",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M12-O03",
+      "next": "M12-O05",
+      "completionEvent": "M12-O04:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M12-O05",
+      "mission": 12,
+      "scene": "Departure",
+      "text": "Leave the freight yard",
+      "successEvidence": "Source departure trigger requires recovery",
+      "status": "review",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M12-O04",
+      "next": "M12-O06",
+      "completionEvent": "M12-O05:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M12-O06",
+      "mission": 12,
+      "scene": "Cinematic home return",
+      "text": null,
+      "successEvidence": "Home return cinematic completes and next control restores",
+      "status": "cinematic",
+      "mode": "cinematic",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M12-O05",
+      "next": "M13-O01",
+      "completionEvent": "M12-O06:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M13-O01",
+      "mission": 13,
+      "scene": "M13-E01",
+      "text": "Reach the railway collection point",
+      "successEvidence": "Required travel complete; exact route unresolved",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M12-O06",
+      "next": "M13-O02",
+      "completionEvent": "M13-O01:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M13-O02",
+      "mission": 13,
+      "scene": "M13-E02",
+      "text": null,
+      "successEvidence": "Personal betrayal cinematic ends; encounter checkpoint active",
+      "status": "cinematic",
+      "mode": "cinematic",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M13-O01",
+      "next": "M13-O03",
+      "completionEvent": "M13-O02:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M13-O03",
+      "mission": 13,
+      "scene": "M13-E03",
+      "text": "Escape the extraction area",
+      "successEvidence": "Avoid death/unintended capture; applicable critical gate succeeds",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M13-O02",
+      "next": "M13-O04",
+      "completionEvent": "M13-O03:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M13-O04",
+      "mission": 13,
+      "scene": "M13-E04",
+      "text": "Reach the survivors",
+      "successEvidence": "Guardian shields civilians; rescue/extraction progression verified",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M13-O03",
+      "next": "M13-O05",
+      "completionEvent": "M13-O04:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M13-O05",
+      "mission": 13,
+      "scene": "M13-E05",
+      "text": "Return to Refuge",
+      "successEvidence": "Evacuate to safety; approved home transition follows",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": "Rail",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M13-O04",
+      "next": "M14-O01",
+      "completionEvent": "M13-O05:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M14-O01",
+      "mission": 14,
+      "scene": "M14-E01",
+      "text": "Travel to Refuge",
+      "successEvidence": "Reach Refuge",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": "Rail",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M13-O05",
+      "next": "M14-O02",
+      "completionEvent": "M14-O01:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M14-O02",
+      "mission": 14,
+      "scene": "M14-E02",
+      "text": "Investigate the new lead",
+      "successEvidence": "Secure verified evidence; exact source and trigger remain pending",
+      "status": "review",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M14-O01",
+      "next": "M14-O03",
+      "completionEvent": "M14-O02:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M14-O03",
+      "mission": 14,
+      "scene": "M14-E03",
+      "text": "Return home",
+      "successEvidence": "Home arrival; preserve committed progress",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": "Home",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M14-O02",
+      "next": "M15-O01",
+      "completionEvent": "M14-O03:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M15-O01",
+      "mission": 15,
+      "scene": "Three-civilian rescue",
+      "text": "Protect the three civilians",
+      "successEvidence": "All three survive; reach evacuation gate",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M14-O03",
+      "next": "M15-O02",
+      "completionEvent": "M15-O01:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M15-O02",
+      "mission": 15,
+      "scene": "Jammed maintenance gate repair",
+      "text": "Repair the maintenance gate",
+      "successEvidence": "Gate cleared and functional",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M15-O01",
+      "next": "M15-O03",
+      "completionEvent": "M15-O02:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M15-O03",
+      "mission": 15,
+      "scene": "Evacuation",
+      "text": "Escort the civilians to safety",
+      "successEvidence": "All civilians safely evacuated",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M15-O02",
+      "next": "M15-O04",
+      "completionEvent": "M15-O03:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M15-O04",
+      "mission": 15,
+      "scene": "HAVEN intervention",
+      "text": null,
+      "successEvidence": "Intervention follows safe evacuation; no premature reveal",
+      "status": "transition",
+      "mode": "transition_unverified",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M15-O03",
+      "next": "M15-O05",
+      "completionEvent": "M15-O04:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M15-O05",
+      "mission": 15,
+      "scene": "Cinematic home return",
+      "text": null,
+      "successEvidence": "Home transition completes",
+      "status": "cinematic",
+      "mode": "cinematic",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M15-O04",
+      "next": "M16-O01",
+      "completionEvent": "M15-O05:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M16-O01",
+      "mission": 16,
+      "scene": "M16-E01",
+      "text": "Infiltrate Fort Resolute",
+      "successEvidence": "Enter HQ through permitted access; Site Zero remains blocked",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": "Fort",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M15-O05",
+      "next": "M16-O02",
+      "completionEvent": "M16-O01:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M16-O02",
+      "mission": 16,
+      "scene": "M16-E02",
+      "text": "Recover the six research recordings",
+      "successEvidence": "All six required records acquired",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M16-O01",
+      "next": "M16-O03",
+      "completionEvent": "M16-O02:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M16-O03",
+      "mission": 16,
+      "scene": "M16-E03",
+      "text": null,
+      "successEvidence": "Definitive recognition precedes Ellis deployment; control/handoff restored",
+      "status": "transition",
+      "mode": "transition_unverified",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M16-O02",
+      "next": "M17-O01",
+      "completionEvent": "M16-O03:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M17-O01",
+      "mission": 17,
+      "scene": "M17-E01",
+      "text": "Continue to Blackwood Forest",
+      "successEvidence": "Approved Fort–Refuge–Interchange route and Ethan beats complete",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": "Forest",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M16-O03",
+      "next": "M17-O02",
+      "completionEvent": "M17-O01:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M17-O02",
+      "mission": 17,
+      "scene": "M17-E02",
+      "text": "Repair Blackwood Service Bridge",
+      "successEvidence": "Required permanent repair and crossing verified",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M17-O01",
+      "next": "M17-O03",
+      "completionEvent": "M17-O02:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M17-O03",
+      "mission": 17,
+      "scene": "M17-E03",
+      "text": "Return to Refuge with Ethan",
+      "successEvidence": "Ethan safe at Refuge; approved home transition follows",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": "Rail",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M17-O02",
+      "next": "M18-O01",
+      "completionEvent": "M17-O03:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M18-O01",
+      "mission": 18,
+      "scene": "M18-E01",
+      "text": "Travel to Refuge",
+      "successEvidence": "Seasonal home transition complete; reach Refuge",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": "Rail",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M17-O03",
+      "next": "M18-O02",
+      "completionEvent": "M18-O01:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M18-O02",
+      "mission": 18,
+      "scene": "M18-E02",
+      "text": "Escort the medical transport",
+      "successEvidence": "Protect convoy, clear obstructions and repair Cedar Guardian; escort complete",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": "Cedar",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M18-O01",
+      "next": "M18-O03",
+      "completionEvent": "M18-O02:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M18-O03",
+      "mission": 18,
+      "scene": "M18-E03",
+      "text": "Secure the hospital approach",
+      "successEvidence": "Medical transport protected at holding position; grounds cleared",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M18-O02",
+      "next": "M18-O04",
+      "completionEvent": "M18-O03:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M18-O04",
+      "mission": 18,
+      "scene": "M18-E04",
+      "text": "Protect the medical delivery",
+      "successEvidence": "Personnel and delivery safe; persistent medical traffic established",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M18-O03",
+      "next": "M18-O05",
+      "completionEvent": "M18-O04:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M18-O05",
+      "mission": 18,
+      "scene": "M18-E05",
+      "text": null,
+      "successEvidence": "Approved defining alliance cinematic ends; next objective available",
+      "status": "cinematic",
+      "mode": "cinematic",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": null,
+        "visibility": "none_until_verified"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M18-O04",
+      "next": "M19-O01",
+      "completionEvent": "M18-O05:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M19-O01",
+      "mission": 19,
+      "scene": "S01",
+      "text": "Answer Walter's radio call",
+      "successEvidence": "Residence radio dialogue complete",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": "Home",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M18-O05",
+      "next": "M19-O02",
+      "completionEvent": "M19-O01:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M19-O02",
+      "mission": 19,
+      "scene": "S01",
+      "text": "Meet Walter at Hawthorne Dam",
+      "successEvidence": "Reach Walter and initiate dialogue",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": "Dam",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M19-O01",
+      "next": "M19-O03",
+      "completionEvent": "M19-O02:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M19-O03",
+      "mission": 19,
+      "scene": "S02",
+      "text": "Inspect the dam with Walter",
+      "successEvidence": "Inspection progresses into Watcher warning; preserve interrupted lines",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": "Dam",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M19-O02",
+      "next": "M19-O04",
+      "completionEvent": "M19-O03:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M19-O04",
+      "mission": 19,
+      "scene": "S03",
+      "text": "Protect Walter and Eli",
+      "successEvidence": "Threat cleared and protected people physically sheltered; postbattle and supervised handoff completed",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": "Dam",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M19-O03",
+      "next": "M19-O05",
+      "completionEvent": "M19-O04:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M19-O05",
+      "mission": 19,
+      "scene": "S04",
+      "text": "Repair Dam Communications",
+      "successEvidence": "Player solves terminal; both banks acknowledge communications",
+      "status": "approved",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": "Dam",
+        "visibility": "discovery_gated_existing_dam_ring"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M19-O04",
+      "next": "M19-O06",
+      "completionEvent": "M19-O05:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M19-O06",
+      "mission": 19,
+      "scene": "S05",
+      "text": "Confirm supplies and speak with Walter",
+      "successEvidence": "Supply readiness verified and farewell completed",
+      "status": "draft",
+      "mode": "review_only",
+      "source": "development/mission_continuity.json",
+      "marker": {
+        "anchor": "Dam",
+        "visibility": "current_known_only"
+      },
+      "runtime": "not_integrated",
+      "activationAfter": "M19-O05",
+      "next": "M20-O01",
+      "completionEvent": "M19-O06:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    },
+    {
+      "id": "M20-O01",
+      "mission": 20,
+      "scene": "M19 completion handoff",
+      "text": "Return to Refuge",
+      "successEvidence": "M19 acknowledged completion; arrive Refuge for corroboration",
+      "status": "recovered_handoff",
+      "mode": "review_only",
+      "source": "development/M19_M20_TRANSITION_LOCK.md; development/mission_continuity.json",
+      "marker": {
+        "anchor": "Rail",
+        "visibility": "current_known_only"
+      },
+      "runtime": "handoff_only",
+      "activationAfter": "M19-O06",
+      "next": null,
+      "completionEvent": "M20-O01:success",
+      "failurePolicy": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked.",
+      "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
+    }
+  ],
+  "pendingBeyondM20Entry": "M20 later evidence sequence and M21 immediate facility deduction/next mission require source reconciliation; M22+ final mission definitions not verified. No invented objectives, identifiers or locations."
+}

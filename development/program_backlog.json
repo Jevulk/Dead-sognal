@@ -1639,10 +1639,16 @@
       "test_id": "TEST-DS-PLAY-01",
       "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
       "code_target": "Campaign runtime target not yet implemented; no prototype equivalence",
-      "action": "Implement and validate: Main objective ownership",
+      "action": "Implement and validate: Main objective ownership Every required playable main-story step must have a clear actionable objective, known destination or next step, a success gate and explicit next objective/handoff. During permitted free roaming, keep the main objective pinned, with guidance to resume; do not advance from roaming, opening journal/map or selecting a side objective. Restore objective and guidance after valid save/reload and cinematics. Do not expose undiscovered locations or override mission-specific commitment rules.",
       "acceptance": "Given: Active gameplay and cinematic. When: Complete a scene, attempt to untrack, enter/leave cinematic. Then: Exactly one visible main objective in gameplay; advances once; hidden in cinematic. Negative control: Attempt untrack; no disappearing main or duplicate transition.",
       "blocker": "Scene state, HUD and objective strings pending",
-      "coverage": "Specified acceptance; campaign test not executable"
+      "coverage": "Specified acceptance; campaign test not executable",
+      "acceptance_r24": {
+        "source": "development/objectives/README.md",
+        "inventory": "development/objectives/campaign.json",
+        "status": "approved guidance policy; working source-linked objective inventory; M7 isolated implementation tested; production blocked",
+        "summary": "R24 owner direction: every main objective must be detailed and linked in a continuous sequence; free exploration should always retain a pinned actionable return-to-main-story direction. Reconciled existing DS-PLAY-01/02/03/05/06 without changing approved mission-specific failure/escort/commitment, chronology, narrative, or geography. Created source-backed 97-node campaign objective inventory (96 ordered main/transition nodes, one optional M7 radio node) spanning recovered Missions 1–19 and established M20 Refuge entry. Approved/recovered exact strings retained, other wording and activation/success conditions working or source-review blocked; event names planned, only isolated M07-E06 runtime integrated. M20 evidence chain beyond Refuge and M21+ details not completed or invented. Read-only presenter pins active known objective, hides during cinematics, filters journal to completed predecessors, optional side never replaces main. E06 now renders sticky HUD, current local navigation target and route via the existing doorway, action detail, completed journal, free-roam loading-door return cue, distinct rest transition and M8 south service-door handoff preview; no M8 production level loaded. M19 link remains test shortcut only. 1,482 graph/source/guidance assertions, 977 real E06 movement/state assertions, 28 generated page and actual M19 reader assertions passed; browser spec updated and syntax checked. Previous R23b four GitHub gates passed. Local values are candidate staging; no new atlas points, exact final objective text approval, production campaign save, device or live publication acceptance. No additional spending."
+      }
     },
     {
       "id": "ENG-DS-PLAY-02",
@@ -1661,7 +1667,13 @@
       "action": "Implement and validate: Side tracking",
       "acceptance": "Given: Accepted side missions and discovered/undiscovered markers. When: Select A then B, untrack, reload. Then: At most one side below main; known markers match current selection; main stays. Negative control: Select unknown destination; no revealed marker; untrack side only.",
       "blocker": "Journal, markers and campaign save runtime pending",
-      "coverage": "Specified acceptance; campaign test not executable"
+      "coverage": "Specified acceptance; campaign test not executable",
+      "acceptance_r24": {
+        "source": "development/objectives/README.md",
+        "inventory": "development/objectives/campaign.json",
+        "status": "approved guidance policy; working source-linked objective inventory; M7 isolated implementation tested; production blocked",
+        "summary": "R24 owner direction: every main objective must be detailed and linked in a continuous sequence; free exploration should always retain a pinned actionable return-to-main-story direction. Reconciled existing DS-PLAY-01/02/03/05/06 without changing approved mission-specific failure/escort/commitment, chronology, narrative, or geography. Created source-backed 97-node campaign objective inventory (96 ordered main/transition nodes, one optional M7 radio node) spanning recovered Missions 1–19 and established M20 Refuge entry. Approved/recovered exact strings retained, other wording and activation/success conditions working or source-review blocked; event names planned, only isolated M07-E06 runtime integrated. M20 evidence chain beyond Refuge and M21+ details not completed or invented. Read-only presenter pins active known objective, hides during cinematics, filters journal to completed predecessors, optional side never replaces main. E06 now renders sticky HUD, current local navigation target and route via the existing doorway, action detail, completed journal, free-roam loading-door return cue, distinct rest transition and M8 south service-door handoff preview; no M8 production level loaded. M19 link remains test shortcut only. 1,482 graph/source/guidance assertions, 977 real E06 movement/state assertions, 28 generated page and actual M19 reader assertions passed; browser spec updated and syntax checked. Previous R23b four GitHub gates passed. Local values are candidate staging; no new atlas points, exact final objective text approval, production campaign save, device or live publication acceptance. No additional spending."
+      }
     },
     {
       "id": "ENG-DS-PLAY-03",
@@ -1681,7 +1693,13 @@
       "action": "Implement and validate: Journal persistence",
       "acceptance": "Given: Main/side missions at mixed statuses. When: Save, load, advance season, inspect journal. Then: Accepted, priority, completed, notes and clues retain state; no puzzle solutions. Negative control: Unaccepted mission and undiscovered clue absent; no duplicate history.",
       "blocker": "Journal data model, authored clue rules and seasonal runtime pending",
-      "coverage": "Specified acceptance; campaign test not executable"
+      "coverage": "Specified acceptance; campaign test not executable",
+      "acceptance_r24": {
+        "source": "development/objectives/README.md",
+        "inventory": "development/objectives/campaign.json",
+        "status": "approved guidance policy; working source-linked objective inventory; M7 isolated implementation tested; production blocked",
+        "summary": "R24 owner direction: every main objective must be detailed and linked in a continuous sequence; free exploration should always retain a pinned actionable return-to-main-story direction. Reconciled existing DS-PLAY-01/02/03/05/06 without changing approved mission-specific failure/escort/commitment, chronology, narrative, or geography. Created source-backed 97-node campaign objective inventory (96 ordered main/transition nodes, one optional M7 radio node) spanning recovered Missions 1–19 and established M20 Refuge entry. Approved/recovered exact strings retained, other wording and activation/success conditions working or source-review blocked; event names planned, only isolated M07-E06 runtime integrated. M20 evidence chain beyond Refuge and M21+ details not completed or invented. Read-only presenter pins active known objective, hides during cinematics, filters journal to completed predecessors, optional side never replaces main. E06 now renders sticky HUD, current local navigation target and route via the existing doorway, action detail, completed journal, free-roam loading-door return cue, distinct rest transition and M8 south service-door handoff preview; no M8 production level loaded. M19 link remains test shortcut only. 1,482 graph/source/guidance assertions, 977 real E06 movement/state assertions, 28 generated page and actual M19 reader assertions passed; browser spec updated and syntax checked. Previous R23b four GitHub gates passed. Local values are candidate staging; no new atlas points, exact final objective text approval, production campaign save, device or live publication acceptance. No additional spending."
+      }
     },
     {
       "id": "ENG-DS-PLAY-04",
@@ -1713,7 +1731,13 @@
       "action": "Implement and validate: Context-selective respawn",
       "acceptance": "Given: Tracked main objective; free roam, encounter and critical traversal. When: Trigger death separately in each context. Then: Safe local respawn for free roam; designated encounter checkpoint; critical traversal may use mission start. Negative control: Tracking main alone never selects checkpoint; no unrelated rollback.",
       "blocker": "Safe location search, encounter boundaries and critical traversal fixtures pending",
-      "coverage": "Specified acceptance; campaign test not executable"
+      "coverage": "Specified acceptance; campaign test not executable",
+      "acceptance_r24": {
+        "source": "development/objectives/README.md",
+        "inventory": "development/objectives/campaign.json",
+        "status": "approved guidance policy; working source-linked objective inventory; M7 isolated implementation tested; production blocked",
+        "summary": "R24 owner direction: every main objective must be detailed and linked in a continuous sequence; free exploration should always retain a pinned actionable return-to-main-story direction. Reconciled existing DS-PLAY-01/02/03/05/06 without changing approved mission-specific failure/escort/commitment, chronology, narrative, or geography. Created source-backed 97-node campaign objective inventory (96 ordered main/transition nodes, one optional M7 radio node) spanning recovered Missions 1–19 and established M20 Refuge entry. Approved/recovered exact strings retained, other wording and activation/success conditions working or source-review blocked; event names planned, only isolated M07-E06 runtime integrated. M20 evidence chain beyond Refuge and M21+ details not completed or invented. Read-only presenter pins active known objective, hides during cinematics, filters journal to completed predecessors, optional side never replaces main. E06 now renders sticky HUD, current local navigation target and route via the existing doorway, action detail, completed journal, free-roam loading-door return cue, distinct rest transition and M8 south service-door handoff preview; no M8 production level loaded. M19 link remains test shortcut only. 1,482 graph/source/guidance assertions, 977 real E06 movement/state assertions, 28 generated page and actual M19 reader assertions passed; browser spec updated and syntax checked. Previous R23b four GitHub gates passed. Local values are candidate staging; no new atlas points, exact final objective text approval, production campaign save, device or live publication acceptance. No additional spending."
+      }
     },
     {
       "id": "ENG-DS-PLAY-06",
@@ -1748,6 +1772,12 @@
         "workflow_preflight_run_id": 52039195388,
         "canon_run_id": 52039195389,
         "command_center_run_id": 52039195454
+      },
+      "acceptance_r24": {
+        "source": "development/objectives/README.md",
+        "inventory": "development/objectives/campaign.json",
+        "status": "approved guidance policy; working source-linked objective inventory; M7 isolated implementation tested; production blocked",
+        "summary": "R24 owner direction: every main objective must be detailed and linked in a continuous sequence; free exploration should always retain a pinned actionable return-to-main-story direction. Reconciled existing DS-PLAY-01/02/03/05/06 without changing approved mission-specific failure/escort/commitment, chronology, narrative, or geography. Created source-backed 97-node campaign objective inventory (96 ordered main/transition nodes, one optional M7 radio node) spanning recovered Missions 1–19 and established M20 Refuge entry. Approved/recovered exact strings retained, other wording and activation/success conditions working or source-review blocked; event names planned, only isolated M07-E06 runtime integrated. M20 evidence chain beyond Refuge and M21+ details not completed or invented. Read-only presenter pins active known objective, hides during cinematics, filters journal to completed predecessors, optional side never replaces main. E06 now renders sticky HUD, current local navigation target and route via the existing doorway, action detail, completed journal, free-roam loading-door return cue, distinct rest transition and M8 south service-door handoff preview; no M8 production level loaded. M19 link remains test shortcut only. 1,482 graph/source/guidance assertions, 977 real E06 movement/state assertions, 28 generated page and actual M19 reader assertions passed; browser spec updated and syntax checked. Previous R23b four GitHub gates passed. Local values are candidate staging; no new atlas points, exact final objective text approval, production campaign save, device or live publication acceptance. No additional spending."
       }
     },
     {

@@ -2591,6 +2591,59 @@
         "historical": "Earlier August 2048–August 2049 lock.",
         "revision": "Owner: dates were only set to keep seasons organized and in sequence; do what is right for storyline; more content only when valuable. Proceed."
       }
+    },
+    {
+      "id": "DEC-CAMPAIGN-OBJECTIVE-GUIDANCE-20261231",
+      "decision": "Every required playable main-story step must have a clear actionable objective, known destination or next step, a success gate and explicit next objective/handoff. During permitted free roaming, keep the main objective pinned, with guidance to resume; do not advance from roaming, opening journal/map or selecting a side objective. Restore objective and guidance after valid save/reload and cinematics. Do not expose undiscovered locations or override mission-specific commitment rules.",
+      "approval_evidence": {
+        "reference": "We need to control this with objective detail. We need to guide the player this way and ensure all main story objectives are tied together and appropriately sequenced together so the player is constantly guided to trough the main story. The purpose is that the player is allowed to free roam. If the player free roams, the player always knows what to do to get back on track."
+      },
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
+      "mission_scene_links": [
+        "development/objectives/campaign.json",
+        "development/eli-arc/index.html"
+      ],
+      "requirement_ids": [
+        "DS-PLAY-01",
+        "DS-PLAY-02",
+        "DS-PLAY-03",
+        "DS-PLAY-05",
+        "DS-PLAY-06"
+      ],
+      "impact_assessment": "Main objective sequence, HUD, journal/save, map shared known markers and mission-specific failure policy. No geography, narrative, art or marketing changes. Working scene wording not individually approved.",
+      "affected_artifacts": [
+        "master",
+        "storyline",
+        "missions",
+        "dialogue",
+        "atlas",
+        "game_map",
+        "engineering",
+        "tests",
+        "command_center"
+      ],
+      "artifact_links": [
+        {
+          "component": "working campaign objective inventory",
+          "location": "development/objectives/campaign.json",
+          "status": "recorded"
+        },
+        {
+          "component": "isolated E06 guidance",
+          "location": "development/eli-arc/index.html",
+          "status": "isolated tested"
+        }
+      ],
+      "contradictions": [],
+      "verification": "R24 owner direction: every main objective must be detailed and linked in a continuous sequence; free exploration should always retain a pinned actionable return-to-main-story direction. Reconciled existing DS-PLAY-01/02/03/05/06 without changing approved mission-specific failure/escort/commitment, chronology, narrative, or geography. Created source-backed 97-node campaign objective inventory (96 ordered main/transition nodes, one optional M7 radio node) spanning recovered Missions 1–19 and established M20 Refuge entry. Approved/recovered exact strings retained, other wording and activation/success conditions working or source-review blocked; event names planned, only isolated M07-E06 runtime integrated. M20 evidence chain beyond Refuge and M21+ details not completed or invented. Read-only presenter pins active known objective, hides during cinematics, filters journal to completed predecessors, optional side never replaces main. E06 now renders sticky HUD, current local navigation target and route via the existing doorway, action detail, completed journal, free-roam loading-door return cue, distinct rest transition and M8 south service-door handoff preview; no M8 production level loaded. M19 link remains test shortcut only. 1,482 graph/source/guidance assertions, 977 real E06 movement/state assertions, 28 generated page and actual M19 reader assertions passed; browser spec updated and syntax checked. Previous R23b four GitHub gates passed. Local values are candidate staging; no new atlas points, exact final objective text approval, production campaign save, device or live publication acceptance. No additional spending.",
+      "implementation": "isolated E06 only; campaign production blocked",
+      "tests": [
+        "TEST-DS-PLAY-01",
+        "TEST-DS-PLAY-02",
+        "TEST-DS-PLAY-03",
+        "TEST-DS-PLAY-05",
+        "TEST-DS-PLAY-06"
+      ]
     }
   ],
   "dialogue_audit": {

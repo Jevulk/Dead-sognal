@@ -204,6 +204,12 @@
           "M01-I08"
         ],
         "all_campaign_acceptance_unexecuted": true
+      },
+      "objectiveChain": {
+        "entry": "M01-O01",
+        "exit": "M01-O06",
+        "source": "development/objectives/campaign.json",
+        "status": "working source linked; not verified for production"
       }
     },
     {
@@ -316,6 +322,12 @@
             }
           ]
         }
+      },
+      "objectiveChain": {
+        "entry": "M02-O01",
+        "exit": "M02-O04",
+        "source": "development/objectives/campaign.json",
+        "status": "working source linked; not verified for production"
       }
     },
     {
@@ -420,6 +432,12 @@
         "approval": "DEC-HAVEN-FLEET-20261226",
         "dialogueSource": "development/dialogue_reconciled.csv",
         "verification": "speaker labels corrected; gameplay/staging pending"
+      },
+      "objectiveChain": {
+        "entry": "M03-O01",
+        "exit": "M03-O03",
+        "source": "development/objectives/campaign.json",
+        "status": "working source linked; not verified for production"
       }
     },
     {
@@ -552,6 +570,12 @@
         "approval": "DEC-HAVEN-FLEET-20261226",
         "dialogueSource": "development/dialogue_reconciled.csv",
         "verification": "speaker labels corrected; gameplay/staging pending"
+      },
+      "objectiveChain": {
+        "entry": "M04-O01",
+        "exit": "M04-O05",
+        "source": "development/objectives/campaign.json",
+        "status": "working source linked; not verified for production"
       }
     },
     {
@@ -660,6 +684,12 @@
         "approval": "DEC-HAVEN-FLEET-20261226",
         "dialogueSource": "development/dialogue_reconciled.csv",
         "verification": "speaker labels corrected; gameplay/staging pending"
+      },
+      "objectiveChain": {
+        "entry": "M05-O01",
+        "exit": "M05-O04",
+        "source": "development/objectives/campaign.json",
+        "status": "working source linked; not verified for production"
       }
     },
     {
@@ -767,6 +797,12 @@
           "B146 legacy no-neighbor-care sentence superseded by M01 approved care; keep witness scene separate from care obligations.",
           "Exact parking canopy, bay, lift sightline and pedestrian geometry pending."
         ]
+      },
+      "objectiveChain": {
+        "entry": "M06-O01",
+        "exit": "M06-O04",
+        "source": "development/objectives/campaign.json",
+        "status": "working source linked; not verified for production"
       }
     },
     {
@@ -930,6 +966,12 @@
           "status": "owner clarification implemented and tested in isolated E06; production blocked",
           "summary": "R23b — owner clarification: Jack must physically approach the existing freight-hall shelter entrance to trigger Eli and Mother's first dialogue. The provisional E06 rehearsal places both outside the open loading door and requires Jack inside its exterior approach region and within conversational range of both. Movement into the valid region begins the original dialogue automatically; remote interaction, old staging location, off-door positions, interior or behind-wall positions do not qualify. Authored prior mission prerequisites still required; departure/farewell and actual sheltered arrival gates unchanged. V2 rehearsal checkpoint records the approach and does not silently upgrade old V1 rehearsal saves; V1 storage left intact, production saves unaffected. Candidate local approach bounds and range are technical, not final floorplan or new atlas marker; exact approved dialogue, geography, chronology, artwork, puzzle and marketing unchanged. 977 isolated movement/state assertions and 21 exact page/mock DOM/M19 reader assertions passed; new mobile test syntax checked. Prior R23a mobile gate passed 123 tests including the prior E06 walkthrough on iPhone WebKit landscape, portrait and Android Chromium. R23a canon failure traced to M07-E06 source-recovery status incorrectly implying prototype test execution of the full recovered scene. Restored full scene implementationStatus 'not verified', testStatus 'not executed'; scoped prototype verification recorded separately. New browser/device, production and live publication acceptance pending. No additional spending."
         }
+      },
+      "objectiveChain": {
+        "entry": "M07-O01",
+        "exit": "M07-O13",
+        "source": "development/objectives/campaign.json",
+        "status": "working source linked; not verified for production"
       }
     },
     {
@@ -1090,6 +1132,12 @@
           "B153 and B154: genuine rescue, sibling van separate, later officer betrayal M13 not historical M11.",
           "No new atlas pins or locations; Annex, yard and ramp local staging pending."
         ]
+      },
+      "objectiveChain": {
+        "entry": "M08-O01",
+        "exit": "M08-O07",
+        "source": "development/objectives/campaign.json",
+        "status": "working source linked; not verified for production"
       }
     },
     {
@@ -1245,6 +1293,12 @@
           "Cue 02 absent from dialogue source; no inferred scene or HUD objective.",
           "B154 locks reciprocal rescue and refusal, not working wording; retain M13 personal betrayal."
         ]
+      },
+      "objectiveChain": {
+        "entry": "M09-O01",
+        "exit": "M09-O06",
+        "source": "development/objectives/campaign.json",
+        "status": "working source linked; not verified for production"
       }
     },
     {
@@ -1320,7 +1374,13 @@
           ]
         }
       },
-      "roscoCare": "Existing prologue neighbor-care arrangement remains in force; no recurring pet upkeep objectives; exact M10 dialogue not recovered."
+      "roscoCare": "Existing prologue neighbor-care arrangement remains in force; no recurring pet upkeep objectives; exact M10 dialogue not recovered.",
+      "objectiveChain": {
+        "entry": "M10-O01",
+        "exit": "M10-O03",
+        "source": "development/objectives/campaign.json",
+        "status": "working source linked; not verified for production"
+      }
     },
     {
       "id": 11,
@@ -1385,6 +1445,12 @@
           "No combat; officer trustworthy and alongside Jack; administrative evasion, no confirmed family location or Voss reveal.",
           "M11 has no automatic home return; M12 begins at home; exact transition/travel staging unresolved."
         ]
+      },
+      "objectiveChain": {
+        "entry": "M11-O01",
+        "exit": "M11-O05",
+        "source": "development/objectives/campaign.json",
+        "status": "working source linked; not verified for production"
       }
     },
     {
@@ -1460,6 +1526,12 @@
           "Missing records and departure; home cinematic at end; rejected ambiguous wording not reused.",
           "M11 endpoint to M12 residence start requires recovery; do not silently add an automatic M11 home return."
         ]
+      },
+      "objectiveChain": {
+        "entry": "M12-O01",
+        "exit": "M12-O06",
+        "source": "development/objectives/campaign.json",
+        "status": "working source linked; not verified for production"
       }
     },
     {
@@ -1594,6 +1666,12 @@
           "2026-12-24T00:53:29Z reported user lock of M16 research progression, knowledge boundaries and relief-officer continuity; adjacent assistant proposal 2026-12-24T00:47:58Z"
         ],
         "constraint": "Preserve relief officer survival through M13 and return in M17 directing pursuit; exact credible survival/return choreography, final fate and motivation remain unresolved; do not fabricate scripts or outcomes."
+      },
+      "objectiveChain": {
+        "entry": "M13-O01",
+        "exit": "M13-O05",
+        "source": "development/objectives/campaign.json",
+        "status": "working source linked; not verified for production"
       }
     },
     {
@@ -1673,6 +1751,12 @@
           "Encounter composition",
           "Home cinematic details"
         ]
+      },
+      "objectiveChain": {
+        "entry": "M14-O01",
+        "exit": "M14-O03",
+        "source": "development/objectives/campaign.json",
+        "status": "working source linked; not verified for production"
       }
     },
     {
@@ -1772,6 +1856,12 @@
         "status": "optional callback direction; exact Refuge staging pending",
         "age": 11,
         "source": "development/eli-arc/README.md"
+      },
+      "objectiveChain": {
+        "entry": "M15-O01",
+        "exit": "M15-O05",
+        "source": "development/objectives/campaign.json",
+        "status": "working source linked; not verified for production"
       }
     },
     {
@@ -1856,6 +1946,12 @@
         "status": "recovered approved direction, exact runtime and objective wording pending",
         "source": "2026-12-22T06:50:55Z reported user approval",
         "constraint": "After M15 home cinematic and wake, M16 is automatic main mission; not selectable."
+      },
+      "objectiveChain": {
+        "entry": "M16-O01",
+        "exit": "M16-O03",
+        "source": "development/objectives/campaign.json",
+        "status": "working source linked; not verified for production"
       }
     },
     {
@@ -1945,6 +2041,12 @@
       "transportTerminology": {
         "source": "development/eli-arc/README.md",
         "scope": "Ethan distinguishes rotating fleet numbers, vehicle identity, fixed building markings and onboard transfer recordings; actual stable identification evidence pending."
+      },
+      "objectiveChain": {
+        "entry": "M17-O01",
+        "exit": "M17-O03",
+        "source": "development/objectives/campaign.json",
+        "status": "working source linked; not verified for production"
       }
     },
     {
@@ -2077,6 +2179,12 @@
             }
           ]
         }
+      },
+      "objectiveChain": {
+        "entry": "M18-O01",
+        "exit": "M18-O05",
+        "source": "development/objectives/campaign.json",
+        "status": "working source linked; not verified for production"
       }
     },
     {
@@ -2287,6 +2395,12 @@
           "status": "owner clarification implemented and tested in isolated E06; production blocked",
           "summary": "R23b — owner clarification: Jack must physically approach the existing freight-hall shelter entrance to trigger Eli and Mother's first dialogue. The provisional E06 rehearsal places both outside the open loading door and requires Jack inside its exterior approach region and within conversational range of both. Movement into the valid region begins the original dialogue automatically; remote interaction, old staging location, off-door positions, interior or behind-wall positions do not qualify. Authored prior mission prerequisites still required; departure/farewell and actual sheltered arrival gates unchanged. V2 rehearsal checkpoint records the approach and does not silently upgrade old V1 rehearsal saves; V1 storage left intact, production saves unaffected. Candidate local approach bounds and range are technical, not final floorplan or new atlas marker; exact approved dialogue, geography, chronology, artwork, puzzle and marketing unchanged. 977 isolated movement/state assertions and 21 exact page/mock DOM/M19 reader assertions passed; new mobile test syntax checked. Prior R23a mobile gate passed 123 tests including the prior E06 walkthrough on iPhone WebKit landscape, portrait and Android Chromium. R23a canon failure traced to M07-E06 source-recovery status incorrectly implying prototype test execution of the full recovered scene. Restored full scene implementationStatus 'not verified', testStatus 'not executed'; scoped prototype verification recorded separately. New browser/device, production and live publication acceptance pending. No additional spending."
         }
+      },
+      "objectiveChain": {
+        "entry": "M19-O01",
+        "exit": "M19-O06",
+        "source": "development/objectives/campaign.json",
+        "status": "working source linked; not verified for production"
       }
     }
   ],
@@ -2412,7 +2526,7 @@
     "companionPolicy": "Use DS-COMPANION-07-ADAPTIVE; only witnessed or credibly communicated knowledge; no premature combat or exposure; preserve independent responsibilities."
   },
   "objectivePolicy": {
-    "status": "recovered design constraint; exact scene wording and implementation pending",
+    "status": "Owner-confirmed continuous guidance policy; source-linked working objective inventory; production verification pending",
     "requirementIds": [
       "DS-PLAY-01",
       "DS-PLAY-02",
@@ -2426,7 +2540,8 @@
       "Main objective cannot be untracked; one selected side objective may appear below it.",
       "Hide HUD during cinematics; restore current objective when control returns.",
       "Tracking alone does not establish a checkpoint; objective and evidence persistence follow approved encounter rules.",
-      "Do not expose undiscovered destinations, puzzle solutions or premature character knowledge."
+      "Do not expose undiscovered destinations, puzzle solutions or premature character knowledge.",
+      "Every required playable main-story step must have a clear actionable objective, known destination or next step, a success gate and explicit next objective/handoff. During permitted free roaming, keep the main objective pinned, with guidance to resume; do not advance from roaming, opening journal/map or selecting a side objective. Restore objective and guidance after valid save/reload and cinematics. Do not expose undiscovered locations or override mission-specific commitment rules."
     ],
     "sceneContract": [
       "scene_id",
@@ -2443,6 +2558,12 @@
       "playable": "Explicit objective, activation, success, next objective, failure/checkpoint and knowledge gate required.",
       "cinematic": "No visible HUD objective; verify entry, exit, next playable objective and committed state.",
       "unverified": "Do not assume playable or cinematic without scene evidence."
+    },
+    "campaignInventory": {
+      "source": "development/objectives/README.md",
+      "inventory": "development/objectives/campaign.json",
+      "status": "approved guidance policy; working source-linked objective inventory; M7 isolated implementation tested; production blocked",
+      "summary": "R24 owner direction: every main objective must be detailed and linked in a continuous sequence; free exploration should always retain a pinned actionable return-to-main-story direction. Reconciled existing DS-PLAY-01/02/03/05/06 without changing approved mission-specific failure/escort/commitment, chronology, narrative, or geography. Created source-backed 97-node campaign objective inventory (96 ordered main/transition nodes, one optional M7 radio node) spanning recovered Missions 1–19 and established M20 Refuge entry. Approved/recovered exact strings retained, other wording and activation/success conditions working or source-review blocked; event names planned, only isolated M07-E06 runtime integrated. M20 evidence chain beyond Refuge and M21+ details not completed or invented. Read-only presenter pins active known objective, hides during cinematics, filters journal to completed predecessors, optional side never replaces main. E06 now renders sticky HUD, current local navigation target and route via the existing doorway, action detail, completed journal, free-roam loading-door return cue, distinct rest transition and M8 south service-door handoff preview; no M8 production level loaded. M19 link remains test shortcut only. 1,482 graph/source/guidance assertions, 977 real E06 movement/state assertions, 28 generated page and actual M19 reader assertions passed; browser spec updated and syntax checked. Previous R23b four GitHub gates passed. Local values are candidate staging; no new atlas points, exact final objective text approval, production campaign save, device or live publication acceptance. No additional spending."
     }
   },
   "geography": {
