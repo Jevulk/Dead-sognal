@@ -1,0 +1,28 @@
+{
+  "iteration": "R23a",
+  "baseline": "94c73e53de3493d7860894df897492a926852712",
+  "requirement": "DS-HUMAN-ELI-01",
+  "source": {
+    "library": "DEAD-SIGNAL-Story-Lock-v1.37.md",
+    "library_id": "libfile_8c6feec360908191a84c52e857ec7fcf",
+    "lines": [
+      225,
+      249
+    ],
+    "dialogue": "development/dialogue_reconciled.csv rows 162–167",
+    "geography": "development/ashford_geography.json atlas pins Bay/Depot/Shelter; no metric transform"
+  },
+  "tests": {
+    "physical_state": 807,
+    "exact_generated_page_mock_dom": 18,
+    "browser": "spec syntax verified; local executable absent; CI pending"
+  },
+  "scope": "isolated E06 rehearsal, preceding evidence fixture and simulated overnight handoff; not production",
+  "remaining": [
+    "recover or approve final local geometry",
+    "implement prior M7 gameplay and real recovery event",
+    "production save and campaign integration",
+    "physical iPhone and final character animation"
+  ],
+  "summary": "R23a: recovered Story-Lock v1.37 B151 lines 225–249 and current canonical atlas pins Bay/Depot/Shelter (Depot [244,456], Shelter [276,448] in the 780×520 artwork). Freight hall beside dispatch, open loading door and overnight recovery retained. Earlier optional-stranger wording is superseded only by the explicit required Eli encounter approval. Implemented an isolated playable E06 encounter using candidate 18×12 local units, collision-checked opening, proximity conversation, physically followed separate Mother/Eli positions, simultaneous sheltered arrival with Jack, exact approved dialogue rows 162–167, optional local movement before existing rest, distinct pre-rest/dawn checkpoints and an explicit simulated recovery event. Prior local power, Route 12 amendment, Ashford approach and blocked vehicle lanes are declared fixture inputs, required by event adapter; no claim that prior gameplay was implemented. Completed history is saved per rehearsal slot in localStorage, then explicitly transferred to M19's existing session reader via review link; this is not a campaign skip or production save integration. 807 movement/dialogue/state assertions and 18 exact generated page/mock DOM/actual M19 reader assertions passed locally. Browser spec added to existing mobile quality gate and syntax checked; local Chromium executable missing, physical iPhone and production acceptance open. No new map, final proportions, character art, dialogue, mission timing, marketing, sponsorship, expenses or publication."
+}

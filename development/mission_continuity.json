@@ -858,8 +858,8 @@
             "objectiveText": null,
             "sourceOutcome": "Distinct pre-rest and dawn saves; M08 begins without replay.",
             "approvalStatus": "source-recovered; individual scene approval and final HUD verification pending",
-            "implementationStatus": "not verified",
-            "testStatus": "not executed"
+            "implementationStatus": "isolated Eli encounter/rest handoff prototype; complete scene production not implemented",
+            "testStatus": "R23a isolated tested; production blocked"
           }
         ],
         "recoveredEventInventory": {
@@ -905,7 +905,7 @@
         ]
       },
       "eliArc": {
-        "status": "owner-approved design; R22s checkpoint reader verified in isolated M19; M7 physical gameplay and production save not implemented",
+        "status": "owner-approved design; isolated playable E06 encounter and durable rehearsal checkpoint tested; production and final geometry pending",
         "scene": "Existing shelter beside dispatch before rest",
         "required": true,
         "age": 8,
@@ -916,6 +916,12 @@
           "source": "development/eli-arc/checkpoint-evidence.json",
           "status": "isolated integration verified; production blocked",
           "summary": "R22s: shared v2 Eli checkpoint contract requires ordered meet, verified safe arrival of Eli and mother, farewell, then explicit M7 completion. M19 isolated runtime reads the same validated record from session-scoped storage at new session/reload; valid partial/legacy record allows recognition only, missing/corrupt/inconsistent record allows neither recognition nor fabricated gratitude. In-memory M19 checkpoint retains chosen history. Test-only history setter remains for regression coverage, not an authored player interaction. Actual M7 shelter geometry and encounter/event producers, per-campaign durable save adapter across app restarts and production integration remain blocked. No dialogue, puzzle, atlas, story, age, chronology, art, marketing or sponsorship changes. Tests: 56 contract, Normal 27,075, Medium 27,073, Difficult 27,071, native canvas 239 assertions/32 camera cases; browser test added and syntax checked, not executed here. No expenses or publication."
+        },
+        "r23a": {
+          "source": "development/eli-arc/encounter-evidence.json",
+          "prototype": "development/eli-arc/index.html",
+          "status": "isolated playable encounter and checkpoint handoff tested; production blocked",
+          "summary": "R23a: recovered Story-Lock v1.37 B151 lines 225–249 and current canonical atlas pins Bay/Depot/Shelter (Depot [244,456], Shelter [276,448] in the 780×520 artwork). Freight hall beside dispatch, open loading door and overnight recovery retained. Earlier optional-stranger wording is superseded only by the explicit required Eli encounter approval. Implemented an isolated playable E06 encounter using candidate 18×12 local units, collision-checked opening, proximity conversation, physically followed separate Mother/Eli positions, simultaneous sheltered arrival with Jack, exact approved dialogue rows 162–167, optional local movement before existing rest, distinct pre-rest/dawn checkpoints and an explicit simulated recovery event. Prior local power, Route 12 amendment, Ashford approach and blocked vehicle lanes are declared fixture inputs, required by event adapter; no claim that prior gameplay was implemented. Completed history is saved per rehearsal slot in localStorage, then explicitly transferred to M19's existing session reader via review link; this is not a campaign skip or production save integration. 807 movement/dialogue/state assertions and 18 exact generated page/mock DOM/actual M19 reader assertions passed locally. Browser spec added to existing mobile quality gate and syntax checked; local Chromium executable missing, physical iPhone and production acceptance open. No new map, final proportions, character art, dialogue, mission timing, marketing, sponsorship, expenses or publication."
         }
       }
     },
@@ -2262,6 +2268,12 @@
           "source": "development/eli-arc/checkpoint-evidence.json",
           "status": "isolated integration verified; production blocked",
           "summary": "R22s: shared v2 Eli checkpoint contract requires ordered meet, verified safe arrival of Eli and mother, farewell, then explicit M7 completion. M19 isolated runtime reads the same validated record from session-scoped storage at new session/reload; valid partial/legacy record allows recognition only, missing/corrupt/inconsistent record allows neither recognition nor fabricated gratitude. In-memory M19 checkpoint retains chosen history. Test-only history setter remains for regression coverage, not an authored player interaction. Actual M7 shelter geometry and encounter/event producers, per-campaign durable save adapter across app restarts and production integration remain blocked. No dialogue, puzzle, atlas, story, age, chronology, art, marketing or sponsorship changes. Tests: 56 contract, Normal 27,075, Medium 27,073, Difficult 27,071, native canvas 239 assertions/32 camera cases; browser test added and syntax checked, not executed here. No expenses or publication."
+        },
+        "eli_r23a": {
+          "source": "development/eli-arc/encounter-evidence.json",
+          "prototype": "development/eli-arc/index.html",
+          "status": "isolated playable encounter and checkpoint handoff tested; production blocked",
+          "summary": "R23a: recovered Story-Lock v1.37 B151 lines 225–249 and current canonical atlas pins Bay/Depot/Shelter (Depot [244,456], Shelter [276,448] in the 780×520 artwork). Freight hall beside dispatch, open loading door and overnight recovery retained. Earlier optional-stranger wording is superseded only by the explicit required Eli encounter approval. Implemented an isolated playable E06 encounter using candidate 18×12 local units, collision-checked opening, proximity conversation, physically followed separate Mother/Eli positions, simultaneous sheltered arrival with Jack, exact approved dialogue rows 162–167, optional local movement before existing rest, distinct pre-rest/dawn checkpoints and an explicit simulated recovery event. Prior local power, Route 12 amendment, Ashford approach and blocked vehicle lanes are declared fixture inputs, required by event adapter; no claim that prior gameplay was implemented. Completed history is saved per rehearsal slot in localStorage, then explicitly transferred to M19's existing session reader via review link; this is not a campaign skip or production save integration. 807 movement/dialogue/state assertions and 18 exact generated page/mock DOM/actual M19 reader assertions passed locally. Browser spec added to existing mobile quality gate and syntax checked; local Chromium executable missing, physical iPhone and production acceptance open. No new map, final proportions, character art, dialogue, mission timing, marketing, sponsorship, expenses or publication."
         }
       }
     }

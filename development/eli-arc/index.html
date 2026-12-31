@@ -1,0 +1,151 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>DEAD SIGNAL — Mission 7 shelter interaction</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#171c1d;color:#e5e9e1;font:16px system-ui,sans-serif}main{max-width:900px;margin:auto;padding:18px 14px 30px}h1{font-size:22px;margin:0}p{line-height:1.45;margin:8px 0}.muted{color:#b9c2bc;font-size:14px}canvas{width:100%;display:block;background:#292f2e;border:1px solid #545e57;border-radius:8px}button,a.button{font:inherit;border:1px solid #727f74;border-radius:8px;padding:12px 14px;background:#303b36;color:#f2f5ef;min-height:48px;text-decoration:none;cursor:pointer}button:disabled{opacity:.45;cursor:default}button:focus-visible,a:focus-visible{outline:3px solid #d7b47d}.bar{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap}.panel{background:#222a27;border:1px solid #414b43;padding:14px;border-radius:9px;margin:12px 0;min-height:90px}.controls{display:grid;grid-template-columns:repeat(3,52px);grid-template-rows:48px 48px;gap:5px;touch-action:none}.controls button{padding:5px;font-size:23px;touch-action:none}.up{grid-column:2}.left{grid-column:1;grid-row:2}.down{grid-column:2;grid-row:2}.right{grid-column:3;grid-row:2}.action{display:flex;flex-direction:column;gap:7px;flex:1;max-width:360px}.objective{font-weight:700;color:#d7b47d}.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;margin:8px 0}.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px}#line{min-height:48px;font-size:17px}#handoff[hidden],button[hidden]{display:none}
+</style></head><body><main>
+<div class="bar"><div><h1>DEAD SIGNAL / The Wrong Destination</h1><p class="muted">Mission 7 · Freight hall shelter · late summer 2042</p></div><button id="restart">Reset rehearsal</button></div>
+<p class="muted">Isolated interaction rehearsal. Preceding dispatch evidence is supplied by a test fixture; local proportions and movements are technical candidates, not final atlas geometry or character art.</p>
+<p id="objective" class="objective"></p><canvas id="view" width="900" height="600" aria-label="Top-down provisional freight hall interaction"></canvas>
+<div class="legend"><span><i class="dot" style="background:#d8c08d"></i>Jack</span><span><i class="dot" style="background:#9bbbc6"></i>Eli</span><span><i class="dot" style="background:#bf9eae"></i>Mother</span></div>
+<div class="panel"><div id="line" aria-live="polite"></div><p id="save" class="muted"></p></div>
+<div class="bar"><div class="controls" aria-label="Movement controls"><button class="up" data-key="up" aria-label="Move up">↑</button><button class="left" data-key="left" aria-label="Move left">←</button><button class="down" data-key="down" aria-label="Move down">↓</button><button class="right" data-key="right" aria-label="Move right">→</button></div><div class="action"><button id="action">Interact / advance dialogue</button><button id="dawn" hidden>Rehearse overnight recovery handoff</button><button id="finish" hidden>Finish dawn handoff</button><a class="button" id="handoff" hidden href="../m19-continuity/index.html">Review earned history in Mission 19 prototype</a></div></div>
+<p class="muted">Keyboard: WASD / arrows, E to interact. Movement stops during dialogue. Both people must physically reach the marked sheltered space before farewell. The Mission 19 review link is a test shortcut, not campaign progression.</p>
+</main><script>
+// Shared M7 -> M19 campaign event/checkpoint contract. Calls must originate
+// from authored gameplay; this module does not simulate physical safe arrival.
+// Scope storage per campaign save slot in production.
+function createEliHistory(){
+ const initial=()=>({version:2,met:false,safe:false,farewell:false,completed:false});
+ const valid=s=>!!s&&s.version===2&&['met','safe','farewell','completed'].every(k=>typeof s[k]==='boolean')&&(!s.safe||s.met)&&(!s.farewell||s.safe)&&(!s.completed||s.farewell);
+ const canFinishM7=s=>valid(s)&&s.farewell;
+ function transition(state,event){
+  if(!valid(state))return null;
+  const s={...state};
+  if(event==='meet')s.met=true;
+  if(event==='reachSafety'&&s.met)s.safe=true;
+  if(event==='farewell'&&s.safe)s.farewell=true;
+  if(event==='completeM7'&&canFinishM7(s))s.completed=true;
+  return s;
+ }
+ function historyForM19(s){
+  // A v1 contract did not record final M7 completion; never manufacture it.
+  if(valid(s))return s.completed?'helped':s.met?'met':'unknown';
+  if(s?.version===1&&s.met===true&&typeof s.safe==='boolean'&&typeof s.farewell==='boolean'&&(!s.farewell||s.safe))return 'met';
+  return 'unknown';
+ }
+ const decode=raw=>{try{return typeof raw==='string'?JSON.parse(raw):null}catch{return null}};
+ function checkpoint(s){return valid(s)?JSON.stringify({version:2,met:s.met,safe:s.safe,farewell:s.farewell,completed:s.completed}):null}
+ const storageKey='dead-signal-isolated-eli-history-v2';
+ function read(storage,key=storageKey){try{return historyForM19(decode(storage?.getItem(key)))}catch{return 'unknown'}}
+ function write(storage,s,key=storageKey){const raw=checkpoint(s);if(!raw)return false;try{storage.setItem(key,raw);return true}catch{return false}}
+ // Isolated or production event callers can resume a validated checkpoint.
+ function resume(storage,key=storageKey){try{const s=decode(storage?.getItem(key));return valid(s)?JSON.parse(checkpoint(s)):initial()}catch{return initial()}}
+ return {initial,valid,transition,canFinishM7,historyForM19,decode,checkpoint,read,write,resume,storageKey};
+}
+if(typeof module!=='undefined'&&module.exports)module.exports={createEliHistory,...createEliHistory()};
+
+// Mission 7 E06 isolated rehearsal. Meter-like units are provisional local
+// blocking only; regional atlas pixels must never be converted to these units.
+(function(root,factory){if(typeof module!=='undefined'&&module.exports)module.exports=factory(require('./history.cjs').createEliHistory);else root.createEliEncounter=factory(root.createEliHistory)})(typeof globalThis!=='undefined'?globalThis:this,function(createHistory){
+ const H=createHistory(),slotKey=id=>'dead-signal-m7-e06-rehearsal-v1:'+id;
+ const lines=[
+ ["Eli's mother","We don't know where we're supposed to go."],
+ ["Jack","Come on. Let's get you somewhere safe."],
+ ["Eli","Are you looking for somebody too?"],
+ ["Jack","My wife and daughter."],
+ ["Eli","I hope you find them."],
+ ["Jack","Thanks, buddy."],
+ ["Jack","When you get that cab off the door, wake me."],
+ ["Dispatcher","You'll hear it."],
+ ["Recovery lead","South door's clear. Who's got the panel key?"]
+ ];
+ const layout={width:18,height:12,wallX:9,door:[4,8],safe:[12,3,17,9],rest:[10.1,6],r:.28};
+ const copy=x=>JSON.parse(JSON.stringify(x)),dist=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y);
+ function walkable(p){return Number.isFinite(p?.x)&&Number.isFinite(p?.y)&&p.x>=.3&&p.x<=17.7&&p.y>=.3&&p.y<=11.7&&(Math.abs(p.x-9)>.38||p.y>=4.3&&p.y<=7.7)}
+ function safe(p){let [x,y,X,Y]=layout.safe;return p.x>=x+.28&&p.x<=X-.28&&p.y>=y+.28&&p.y<=Y-.28}
+ const start=()=>({version:1,phase:'approach',line:null,jack:{x:2,y:6},mother:{x:4,y:5.3},eli:{x:4,y:6.7},history:H.initial(),preRest:false,dawn:false});
+ const phases=['approach','meeting','escort','farewell','free','restTalk','rest','dawn','complete'];
+ function valid(s){
+  if(s?.version!==1||!phases.includes(s.phase)||![s.jack,s.mother,s.eli].every(walkable)||!H.valid(s.history)||typeof s.preRest!=='boolean'||typeof s.dawn!=='boolean')return false;
+  const i=phases.indexOf(s.phase),l=s.line;
+  if(s.history.met!==(i>=2)||s.history.safe!==(i>=3)||s.history.farewell!==(i>=4)||s.preRest!==(i>=6)||s.dawn!==(i>=7)||s.history.completed!==(i>=8))return false;
+  if(i>=3&&(!safe(s.mother)||!safe(s.eli)))return false;
+  return i===1?[0,1].includes(l):i===3?[2,3,4,5].includes(l):i===5?[6,7].includes(l):i===7?l===8:l===null;
+ }
+ const load=(storage,id)=>{try{const s=JSON.parse(storage?.getItem(slotKey(id)));return valid(s)?s:start()}catch{return start()}};
+ // These flags must be delivered by the actual mission, not synthesized by this
+ // adapter. The standalone rehearsal uses an explicitly labelled fixture.
+ const ready=e=>e?.localPower===true&&e.route12Amendment===true&&e.ashfordApproach===true&&e.vehicleLanesBlocked===true;
+ function create({storage=null,id='review',prior=null}={}){
+  if(typeof id!=='string'||!/^[-a-zA-Z0-9_]{1,40}$/.test(id))throw Error('Invalid rehearsal save slot');
+  let s=load(storage,id),saved=!!storage;
+  // Resume cannot bypass earlier mission prerequisites in a different context.
+  if(!ready(prior)&&s.phase!=='approach')s=start();
+  function save(){try{storage.setItem(slotKey(id),JSON.stringify(s));saved=true}catch{saved=false}return saved}
+  function setPhase(phase,line=null){s.phase=phase;s.line=line;save()}
+  function event(name){s.history=H.transition(s.history,name)}
+  function step(p,x,y){const q={x:p.x+x,y:p.y+y};if(walkable(q)){p.x=q.x;p.y=q.y;return true}return false}
+  function towards(p,target,dt,speed){const d=dist(p,target);if(d<1e-8)return;let n=Math.min(d,speed*dt);step(p,(target.x-p.x)*n/d,(target.y-p.y)*n/d)}
+  // NPCs cross the actual door opening, then walk to separate sheltered positions.
+  // If Jack moves too far ahead they wait; he can return and regroup.
+  function follow(p,dest,lane,dt){
+   if(safe(p))return;
+   if(dist(p,s.jack)>6)return;
+   const target=p.x<8.45?{x:8.45,y:lane}:p.x<9.6?{x:10,y:lane}:dest;
+   // Wait before the door until Jack has intentionally approached it.
+   if(p.x<8.45&&s.jack.x<5.5)return;
+   if(p.x>=8.45&&p.x<9.6&&s.jack.x<8)return;
+   if(p.x>=9.6&&s.jack.x<10)return;
+   towards(p,target,dt,1.35);
+  }
+  function tick(dx,dy,dt){
+   if(!Number.isFinite(dx)||!Number.isFinite(dy)||!Number.isFinite(dt)||dt<=0)return;
+   dt=Math.min(dt,.05);
+   if(!['approach','escort','free'].includes(s.phase))return;
+   const mag=Math.hypot(dx,dy);if(mag>0){const x=dx/Math.max(1,mag)*2.25*dt,y=dy/Math.max(1,mag)*2.25*dt;step(s.jack,x,y)|| (step(s.jack,x,0),step(s.jack,0,y))}
+   if(s.phase==='escort'){
+    follow(s.mother,{x:14,y:5.1},5.1,dt);follow(s.eli,{x:14,y:6.9},6.9,dt);
+    if(safe(s.mother)&&safe(s.eli)&&safe(s.jack)&&dist(s.jack,s.mother)<5&&dist(s.jack,s.eli)<5){event('reachSafety');setPhase('farewell',2)}
+   }
+  }
+  function action(){
+   if(!ready(prior))return false;
+   if(s.phase==='approach'&&dist(s.jack,s.mother)<2.1&&dist(s.jack,s.eli)<2.1){setPhase('meeting',0);return true}
+   if(s.phase==='meeting'){if(s.line===0){s.line=1;save()}else{event('meet');setPhase('escort')}return true}
+   if(s.phase==='farewell'){if(s.line<5){s.line++;save()}else{event('farewell');setPhase('free')}return true}
+   if(s.phase==='free'&&dist(s.jack,{x:layout.rest[0],y:layout.rest[1]})<1.4){setPhase('restTalk',6);return true}
+   if(s.phase==='restTalk'){if(s.line===6){s.line=7;save()}else{s.preRest=true;setPhase('rest')}return true}
+   return false;
+  }
+  // The authored recovery montage needs to emit this event. The review UI
+  // explicitly simulates it, not an assertion of real preceding gameplay.
+  function dawnEvent(e){
+   if(s.phase!=='rest'||e?.serviceDoorExposed!==true||e?.vehicleLanesBlocked!==true||!ready(prior)||!H.canFinishM7(s.history))return false;
+   s.dawn=true;setPhase('dawn',8);return true;
+  }
+  function finishDawn(){if(s.phase!=='dawn'||!ready(prior)||!s.preRest||!s.dawn||!H.canFinishM7(s.history))return false;event('completeM7');setPhase('complete');return true}
+  function handoff(session){return s.phase==='complete'&&saved&&H.write(session,s.history)}
+  return {state:()=>copy(s),tick,action,dawnEvent,finishDawn,handoff,save,saved:()=>saved,reset(){s=start();save()},layout,lines,walkable,safe};
+ }
+ return create;
+});
+
+const $=id=>document.getElementById(id),prior={localPower:true,route12Amendment:true,ashfordApproach:true,vehicleLanesBlocked:true};
+let storage=null;try{storage=window.localStorage}catch{}const game=createEliEncounter({storage,prior,id:'review'}),c=$('view'),ctx=c.getContext('2d'),keys=new Set();
+const objective={approach:'Meet Eli and his mother',meeting:'Speak with Eli and his mother',escort:'Help Eli and his mother reach safety',farewell:'Speak with Eli',free:'Return to the open loading door when ready to rest',restTalk:'Arrange to stay with the recovery crew',rest:'Pre-rest checkpoint · recovery montage pending',dawn:'Dawn checkpoint · exposed service door',complete:'Encounter and dawn handoff complete'};
+const keymap={ArrowUp:'up',w:'up',ArrowDown:'down',s:'down',ArrowLeft:'left',a:'left',ArrowRight:'right',d:'right'};
+function render(){
+ const s=game.state(),L=game.layout,k=50;ctx.clearRect(0,0,900,600);ctx.fillStyle='#333c38';ctx.fillRect(0,0,450,600);ctx.fillStyle='#424943';ctx.fillRect(450,0,450,600);
+ ctx.strokeStyle='#4b554e';ctx.lineWidth=1;for(let x=0;x<900;x+=50){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,600);ctx.stroke()}for(let y=0;y<600;y+=50){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(900,y);ctx.stroke()}
+ ctx.fillStyle='#8b8f81';ctx.fillRect(438,0,24,200);ctx.fillRect(438,400,24,200);ctx.fillStyle='#6c8066';ctx.fillRect(600,150,250,300);ctx.strokeStyle='#a3bb92';ctx.setLineDash([8,7]);ctx.strokeRect(600,150,250,300);ctx.setLineDash([]);
+ ctx.fillStyle='#e0e5d9';ctx.font='20px system-ui';ctx.fillText('Dispatch approach',25,38);ctx.fillText('Freight hall',480,38);ctx.fillText('Sheltered area',620,176);ctx.font='16px system-ui';ctx.fillText('Open loading door',462,290);ctx.strokeStyle='#d7b47d';ctx.beginPath();ctx.arc(505,300,13,0,Math.PI*2);ctx.stroke();
+ for(const [p,color,name] of [[s.jack,'#d8c08d','Jack'],[s.mother,'#bf9eae','Mother'],[s.eli,'#9bbbc6','Eli']]){ctx.beginPath();ctx.fillStyle=color;ctx.arc(p.x*k,p.y*k,12,0,Math.PI*2);ctx.fill();ctx.fillStyle='#f4f5ef';ctx.font='14px system-ui';ctx.fillText(name,p.x*k+15,p.y*k-13)}
+ $('objective').textContent=objective[s.phase];$('line').textContent=s.line!==null?game.lines[s.line].join(': '):s.phase==='escort'?'Lead them through the open loading door. Stay close while they follow.':s.phase==='rest'?'Pre-rest save recorded. Original overnight recovery is a rehearsal event.':s.phase==='complete'?'Mission 8 handoff is preserved; the review link checks Mission 19 memory independently.':'';
+ $('save').textContent=game.saved()?'Checkpoint storage available (rehearsal slot).':'Storage unavailable; progress only in this session.';
+ $('action').disabled=!['approach','meeting','farewell','free','restTalk'].includes(s.phase);$('dawn').hidden=s.phase!=='rest';$('finish').hidden=s.phase!=='dawn';$('handoff').hidden=s.phase!=='complete'||!game.saved();
+}
+$('action').onclick=()=>{game.action();render()};$('dawn').onclick=()=>{game.dawnEvent({serviceDoorExposed:true,vehicleLanesBlocked:true});render()};$('finish').onclick=()=>{game.finishDawn();render()};$('restart').onclick=()=>{if(confirm('Reset this isolated rehearsal checkpoint?')){game.reset();try{sessionStorage.removeItem(createEliHistory().storageKey)}catch{}render()}};
+$('handoff').onclick=e=>{try{if(game.handoff(sessionStorage))return}catch{}e.preventDefault();$('save').textContent='Unable to transfer checkpoint to the Mission 19 rehearsal.'};
+addEventListener('keydown',e=>{if(keymap[e.key]){keys.add(keymap[e.key]);e.preventDefault()}else if(e.key==='e'&&!e.repeat){game.action();render()}});addEventListener('keyup',e=>keys.delete(keymap[e.key]));addEventListener('blur',()=>keys.clear());document.addEventListener('visibilitychange',()=>keys.clear());
+document.querySelectorAll('[data-key]').forEach(b=>{b.onpointerdown=e=>{e.preventDefault();b.setPointerCapture(e.pointerId);keys.add(b.dataset.key)};b.onpointerup=b.onpointercancel=b.onlostpointercapture=()=>keys.delete(b.dataset.key)});
+let last=performance.now();function loop(now){let dt=Math.min(.05,(now-last)/1000);last=now;game.tick(+keys.has('right')-+keys.has('left'),+keys.has('down')-+keys.has('up'),dt);render();requestAnimationFrame(loop)}render();requestAnimationFrame(loop);
+</script></body></html>
