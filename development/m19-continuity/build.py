@@ -198,4 +198,23 @@ change("contactState:()=>powerMotion?copy(powerMotion):null,", "contactState:()=
 # Distinguish the existing opt-in synthesized mechanical detents.
 change("m.kind==='power'?'switch':'seat'", "m.kind==='power'?'switch':m.kind==='rotate'?'turn':m.kind==='remove'?'withdraw':'seat'")
 change("(kind==='seat'?720:245)", "({seat:720,turn:470,withdraw:340,switch:245,pickup:245}[kind]||245)")
+
+# R22j: actual captured joint samples; scheduler drives frame selection, never semantic state.
+samples=json.loads((root/'skeletal-samples.json').read_text())
+change("const contactTiming=", (root/'skeletal-player.js').read_text()+"\nconst skeletalPlayer=createSkeletalPlayer("+json.dumps(samples,separators=(',',':'))+");\nconst contactTiming=")
+change('<p id="terminalFeedback" role="status">', '<canvas id="skeletalReference" width="520" height="245" style="display:none;width:100%;height:auto;border:1px solid #35463d;margin-top:8px" aria-label="Technical body and hand reference from existing recorded skeletal motion"></canvas><p id="terminalFeedback" role="status">')
+change("else paintContact(elapsed)", "else {paintContact(elapsed);paintSkeletal(elapsed)}")
+change("function renderTerminal(){contactCoin=null;", """function skeletalSample(elapsed){
+ if(!powerMotion)return null;
+ return skeletalPlayer.sample(powerMotion,contactTiming[powerMotion.kind],elapsed);
+}
+function paintSkeletal(elapsed){
+ const canvas=$('skeletalReference'),disabled=typeof matchMedia==='function'&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const sample=disabled?null:skeletalSample(elapsed);
+ canvas.style.display=sample?'block':'none';
+ if(sample){const ctx=canvas.getContext('2d');if(ctx)skeletalPlayer.draw(ctx,sample,skeletalSample(0));}
+}
+function renderTerminal(){contactCoin=null;paintSkeletal(powerMotion?Math.max(0,powerMotion.last-powerMotion.start):0);""")
+change("contactSample:ms=>powerMotion?", "skeletalSample,contactSample:ms=>powerMotion?")
+
 (root/'index.html').write_text(s)

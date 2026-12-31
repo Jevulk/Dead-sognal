@@ -2263,6 +2263,11 @@
           "component": "R22h owner lock and R22i fixture projection",
           "location": "development/m19-continuity/terminal-contact-evidence.json",
           "status": "pickup direction approved; R22i isolated prototype tested, no final art/production approval"
+        },
+        {
+          "component": "Owner R22i lock and R22j skeletal reference",
+          "location": "development/m19-continuity/skeletal-playback-evidence.json",
+          "status": "contact prototype direction approved; actual sampled reference tested; final art and production pending"
         }
       ],
       "contradictions": [

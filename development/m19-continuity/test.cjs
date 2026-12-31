@@ -29,16 +29,16 @@ for(let j=0;j<3;j++)eq(t.rotateToken(),true);eq(state().terminal.turns[id0],0);
 eq(rawPlace(0),true);t.powerTick(375);t.death('Walter');eq(t.powerBusy(),false);t.powerTick(2000);eq(state().terminal.cells[0],null);eq(state().failed,true);t.restore();eq(state().terminal.found.length,9);eq(t.powerBusy(),false);go(...t.positions.relay);
 
 // All 29 source references encountered through actual runtime requests; all four angles supported as projection only.
-eq(t.powerTerminal(),true);eq(t.contactState().binding.clip,'R19_POWER_on');t.powerTick(800);
-eq(t.powerTerminal(),true);eq(t.contactState().binding.clip,'R19_POWER_off');t.powerTick(800);
+eq(t.powerTerminal(),true);eq(t.contactState().binding.clip,'R19_POWER_on');eq(t.skeletalSample(280).frame,7);eq(t.skeletalSample(420).frame,10);eq(t.skeletalSample(560).frame,14);t.powerTick(800);
+eq(t.powerTerminal(),true);eq(t.contactState().binding.clip,'R19_POWER_off');eq(t.skeletalSample(560).frame,14);t.powerTick(800);eq(t.skeletalSample(0),null);
 eq(t.selectToken(id0),true);
 for(let i=0;i<9;i++){
  const prefix='R19_S'+String(i+1).padStart(2,'0');
- eq(rawPlace(i),true);eq(t.contactState().binding.clip,prefix+'_place');eq(t.contactState().binding.frames,37);eq(t.contactState().binding.travelM>.099,true);
+ eq(rawPlace(i),true);eq(t.contactState().binding.clip,prefix+'_place');eq(t.contactState().binding.frames,37);eq(t.contactState().binding.travelM>.099,true);eq(t.skeletalSample(375).frame,10);eq(t.skeletalSample(1042).frame,26);eq(t.skeletalSample(1500).frame,37);eq(t.skeletalSample(500).coords.every(Number.isFinite),true);
  eq(t.contactSample(0).depth,1);eq(t.contactSample(700).depth>0&&t.contactSample(700).depth<1,true);eq(t.contactSample(1042).depth,0);eq(t.contactSample(1500).frame,37);t.powerTick(1500);
- eq(rawRotate(),true);eq(t.contactState().binding.clip,prefix+'_rotate');eq(t.contactSample(375).angle,0);eq(t.contactSample(700).angle>0&&t.contactSample(700).angle<90,true);eq(t.contactSample(1042).angle,90);t.powerTick(1500);
- for(let j=1;j<=3;j++){eq(rawRotate(),true);eq(t.contactState().binding.mode,'technical-fallback');eq(t.contactSample(375).angle,j*90);eq(t.contactSample(1042).angle,(j+1)*90);t.powerTick(1500);}
- eq(state().terminal.turns[id0],0);eq(rawRemove(),true);eq(t.contactState().binding.clip,prefix+'_remove');eq(t.contactSample(458).depth,0);eq(t.contactSample(1125).depth,1);t.powerTick(1500);eq(state().terminal.cells[i],null);
+ eq(rawRotate(),true);eq(t.contactState().binding.clip,prefix+'_rotate');eq(t.skeletalSample(1042).frame,26);eq(t.contactSample(375).angle,0);eq(t.contactSample(700).angle>0&&t.contactSample(700).angle<90,true);eq(t.contactSample(1042).angle,90);t.powerTick(1500);
+ for(let j=1;j<=3;j++){eq(rawRotate(),true);eq(t.contactState().binding.mode,'technical-fallback');eq(t.skeletalSample(500),null);eq(t.contactSample(375).angle,j*90);eq(t.contactSample(1042).angle,(j+1)*90);t.powerTick(1500);}
+ eq(state().terminal.turns[id0],0);eq(rawRemove(),true);eq(t.contactState().binding.clip,prefix+'_remove');eq(t.skeletalSample(458).frame,12);eq(t.skeletalSample(1125).frame,28);eq(t.contactSample(458).depth,0);eq(t.contactSample(1125).depth,1);t.powerTick(1500);eq(state().terminal.cells[i],null);
 }
 eq(rawRotate(),true);eq(t.contactState().binding.clip,null);t.powerTick(1500);
 for(let j=0;j<3;j++)eq(t.rotateToken(),true);

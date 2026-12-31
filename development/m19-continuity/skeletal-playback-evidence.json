@@ -1,0 +1,39 @@
+{
+  "base": "00cdc098c51ce93fbd63de19cb5d0d32e678ea7f",
+  "ownerLock": "Owner: Lock it in and proceed after R22i. Approves contact projection prototype direction, not final skin, naturalism or production.",
+  "priorWorkflows": "R22i canon, preflight, mobile browser and Command Center refresh all completed successfully",
+  "status": "actual sampled technical skeletal playback in isolated mission prototype; production acceptance blocked",
+  "source": "development/m19-terminal-motion/clip library; exact regenerated clips.json and saved-verification.json matched prior Git blob hashes",
+  "sourceHashes": {
+    "clips": "7e10848c4c7af00fe6c1a5c1662a3af3db13f9cd",
+    "verification": "4f56127c946a545a09016725530d72a068422a2d"
+  },
+  "export": "development/m19-continuity/export-skeletal.py",
+  "data": "development/m19-continuity/skeletal-samples.json",
+  "runtime": "development/m19-continuity/skeletal-player.js",
+  "tests": [
+    "development/m19-continuity/skeletal-test.cjs",
+    "development/m19-continuity/test.cjs",
+    "testing/m19-latest.spec.cjs"
+  ],
+  "verification": {
+    "clips": 29,
+    "frames": 1039,
+    "bones": 31,
+    "sourceMaxWristM": 0.000015292744555771518,
+    "sourceMaxGripM": 0.000024909303733823318,
+    "sourceMaxSwitchPadM": 0.00004784413767418028,
+    "sourceMinReachMarginM": 0.01722038697332251,
+    "componentQuantizationMaxM": 0.000049993705749429296,
+    "decodedFrameAssertions": 5226,
+    "integratedAssertions": 24843,
+    "nativeCanvasDistinctFrames": 5
+  },
+  "scope": "Decoded actual Blender endpoints and fixture axes from all 29 baseline-source clips, piecewise frame alignment at grip/commit/release, visible body and hand reference canvas during supported contacts; reduced motion suppresses animation; existing fixture projection and actual puzzle state left unchanged. Nonbaseline orientations, unseated turns, occupied-slot swaps, environmental pickup remain technical fallback.",
+  "limitations": [
+    "Not skinned Jack or approved facial likeness; no new authored finger/wrist/body articulation, no full mesh collision, no transitions from walk/actor to reference stance or nonbaseline source contact verified.",
+    "Native canvas sample checked; latest real browser test syntax checked but local Chromium unavailable; physical iPhone, audio listening, human playtest, production and live site not verified.",
+    "Source R19 has stiff stance and staged tokens; no actual production hand reach from inventory."
+  ],
+  "preserved": "Existing mission chronology, dialogue, map, puzzle logic, token positions, story and sponsorship unchanged."
+}

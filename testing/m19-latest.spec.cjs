@@ -1,7 +1,7 @@
 const {test,expect}=require('@playwright/test');
 const data=require('../development/m19-terminal/terminal.json'),engine=require('../development/m19-terminal/engine.js')(data);
 const solution=engine.solve(); // test-only independent solver; never in the player-facing interface.
-test('M19 R22h latest prototype: real controls, native browser canvas, complete mission state and map parity',async({page})=>{
+test('M19 R22j latest prototype: real controls, native browser canvas, complete mission state and map parity',async({page})=>{
  test.setTimeout(90000);
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto('/development/m19-continuity/index.html');
@@ -60,11 +60,11 @@ test('M19 R22h latest prototype: real controls, native browser canvas, complete 
   for(let [i,[id,r]] of sol.entries()){
    assert(t.selectToken(id),'token select');assert(t.placeToken(i),'place request');
    const m=t.contactState();assert(m.binding.clip==='R19_S'+String(i+1).padStart(2,'0')+'_place','source reference');
-   const proxy=document.querySelector('#terminalSlots .contact-projection');assert(proxy&&proxy.style.opacity==='0','pre-grip token hidden');
+   const reference=document.querySelector('#skeletalReference');assert(t.skeletalSample(0).frame===1,'actual skeletal start');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)assert(reference.style.display==='block','skeletal reference visible');const proxy=document.querySelector('#terminalSlots .contact-projection');assert(proxy&&proxy.style.opacity==='0','pre-grip token hidden');
    t.powerTick(m.start+375);const grip=document.querySelector('#terminalSlots .contact-projection');assert(grip&&grip.style.opacity==='1','grip projection visible');
-   assert(t.state().terminal.cells[i]===null,'no precommit seating');
+   assert(t.state().terminal.cells[i]===null,'no precommit seating');assert(t.skeletalSample(375).frame===10,'grip sample aligned');
    t.powerTick(m.start+1042);assert(t.state().terminal.cells[i]===id&&!document.querySelector('#terminalSlots .contact-projection'),'seat at detent');
-   t.powerTick(m.start+1500);
+   t.powerTick(m.start+1500);assert(t.skeletalSample(0)===null&&reference.style.display==='none','reference released');
    for(let j=0;j<r;j++)contact(t.rotateToken)
   }
   assert(t.state().terminal.result==='off','no unpowered validation');contact(t.powerTerminal);assert(t.state().terminal.result==='green'&&t.ringState()==='search'&&!t.state().link,'green not acknowledged');
@@ -81,4 +81,3 @@ test('M19 R22h latest prototype: real controls, native browser canvas, complete 
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1)).toBe(true);
  expect(errors).toEqual([]);
 });
-
