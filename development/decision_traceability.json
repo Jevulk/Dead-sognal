@@ -2348,6 +2348,11 @@
           "component": "R22o forecourt performance rehearsal",
           "location": "development/m19-continuity/farewell-performance-evidence.json",
           "status": "technical proxy independently tested; approved design unchanged; final likeness and production pending"
+        },
+        {
+          "component": "R22p environment and ambience rehearsal",
+          "location": "development/m19-continuity/environment-performance-evidence.json",
+          "status": "technical proxy independently tested; existing design preserved; actual audio, final art and production pending"
         }
       ],
       "contradictions": [

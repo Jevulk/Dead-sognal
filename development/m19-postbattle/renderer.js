@@ -37,16 +37,31 @@ function createPostbattleRenderer(asset,ctx){
  function project(v,c){return [W/2+v[0]*c.focal/v[2],H/2-v[1]*c.focal/v[2]]}
  function clip(poly){let out=[];for(let i=0;i<poly.length;i++){let a=poly[i],b=poly[(i+1)%poly.length],aa=a[2]>=near,bb=b[2]>=near;if(aa)out.push(a);if(aa!==bb){let q=lerp(a,b,(near-a[2])/(b[2]-a[2]));q[2]=near;out.push(q)}}return out}
  function worldPoint(m,v){return [m[0]*v[0]+m[1]*v[1]+m[2]*v[2]+m[3],m[4]*v[0]+m[5]*v[1]+m[6]*v[2]+m[7],m[8]*v[0]+m[9]*v[1]+m[10]*v[2]+m[11]]}
- function tone(base,tri,center){const n=unit(cross(sub(tri[1],tri[0]),sub(tri[2],tri[0]))),l=unit(sub([-.5,-.5,3.15],center));let k=.56+.44*Math.max(0,dot(n,l));return 'rgb('+base.map(v=>Math.round(Math.max(0,Math.min(255,Math.pow(Math.max(0,v*k),.65)*255)))).join(',')+')'}
+ function tone(base,tri,center,outdoor=false){const n=unit(cross(sub(tri[1],tri[0]),sub(tri[2],tri[0]))),l=outdoor?unit([-.38,.28,.88]):unit(sub([-.5,-.5,3.15],center));let k=outdoor?.70+.30*Math.max(0,dot(n,l)):.56+.44*Math.max(0,dot(n,l));return 'rgb('+base.map(v=>Math.round(Math.max(0,Math.min(255,Math.pow(Math.max(0,v*k),.65)*255)))).join(',')+')'}
  function meshTriangles(mesh,vertices,color,c,list){
   const cv=vertices.map(v=>toCam(v,c));
   for(let ind of mesh.t){const w=ind.map(i=>vertices[i]),v=ind.map(i=>cv[i]);if(v.every(a=>a[2]<near))continue;
    if(dot(cross(sub(w[1],w[0]),sub(w[2],w[0])),sub(c.eye,w[0]))<=0)continue;
    let poly=clip(v);if(poly.length<3)continue;let points=poly.map(v=>project(v,c));if(points.every(p=>p[0]<0)||points.every(p=>p[0]>W)||points.every(p=>p[1]<0)||points.every(p=>p[1]>H))continue;
-   list.push({points,z:poly.reduce((z,v)=>z+v[2],0)/poly.length,color:tone(color,w,mul(add(add(w[0],w[1]),w[2]),1/3))})
+   list.push({points,z:poly.reduce((z,v)=>z+v[2],0)/poly.length,color:tone(color,w,mul(add(add(w[0],w[1]),w[2]),1/3),c.outdoor)})
   }
  }
- function paint(list){list.sort((a,b)=>b.z-a.z);for(let p of list){ctx.beginPath();ctx.moveTo(...p.points[0]);for(let i=1;i<p.points.length;i++)ctx.lineTo(...p.points[i]);ctx.closePath();ctx.fillStyle=p.color;ctx.fill();ctx.strokeStyle=p.color;ctx.lineWidth=.30;ctx.stroke()}}
+ function paint(list){list.sort((a,b)=>b.z-a.z);for(let p of list){ctx.beginPath();ctx.moveTo(...p.points[0]);for(let i=1;i<p.points.length;i++)ctx.lineTo(...p.points[i]);ctx.closePath();ctx.fillStyle=p.color;ctx.fill();if(!p.overlay){ctx.strokeStyle=p.color;ctx.lineWidth=.30;ctx.stroke()}}}
+ // Grounding patches derived from actual posed foot meshes, not new physical geometry.
+ function footShadow(foot,cam,list){
+  const [x,y,z]=foot,room=forecourt;
+  if(x<room.x0||x>room.x1||y<room.y0||y>room.y1)return 0;
+  const strength=Math.max(0,Math.min(1,1-Math.max(0,z)/.28));if(strength<.035)return 0;
+  let added=0;
+  for(let i=0;i<3;i++){
+   const k=1-i*.23,rx=.27*k,ry=.21*k,points=[];
+   for(let j=0;j<14;j++){let a=j*Math.PI*2/14;points.push([Math.max(room.x0,Math.min(room.x1,x+.045+Math.cos(a)*rx)),Math.max(room.y0,Math.min(room.y1,y-.035+Math.sin(a)*ry)),.005+i*.002])}
+   const poly=clip(points.map(v=>toCam(v,cam)));if(poly.length<3)continue;
+   const screen=poly.map(v=>project(v,cam));if(screen.every(p=>p[0]<0)||screen.every(p=>p[0]>W)||screen.every(p=>p[1]<0)||screen.every(p=>p[1]>H))continue;
+   list.push({points:screen,z:poly.reduce((n,v)=>n+v[2],0)/poly.length,color:'rgba(24,30,31,'+(.14*strength)+')',overlay:true});added++;
+  }
+  return added;
+ }
  const tints={Walter:[.72,.75,.69],Eli:[.69,.80,.89],'Worker A':[.88,.73,.48]};
  function actor(c,state,time,speaker,cam,list,reduce){
   if(!inside({x:c.pos[0],y:c.pos[1]},bounds(state)))return false;
@@ -58,6 +73,7 @@ function createPostbattleRenderer(asset,ctx){
   let idx=Math.floor((p.travel/1.04%1)*25),walk=asset.walk[Math.max(0,Math.min(25,idx))],scale=c.name==='Eli'?.86:1,heading=c.heading||0;
   if(c.name==='Jack'&&state.dialogue?.id==='postbattle'&&moving<.1)heading=Math.atan2(-30.25-c.pos[1],-40.4-c.pos[0]);
   const a=heading-Math.PI/2,cs=Math.cos(a),sn=Math.sin(a),base=[c.pos[0]-origin[0],c.pos[1]-origin[1],0],talk=speaker===c.name&&p.weight<.1&&!reduce;
+  const feet=[];
   for(let i=0;i<asset.body.length;i++){
    let mesh=asset.body[i],m=lerp(asset.idle[i],walk[i],p.weight),name=mesh.name;
    let vs=mesh.v.map(v=>{let q=worldPoint(m,v);
@@ -75,23 +91,32 @@ function createPostbattleRenderer(asset,ctx){
     }
     q=mul(q,scale);return add(base,[cs*q[0]-sn*q[1],sn*q[0]+cs*q[1],q[2]])
    });
+   if(/^Proxy foot\.[LR]$/.test(name)){
+    const xy=vs.reduce((a,v)=>[a[0]+v[0]/vs.length,a[1]+v[1]/vs.length],[0,0]);feet.push([...xy,Math.min(...vs.map(v=>v[2]))]);
+   }
    meshTriangles(mesh,vs,tints[c.name]?mesh.c.map((x,i)=>Math.min(1,x*.62+tints[c.name][i]*.38)):mesh.c,cam,list)
   }
-  return {name:c.name,point:add(base,[0,0,1.79*scale])}
+  return {name:c.name,point:add(base,[0,0,1.79*scale]),feet}
  }
  function render(s,motion,reduce=false){
   if(!active(s))return {active:false,triangles:0};
-  const camera=cameraPlan(s,motion);ctx.fillStyle='#141b1e';ctx.fillRect(0,0,W,H);let rooms=[],bodies=[],labels=[];
-  for(let m of asset.room){if(zone(s)==='forecourt'&&m.name!=='Floor A'&&!m.name.startsWith('R15 render wall union'))continue;meshTriangles(m,m.v,m.c,camera,rooms)}
+  const camera=cameraPlan(s,motion),outdoor=zone(s)==='forecourt';camera.outdoor=outdoor;
+  if(outdoor){const sky=ctx.createLinearGradient(0,0,0,H);sky.addColorStop(0,'#7b929b');sky.addColorStop(.65,'#b4bdb9');sky.addColorStop(1,'#abb1a7');ctx.fillStyle=sky}else ctx.fillStyle='#141b1e';
+  ctx.fillRect(0,0,W,H);let rooms=[],floors=[],bodies=[],labels=[],shadows=[];
+  for(let m of asset.room){if(outdoor&&!m.name.startsWith('Floor ')&&!m.name.startsWith('R15 render wall union'))continue;meshTriangles(m,m.v,m.c,camera,outdoor&&m.name.startsWith('Floor ')?floors:rooms)}
   let speaker=(s.line||'').match(/^(Walter|Eli|Worker A|Jack)(?:\s*\([^)]*\))?:/)?.[1]||null;
   let all=[{...motion.jack,name:'Jack',pos:[s.pos.x,s.pos.y]},...Object.values(motion.actors).filter(c=>['Walter','Eli','Worker A'].includes(c.name))];
   for(let a of all){let label=actor(a,s,motion.time,speaker,camera,bodies,reduce);if(label)labels.push(label)}
-  paint(rooms);paint(bodies); // approximated painter occlusion within the convex room shell
+  let shadowPatches=0;
+  if(outdoor){
+   for(let actor of labels)for(let foot of actor.feet)shadowPatches+=footShadow(foot,camera,shadows);
+   paint(floors);paint(shadows);paint([...rooms,...bodies]);
+  }else{paint(rooms);paint(bodies)} // preserve existing shelter painter order
   ctx.font='13px system-ui';ctx.textAlign='center';let boxes=[];
   for(let k of labels){const v=toCam(k.point,camera);if(v[2]<near)continue;let [x,y]=project(v,camera);if(x<0||x>W||y<0||y>H)continue;let text=k.name+(k.name==='Jack'?' (rig)':' (proxy)'),w=(ctx.measureText(text)?.width||70)+12;let bx=Math.max(2,Math.min(W-w-2,x-w/2)),by=y-18;
    while(boxes.some(b=>!(bx+w<b[0]||bx>b[2]||by+19<b[1]||by>b[3])))by-=21;if(by<1)continue;boxes.push([bx,by,bx+w,by+19]);ctx.fillStyle='#101719dd';ctx.fillRect(bx,by,w,19);ctx.fillStyle=k.name===speaker?'#f7d39d':'#e1ebe7';ctx.fillText(text,bx+w/2,by+13)
   }
-  return {active:true,zone:zone(s),expressions:Object.fromEntries(all.map(a=>[a.name,reduce?{pitch:0,brow:0,smile:0,arm:0}:{...(phases.get(a.name)?.applied||{})}])),triangles:rooms.length+bodies.length,roomTriangles:rooms.length,bodyTriangles:bodies.length,camera:{eye:camera.eye,target:camera.target},actors:labels.map(x=>x.name)};
+  return {active:true,zone:zone(s),expressions:Object.fromEntries(all.map(a=>[a.name,reduce?{pitch:0,brow:0,smile:0,arm:0}:{...(phases.get(a.name)?.applied||{})}])),lighting:outdoor?'diffuse-outdoor':'existing-shelter',shadowPatches,groundTriangles:floors.length,triangles:rooms.length+floors.length+bodies.length,roomTriangles:rooms.length+floors.length,bodyTriangles:bodies.length,camera:{eye:camera.eye,target:camera.target},actors:labels.map(x=>x.name)};
  }
  return {active,reset,turn,render,cameraPlan,clip,toCam,project,cue}
 }

@@ -44,5 +44,22 @@ const normalPixels=canvas.toBuffer('image/png');if(process.env.M19_SAVE_PREVIEWS
 fore.line='Jack: I will.';for(let i=1;i<=12;i++){nm.time=10.6+i*.05;fr=r.render(fore,nm)}ok(fr.expressions.Jack.pitch>.045);ok(fr.expressions.Jack.smile>.003);ok(fr.expressions.Eli.smile>.003);eq(fr.zone,'forecourt');eq(r.cue({...fore,dialogue:null},'Jack').pitch,0);
 for(let i=0;i<8;i++){r.turn(Math.PI/4);fr=r.render(fore,nm);ok(fr.active);ok(fr.bodyTriangles>0);ok(fr.camera.eye[0]>=-25.66-1e-6&&fr.camera.eye[0]<=-8.34+1e-6);ok(fr.camera.eye[1]>=5.34-1e-6&&fr.camera.eye[1]<=35.66+1e-6)}
 
-let audit={assertions:count,camera_cases:32,room_meshes:asset.room.length,body_parts:asset.body.length,triangles_per_frame_range:[Math.min(...triangles),Math.max(...triangles)],native_canvas_ms_range:[Math.min(...times),Math.max(...times)],scope:'actual CPU 3D mesh projection through native canvas, not browser/device benchmark; exact mission controls and dialogue state in mock DOM; forecourt facial proxy offsets, reduced motion, orbit and immutable scene state tested; no final skin, textures or sound verification'};
+
+eq(fr.lighting,'diffuse-outdoor');ok(fr.groundTriangles>0);ok(fr.shadowPatches>0);ok(fr.shadowPatches<=24);
+r.reset();const pose=JSON.stringify(nm),stateBefore=JSON.stringify(fore);fr=r.render(fore,nm);ok(fr.shadowPatches>0);eq(JSON.stringify(nm),pose);eq(JSON.stringify(fore),stateBefore);
+const withShadows=canvas.toBuffer('image/png');if(process.env.M19_SAVE_PREVIEWS==='1')fs.writeFileSync(path.join(__dirname,'06-forecourt-lighting.png'),withShadows);
+let reduced=r.render(fore,nm,true);eq(reduced.shadowPatches,fr.shadowPatches);eq(reduced.lighting,'diffuse-outdoor');
+let shelterFrame=r.render(sample,motion);eq(shelterFrame.lighting,'existing-shelter');eq(shelterFrame.shadowPatches,0);
+// Ambient tracks and crossfade: exact generated script, fake media element (not listening test).
+const mix=vm.runInContext('presenceMix(geometry,{stage:"farewell",dialogue:{id:"farewell"},pos:{x:-55,y:-15}})',sandbox);
+const outside=vm.runInContext('presenceMix(geometry,{stage:"farewell",dialogue:null,pos:{x:-55,y:-15}})',sandbox);
+eq(mix.water,.22*.72);eq(mix.machine,.07*.65);eq(outside.water,.22);eq(outside.machine,.07);
+const far=vm.runInContext('presenceMix(geometry,{stage:"farewell",dialogue:{id:"farewell"},pos:{x:-60,y:-15}})',sandbox);eq(far.water,.22);eq(far.machine,.07);
+const finished=vm.runInContext('presenceMix(geometry,{stage:"done",completed:true,pos:{x:-55,y:-15}})',sandbox);eq(finished.water,0);eq(finished.machine,0);
+const tracks=[],fake=vm.runInContext('createZoneAudio',sandbox)(url=>{let a={url,volume:0,paused:true,play(){this.paused=false;return Promise.resolve()},pause(){this.paused=true}};tracks.push(a);return a},null);
+fake.tick(outside,.1);eq(tracks.length,0);eq(fake.toggle(),true);eq(tracks.length,2);eq(tracks[0].url,'../m19-living/water-wind.mp3');eq(tracks[1].url,'../m19-powerhouse/powerhouse-roomtone.mp3');
+for(let i=0;i<24;i++)fake.tick(outside,.05);ok(fake.state().water>.20);const loud=fake.state().water;fake.tick(mix,.05);ok(fake.state().water<loud&&fake.state().water>mix.water);for(let i=0;i<40;i++)fake.tick(mix,.05);ok(Math.abs(fake.state().water-mix.water)<.001);
+fake.visibility(true);eq(fake.state().water,0);ok(tracks.every(a=>a.paused));fake.tick(outside,.1);eq(fake.state().water,0);fake.visibility(false);ok(tracks.every(a=>!a.paused));eq(fake.toggle(),false);ok(tracks.every(a=>a.paused));eq(fake.state().machine,0);
+
+let audit={assertions:count,camera_cases:32,room_meshes:asset.room.length,body_parts:asset.body.length,triangles_per_frame_range:[Math.min(...triangles),Math.max(...triangles)],native_canvas_ms_range:[Math.min(...times),Math.max(...times)],scope:'actual CPU 3D mesh projection through native canvas, not browser/device benchmark; exact mission controls and dialogue state in mock DOM; forecourt facial proxy offsets, reduced motion, orbit and immutable scene state tested; outdoor diffuse shading, existing floors/walls, grounded foot patches, local ambience mix and mocked lifecycle tested; no actual audio audition, final skin or textures'};
 console.log('PASS',audit);

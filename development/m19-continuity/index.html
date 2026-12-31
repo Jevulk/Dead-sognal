@@ -364,7 +364,8 @@ function presenceMix(g,s){
  const x=s.pos.x,y=s.pos.y,inside=r=>x>=r[0]&&x<=r[2]&&y>=r[1]&&y<=r[3];
  const room=g.rooms.find(r=>['P','B','E2','H','D','DE','DV'].includes(r.id)&&inside(r.rect));
  if(room){let m={P:.50,B:.16,E2:.07,H:.20,D:.13,DE:.10,DV:.10}[room.id];return {water:room.id==='P'?.12:.045,machine:m}}
- return {water:x>=0&&x<=200?.60:.22,machine:.07};
+ const localForecourt=['supplies','farewell'].includes(s.dialogue?.id)&&['return','farewell'].includes(s.stage)&&Math.hypot(x-g.anchors.farewell[0],y-g.anchors.farewell[1])<=3;
+ return {water:(x>=0&&x<=200?.60:.22)*(localForecourt?.72:1),machine:.07*(localForecourt?.65:1)};
 }
 if(typeof module!=='undefined')module.exports={createPresence,presenceMix};
 

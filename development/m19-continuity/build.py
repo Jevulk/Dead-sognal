@@ -321,4 +321,8 @@ change("state:()=>copy(s),move,action", "state:()=>copy(s),handoff:()=>copy(s.ha
 change('"3D safe-room view";','(s.stage===\'after\'? "3D safe-room view":"3D forecourt view");')
 change('aria-label="3D technical postbattle safe-room scene"','aria-label="3D technical shelter and forecourt rehearsal"')
 
+
+# R22p: reduce existing environmental ambience slightly during local forecourt lines.
+change("return {water:x>=0&&x<=200?.60:.22,machine:.07};", """const localForecourt=['supplies','farewell'].includes(s.dialogue?.id)&&['return','farewell'].includes(s.stage)&&Math.hypot(x-g.anchors.farewell[0],y-g.anchors.farewell[1])<=3;\n return {water:(x>=0&&x<=200?.60:.22)*(localForecourt?.72:1),machine:.07*(localForecourt?.65:1)};""")
+
 (root/'index.html').write_text(s)

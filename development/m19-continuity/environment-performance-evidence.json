@@ -1,0 +1,31 @@
+{
+  "revision": "R22p",
+  "baseline": "b2ad139348dda17ea380cd6ac21f4ea17f2a6369",
+  "scope": "isolated technical forecourt rendering and existing ambience mix",
+  "requirements": [
+    "DS-M19-REPAIR-01",
+    "DS-M19-PLAYABLE-01",
+    "DS-AUDIO-004"
+  ],
+  "summary": "R22p: R22o all four GitHub gates passed. Improve optional forecourt technical rendering with neutral diffuse sky/lighting, reuse all existing exported adjacent floor meshes and walls, shared wall/body triangle depth order and soft ground patches derived from each actual posed foot (fades if lifted). No new collision geometry, art, character design, time of day, weather canon, map location, dialogue or mission state. Existing opt-in water/wind and machine roomtone tracks retain their established zone mix; local supplies/farewell dialogue within three meters of the forecourt anchor gently lowers water to 72% and machinery to 65% of normal zone gain, releases on exit, and ends at zero on mission completion. Existing crossfade, user opt-in and hidden-page pause preserved. Native technical screenshot inspected; 234 native scene/ambient assertions, 32 camera cases, exact-script walkthrough Normal 27,013, Medium 27,011, Difficult 27,009. Mock media lifecycle and gain targets tested, not actual audibility. Browser spec updated and syntax checked; latest mobile CI pending. Basic proxy materials and background only, approximated painter occlusion and non-production CPU renderer; no final photorealism, vegetation/water mesh animation, real voice mix, or physical device benchmark. No additional spending.",
+  "tests": {
+    "normal": 27013,
+    "medium": 27011,
+    "difficult": 27009,
+    "native_canvas_and_mock_audio": 234,
+    "camera_cases": 32,
+    "priorGitHubRuns": [
+      52903810507,
+      52903810457,
+      52903810514,
+      52903810442
+    ]
+  },
+  "remaining": [
+    "Final character likeness and materials",
+    "photorealistic environmental assets, moving vegetation/water in 3D, production lighting and occlusion",
+    "actual audio audition and dialogue intelligibility",
+    "latest mobile CI, physical device performance",
+    "campaign integration and private Command Center verification"
+  ]
+}

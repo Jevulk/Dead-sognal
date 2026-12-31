@@ -1,7 +1,7 @@
 const {test,expect}=require('@playwright/test');
 const data=require('../development/m19-terminal/terminal.json'),engine=require('../development/m19-terminal/engine.js')(data);
 const solution=engine.solve(); // test-only independent solver; never in the player-facing interface.
-test('M19 R22o latest prototype: real controls, native browser canvas, complete mission state and map parity',async({page})=>{
+test('M19 R22p latest prototype: real controls, native browser canvas, complete mission state and map parity',async({page})=>{
  test.setTimeout(90000);
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto('/development/m19-continuity/index.html');
@@ -82,7 +82,7 @@ test('M19 R22o latest prototype: real controls, native browser canvas, complete 
   t.death('Jack');t.restore();assert(t.state().link&&t.state().terminal.found.length===9,'post-link recovery');
   go(...t.positions.forecourt);if(!t.forecourtStatus().ready){t.action();assert(!t.state().dialogue&&!t.state().supply,'forecourt waits for group')}waitPresence(t.forecourtStatus,'forecourt');t.action();finish();assert(t.state().supply,'supply coordination');assert(t.view3DState().available,'forecourt view available');const beforeView=JSON.stringify(t.state());document.querySelector('#view3D').click();assert(t.view3DState().active&&JSON.stringify(t.state())===beforeView,'forecourt view does not alter game state');
   assert(t.handoff()===null,'no handoff after supplies');const carrierPremature=t.state().carrier;assert(!carrierPremature,'no carrier before message');
-  t.action();assert(t.handoff()===null,'no handoff during farewell');assert(t.state().carrier&&t.state().carrierJournal.source==='Refuge','carrier message gate');while(t.state().dialogue&&t.state().line!=='Eli: You coming back?')t.action();assert(t.state().line==='Eli: You coming back?','farewell beat');t.presenceTick(.05);assert(t.presenceState().jack.dialogueFocus==='Eli','Jack faces Eli');finish();assert(t.state().completed&&!t.state().committed,'farewell');assert(!t.view3DState().active,'forecourt view closes after completion');
+  t.action();assert(t.handoff()===null,'no handoff during farewell');assert(t.presenceMix().water<.22&&t.presenceMix().machine<.07,'local forecourt ambience attenuated during dialogue');assert(t.state().carrier&&t.state().carrierJournal.source==='Refuge','carrier message gate');while(t.state().dialogue&&t.state().line!=='Eli: You coming back?')t.action();assert(t.state().line==='Eli: You coming back?','farewell beat');t.presenceTick(.05);assert(t.presenceState().jack.dialogueFocus==='Eli','Jack faces Eli');finish();assert(t.state().completed&&!t.state().committed,'farewell');assert(!t.view3DState().active,'forecourt view closes after completion');assert(t.presenceMix().water===0&&t.presenceMix().machine===0,'ambient mission-end fade target');
   const handoff=t.handoff();assert(handoff.world.hawthorneDamCommunications==='both-banks-acknowledged'&&handoff.next.objective==='Return to Refuge'&&handoff.next.destination===null&&handoff.next.actionableFamilyEvidence===false,'constrained completion handoff');t.restore();assert(JSON.stringify(t.handoff())===JSON.stringify(handoff),'handoff checkpoint');return {done:t.state().stage,carrierPremature,ring:t.ringState(),history:t.state().history};
  },solution[0]);
  expect(result.done).toBe('done');expect(result.ring).toBe('hidden');
