@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "62683f800eedd21e9223469bef46d3ba533de84a",
+  "source_blob": "4a38f30d3bb33e28b69a6e6fcaea333146fa93db",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -15003,7 +15003,7 @@
       "status": "blocked",
       "blocker": "R21 local 3D postbattle view and existing mission state tested; final skinned/photoreal assets, dynamic collision, production choreography/audio, complete skeletal runtime and physical-device acceptance pending.",
       "feature": "DS-M19-PLAYABLE-01",
-      "acceptance": "Test warning and subtitle order, unrestricted camera/movement, finite roster, exterior origin, protected NPC withdrawal, interior and permitted exterior play, and cleared access.",
+      "acceptance": "Test warning and subtitle order, unrestricted camera/movement, finite roster, exterior origin, protected NPC withdrawal, interior and permitted exterior play, and cleared access. Protection completion is permitted only when finite ground threats are cleared, Jack/Walter/Eli survive, Walter/Eli/Worker A physically reach their existing E2 shelter anchors via collision-checked paths, and Worker B remains available in the safe far-bank vestibule. Before these conditions, keep the protection objective active and prevent postbattle dialogue/C2; do not teleport actors, impose a wait timer, add a worker death failure, or require pursuing a retreating Observer. Verify fast threat-clear before arrival, normal arrival, Jack waiting at shelter, protected-person death or site departure before C2, and checkpoint retry.",
       "assignment": {
         "id": "ENG-DS-M19-PLAYABLE-01",
         "state": "draft",
@@ -15014,7 +15014,7 @@
         "id": "TEST-DS-M19-PLAYABLE-01",
         "state": "draft",
         "method": "Planned scripted/manual graybox acceptance; measured-layout integrated mission logic regression; actual mobile browser smoke checks and saved scene preservation audit; candidate machinery footprint regression and saved mesh bounds checks; R17 existing walk and baked camera static checks, independent saved-frame verification; R18 reopened full-body contact and isolated existing-engine event adapter checks; R19 reopened 29 action clips and 260 exact-script timed mission assertions; R20 exact-script 260 mission assertions and render-only presence/audio state checks; R21 native 3D canvas and exact postbattle gameplay state checks; R22b finite road contact and warning/destruction state, checkpoint and sampled clearance checks",
-        "expected": "Test warning and subtitle order, unrestricted camera/movement, finite roster, exterior origin, protected NPC withdrawal, interior and permitted exterior play, and cleared access."
+        "expected": "Test warning and subtitle order, unrestricted camera/movement, finite roster, exterior origin, protected NPC withdrawal, interior and permitted exterior play, and cleared access. Protection completion is permitted only when finite ground threats are cleared, Jack/Walter/Eli survive, Walter/Eli/Worker A physically reach their existing E2 shelter anchors via collision-checked paths, and Worker B remains available in the safe far-bank vestibule. Before these conditions, keep the protection objective active and prevent postbattle dialogue/C2; do not teleport actors, impose a wait timer, add a worker death failure, or require pursuing a retreating Observer. Verify fast threat-clear before arrival, normal arrival, Jack waiting at shelter, protected-person death or site departure before C2, and checkpoint retry."
       },
       "evidence": [
         "development/m19-vertical-slice/test.cjs",
@@ -15243,26 +15243,26 @@
     },
     {
       "id": "DS-M19-M20-CALENDAR-01",
-      "source": "Owner-approved August 2048–August 2049 chronology",
-      "source_clause": "Mission 19 Both Banks takes place in August 2048, and Mission 20 Against All Odds commences its principal transport recovery operation in August 2049. The intervening playable investigation and seasonal transitions account for approximately twelve months without adding a numbered mission or artificially delaying Jack after actionable family-location evidence. Mission 21 Bring Them Home follows the evidence-wall deduction immediately in 2049.",
+      "source": "Owner-approved narrative-first season continuity; M19 August 2048",
+      "source_clause": "Mission 19 Both Banks remains August 2048. Mission 20 Against All Odds and Mission 21 Bring Them Home retain their 2049 sequence; spring 2049 (April as an internal working reference) is provisional, not a locked date or required elapsed duration. Seasons progress in natural order, with time passage and persistent world changes shown only as meaningful. Add content only for narrative, emotional, gameplay, consequence or immersion value; never to fill a calendar gap. Mission 21 follows the actionable evidence-wall deduction immediately, with no artificial delay.",
       "source_reference": "development/M19_M20_TRANSITION_LOCK.md",
       "mission": 19,
       "classification": "mission_specific",
       "status": "blocked",
       "blocker": "Bridge content, production implementation, exact vehicle verification, human/device acceptance and publication pending.",
       "feature": "DS-M19-M20-CALENDAR-01",
-      "acceptance": "Verify August 2048 and August 2049 anchors, ordered fall/winter/spring progress with persistent evidence and world state, no unexplained idle year, no premature footage or facility marker, automatic video after the designated Refuge battle, immediate rescue after the wall puzzle, unchanged earlier missions and original atlas spatial data.",
+      "acceptance": "Verify the unchanged August 2048 M19 anchor, natural chronological seasonal progression, persistent evidence and world state, no calendar-filler requirement, no premature footage or facility marker, automatic video after the designated Refuge battle, immediate rescue after the wall puzzle, unchanged earlier missions and original atlas spatial data. Reconcile the final M20/M21 season when the story staging is ready.",
       "assignment": {
         "id": "ENG-DS-M19-M20-CALENDAR-01",
         "state": "draft",
-        "action": "Mission 19 Both Banks takes place in August 2048, and Mission 20 Against All Odds commences its principal transport recovery operation in August 2049. The intervening playable investigation and seasonal transitions account for approximately twelve months without adding a numbered mission or artificially delaying Jack after actionable family-location evidence. Mission 21 Bring Them Home follows the evidence-wall deduction immediately in 2049.",
+        "action": "Mission 19 Both Banks remains August 2048. Mission 20 Against All Odds and Mission 21 Bring Them Home retain their 2049 sequence; spring 2049 (April as an internal working reference) is provisional, not a locked date or required elapsed duration. Seasons progress in natural order, with time passage and persistent world changes shown only as meaningful. Add content only for narrative, emotional, gameplay, consequence or immersion value; never to fill a calendar gap. Mission 21 follows the actionable evidence-wall deduction immediately, with no artificial delay.",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-M19-M20-CALENDAR-01",
         "state": "draft",
         "method": "calendar/knowledge gate contract and planned full campaign acceptance",
-        "expected": "Verify August 2048 and August 2049 anchors, ordered fall/winter/spring progress with persistent evidence and world state, no unexplained idle year, no premature footage or facility marker, automatic video after the designated Refuge battle, immediate rescue after the wall puzzle, unchanged earlier missions and original atlas spatial data."
+        "expected": "Verify the unchanged August 2048 M19 anchor, natural chronological seasonal progression, persistent evidence and world state, no calendar-filler requirement, no premature footage or facility marker, automatic video after the designated Refuge battle, immediate rescue after the wall puzzle, unchanged earlier missions and original atlas spatial data. Reconcile the final M20/M21 season when the story staging is ready."
       },
       "evidence": [
         "development/M19_M20_TRANSITION_LOCK.md"

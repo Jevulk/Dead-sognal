@@ -1037,14 +1037,17 @@
     },
     "legacyScene18": {
       "mission": 20,
-      "principalOperation": "2049-08",
-      "approvedSeason": "Late summer",
-      "bridgePhases": "2048–49 opening investigation before principal operation"
+      "principalOperation": "2049-04",
+      "approvedSeason": "Spring (working reference; flexible)",
+      "bridgePhases": "Only meaningful investigation or transition content; no mandatory duration",
+      "historicalSeason": "Late summer",
+      "status": "April internal planning only; no final calendar approval"
     },
     "legacyScene19": {
       "mission": 21,
       "approvedYear": 2049,
-      "sequence": "immediately after evidence-wall deduction"
+      "sequence": "immediately after evidence-wall deduction",
+      "planningSeason": "Same season as M20; immediate continuity"
     },
     "renderedVerification": "pending; atlas and player-map labels must use canonical chronology; no geography change."
   }

@@ -2447,9 +2447,9 @@
     },
     {
       "id": "DEC-M19-M20-AUGUST-LOCK",
-      "decision": "Mission 19 Both Banks takes place in August 2048, and Mission 20 Against All Odds commences its principal transport recovery operation in August 2049. The intervening playable investigation and seasonal transitions account for approximately twelve months without adding a numbered mission or artificially delaying Jack after actionable family-location evidence. Mission 21 Bring Them Home follows the evidence-wall deduction immediately in 2049.",
+      "decision": "Mission 19 Both Banks remains August 2048. Mission 20 Against All Odds and Mission 21 Bring Them Home retain their 2049 sequence; spring 2049 (April as an internal working reference) is provisional, not a locked date or required elapsed duration. Seasons progress in natural order, with time passage and persistent world changes shown only as meaningful. Add content only for narrative, emotional, gameplay, consequence or immersion value; never to fill a calendar gap. Mission 21 follows the actionable evidence-wall deduction immediately, with no artificial delay.",
       "approval_evidence": {
-        "reference": "Owner: Okay. Lock it in and let’s proceed. In response to August 2048 to August 2049 and 30–45 min working investigation approach."
+        "reference": "Owner initially approved August-to-August; superseded by subsequent direction: dates are internal for seasonal sequence; do what is right for storyline; create more content only when it strengthens game or narrative. Proceed."
       },
       "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
       "mission_scene_links": [
@@ -2461,7 +2461,7 @@
         "DS-WORLD-16-SEASONAL-019",
         "DS-M19-REPAIR-01"
       ],
-      "impact_assessment": "Supersedes only legacy season label and unresolved M19–20 date; no spatial change, no early family reveal, exact investigative scene staging draft; preserves approved continuous rescue after wall deduction.",
+      "impact_assessment": "Preserves M19 August, prior missions, geographic positions, knowledge gates and immediate M21 handoff; removes fixed 12-month and content-duration targets; exact M20 season working only.",
       "affected_artifacts": [
         "master",
         "requirements",
@@ -2488,10 +2488,14 @@
         "Legacy atlas scene 17 autumn label superseded by August 2048; original recovered spatial source preserved."
       ],
       "verification": "data consistency checks only; runtime and publication pending",
-      "implementation": "approved calendar and bridge direction recorded; actual scenes not implemented",
+      "implementation": "approved narrative-first rule recorded; April internal reference only; actual scenes not implemented",
       "tests": [
         "TEST-DS-M19-M20-CALENDAR-01"
-      ]
+      ],
+      "approval_reference": {
+        "historical": "Earlier August 2048–August 2049 lock.",
+        "revision": "Owner: dates were only set to keep seasons organized and in sequence; do what is right for storyline; more content only when valuable. Proceed."
+      }
     }
   ],
   "dialogue_audit": {
