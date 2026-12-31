@@ -21,3 +21,9 @@ No fixed new roads, pins, buildings, vehicle ID, new enemy encounter, new dialog
 Verify the unchanged August 2048 M19 anchor, natural chronological seasonal progression, persistent evidence and world state, no calendar-filler requirement, no premature footage or facility marker, automatic video after the designated Refuge battle, immediate rescue after the wall puzzle, unchanged earlier missions and original atlas spatial data. Reconcile the final M20/M21 season when the story staging is ready.
 
 Independent data validation verifies record consistency; no full gameplay, production choreography, map renderer or private site publication claimed. Finish outstanding M19 protection and spatial design before principal Mission 20 design progression.
+
+### M19 R22n — completion handoff (implementation evidence)
+
+R22n: R22m mobile, preflight, canon and Command Center workflows all passed. Add isolated mission completion handoff in checkpoint state, emitted only after the existing farewell, acknowledged valid green terminal, supply readiness, Refuge report and survivor gates. Handoff retains both-bank communications restoration, supply readiness (not delivery), Walter/Eli alive, Return to Refuge and confirmed medical transport identification; identifier, destination, schedule and facility marker remain null, actionable family evidence false. No new mission, date, clue, route, dialogue, map pin, art or final cinematic. Full exact-script tests: Normal 27,013, Medium 27,011, Difficult 27,009; no handoff at green, ack, supplies or in-progress farewell, death/retry, defensive copy, checkpoint replay, post-completion exit and restart verified. Browser test extended and syntax checked; latest CI, actual campaign consumption/save-game persistence across sessions, human playtest, final acting/art/audio and site publication unverified. No additional spending.
+
+Evidence: `development/m19-continuity/handoff-evidence.json`.

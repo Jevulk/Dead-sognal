@@ -193,4 +193,20 @@ eq(state().dialogue.id,'farewell');eq(state().completed,false);eq(t.forecourtSta
 while(state().dialogue&&state().line!=='Eli: You coming back?')t.action();
 eq(state().line,'Eli: You coming back?');t.presenceTick(.05);eq(t.presenceState().jack.dialogueFocus,'Eli');t.action();eq(state().line,'Jack: I will.');t.presenceTick(.05);eq(t.presenceState().jack.dialogueFocus,'Eli');let farewellIndex=state().dialogue.index;go(-58,-15);t.action();eq(state().dialogue.index,farewellIndex);go(...t.positions.forecourt);finish();eq(t.presenceState().resyncs,resyncClosing);console.log('Closing arrival samples '+plaqueFrames+' plaque / '+relayFrames+' relay / '+courtFrames+' forecourt');
 `);
+
+ // R22n: the downstream record is committed exactly once at mission success.
+replace("const grid=.25", "eq(t.handoff(),null);const grid=.25");
+replace("eq(state().terminal.result,'green');", "eq(state().terminal.result,'green');eq(t.handoff(),null);");
+replace("eq(state().terminal.ack,true);", "eq(state().terminal.ack,true);eq(t.handoff(),null);");
+replace("eq(state().supply,true);", "eq(state().supply,true);eq(t.handoff(),null);");
+replace("eq(state().dialogue.id,'farewell');eq(state().completed,false);", "eq(state().dialogue.id,'farewell');eq(state().completed,false);eq(t.handoff(),null);t.death('Jack');eq(t.handoff(),null);t.restore();eq(t.handoff(),null);eq(state().dialogue.id,'farewell');go(...t.positions.forecourt);");
+replace("eq(state().completed,true);eq(state().committed,false);",`
+eq(state().completed,true);eq(state().committed,false);const handoff=t.handoff();eq(handoff.schema,1);eq(handoff.completedMission,19);
+eq(handoff.world.hawthorneDamCommunications,'both-banks-acknowledged');eq(handoff.world.supplies,'readiness-confirmed');eq(handoff.world.walter,'alive');eq(handoff.world.eli,'alive');
+eq(handoff.next.objective,'Return to Refuge');eq(handoff.next.lead,'medical transport');eq(handoff.next.source,'Refuge');eq(handoff.next.identificationConfirmed,true);
+for(let key of ['identifier','destination','schedule','facilityMarker'])eq(handoff.next[key],null);eq(handoff.next.actionableFamilyEvidence,false);
+const serialized=JSON.stringify(handoff);handoff.next.destination='mutated copy';eq(JSON.stringify(t.handoff()),serialized);t.restore();eq(JSON.stringify(t.handoff()),serialized);t.action();eq(JSON.stringify(t.handoff()),serialized);
+`);
+replace("console.log('PASS '+checks", "eq(t.handoff().next.objective,'Return to Refuge');t.reset();eq(t.handoff(),null);console.log('PASS '+checks");
+
 const file=path.join(__dirname,'test.cjs'),m=new Module(file,module);m.filename=file;m.paths=module.paths;m._compile(source,file);

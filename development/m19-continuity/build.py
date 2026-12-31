@@ -304,4 +304,16 @@ change("jack.mode=contact?'interact':jack.weight>.10?'walk':s.dialogue?'listen':
    if(c&&dist(c.pos,j)<3&&!/[(](?:local link test|restored test link|link test)[)]/.test(s.line||'')){jack.dialogueFocus=focus;jack.heading=Math.atan2(c.pos[1]-j[1],c.pos[0]-j[0]);}
   }""")
 
+
+# R22n: commit a narrowly scoped handoff only after the entire farewell.
+change("carrierJournal:null,eliHistory:", "carrierJournal:null,handoff:null,eliHistory:")
+change("function advanceDialogue(){", """function closingHandoff(){
+ if(!s.completed||s.stage!=='done'||s.failed||s.committed||s.dialogue||!s.link||s.localTest||!s.supply||!s.carrier||!s.carrierJournal||s.carrierJournal.source!=='Refuge'||!s.terminal.ack||!s.terminal.power||s.terminal.result!=='green'||!te.valid(s.terminal)||!Object.values(s.protected).every(Boolean))return null;
+ return {schema:1,completedMission:19,world:{hawthorneDamCommunications:'both-banks-acknowledged',supplies:'readiness-confirmed',walter:'alive',eli:'alive'},next:{objective:'Return to Refuge',lead:'medical transport',source:'Refuge',identificationConfirmed:true,identifier:null,destination:null,schedule:null,facilityMarker:null,actionableFamilyEvidence:false}};
+}
+function advanceDialogue(){""")
+change("s.completed=true;s.committed=false;say('Mission complete — return to Refuge and follow the medical transport lead.');save()", "s.completed=true;s.committed=false;s.handoff=closingHandoff();if(!s.handoff)throw Error('Invalid M19 completion handoff');say('Mission complete — return to Refuge and follow the medical transport lead.');save()")
+change("renderTerminal();renderMap();$('retry')", "if(s.handoff)$('journal').textContent+=' · Both banks acknowledged; supply readiness confirmed. Return to Refuge to corroborate the medical transport lead. No destination confirmed.';renderTerminal();renderMap();$('retry')")
+change("state:()=>copy(s),move,action", "state:()=>copy(s),handoff:()=>copy(s.handoff),move,action")
+
 (root/'index.html').write_text(s)

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "5150964219b8654e4e9bced191f975a209eefcf6",
+  "source_blob": "aa18c83701562092783a9ee4c5392695c4ded290",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -15066,7 +15066,7 @@
       "test": {
         "id": "TEST-DS-M19-FAILURE-01",
         "state": "draft",
-        "method": "Planned scripted/manual graybox acceptance; measured-layout integrated mission logic regression; R22e2 exact script arrival order and C2 recovery plus native canvas; R22h contextual timed pickup, inventory commit, powered denial and recovery regression; R22m physical closing arrival/range, in-flight checkpoint and local facing regression",
+        "method": "Planned scripted/manual graybox acceptance; measured-layout integrated mission logic regression; R22e2 exact script arrival order and C2 recovery plus native canvas; R22h contextual timed pickup, inventory commit, powered denial and recovery regression; R22m physical closing arrival/range, in-flight checkpoint and local facing regression; R22n gated completion handoff, checkpoint replay, unknown lead fields",
         "expected": "Test precommit free exploration, both-bank movement, all outer exits before and after completion, each actor death separately, checkpoint persistence, and nonlethal wrong puzzle retries."
       },
       "evidence": [
@@ -15100,7 +15100,7 @@
       "test": {
         "id": "TEST-DS-M19-REPAIR-01",
         "state": "draft",
-        "method": "Planned scripted/manual graybox acceptance; measured-layout integrated mission logic regression; R22f physical return, local dialogue range, supervised tag gesture and checkpoint regression; R22g exact candidate metric geometry sampled navigation and hypothetical I5 comparison; R22h contextual timed pickup, inventory commit, powered denial and recovery regression; R22i 29 source references, fixture projection and four starting turns, detent/retry and hint policy regression; R22j regenerated R19, decoded actual skeletal reference and scheduler regression; R22k continuous elbow-pole/wrist-angle screen, preserved contact endpoints and explicit fallback; R22l exact absolute phase deadlines, fractional WebKit regression, locked difficulty and hint knowledge recovery across all three profiles; R22m physical closing arrival/range, in-flight checkpoint and local facing regression",
+        "method": "Planned scripted/manual graybox acceptance; measured-layout integrated mission logic regression; R22f physical return, local dialogue range, supervised tag gesture and checkpoint regression; R22g exact candidate metric geometry sampled navigation and hypothetical I5 comparison; R22h contextual timed pickup, inventory commit, powered denial and recovery regression; R22i 29 source references, fixture projection and four starting turns, detent/retry and hint policy regression; R22j regenerated R19, decoded actual skeletal reference and scheduler regression; R22k continuous elbow-pole/wrist-angle screen, preserved contact endpoints and explicit fallback; R22l exact absolute phase deadlines, fractional WebKit regression, locked difficulty and hint knowledge recovery across all three profiles; R22m physical closing arrival/range, in-flight checkpoint and local facing regression; R22n gated completion handoff, checkpoint replay, unknown lead fields",
         "expected": "Test postcombat dialogue positions and state, distinct accessible clue marks for two banks, correct and wrong pairs, retries, difficulty hints, no premature link, supplies or carrier ID, and farewell completion."
       },
       "evidence": [
@@ -15286,7 +15286,7 @@
       "test": {
         "id": "TEST-DS-M19-M20-CALENDAR-01",
         "state": "draft",
-        "method": "calendar/knowledge gate contract and planned full campaign acceptance",
+        "method": "calendar/knowledge gate contract and planned full campaign acceptance; R22n gated completion handoff, checkpoint replay, unknown lead fields",
         "expected": "Verify the unchanged August 2048 M19 anchor, natural chronological seasonal progression, persistent evidence and world state, no calendar-filler requirement, no premature footage or facility marker, automatic video after the designated Refuge battle, immediate rescue after the wall puzzle, unchanged earlier missions and original atlas spatial data. Reconcile the final M20/M21 season when the story staging is ready."
       },
       "evidence": [

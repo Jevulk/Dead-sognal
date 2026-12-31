@@ -3417,6 +3417,11 @@
         "evidence": "development/m19-continuity/closing-presence-evidence.json",
         "status": "isolated prototype tested; production open",
         "summary": "R22m isolated closing sequence: Worker B reaches plaque and relay by walking the existing routes; local arrival and Jack range gate dialogue progression. Walter, Eli and Worker A must physically reach forecourt before supplies/farewell; early actions cannot commit supply or evidence. Closing checkpoints preserve route progress and actor positions, not reset/snap. Jack faces local conversation partner including Eli in the existing farewell. Existing geometry, atlas/player map, dialogue, hint rules, token solution, acknowledgements and Refuge handoff unchanged. Exact integrated assertions Normal 26,983, Medium 26,981, Difficult 26,979; route arrivals measured 209/135/222 50ms samples; native canvas scene 147 assertions. Previous R22l four GitHub workflows passed. Latest browser spec syntax checked; latest CI, physical iPhone, production, final animation/audio and private site verification pending. No additional spending."
+      },
+      "handoff_r22n": {
+        "evidence": "development/m19-continuity/handoff-evidence.json",
+        "status": "isolated tested; campaign adapter open",
+        "summary": "R22n: R22m mobile, preflight, canon and Command Center workflows all passed. Add isolated mission completion handoff in checkpoint state, emitted only after the existing farewell, acknowledged valid green terminal, supply readiness, Refuge report and survivor gates. Handoff retains both-bank communications restoration, supply readiness (not delivery), Walter/Eli alive, Return to Refuge and confirmed medical transport identification; identifier, destination, schedule and facility marker remain null, actionable family evidence false. No new mission, date, clue, route, dialogue, map pin, art or final cinematic. Full exact-script tests: Normal 27,013, Medium 27,011, Difficult 27,009; no handoff at green, ack, supplies or in-progress farewell, death/retry, defensive copy, checkpoint replay, post-completion exit and restart verified. Browser test extended and syntax checked; latest CI, actual campaign consumption/save-game persistence across sessions, human playtest, final acting/art/audio and site publication unverified. No additional spending."
       }
     },
     {
@@ -3529,6 +3534,11 @@
         "evidence": "development/m19-continuity/closing-presence-evidence.json",
         "status": "isolated prototype tested; production open",
         "summary": "R22m isolated closing sequence: Worker B reaches plaque and relay by walking the existing routes; local arrival and Jack range gate dialogue progression. Walter, Eli and Worker A must physically reach forecourt before supplies/farewell; early actions cannot commit supply or evidence. Closing checkpoints preserve route progress and actor positions, not reset/snap. Jack faces local conversation partner including Eli in the existing farewell. Existing geometry, atlas/player map, dialogue, hint rules, token solution, acknowledgements and Refuge handoff unchanged. Exact integrated assertions Normal 26,983, Medium 26,981, Difficult 26,979; route arrivals measured 209/135/222 50ms samples; native canvas scene 147 assertions. Previous R22l four GitHub workflows passed. Latest browser spec syntax checked; latest CI, physical iPhone, production, final animation/audio and private site verification pending. No additional spending."
+      },
+      "handoff_r22n": {
+        "evidence": "development/m19-continuity/handoff-evidence.json",
+        "status": "isolated tested; campaign adapter open",
+        "summary": "R22n: R22m mobile, preflight, canon and Command Center workflows all passed. Add isolated mission completion handoff in checkpoint state, emitted only after the existing farewell, acknowledged valid green terminal, supply readiness, Refuge report and survivor gates. Handoff retains both-bank communications restoration, supply readiness (not delivery), Walter/Eli alive, Return to Refuge and confirmed medical transport identification; identifier, destination, schedule and facility marker remain null, actionable family evidence false. No new mission, date, clue, route, dialogue, map pin, art or final cinematic. Full exact-script tests: Normal 27,013, Medium 27,011, Difficult 27,009; no handoff at green, ack, supplies or in-progress farewell, death/retry, defensive copy, checkpoint replay, post-completion exit and restart verified. Browser test extended and syntax checked; latest CI, actual campaign consumption/save-game persistence across sessions, human playtest, final acting/art/audio and site publication unverified. No additional spending."
       }
     },
     {
@@ -3854,7 +3864,12 @@
       "acceptance": "Verify the unchanged August 2048 M19 anchor, natural chronological seasonal progression, persistent evidence and world state, no calendar-filler requirement, no premature footage or facility marker, automatic video after the designated Refuge battle, immediate rescue after the wall puzzle, unchanged earlier missions and original atlas spatial data. Reconcile the final M20/M21 season when the story staging is ready.",
       "action": "Mission 19 Both Banks remains August 2048. Mission 20 Against All Odds and Mission 21 Bring Them Home retain their 2049 sequence; spring 2049 (April as an internal working reference) is provisional, not a locked date or required elapsed duration. Seasons progress in natural order, with time passage and persistent world changes shown only as meaningful. Add content only for narrative, emotional, gameplay, consequence or immersion value; never to fill a calendar gap. Mission 21 follows the actionable evidence-wall deduction immediately, with no artificial delay.",
       "verification": "approved design; planned state/scene acceptance",
-      "release": "not published"
+      "release": "not published",
+      "handoff_r22n": {
+        "evidence": "development/m19-continuity/handoff-evidence.json",
+        "status": "isolated tested; campaign adapter open",
+        "summary": "R22n: R22m mobile, preflight, canon and Command Center workflows all passed. Add isolated mission completion handoff in checkpoint state, emitted only after the existing farewell, acknowledged valid green terminal, supply readiness, Refuge report and survivor gates. Handoff retains both-bank communications restoration, supply readiness (not delivery), Walter/Eli alive, Return to Refuge and confirmed medical transport identification; identifier, destination, schedule and facility marker remain null, actionable family evidence false. No new mission, date, clue, route, dialogue, map pin, art or final cinematic. Full exact-script tests: Normal 27,013, Medium 27,011, Difficult 27,009; no handoff at green, ack, supplies or in-progress farewell, death/retry, defensive copy, checkpoint replay, post-completion exit and restart verified. Browser test extended and syntax checked; latest CI, actual campaign consumption/save-game persistence across sessions, human playtest, final acting/art/audio and site publication unverified. No additional spending."
+      }
     }
   ],
   "automation": {

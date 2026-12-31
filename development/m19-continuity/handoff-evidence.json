@@ -1,0 +1,38 @@
+{
+  "revision": "R22n",
+  "baseline": "f41738d7cc51b3c3706565442d8677c560466bd3",
+  "scope": "isolated mission 19 prototype and handoff contract",
+  "requirements": [
+    "DS-M19-REPAIR-01",
+    "DS-M19-FAILURE-01",
+    "DS-M19-M20-CALENDAR-01"
+  ],
+  "summary": "R22n: R22m mobile, preflight, canon and Command Center workflows all passed. Add isolated mission completion handoff in checkpoint state, emitted only after the existing farewell, acknowledged valid green terminal, supply readiness, Refuge report and survivor gates. Handoff retains both-bank communications restoration, supply readiness (not delivery), Walter/Eli alive, Return to Refuge and confirmed medical transport identification; identifier, destination, schedule and facility marker remain null, actionable family evidence false. No new mission, date, clue, route, dialogue, map pin, art or final cinematic. Full exact-script tests: Normal 27,013, Medium 27,011, Difficult 27,009; no handoff at green, ack, supplies or in-progress farewell, death/retry, defensive copy, checkpoint replay, post-completion exit and restart verified. Browser test extended and syntax checked; latest CI, actual campaign consumption/save-game persistence across sessions, human playtest, final acting/art/audio and site publication unverified. No additional spending.",
+  "tests": {
+    "normal": 27013,
+    "medium": 27011,
+    "difficult": 27009,
+    "priorGitHubRuns": [
+      52901325581,
+      52901325611,
+      52901325579,
+      52901325609
+    ]
+  },
+  "next": {
+    "objective": "Return to Refuge",
+    "lead": "medical transport",
+    "identifier": null,
+    "destination": null,
+    "schedule": null,
+    "facilityMarker": null,
+    "actionableFamilyEvidence": false
+  },
+  "remaining": [
+    "production campaign/savegame adapter",
+    "latest mobile CI",
+    "physical iPhone and human playtest",
+    "final performance/photorealistic animation/audio",
+    "live Command Center verification"
+  ]
+}
