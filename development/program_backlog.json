@@ -1648,6 +1648,33 @@
         "inventory": "development/objectives/campaign.json",
         "status": "approved guidance policy; working source-linked objective inventory; M7 isolated implementation tested; production blocked",
         "summary": "R24 owner direction: every main objective must be detailed and linked in a continuous sequence; free exploration should always retain a pinned actionable return-to-main-story direction. Reconciled existing DS-PLAY-01/02/03/05/06 without changing approved mission-specific failure/escort/commitment, chronology, narrative, or geography. Created source-backed 97-node campaign objective inventory (96 ordered main/transition nodes, one optional M7 radio node) spanning recovered Missions 1–19 and established M20 Refuge entry. Approved/recovered exact strings retained, other wording and activation/success conditions working or source-review blocked; event names planned, only isolated M07-E06 runtime integrated. M20 evidence chain beyond Refuge and M21+ details not completed or invented. Read-only presenter pins active known objective, hides during cinematics, filters journal to completed predecessors, optional side never replaces main. E06 now renders sticky HUD, current local navigation target and route via the existing doorway, action detail, completed journal, free-roam loading-door return cue, distinct rest transition and M8 south service-door handoff preview; no M8 production level loaded. M19 link remains test shortcut only. 1,482 graph/source/guidance assertions, 977 real E06 movement/state assertions, 28 generated page and actual M19 reader assertions passed; browser spec updated and syntax checked. Previous R23b four GitHub gates passed. Local values are candidate staging; no new atlas points, exact final objective text approval, production campaign save, device or live publication acceptance. No additional spending."
+      },
+      "acceptance_r24b": {
+        "revision": "R24b",
+        "status": "isolated implementation tested; production, device and publication pending",
+        "source": "development/objectives/m19-guidance.js",
+        "inventory": "development/objectives/campaign.json",
+        "summary": "R24b integrates the existing Hawthorne Dam rehearsal with the shared campaign objective presenter. The six M19 objectives use actual authored stages: answer Walter’s radio; travel and speak to Walter; inspect; protect through the shelter return and workshop clue; repair until both banks acknowledge; finish supply confirmation and farewell. Only then show the established M20 Refuge handoff. Pre-commit exploration retains an actionable pinned objective; committed boundary and death rules remain unchanged. Guidance follows existing known local targets and existing search ring, with no new map coordinates, token solutions, undiscovered marker or plot disclosure. Completed journal reflects actual checkpoint state; failed state preserves the interrupted objective; retry restores existing checkpoint. No production campaign persistence, final HUD wording, physical iPhone or publication acceptance. No new creative approvals or expenses.",
+        "evidence": "development/objectives/m19-evidence.json",
+        "tests": {
+          "normal": 27251,
+          "medium": 27249,
+          "difficult": 27247,
+          "native_canvas": 239,
+          "native_camera_cases": 32,
+          "graph": 1482,
+          "m7_movement": 977,
+          "m7_generated_page": 28,
+          "mobile_browser": "spec syntax checked; not executed locally"
+        },
+        "unchanged": [
+          "approved dialogue and story",
+          "dam geometry, atlas and player map marker locations",
+          "puzzle solution and hints",
+          "mission failure/commitment",
+          "artwork and marketing",
+          "sponsorship"
+        ]
       }
     },
     {
@@ -1673,6 +1700,33 @@
         "inventory": "development/objectives/campaign.json",
         "status": "approved guidance policy; working source-linked objective inventory; M7 isolated implementation tested; production blocked",
         "summary": "R24 owner direction: every main objective must be detailed and linked in a continuous sequence; free exploration should always retain a pinned actionable return-to-main-story direction. Reconciled existing DS-PLAY-01/02/03/05/06 without changing approved mission-specific failure/escort/commitment, chronology, narrative, or geography. Created source-backed 97-node campaign objective inventory (96 ordered main/transition nodes, one optional M7 radio node) spanning recovered Missions 1–19 and established M20 Refuge entry. Approved/recovered exact strings retained, other wording and activation/success conditions working or source-review blocked; event names planned, only isolated M07-E06 runtime integrated. M20 evidence chain beyond Refuge and M21+ details not completed or invented. Read-only presenter pins active known objective, hides during cinematics, filters journal to completed predecessors, optional side never replaces main. E06 now renders sticky HUD, current local navigation target and route via the existing doorway, action detail, completed journal, free-roam loading-door return cue, distinct rest transition and M8 south service-door handoff preview; no M8 production level loaded. M19 link remains test shortcut only. 1,482 graph/source/guidance assertions, 977 real E06 movement/state assertions, 28 generated page and actual M19 reader assertions passed; browser spec updated and syntax checked. Previous R23b four GitHub gates passed. Local values are candidate staging; no new atlas points, exact final objective text approval, production campaign save, device or live publication acceptance. No additional spending."
+      },
+      "acceptance_r24b": {
+        "revision": "R24b",
+        "status": "isolated implementation tested; production, device and publication pending",
+        "source": "development/objectives/m19-guidance.js",
+        "inventory": "development/objectives/campaign.json",
+        "summary": "R24b integrates the existing Hawthorne Dam rehearsal with the shared campaign objective presenter. The six M19 objectives use actual authored stages: answer Walter’s radio; travel and speak to Walter; inspect; protect through the shelter return and workshop clue; repair until both banks acknowledge; finish supply confirmation and farewell. Only then show the established M20 Refuge handoff. Pre-commit exploration retains an actionable pinned objective; committed boundary and death rules remain unchanged. Guidance follows existing known local targets and existing search ring, with no new map coordinates, token solutions, undiscovered marker or plot disclosure. Completed journal reflects actual checkpoint state; failed state preserves the interrupted objective; retry restores existing checkpoint. No production campaign persistence, final HUD wording, physical iPhone or publication acceptance. No new creative approvals or expenses.",
+        "evidence": "development/objectives/m19-evidence.json",
+        "tests": {
+          "normal": 27251,
+          "medium": 27249,
+          "difficult": 27247,
+          "native_canvas": 239,
+          "native_camera_cases": 32,
+          "graph": 1482,
+          "m7_movement": 977,
+          "m7_generated_page": 28,
+          "mobile_browser": "spec syntax checked; not executed locally"
+        },
+        "unchanged": [
+          "approved dialogue and story",
+          "dam geometry, atlas and player map marker locations",
+          "puzzle solution and hints",
+          "mission failure/commitment",
+          "artwork and marketing",
+          "sponsorship"
+        ]
       }
     },
     {
@@ -1699,6 +1753,33 @@
         "inventory": "development/objectives/campaign.json",
         "status": "approved guidance policy; working source-linked objective inventory; M7 isolated implementation tested; production blocked",
         "summary": "R24 owner direction: every main objective must be detailed and linked in a continuous sequence; free exploration should always retain a pinned actionable return-to-main-story direction. Reconciled existing DS-PLAY-01/02/03/05/06 without changing approved mission-specific failure/escort/commitment, chronology, narrative, or geography. Created source-backed 97-node campaign objective inventory (96 ordered main/transition nodes, one optional M7 radio node) spanning recovered Missions 1–19 and established M20 Refuge entry. Approved/recovered exact strings retained, other wording and activation/success conditions working or source-review blocked; event names planned, only isolated M07-E06 runtime integrated. M20 evidence chain beyond Refuge and M21+ details not completed or invented. Read-only presenter pins active known objective, hides during cinematics, filters journal to completed predecessors, optional side never replaces main. E06 now renders sticky HUD, current local navigation target and route via the existing doorway, action detail, completed journal, free-roam loading-door return cue, distinct rest transition and M8 south service-door handoff preview; no M8 production level loaded. M19 link remains test shortcut only. 1,482 graph/source/guidance assertions, 977 real E06 movement/state assertions, 28 generated page and actual M19 reader assertions passed; browser spec updated and syntax checked. Previous R23b four GitHub gates passed. Local values are candidate staging; no new atlas points, exact final objective text approval, production campaign save, device or live publication acceptance. No additional spending."
+      },
+      "acceptance_r24b": {
+        "revision": "R24b",
+        "status": "isolated implementation tested; production, device and publication pending",
+        "source": "development/objectives/m19-guidance.js",
+        "inventory": "development/objectives/campaign.json",
+        "summary": "R24b integrates the existing Hawthorne Dam rehearsal with the shared campaign objective presenter. The six M19 objectives use actual authored stages: answer Walter’s radio; travel and speak to Walter; inspect; protect through the shelter return and workshop clue; repair until both banks acknowledge; finish supply confirmation and farewell. Only then show the established M20 Refuge handoff. Pre-commit exploration retains an actionable pinned objective; committed boundary and death rules remain unchanged. Guidance follows existing known local targets and existing search ring, with no new map coordinates, token solutions, undiscovered marker or plot disclosure. Completed journal reflects actual checkpoint state; failed state preserves the interrupted objective; retry restores existing checkpoint. No production campaign persistence, final HUD wording, physical iPhone or publication acceptance. No new creative approvals or expenses.",
+        "evidence": "development/objectives/m19-evidence.json",
+        "tests": {
+          "normal": 27251,
+          "medium": 27249,
+          "difficult": 27247,
+          "native_canvas": 239,
+          "native_camera_cases": 32,
+          "graph": 1482,
+          "m7_movement": 977,
+          "m7_generated_page": 28,
+          "mobile_browser": "spec syntax checked; not executed locally"
+        },
+        "unchanged": [
+          "approved dialogue and story",
+          "dam geometry, atlas and player map marker locations",
+          "puzzle solution and hints",
+          "mission failure/commitment",
+          "artwork and marketing",
+          "sponsorship"
+        ]
       }
     },
     {
@@ -1737,6 +1818,33 @@
         "inventory": "development/objectives/campaign.json",
         "status": "approved guidance policy; working source-linked objective inventory; M7 isolated implementation tested; production blocked",
         "summary": "R24 owner direction: every main objective must be detailed and linked in a continuous sequence; free exploration should always retain a pinned actionable return-to-main-story direction. Reconciled existing DS-PLAY-01/02/03/05/06 without changing approved mission-specific failure/escort/commitment, chronology, narrative, or geography. Created source-backed 97-node campaign objective inventory (96 ordered main/transition nodes, one optional M7 radio node) spanning recovered Missions 1–19 and established M20 Refuge entry. Approved/recovered exact strings retained, other wording and activation/success conditions working or source-review blocked; event names planned, only isolated M07-E06 runtime integrated. M20 evidence chain beyond Refuge and M21+ details not completed or invented. Read-only presenter pins active known objective, hides during cinematics, filters journal to completed predecessors, optional side never replaces main. E06 now renders sticky HUD, current local navigation target and route via the existing doorway, action detail, completed journal, free-roam loading-door return cue, distinct rest transition and M8 south service-door handoff preview; no M8 production level loaded. M19 link remains test shortcut only. 1,482 graph/source/guidance assertions, 977 real E06 movement/state assertions, 28 generated page and actual M19 reader assertions passed; browser spec updated and syntax checked. Previous R23b four GitHub gates passed. Local values are candidate staging; no new atlas points, exact final objective text approval, production campaign save, device or live publication acceptance. No additional spending."
+      },
+      "acceptance_r24b": {
+        "revision": "R24b",
+        "status": "isolated implementation tested; production, device and publication pending",
+        "source": "development/objectives/m19-guidance.js",
+        "inventory": "development/objectives/campaign.json",
+        "summary": "R24b integrates the existing Hawthorne Dam rehearsal with the shared campaign objective presenter. The six M19 objectives use actual authored stages: answer Walter’s radio; travel and speak to Walter; inspect; protect through the shelter return and workshop clue; repair until both banks acknowledge; finish supply confirmation and farewell. Only then show the established M20 Refuge handoff. Pre-commit exploration retains an actionable pinned objective; committed boundary and death rules remain unchanged. Guidance follows existing known local targets and existing search ring, with no new map coordinates, token solutions, undiscovered marker or plot disclosure. Completed journal reflects actual checkpoint state; failed state preserves the interrupted objective; retry restores existing checkpoint. No production campaign persistence, final HUD wording, physical iPhone or publication acceptance. No new creative approvals or expenses.",
+        "evidence": "development/objectives/m19-evidence.json",
+        "tests": {
+          "normal": 27251,
+          "medium": 27249,
+          "difficult": 27247,
+          "native_canvas": 239,
+          "native_camera_cases": 32,
+          "graph": 1482,
+          "m7_movement": 977,
+          "m7_generated_page": 28,
+          "mobile_browser": "spec syntax checked; not executed locally"
+        },
+        "unchanged": [
+          "approved dialogue and story",
+          "dam geometry, atlas and player map marker locations",
+          "puzzle solution and hints",
+          "mission failure/commitment",
+          "artwork and marketing",
+          "sponsorship"
+        ]
       }
     },
     {
@@ -1778,6 +1886,33 @@
         "inventory": "development/objectives/campaign.json",
         "status": "approved guidance policy; working source-linked objective inventory; M7 isolated implementation tested; production blocked",
         "summary": "R24 owner direction: every main objective must be detailed and linked in a continuous sequence; free exploration should always retain a pinned actionable return-to-main-story direction. Reconciled existing DS-PLAY-01/02/03/05/06 without changing approved mission-specific failure/escort/commitment, chronology, narrative, or geography. Created source-backed 97-node campaign objective inventory (96 ordered main/transition nodes, one optional M7 radio node) spanning recovered Missions 1–19 and established M20 Refuge entry. Approved/recovered exact strings retained, other wording and activation/success conditions working or source-review blocked; event names planned, only isolated M07-E06 runtime integrated. M20 evidence chain beyond Refuge and M21+ details not completed or invented. Read-only presenter pins active known objective, hides during cinematics, filters journal to completed predecessors, optional side never replaces main. E06 now renders sticky HUD, current local navigation target and route via the existing doorway, action detail, completed journal, free-roam loading-door return cue, distinct rest transition and M8 south service-door handoff preview; no M8 production level loaded. M19 link remains test shortcut only. 1,482 graph/source/guidance assertions, 977 real E06 movement/state assertions, 28 generated page and actual M19 reader assertions passed; browser spec updated and syntax checked. Previous R23b four GitHub gates passed. Local values are candidate staging; no new atlas points, exact final objective text approval, production campaign save, device or live publication acceptance. No additional spending."
+      },
+      "acceptance_r24b": {
+        "revision": "R24b",
+        "status": "isolated implementation tested; production, device and publication pending",
+        "source": "development/objectives/m19-guidance.js",
+        "inventory": "development/objectives/campaign.json",
+        "summary": "R24b integrates the existing Hawthorne Dam rehearsal with the shared campaign objective presenter. The six M19 objectives use actual authored stages: answer Walter’s radio; travel and speak to Walter; inspect; protect through the shelter return and workshop clue; repair until both banks acknowledge; finish supply confirmation and farewell. Only then show the established M20 Refuge handoff. Pre-commit exploration retains an actionable pinned objective; committed boundary and death rules remain unchanged. Guidance follows existing known local targets and existing search ring, with no new map coordinates, token solutions, undiscovered marker or plot disclosure. Completed journal reflects actual checkpoint state; failed state preserves the interrupted objective; retry restores existing checkpoint. No production campaign persistence, final HUD wording, physical iPhone or publication acceptance. No new creative approvals or expenses.",
+        "evidence": "development/objectives/m19-evidence.json",
+        "tests": {
+          "normal": 27251,
+          "medium": 27249,
+          "difficult": 27247,
+          "native_canvas": 239,
+          "native_camera_cases": 32,
+          "graph": 1482,
+          "m7_movement": 977,
+          "m7_generated_page": 28,
+          "mobile_browser": "spec syntax checked; not executed locally"
+        },
+        "unchanged": [
+          "approved dialogue and story",
+          "dam geometry, atlas and player map marker locations",
+          "puzzle solution and hints",
+          "mission failure/commitment",
+          "artwork and marketing",
+          "sponsorship"
+        ]
       }
     },
     {
@@ -2925,7 +3060,34 @@
         "command_center_run_id": 52039195454
       },
       "verification": "Exact develop candidate verified: 1649103440d70b2afce1159bbe374b03ab70754b mobile run 52039195337; not production release.",
-      "release": "not published"
+      "release": "not published",
+      "acceptance_r24b": {
+        "revision": "R24b",
+        "status": "isolated implementation tested; production, device and publication pending",
+        "source": "development/objectives/m19-guidance.js",
+        "inventory": "development/objectives/campaign.json",
+        "summary": "R24b integrates the existing Hawthorne Dam rehearsal with the shared campaign objective presenter. The six M19 objectives use actual authored stages: answer Walter’s radio; travel and speak to Walter; inspect; protect through the shelter return and workshop clue; repair until both banks acknowledge; finish supply confirmation and farewell. Only then show the established M20 Refuge handoff. Pre-commit exploration retains an actionable pinned objective; committed boundary and death rules remain unchanged. Guidance follows existing known local targets and existing search ring, with no new map coordinates, token solutions, undiscovered marker or plot disclosure. Completed journal reflects actual checkpoint state; failed state preserves the interrupted objective; retry restores existing checkpoint. No production campaign persistence, final HUD wording, physical iPhone or publication acceptance. No new creative approvals or expenses.",
+        "evidence": "development/objectives/m19-evidence.json",
+        "tests": {
+          "normal": 27251,
+          "medium": 27249,
+          "difficult": 27247,
+          "native_canvas": 239,
+          "native_camera_cases": 32,
+          "graph": 1482,
+          "m7_movement": 977,
+          "m7_generated_page": 28,
+          "mobile_browser": "spec syntax checked; not executed locally"
+        },
+        "unchanged": [
+          "approved dialogue and story",
+          "dam geometry, atlas and player map marker locations",
+          "puzzle solution and hints",
+          "mission failure/commitment",
+          "artwork and marketing",
+          "sponsorship"
+        ]
+      }
     },
     {
       "id": "FIX-PROTOTYPE-FIRE-RESET",
@@ -3482,6 +3644,33 @@
         "evidence": "development/m19-continuity/interruption-evidence.json",
         "status": "isolated correction tested; production open",
         "summary": "R22r resolves R22q P0 case 02's isolated inspection interruption gap: candidate five-second inspection clock opens the existing warning while the conversation is active; rapid dialogue advance triggers interruption before final line completes rather than skipping or waiting. Store current interrupted index and exact remaining authored inspection lines, cancel optional speech preview, and prevent dialogue advancement during warning while leaving movement/camera available. No changes to established warning text, roster, approach/destruction sequence, protection or map geometry. Following physical arrival and cleared protection, insert deferred lines after existing emotional safety exchange and before repair departure; replay interrupted current line once, preserve all original dialogue without duplicate completed lines. C1 restores pending interruption; C2 retains original uncommitted dialogue retry semantics; later checkpoints retain completed state. Tests Normal 27,046, Medium 27,044, Difficult 27,042, native scene 239 (fast advance path). Updated mobile spec exercises time-driven path and resumed dialogue; syntax checked. Previous R22q four GitHub gates passed. Technical five-second timing is provisional, actual positional warning audio, realistic combat, final performance, human timing and production campaign integration remain open. No new creative approvals, routes, expenses, or publication."
+      },
+      "acceptance_r24b": {
+        "revision": "R24b",
+        "status": "isolated implementation tested; production, device and publication pending",
+        "source": "development/objectives/m19-guidance.js",
+        "inventory": "development/objectives/campaign.json",
+        "summary": "R24b integrates the existing Hawthorne Dam rehearsal with the shared campaign objective presenter. The six M19 objectives use actual authored stages: answer Walter’s radio; travel and speak to Walter; inspect; protect through the shelter return and workshop clue; repair until both banks acknowledge; finish supply confirmation and farewell. Only then show the established M20 Refuge handoff. Pre-commit exploration retains an actionable pinned objective; committed boundary and death rules remain unchanged. Guidance follows existing known local targets and existing search ring, with no new map coordinates, token solutions, undiscovered marker or plot disclosure. Completed journal reflects actual checkpoint state; failed state preserves the interrupted objective; retry restores existing checkpoint. No production campaign persistence, final HUD wording, physical iPhone or publication acceptance. No new creative approvals or expenses.",
+        "evidence": "development/objectives/m19-evidence.json",
+        "tests": {
+          "normal": 27251,
+          "medium": 27249,
+          "difficult": 27247,
+          "native_canvas": 239,
+          "native_camera_cases": 32,
+          "graph": 1482,
+          "m7_movement": 977,
+          "m7_generated_page": 28,
+          "mobile_browser": "spec syntax checked; not executed locally"
+        },
+        "unchanged": [
+          "approved dialogue and story",
+          "dam geometry, atlas and player map marker locations",
+          "puzzle solution and hints",
+          "mission failure/commitment",
+          "artwork and marketing",
+          "sponsorship"
+        ]
       }
     },
     {
@@ -3619,6 +3808,33 @@
         "evidence": "development/m19-continuity/interruption-evidence.json",
         "status": "isolated correction tested; production open",
         "summary": "R22r resolves R22q P0 case 02's isolated inspection interruption gap: candidate five-second inspection clock opens the existing warning while the conversation is active; rapid dialogue advance triggers interruption before final line completes rather than skipping or waiting. Store current interrupted index and exact remaining authored inspection lines, cancel optional speech preview, and prevent dialogue advancement during warning while leaving movement/camera available. No changes to established warning text, roster, approach/destruction sequence, protection or map geometry. Following physical arrival and cleared protection, insert deferred lines after existing emotional safety exchange and before repair departure; replay interrupted current line once, preserve all original dialogue without duplicate completed lines. C1 restores pending interruption; C2 retains original uncommitted dialogue retry semantics; later checkpoints retain completed state. Tests Normal 27,046, Medium 27,044, Difficult 27,042, native scene 239 (fast advance path). Updated mobile spec exercises time-driven path and resumed dialogue; syntax checked. Previous R22q four GitHub gates passed. Technical five-second timing is provisional, actual positional warning audio, realistic combat, final performance, human timing and production campaign integration remain open. No new creative approvals, routes, expenses, or publication."
+      },
+      "acceptance_r24b": {
+        "revision": "R24b",
+        "status": "isolated implementation tested; production, device and publication pending",
+        "source": "development/objectives/m19-guidance.js",
+        "inventory": "development/objectives/campaign.json",
+        "summary": "R24b integrates the existing Hawthorne Dam rehearsal with the shared campaign objective presenter. The six M19 objectives use actual authored stages: answer Walter’s radio; travel and speak to Walter; inspect; protect through the shelter return and workshop clue; repair until both banks acknowledge; finish supply confirmation and farewell. Only then show the established M20 Refuge handoff. Pre-commit exploration retains an actionable pinned objective; committed boundary and death rules remain unchanged. Guidance follows existing known local targets and existing search ring, with no new map coordinates, token solutions, undiscovered marker or plot disclosure. Completed journal reflects actual checkpoint state; failed state preserves the interrupted objective; retry restores existing checkpoint. No production campaign persistence, final HUD wording, physical iPhone or publication acceptance. No new creative approvals or expenses.",
+        "evidence": "development/objectives/m19-evidence.json",
+        "tests": {
+          "normal": 27251,
+          "medium": 27249,
+          "difficult": 27247,
+          "native_canvas": 239,
+          "native_camera_cases": 32,
+          "graph": 1482,
+          "m7_movement": 977,
+          "m7_generated_page": 28,
+          "mobile_browser": "spec syntax checked; not executed locally"
+        },
+        "unchanged": [
+          "approved dialogue and story",
+          "dam geometry, atlas and player map marker locations",
+          "puzzle solution and hints",
+          "mission failure/commitment",
+          "artwork and marketing",
+          "sponsorship"
+        ]
       }
     },
     {
@@ -3695,6 +3911,33 @@
         "source": "development/M19_ACCEPTANCE_RECONCILIATION_R22Q.md",
         "status": "reviewed; production blocked",
         "findings": "01: Partial — Working Mercer radio lines and post-call objective; local rehearsal begins at dam site, actual Mercer wake/radio/travel, independent relay coverage and home continuity unbound."
+      },
+      "acceptance_r24b": {
+        "revision": "R24b",
+        "status": "isolated implementation tested; production, device and publication pending",
+        "source": "development/objectives/m19-guidance.js",
+        "inventory": "development/objectives/campaign.json",
+        "summary": "R24b integrates the existing Hawthorne Dam rehearsal with the shared campaign objective presenter. The six M19 objectives use actual authored stages: answer Walter’s radio; travel and speak to Walter; inspect; protect through the shelter return and workshop clue; repair until both banks acknowledge; finish supply confirmation and farewell. Only then show the established M20 Refuge handoff. Pre-commit exploration retains an actionable pinned objective; committed boundary and death rules remain unchanged. Guidance follows existing known local targets and existing search ring, with no new map coordinates, token solutions, undiscovered marker or plot disclosure. Completed journal reflects actual checkpoint state; failed state preserves the interrupted objective; retry restores existing checkpoint. No production campaign persistence, final HUD wording, physical iPhone or publication acceptance. No new creative approvals or expenses.",
+        "evidence": "development/objectives/m19-evidence.json",
+        "tests": {
+          "normal": 27251,
+          "medium": 27249,
+          "difficult": 27247,
+          "native_canvas": 239,
+          "native_camera_cases": 32,
+          "graph": 1482,
+          "m7_movement": 977,
+          "m7_generated_page": 28,
+          "mobile_browser": "spec syntax checked; not executed locally"
+        },
+        "unchanged": [
+          "approved dialogue and story",
+          "dam geometry, atlas and player map marker locations",
+          "puzzle solution and hints",
+          "mission failure/commitment",
+          "artwork and marketing",
+          "sponsorship"
+        ]
       }
     },
     {
@@ -3764,6 +4007,33 @@
         "source": "development/M19_ACCEPTANCE_RECONCILIATION_R22Q.md",
         "status": "reviewed; production blocked",
         "findings": "11: Source and isolated parity tested — Canonical shared Dam anchor, general discovery ring and local discovery; August 2048 chronology override preserves original art/coordinates. Root game uses shared geography but no M19 objective flow; production/command-center rendered date and objective parity open."
+      },
+      "acceptance_r24b": {
+        "revision": "R24b",
+        "status": "isolated implementation tested; production, device and publication pending",
+        "source": "development/objectives/m19-guidance.js",
+        "inventory": "development/objectives/campaign.json",
+        "summary": "R24b integrates the existing Hawthorne Dam rehearsal with the shared campaign objective presenter. The six M19 objectives use actual authored stages: answer Walter’s radio; travel and speak to Walter; inspect; protect through the shelter return and workshop clue; repair until both banks acknowledge; finish supply confirmation and farewell. Only then show the established M20 Refuge handoff. Pre-commit exploration retains an actionable pinned objective; committed boundary and death rules remain unchanged. Guidance follows existing known local targets and existing search ring, with no new map coordinates, token solutions, undiscovered marker or plot disclosure. Completed journal reflects actual checkpoint state; failed state preserves the interrupted objective; retry restores existing checkpoint. No production campaign persistence, final HUD wording, physical iPhone or publication acceptance. No new creative approvals or expenses.",
+        "evidence": "development/objectives/m19-evidence.json",
+        "tests": {
+          "normal": 27251,
+          "medium": 27249,
+          "difficult": 27247,
+          "native_canvas": 239,
+          "native_camera_cases": 32,
+          "graph": 1482,
+          "m7_movement": 977,
+          "m7_generated_page": 28,
+          "mobile_browser": "spec syntax checked; not executed locally"
+        },
+        "unchanged": [
+          "approved dialogue and story",
+          "dam geometry, atlas and player map marker locations",
+          "puzzle solution and hints",
+          "mission failure/commitment",
+          "artwork and marketing",
+          "sponsorship"
+        ]
       }
     },
     {

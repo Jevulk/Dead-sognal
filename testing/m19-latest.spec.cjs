@@ -15,12 +15,14 @@ test('M19 R22r latest prototype: real controls, native browser canvas, complete 
  const action=page.locator('#action');
  for(let i=0;i<20;i++){if(await page.evaluate(()=>window.m19test.state().stage)==='travel')break;await action.tap()}
  await expect(page.locator('#objective')).toHaveText('Meet Walter at Hawthorne Dam');
+ await expect(page.locator('#guidanceDetail')).toContainText('explore before committing');
  const before=await page.evaluate(()=>window.m19test.state().pos);
  const right=page.locator('[data-key=right]');await right.scrollIntoViewIfNeeded();let box=await right.boundingBox();expect(box).not.toBeNull();
  await page.mouse.move(box.x+box.width/2,box.y+box.height/2);await page.mouse.down();
  await expect.poll(()=>page.evaluate(()=>window.m19test.state().pos.x)).toBeGreaterThan(before.x+.15);
  await page.mouse.up();const released=await page.evaluate(()=>window.m19test.state().pos);
  await page.waitForTimeout(250);expect(await page.evaluate(()=>window.m19test.state().pos)).toEqual(released);
+ await expect(page.locator('#objective')).toHaveText('Meet Walter at Hawthorne Dam');await expect(page.locator('#guidanceDirection')).toContainText('Walter');
  // Test hooks step along actual collision-checked coordinates, not teleportation or a human playtime claim.
  const first=await page.evaluate(()=>{
   const t=window.m19test,assert=(v,m)=>{if(!v)throw Error(m)},grid=.25,known=new Map();
@@ -42,11 +44,13 @@ test('M19 R22r latest prototype: real controls, native browser canvas, complete 
   return {view:t.view3DState(),ring:t.ringState()};
  });
  expect(first.view.available).toBe(true);expect(first.ring).toBe('hidden');
+ await expect(page.locator('#objective')).toHaveText('Protect Walter and Eli');
  await page.locator('#view3D').tap();await expect(page.locator('#postbattleCanvas')).toBeVisible();
  expect(await page.evaluate(()=>document.getElementById('postbattleCanvas').getContext('2d').getImageData(450,230,1,1).data[3])).toBeGreaterThan(0);
  const beforeOrbit=await page.evaluate(()=>window.m19test.state());await page.locator('#orbitLeft').tap();expect(await page.evaluate(()=>window.m19test.state())).toEqual(beforeOrbit);
  await page.evaluate(()=>{const t=window.m19test,{go,finish,assert}=window.__m19Acceptance;t.action();finish();assert(t.state().stage==='tag'&&t.state().inspectionResumed,'postbattle and deferred inspection dialogue');go(...t.positions.walter);t.action();assert(!t.state().dialogue&&!t.workshopStatus().ready,'no workshop teleport');for(let i=0;i<1500&&!t.workshopStatus().ready;i++)t.presenceTick(.05);assert(t.workshopStatus().ready,'workshop arrival');t.action();t.action();assert(t.state().dialogue.index===1&&t.clueProgress()===0,'clue pose starts');t.action();assert(t.state().dialogue.index===1&&!t.state().cluePresented,'no skipped clue gesture');for(let i=0;i<10;i++)t.presenceTick(.05);assert(t.clueProgress()===1,'clue gesture presented');t.action();finish();assert(t.state().cluePresented&&t.ringState()==='search'&&t.mapPresentation().local==='search','repair gate')});
  await expect(page.locator('#ring')).toBeVisible();
+ await expect(page.locator('#objective')).toHaveText('Repair Dam Communications');expect(await page.evaluate(()=>window.m19test.objectiveView().target)).toBeNull();
  let placement=await page.locator('#ring').evaluate(e=>[e.style.left,e.style.top,e.style.width,e.style.height]);
  await page.locator('#atlasView').tap();expect(await page.locator('#ring').evaluate(e=>[e.style.left,e.style.top,e.style.width,e.style.height])).toEqual(placement);
  await page.locator('#playerView').tap();expect(await page.locator('#objectiveArtwork').evaluate(e=>e.style.clipPath)).toContain('ellipse');
@@ -56,7 +60,7 @@ test('M19 R22r latest prototype: real controls, native browser canvas, complete 
   const contact=(fn,...args)=>{assert(fn(...args),'contact rejected');const m=t.contactState();assert(m,'missing contact');if(m.kind==='rotate'&&m.binding.clip)assert([0,375,700,1042,1500].some(ms=>Math.abs(t.skeletalSample(ms).postureOffsetDegrees)>0),'refined baseline turn');if(m.kind==='rotate'&&!m.binding.clip)assert(t.skeletalSample(500)===null,'unsupported angle stays fallback');t.powerTick(m.start+2000);assert(!t.powerBusy(),'contact not released')};
   const pickup=p=>{go(...p.xy);const n=t.state().terminal.found.length;t.action();const m=t.contactState();assert(m?.kind==='pickup'&&m.payload.id===p.id,'pickup started');t.powerTick(m.start+280);assert(t.state().terminal.found.length===n,'no precontact inventory');t.powerTick(m.start+650);assert(t.state().terminal.found.length===n+1,'pickup committed');t.powerTick(m.start+950);assert(!t.powerBusy(),'pickup released')};for(let p of t.tokenProps.filter(p=>p.bank==='near'))pickup(p)
   const waitPresence=(status,name)=>{const resync=t.presenceState().resyncs;for(let i=0;i<1500&&!status().ready;i++)t.presenceTick(.05);assert(status().ready,name+' arrival');assert(t.presenceState().resyncs===resync,name+' no resync')};
-  go(...t.positions.plaque);if(!t.plaqueStatus().ready){t.action();assert(!t.state().dialogue,'plaque waits for Worker B')}waitPresence(t.plaqueStatus,'plaque');t.action();finish();assert(t.state().farTag&&t.mapPresentation().local==='terminal','local discovery gate');
+  go(...t.positions.plaque);if(!t.plaqueStatus().ready){t.action();assert(!t.state().dialogue,'plaque waits for Worker B')}waitPresence(t.plaqueStatus,'plaque');t.action();finish();assert(t.state().farTag&&t.mapPresentation().local==='terminal','local discovery gate');assert(t.objectiveView().main.id==='M19-O05'&&JSON.stringify(t.objectiveView().target)===JSON.stringify(t.positions.relay),'exact local guide only after discovery');
   for(let p of t.tokenProps.filter(p=>p.bank==='far'))pickup(p)
   assert(t.state().terminal.found.length===9,'token collection');go(...t.positions.relay);
   assert(t.state().hintMode==='difficult'&&document.querySelector('#difficulty').disabled,'difficulty locked');
@@ -78,7 +82,7 @@ test('M19 R22r latest prototype: real controls, native browser canvas, complete 
    for(let j=0;j<r;j++)contact(t.rotateToken)
   }
   assert(t.state().terminal.result==='off','no unpowered validation');contact(t.powerTerminal);assert(t.state().terminal.result==='green'&&t.ringState()==='search'&&!t.state().link,'green not acknowledged');
-  if(!t.relayStatus().ready){const idx=t.state().dialogue.index;t.action();assert(t.state().dialogue.index===idx&&!t.state().link,'ack waits for Worker B')}waitPresence(t.relayStatus,'relay');finish();assert(t.state().link&&t.ringState()==='hidden','both bank ack');
+  if(!t.relayStatus().ready){const idx=t.state().dialogue.index;t.action();assert(t.state().dialogue.index===idx&&!t.state().link,'ack waits for Worker B')}waitPresence(t.relayStatus,'relay');finish();assert(t.state().link&&t.ringState()==='hidden','both bank ack');assert(t.objectiveView().main.id==='M19-O06','closing objective only after both banks acknowledge');
   t.death('Jack');t.restore();assert(t.state().link&&t.state().terminal.found.length===9,'post-link recovery');
   go(...t.positions.forecourt);if(!t.forecourtStatus().ready){t.action();assert(!t.state().dialogue&&!t.state().supply,'forecourt waits for group')}waitPresence(t.forecourtStatus,'forecourt');t.action();finish();assert(t.state().supply,'supply coordination');assert(t.view3DState().available,'forecourt view available');const beforeView=JSON.stringify(t.state());document.querySelector('#view3D').click();assert(t.view3DState().active&&JSON.stringify(t.state())===beforeView,'forecourt view does not alter game state');
   assert(t.handoff()===null,'no handoff after supplies');const carrierPremature=t.state().carrier;assert(!carrierPremature,'no carrier before message');
@@ -86,6 +90,7 @@ test('M19 R22r latest prototype: real controls, native browser canvas, complete 
   const handoff=t.handoff();assert(handoff.world.hawthorneDamCommunications==='both-banks-acknowledged'&&handoff.next.objective==='Return to Refuge'&&handoff.next.destination===null&&handoff.next.actionableFamilyEvidence===false,'constrained completion handoff');t.restore();assert(JSON.stringify(t.handoff())===JSON.stringify(handoff),'handoff checkpoint');return {done:t.state().stage,carrierPremature,ring:t.ringState(),history:t.state().history};
  },solution[0]);
  expect(result.done).toBe('done');expect(result.ring).toBe('hidden');
+ await expect(page.locator('#objective')).toHaveText('Return to Refuge');await expect(page.locator('#guidanceDetail')).toContainText('Mission 19 complete');await page.locator('#objectiveJournal summary').tap();await expect(page.locator('#objectiveHistory li')).toHaveCount(6);
  expect(result.history.some(x=>x.includes('Refuge found a match. One of the medical transports.'))).toBe(true);
  expect(result.carrierPremature).toBe(false);
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1)).toBe(true);

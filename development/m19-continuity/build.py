@@ -363,4 +363,42 @@ change("function sceneActionLabel(){", "function sceneActionLabel(){\n if(s.stag
 # R22s: import the same verified event/checkpoint reader used by the M7 adapter.
 change("function reset(){return {stage:'home'", (root.parent/'eli-arc/history.cjs').read_text()+"\nconst eliCampaign=createEliHistory();\nfunction initialEliHistory(){try{return eliCampaign.read(window.sessionStorage)}catch{return 'unknown'}}\nfunction reset(){return {stage:'home'")
 change('eliHistory:"unknown",workerBriefed', 'eliHistory:initialEliHistory(),workerBriefed')
+# R24b: use the same campaign guidance presenter as M7, restricted to M19 and its known next entry.
+objective_data=json.loads((root.parent/'objectives/campaign.json').read_text())
+nodes=[n for n in objective_data['nodes'] if n['mission']==19 or (n['mission']==20 and n['id']=='M20-O01')]
+assert len(nodes)==7
+nodes[0]['activationAfter']=None
+change("const objectives={home:", (root.parent/'objectives/guidance.js').read_text()+"\n"+(root.parent/'objectives/m19-guidance.js').read_text()+"\nconst m19ObjectiveData="+json.dumps({'nodes':nodes},ensure_ascii=False,separators=(',',':'))+";\nconst narrativeGuidance=createM19Guidance(createObjectiveGuidance(m19ObjectiveData));\nconst objectives={home:")
+# Leave existing object declaration available as a regression reference; active HUD comes from the presenter.
+change('<div id="objective" role="status"></div>', '<section id="mainGuidance" aria-label="Main story guidance"><span id="objectiveLabel">MAIN STORY · PINNED</span><div id="objective" role="status"></div><p id="guidanceDetail"></p><p id="guidanceDirection"></p></section>')
+change('</style></head><body><main>', """#mainGuidance{position:sticky;top:env(safe-area-inset-top,0px);z-index:4;border:1px solid var(--line);border-radius:8px;background:#182327;padding:8px 12px;margin:10px 0}#mainGuidance #objective{margin:3px 0}#objectiveLabel,#guidanceDirection{font-size:12px;color:var(--muted)}#guidanceDetail,#guidanceDirection{margin:3px 0;line-height:1.25}#guidanceDirection:empty{display:none}#objectiveJournal{margin:8px 0;color:var(--muted);font-size:13px}#objectiveHistory{padding-left:20px}#objectiveHistory li{margin:4px 0}@media(max-height:500px){#mainGuidance{padding:5px 8px}#mainGuidance #objective{font-size:15px}#guidanceDetail{font-size:12px}#objectiveLabel,#guidanceDirection{font-size:11px}}
+</style></head><body><main>""")
+change('<p id="journal"></p><div id="recovery">','<p id="journal"></p><details id="objectiveJournal"><summary>Completed main objectives</summary><ol id="objectiveHistory"></ol></details><div id="recovery">')
+change('completed:false,failed:false,history:[]','completed:false,failed:false,failedFrom:null,history:[]')
+change("s.failed=true;s.stage='failed';", "s.failedFrom=s.stage;s.failed=true;s.stage='failed';")
+change("function update(){ presence.tick(s,0,powerBusy());sync3D(); $('line').style.whiteSpace='pre-line';$('objective').textContent=objectives[s.stage];", """function objectiveView(){return narrativeGuidance.view(s,{spots,local:mapPresentation().local,nearCount:countBank('near'),farCount:countBank('far')})}
+let objectiveRenderKey='',objectiveJournalKey='';
+function renderGuidance(){
+ const v=objectiveView(),key=JSON.stringify([v.main?.id,v.detail,v.direction,v.navigation,v.failed,v.completed.map(x=>x.id)]);
+ if(key===objectiveRenderKey)return;objectiveRenderKey=key;
+ $('objectiveLabel').textContent=v.failed?'MISSION FAILED · MAIN STORY PINNED':'MAIN STORY · PINNED';
+ $('objective').textContent=v.main?.text||'Restore checkpoint';
+ $('guidanceDetail').textContent=v.detail;
+ $('guidanceDirection').textContent=v.direction?v.navigation+' · '+(v.direction==='nearby'?'nearby':'direction: '+v.direction+' on local map'):v.navigation?'Known destination: '+v.navigation:'';
+ const journalKey=v.completed.map(x=>x.id).join(',');
+ if(journalKey!==objectiveJournalKey){objectiveJournalKey=journalKey;$('objectiveHistory').replaceChildren(...v.completed.map(n=>{const li=document.createElement('li');li.textContent=n.text;return li}))}
+}
+function update(){ presence.tick(s,0,powerBusy());sync3D(); $('line').style.whiteSpace='pre-line';renderGuidance();""")
+change("if(s.repair||['after','tag','return','farewell'].includes(s.stage))updateInteraction();", "renderGuidance();if(s.repair||['after','tag','return','farewell'].includes(s.stage))updateInteraction();")
+# Offscreen indicators only for already-known local targets; no new regional pins or reveal.
+change("const jackVisual={...motion.jack,pos:[s.pos.x,s.pos.y],name:'Jack'};", """const guide=objectiveView(),known=guide.target;
+ if(known){let x=px(known[0]),y=py(known[1]);if(x<20||x>W-20||y<20||y>H-20){
+  const dx=x-W/2,dy=y-H/2,ratio=Math.min((W/2-18)/Math.max(Math.abs(dx),.01),(H/2-18)/Math.max(Math.abs(dy),.01)),gx=W/2+dx*ratio,gy=H/2+dy*ratio;
+  ctx.save();ctx.translate(gx,gy);ctx.rotate(Math.atan2(dy,dx));ctx.fillStyle='#e8bf79';ctx.beginPath();ctx.moveTo(10,0);ctx.lineTo(-6,-6);ctx.lineTo(-6,6);ctx.closePath();ctx.fill();ctx.restore();
+ }}
+ const jackVisual={...motion.jack,pos:[s.pos.x,s.pos.y],name:'Jack'};""")
+# Both map views retain the same search ring and discovery mask. A textual
+# current destination is available without exposing any extra coordinates.
+change(":'No active communications search ring.')}", ":'No active communications search ring.');const g=objectiveView();if(!g.failed&&g.main?.anchor) $('mapCaption').textContent+=' · Main story: '+({Home:'Mercer residence',Dam:'Hawthorne Dam',Rail:'Refuge'}[g.main.anchor]||g.main.anchor)}")
+change("window.m19test={setEliHistory,setHintMode,", "window.m19test={setEliHistory,setHintMode,objectiveView,")
 (root/'index.html').write_text(s)

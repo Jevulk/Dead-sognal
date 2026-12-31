@@ -244,4 +244,28 @@ let partial=arc.initial();for(let e of ['meet','reachSafety','farewell']){partia
 historyStorage.setItem(arc.storageKey,JSON.stringify({...partial,met:false,completed:true}));t.reset();eq(state().eliHistory,'unknown');
 historySlots.clear();t.reset();begin();
 `);
+// R24b: actual embedded campaign guidance and HUD follow the authored state.
+replace("const grid=.25", `
+const sequence=['M19-O01','M19-O02','M19-O03','M19-O04','M19-O05','M19-O06','M20-O01'];
+function obj(id){
+ const snapshot=JSON.stringify(state()),v=t.objectiveView();eq(v.main.id,id);eq(v.tracking,'main_pinned');
+ eq(JSON.stringify(v.completed.map(x=>x.id)),JSON.stringify(sequence.slice(0,sequence.indexOf(id))));
+ eq(nodes.get('objective').textContent,v.main.text);eq(JSON.stringify(state()),snapshot);return v;
+}
+obj('M19-O01');eq(t.objectiveView().target,null);const grid=.25`);
+replace("const geom=require('../m19-physical/geometry.json');", `
+t.action();finish();obj('M19-O02');eq(state().committed,false);go(-65.5,0);t.move(-1,0);eq(state().failed,false);obj('M19-O02');eq(t.objectiveView().navigation,'Walter');t.action();obj('M19-O02');nodes.get('atlasView').click();obj('M19-O02');nodes.get('playerView').click();obj('M19-O02');t.reset();obj('M19-O01');
+const geom=require('../m19-physical/geometry.json');`);
+replace("eq(state().stage,'talk');finish()}", "eq(state().stage,'talk');obj('M19-O03');finish();obj('M19-O03')}");
+replace("eq(state().failed,true);t.restore();eq(state().stage,'talk');", "eq(state().failed,true);eq(t.objectiveView().failed,true);obj('M19-O03');eq(t.objectiveView().target,null);t.restore();eq(state().stage,'talk');obj('M19-O03');");
+replace("eq(state().deferredInspection.reason,'elapsed');", "eq(state().deferredInspection.reason,'elapsed');obj('M19-O04');");
+replace("eq(nodes.get('objective').textContent,'Protect Walter and Eli');", "eq(nodes.get('objective').textContent,'Protect Walter and Eli');obj('M19-O04');");
+replace("eq(state().stage,'tag');eq(state().inspectionResumed,true);", "eq(state().stage,'tag');eq(state().inspectionResumed,true);obj('M19-O04');");
+replace("eq(state().stage,'cross');", "eq(state().stage,'cross');obj('M19-O05');eq(t.objectiveView().target,null);eq(t.objectiveView().detail.includes('0/4'),true);");
+replace("eq(state().farTag,true);eq(t.mapPresentation().local,'terminal');", "eq(state().farTag,true);eq(t.mapPresentation().local,'terminal');obj('M19-O05');eq(JSON.stringify(t.objectiveView().target),JSON.stringify(t.positions.relay));");
+replace("eq(state().stage,'ack');eq(state().link,false);", "eq(state().stage,'ack');eq(state().link,false);obj('M19-O05');eq(t.objectiveView().detail.includes('two-way'),true);");
+replace("eq(state().terminal.ack,true);", "eq(state().terminal.ack,true);obj('M19-O06');eq(t.objectiveView().navigation,'Near-bank forecourt');");
+replace("eq(state().supply,true);eq(t.handoff(),null);", "eq(state().supply,true);eq(t.handoff(),null);obj('M19-O06');");
+replace("const handoff=t.handoff();eq(handoff.schema,1);", "const handoff=t.handoff();obj('M20-O01');eq(t.objectiveView().navigation,'Refuge');eq(t.objectiveView().target,null);eq(handoff.schema,1);");
+replace("t.restore();eq(JSON.stringify(t.handoff()),serialized);t.action();", "t.restore();eq(JSON.stringify(t.handoff()),serialized);obj('M20-O01');t.action();obj('M20-O01');");
 const file=path.join(__dirname,'test.cjs'),m=new Module(file,module);m.filename=file;m.paths=module.paths;m._compile(source,file);

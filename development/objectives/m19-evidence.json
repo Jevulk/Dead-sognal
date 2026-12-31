@@ -1,0 +1,27 @@
+{
+  "revision": "R24b",
+  "status": "isolated implementation tested; production, device and publication pending",
+  "source": "development/objectives/m19-guidance.js",
+  "inventory": "development/objectives/campaign.json",
+  "summary": "R24b integrates the existing Hawthorne Dam rehearsal with the shared campaign objective presenter. The six M19 objectives use actual authored stages: answer Walter’s radio; travel and speak to Walter; inspect; protect through the shelter return and workshop clue; repair until both banks acknowledge; finish supply confirmation and farewell. Only then show the established M20 Refuge handoff. Pre-commit exploration retains an actionable pinned objective; committed boundary and death rules remain unchanged. Guidance follows existing known local targets and existing search ring, with no new map coordinates, token solutions, undiscovered marker or plot disclosure. Completed journal reflects actual checkpoint state; failed state preserves the interrupted objective; retry restores existing checkpoint. No production campaign persistence, final HUD wording, physical iPhone or publication acceptance. No new creative approvals or expenses.",
+  "evidence": "development/objectives/m19-evidence.json",
+  "tests": {
+    "normal": 27251,
+    "medium": 27249,
+    "difficult": 27247,
+    "native_canvas": 239,
+    "native_camera_cases": 32,
+    "graph": 1482,
+    "m7_movement": 977,
+    "m7_generated_page": 28,
+    "mobile_browser": "spec syntax checked; not executed locally"
+  },
+  "unchanged": [
+    "approved dialogue and story",
+    "dam geometry, atlas and player map marker locations",
+    "puzzle solution and hints",
+    "mission failure/commitment",
+    "artwork and marketing",
+    "sponsorship"
+  ]
+}

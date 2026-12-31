@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "76ccecd8161e9464a44bf0a5ff457b5ebf8453d5",
+  "source_blob": "20f14bc66bcc9bf02b12e07c0c7d71a36aaae8d1",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -10885,7 +10885,7 @@
       "source_clause": "Main objective remains visible during gameplay, advances automatically and cannot be untracked; hide HUD during cinematics. Every required playable main-story step must have a clear actionable objective, known destination or next step, a success gate and explicit next objective/handoff. During permitted free roaming, keep the main objective pinned, with guidance to resume; do not advance from roaming, opening journal/map or selecting a side objective. Restore objective and guidance after valid save/reload and cinematics. Do not expose undiscovered locations or override mission-specific commitment rules.",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "R24 guidance inventory and isolated E06 tested; all other scene producers, campaign save and device acceptance pending.",
+      "blocker": "R24/R24b shared guidance and isolated M7 E06 and M19 tested; remaining scene producers, campaign persistence and device acceptance pending.",
       "assignment": {
         "id": "ENG-DS-PLAY-01",
         "action": "Implement and validate: Main objective ownership Every required playable main-story step must have a clear actionable objective, known destination or next step, a success gate and explicit next objective/handoff. During permitted free roaming, keep the main objective pinned, with guidance to resume; do not advance from roaming, opening journal/map or selecting a side objective. Restore objective and guidance after valid save/reload and cinematics. Do not expose undiscovered locations or override mission-specific commitment rules.",
@@ -10899,7 +10899,8 @@
         "state": "draft"
       },
       "evidence": [
-        "development/objectives/evidence.json"
+        "development/objectives/evidence.json",
+        "development/objectives/m19-evidence.json"
       ],
       "feature": "Main objective ownership",
       "acceptance": "Given: Active gameplay and cinematic. When: Complete a scene, attempt to untrack, enter/leave cinematic. Then: Exactly one visible main objective in gameplay; advances once; hidden in cinematic. Negative control: Attempt untrack; no disappearing main or duplicate transition. Free-roam and return negative control: current main persists, points to known next step; advance only after authored success; post-handoff next objective restores.",
@@ -10944,7 +10945,8 @@
         "state": "draft"
       },
       "evidence": [
-        "development/objectives/evidence.json"
+        "development/objectives/evidence.json",
+        "development/objectives/m19-evidence.json"
       ],
       "feature": "Side tracking",
       "acceptance": "Given: Accepted side missions and discovered/undiscovered markers. When: Select A then B, untrack, reload. Then: At most one side below main; known markers match current selection; main stays. Negative control: Select unknown destination; no revealed marker; untrack side only.",
@@ -10975,7 +10977,7 @@
       "source_clause": "Field journal records active main and accepted side missions, priority, completed history, notes and clues; preserve tracking across saves and seasons without revealing puzzle solutions.",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "R24 guidance inventory and isolated E06 tested; all other scene producers, campaign save and device acceptance pending.",
+      "blocker": "R24/R24b shared guidance and isolated M7 E06 and M19 tested; remaining scene producers, campaign persistence and device acceptance pending.",
       "assignment": {
         "id": "ENG-DS-PLAY-03",
         "action": "Implement and validate: Journal persistence",
@@ -10993,7 +10995,8 @@
         "state": "draft"
       },
       "evidence": [
-        "development/objectives/evidence.json"
+        "development/objectives/evidence.json",
+        "development/objectives/m19-evidence.json"
       ],
       "feature": "Journal persistence",
       "acceptance": "Given: Main/side missions at mixed statuses. When: Save, load, advance season, inspect journal. Then: Accepted, priority, completed, notes and clues retain state; no puzzle solutions. Negative control: Unaccepted mission and undiscovered clue absent; no duplicate history.",
@@ -11073,7 +11076,8 @@
         "state": "draft"
       },
       "evidence": [
-        "development/objectives/evidence.json"
+        "development/objectives/evidence.json",
+        "development/objectives/m19-evidence.json"
       ],
       "feature": "Context-selective respawn",
       "acceptance": "Given: Tracked main objective; free roam, encounter and critical traversal. When: Trigger death separately in each context. Then: Safe local respawn for free roam; designated encounter checkpoint; critical traversal may use mission start. Negative control: Tracking main alone never selects checkpoint; no unrelated rollback.",
@@ -11140,7 +11144,8 @@
         }
       },
       "evidence": [
-        "development/objectives/evidence.json"
+        "development/objectives/evidence.json",
+        "development/objectives/m19-evidence.json"
       ],
       "feature": "Committed-state retention",
       "acceptance": "Given: Secured inventory/progress and unsecured mission evidence. When: Die or be captured before extraction; retry; complete extraction. Then: Committed inventory/resources/clues/objectives/world persist; unsecured mission-critical evidence is reacquired; committed evidence never duplicates. Negative control: Compare committed and unsecured evidence across failure, retry and success.",
@@ -15116,7 +15121,8 @@
         "development/m19-continuity/README.md",
         "development/m19-continuity/test.cjs",
         "development/m19-continuity/safe-arrival-evidence.json",
-        "development/m19-continuity/pickup-evidence.json"
+        "development/m19-continuity/pickup-evidence.json",
+        "development/objectives/m19-evidence.json"
       ]
     },
     {
@@ -15157,7 +15163,8 @@
         "development/m19-continuity/terminal-contact-evidence.json",
         "development/m19-continuity/skeletal-playback-evidence.json",
         "development/m19-continuity/posture-evidence.json",
-        "development/m19-continuity/hint-timing-evidence.json"
+        "development/m19-continuity/hint-timing-evidence.json",
+        "development/objectives/m19-evidence.json"
       ],
       "reconciliation_note": "Explicit required Eli M7 encounter is sole exception to optional human arcs. Medical transport terminology per development/eli-arc/README.md; no production closure."
     },
@@ -15190,7 +15197,8 @@
         "development/m19-map/R22D_ACCEPTANCE.md",
         "development/m19-map/test.cjs",
         "development/m19-continuity/README.md",
-        "development/m19-continuity/test.cjs"
+        "development/m19-continuity/test.cjs",
+        "development/objectives/m19-evidence.json"
       ]
     },
     {
@@ -15227,7 +15235,8 @@
         "development/m19-continuity/README.md",
         "development/m19-continuity/test.cjs",
         "development/m19-continuity/safe-arrival-evidence.json",
-        "development/m19-continuity/workshop-clue-evidence.json"
+        "development/m19-continuity/workshop-clue-evidence.json",
+        "development/objectives/m19-evidence.json"
       ]
     },
     {

@@ -97,7 +97,7 @@ raw="""1|M01-S01||Breakfast cinematic ends; control returned||cinematic
 18|M18-E03|Secure the hospital approach|Medical transport protected at holding position; grounds cleared||draft
 18|M18-E04|Protect the medical delivery|Personnel and delivery safe; persistent medical traffic established||draft
 18|M18-E05||Approved defining alliance cinematic ends; next objective available||cinematic
-19|S01|Answer Walter's radio call|Residence radio dialogue complete|Home|draft
+19|S01|Answer Walter’s radio call|Residence radio dialogue complete|Home|draft
 19|S01|Meet Walter at Hawthorne Dam|Reach Walter and initiate dialogue|Dam|draft
 19|S02|Inspect the dam with Walter|Inspection progresses into Watcher warning; preserve interrupted lines|Dam|draft
 19|S03|Protect Walter and Eli|Threat cleared and protected people physically sheltered; postbattle and supervised handoff completed|Dam|draft
@@ -113,6 +113,7 @@ for line in raw.strip().splitlines():
  if mid==7 and scene=='M07-E06':
   n['runtime']='isolated_rehearsal';n['mode']='cinematic' if status=='cinematic' else 'playable'
  if mid==8 and scene=='M08-E01':n['runtime']='handoff_preview_only'
+ if mid==19:n['runtime']='isolated_rehearsal';n['mode']='playable'
  if mid==19 and scene=='S04':n['marker']['visibility']='discovery_gated_existing_dam_ring'
  if mid==20:n['source']='development/M19_M20_TRANSITION_LOCK.md; development/mission_continuity.json';n['runtime']='handoff_only'
  nodes.append(n)

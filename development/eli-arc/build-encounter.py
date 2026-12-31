@@ -12,7 +12,7 @@ assert template.count(token)==1
 # Only ship this rehearsal's steps and the immediate M8 handoff, not unreconciled future story.
 import json
 all_data=json.loads((p.parent/'objectives/campaign.json').read_text())
-nodes=[n for n in all_data['nodes'] if n['runtime']=='isolated_rehearsal' or n['runtime']=='handoff_preview_only']
+nodes=[n for n in all_data['nodes'] if (n['mission']==7 and n['runtime']=='isolated_rehearsal') or (n['mission']==8 and n['runtime']=='handoff_preview_only')]
 # The first rehearsal objective begins mid-campaign; omit unimplemented predecessor.
 nodes[0]['activationAfter']=None
 template=template.replace(token,json.dumps({'nodes':nodes},ensure_ascii=False,separators=(',',':')))
