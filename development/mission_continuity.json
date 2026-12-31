@@ -905,13 +905,18 @@
         ]
       },
       "eliArc": {
-        "status": "owner-approved design; isolated history logic tested; gameplay not implemented",
+        "status": "owner-approved design; R22s checkpoint reader verified in isolated M19; M7 physical gameplay and production save not implemented",
         "scene": "Existing shelter beside dispatch before rest",
         "required": true,
         "age": 8,
         "source": "development/eli-arc/README.md",
         "objective": "Help Eli and his mother reach safety (working HUD wording)",
-        "noGeographicChange": true
+        "noGeographicChange": true,
+        "r22s": {
+          "source": "development/eli-arc/checkpoint-evidence.json",
+          "status": "isolated integration verified; production blocked",
+          "summary": "R22s: shared v2 Eli checkpoint contract requires ordered meet, verified safe arrival of Eli and mother, farewell, then explicit M7 completion. M19 isolated runtime reads the same validated record from session-scoped storage at new session/reload; valid partial/legacy record allows recognition only, missing/corrupt/inconsistent record allows neither recognition nor fabricated gratitude. In-memory M19 checkpoint retains chosen history. Test-only history setter remains for regression coverage, not an authored player interaction. Actual M7 shelter geometry and encounter/event producers, per-campaign durable save adapter across app restarts and production integration remain blocked. No dialogue, puzzle, atlas, story, age, chronology, art, marketing or sponsorship changes. Tests: 56 contract, Normal 27,075, Medium 27,073, Difficult 27,071, native canvas 239 assertions/32 camera cases; browser test added and syntax checked, not executed here. No expenses or publication."
+        }
       }
     },
     {
@@ -2252,6 +2257,11 @@
         "interruptionR22r": {
           "evidence": "development/m19-continuity/interruption-evidence.json",
           "status": "isolated correction verified; production pending"
+        },
+        "eli_r22s": {
+          "source": "development/eli-arc/checkpoint-evidence.json",
+          "status": "isolated integration verified; production blocked",
+          "summary": "R22s: shared v2 Eli checkpoint contract requires ordered meet, verified safe arrival of Eli and mother, farewell, then explicit M7 completion. M19 isolated runtime reads the same validated record from session-scoped storage at new session/reload; valid partial/legacy record allows recognition only, missing/corrupt/inconsistent record allows neither recognition nor fabricated gratitude. In-memory M19 checkpoint retains chosen history. Test-only history setter remains for regression coverage, not an authored player interaction. Actual M7 shelter geometry and encounter/event producers, per-campaign durable save adapter across app restarts and production integration remain blocked. No dialogue, puzzle, atlas, story, age, chronology, art, marketing or sponsorship changes. Tests: 56 contract, Normal 27,075, Medium 27,073, Difficult 27,071, native canvas 239 assertions/32 camera cases; browser test added and syntax checked, not executed here. No expenses or publication."
         }
       }
     }

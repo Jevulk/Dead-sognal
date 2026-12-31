@@ -56,7 +56,7 @@ replace("eq(state().terminal.ack,true);eq(t.ringState(),'hidden');", "eq(state()
 replace("eq(state().stage,'talk')}", "eq(state().stage,'talk');finish()}");
 replace("begin();go(-65.5,0);", `for(const prior of ['unknown','met','helped']){
  t.reset();eq(t.setEliHistory(prior),true);begin();eq(state().history.some(x=>x==='Eli: Jack?'),prior!=='unknown');eq(state().history.some(x=>x.includes('this is Eli')),prior==='unknown');eq(t.sceneLines('supplies').some(x=>x.includes('my mom was scared')),prior==='helped');eq(t.setEliHistory('unknown'),false);
-}t.reset();t.action();finish();go(...t.positions.workerA);t.action();eq(state().dialogue.id,'workerBrief');finish();eq(state().workerBriefed,true);eq(state().committed,false);t.action();eq(state().dialogue,null);t.reset();eq(t.setEliHistory('bad'),false);let arc=require('../eli-arc/history.cjs'),prior=arc.initial();for(let e of ['meet','reachSafety','farewell'])prior=arc.transition(prior,e);eq(arc.canFinishM7(prior),true);eq(t.setEliHistory(arc.historyForM19(JSON.parse(JSON.stringify(prior)))),true);begin();eq(state().history.includes('Eli: Jack?'),true);go(-65.5,0);`);
+}t.reset();t.action();finish();go(...t.positions.workerA);t.action();eq(state().dialogue.id,'workerBrief');finish();eq(state().workerBriefed,true);eq(state().committed,false);t.action();eq(state().dialogue,null);t.reset();eq(t.setEliHistory('bad'),false);let arc=require('../eli-arc/history.cjs'),prior=arc.initial();for(let e of ['meet','reachSafety','farewell','completeM7'])prior=arc.transition(prior,e);eq(arc.canFinishM7(prior),true);eq(t.setEliHistory(arc.historyForM19(JSON.parse(JSON.stringify(prior)))),true);begin();eq(state().history.includes('Eli: Jack?'),true);go(-65.5,0);`);
 replace("finish();eq(state().carrier,true);eq(state().supply,true);t.action();eq(state().completed,false);", "finish();eq(state().carrier,false);eq(state().carrierJournal,null);eq(state().supply,true);t.death('Jack');t.restore();eq(state().carrier,false);t.action();eq(state().carrier,true);eq(state().carrierJournal.source,'Refuge');eq(state().carrierJournal.identifier,null);eq(state().history.at(-1),'Walter: Refuge found a match. One of the medical transports.');t.death('Jack');t.restore();eq(state().carrier,true);eq(state().dialogue.id,'farewell');eq(state().completed,false);");
 // R22e2: both event orders, real position samples, no false confirmation/checkpoint or snap.
 replace("for(let e of t.roster){go(e.x,e.y);t.action()}eq(state().stage,'after');eq(t.ringState(),'hidden');", `
@@ -143,7 +143,7 @@ eq(new Set(state().terminal.found).size,9);eq(state().history.filter(x=>x.starts
 `);
 
 // R22l: reproduce the WebKit exact-boundary error with a fractional monotonic clock.
-replace("const sandbox={document,window:{},performance:{now:()=>0}", "let testClock=0;const testMode=process.env.M19_HINT_MODE||'normal';const sandbox={document,window:{},performance:{now:()=>testClock}");
+replace("const sandbox={document,window:{},performance:{now:()=>0}", "let testClock=0;const testMode=process.env.M19_HINT_MODE||'normal';const historySlots=new Map(),historyStorage={getItem:k=>historySlots.get(k)??null,setItem:(k,v)=>historySlots.set(k,v)};const sandbox={document,window:{sessionStorage:historyStorage},performance:{now:()=>testClock}");
 replace("function finishPickup(p,count){","function finishPickup(p,count){const start=t.contactState().start;");
 for(const n of [279,280,649,650,949,950]){
  // Only within finishPickup, not other zero-clock paths.
@@ -232,4 +232,16 @@ go(...t.positions.shelter);const postLines=t.sceneLines('postbattle');eq(JSON.st
 for(let i=0;i<originalInspection.length;i++){const count=state().history.filter(x=>x===originalInspection[i]).length;eq(count,i===interruptedStart?2:1,'authored inspection line count '+i)}
 eq(t.ringState(),'hidden');`);
 
+// R22s: actual embedded M19 reader, not the test-only selection hook.
+replace("eq(t.setEliHistory(arc.historyForM19(JSON.parse(JSON.stringify(prior)))),true);begin();eq(state().history.includes('Eli: Jack?'),true);", `
+eq(arc.write(historyStorage,prior),true);
+t.reset();eq(state().eliHistory,'helped');begin();eq(state().history.includes('Eli: Jack?'),true);
+eq(t.sceneLines('supplies').some(x=>x.includes('my mom was scared')),true);
+t.death('Eli');eq(state().failed,true);t.restore();eq(state().eliHistory,'helped');
+historySlots.clear();t.reset();eq(state().eliHistory,'unknown');eq(t.sceneLines('supplies').some(x=>x.includes('my mom was scared')),false);
+historyStorage.setItem(arc.storageKey,'{corrupt');t.reset();eq(state().eliHistory,'unknown');
+let partial=arc.initial();for(let e of ['meet','reachSafety','farewell']){partial=arc.transition(partial,e);eq(arc.write(historyStorage,partial),true);t.reset();eq(state().eliHistory,'met');eq(t.sceneLines('supplies').some(x=>x.includes('my mom was scared')),false)}
+historyStorage.setItem(arc.storageKey,JSON.stringify({...partial,met:false,completed:true}));t.reset();eq(state().eliHistory,'unknown');
+historySlots.clear();t.reset();begin();
+`);
 const file=path.join(__dirname,'test.cjs'),m=new Module(file,module);m.filename=file;m.paths=module.paths;m._compile(source,file);

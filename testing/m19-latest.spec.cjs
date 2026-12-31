@@ -91,3 +91,16 @@ test('M19 R22r latest prototype: real controls, native browser canvas, complete 
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1)).toBe(true);
  expect(errors).toEqual([]);
 });
+
+test('M19 R22s reads earned history from isolated checkpoint across reloads',async({page})=>{
+ await page.goto('/development/m19-continuity/index.html');
+ const read=()=>page.evaluate(()=>({history:window.m19test.state().eliHistory,thanks:window.m19test.sceneLines('supplies').some(x=>x.includes('my mom was scared'))}));
+ expect(await read()).toEqual({history:'unknown',thanks:false});
+ await page.evaluate(()=>{const h=createEliHistory();let s=h.initial();for(const event of ['meet','reachSafety','farewell'])s=h.transition(s,event);if(!h.write(sessionStorage,s))throw Error('checkpoint unavailable')});
+ await page.reload();expect(await read()).toEqual({history:'met',thanks:false});
+ await page.evaluate(()=>{const h=createEliHistory();const s=h.transition(h.resume(sessionStorage),'completeM7');if(!h.write(sessionStorage,s))throw Error('checkpoint unavailable')});
+ await page.reload();expect(await read()).toEqual({history:'helped',thanks:true});
+ await page.locator('#restart').tap();expect(await read()).toEqual({history:'helped',thanks:true});
+ await page.evaluate(()=>{const h=createEliHistory();sessionStorage.setItem(h.storageKey,'{corrupt')});
+ await page.reload();expect(await read()).toEqual({history:'unknown',thanks:false});
+});

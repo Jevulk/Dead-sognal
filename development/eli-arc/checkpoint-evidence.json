@@ -1,0 +1,28 @@
+{
+  "iteration": "R22s",
+  "baseline": "4b3ad82c25964390312ab6666c29fbbb9d2ed1a0",
+  "requirement": "DS-HUMAN-ELI-01",
+  "decision": "DEC-ELI-ARC-TRANSPORT-20261230",
+  "approved_scene": "M07-E06 existing dispatch shelter before rest; actual layout not verified",
+  "tests": {
+    "history": 56,
+    "normal": 27075,
+    "medium": 27073,
+    "difficult": 27071,
+    "native_canvas": 239,
+    "camera_cases": 32,
+    "browser": "syntax verified; execution pending"
+  },
+  "status": "isolated checkpoint reader and test-triggered event handoff tested; production M7 remains blocked",
+  "remaining": [
+    "author required M7 scene against recovered geometry",
+    "wire real met/both-safe/farewell/mission completion events",
+    "durable per-campaign saves and migrations",
+    "production M19 integration and physical iPhone acceptance"
+  ],
+  "unchanged": [
+    "approved geography, art, mission order and ages",
+    "dialogue, puzzle, marketing and sponsorship"
+  ],
+  "summary": "R22s: shared v2 Eli checkpoint contract requires ordered meet, verified safe arrival of Eli and mother, farewell, then explicit M7 completion. M19 isolated runtime reads the same validated record from session-scoped storage at new session/reload; valid partial/legacy record allows recognition only, missing/corrupt/inconsistent record allows neither recognition nor fabricated gratitude. In-memory M19 checkpoint retains chosen history. Test-only history setter remains for regression coverage, not an authored player interaction. Actual M7 shelter geometry and encounter/event producers, per-campaign durable save adapter across app restarts and production integration remain blocked. No dialogue, puzzle, atlas, story, age, chronology, art, marketing or sponsorship changes. Tests: 56 contract, Normal 27,075, Medium 27,073, Difficult 27,071, native canvas 239 assertions/32 camera cases; browser test added and syntax checked, not executed here. No expenses or publication."
+}

@@ -3912,12 +3912,17 @@
       "code_target": "M7 authored scene and persistent campaign save; M19 continuity adapter",
       "acceptance": "Test out-of-order safe/meet/farewell rejection, completion gate, retry/reload and M19 recognition, no fabricated history from missing/legacy data, and human/device scene acceptance.",
       "action": "In Mission 7 Jack must meet eight-year-old Eli and his mother, help them reach the existing dispatch shelter and complete the goodbye before Mission 7 completion; persist the true encounter outcome across checkpoints and years. Optional 2045 age-11 Refuge callback; Mission 19 age-14 recognition and genuine gratitude follow earned history, supervised clue and player-only puzzle unchanged.",
-      "verification": "14 isolated history contract assertions; 9377 integrated mission assertions; 127 native canvas assertions and 24 camera cases. Browser syntax checked; no browser/device execution verified.",
+      "verification": "R22s: shared v2 Eli checkpoint contract requires ordered meet, verified safe arrival of Eli and mother, farewell, then explicit M7 completion. M19 isolated runtime reads the same validated record from session-scoped storage at new session/reload; valid partial/legacy record allows recognition only, missing/corrupt/inconsistent record allows neither recognition nor fabricated gratitude. In-memory M19 checkpoint retains chosen history. Test-only history setter remains for regression coverage, not an authored player interaction. Actual M7 shelter geometry and encounter/event producers, per-campaign durable save adapter across app restarts and production integration remain blocked. No dialogue, puzzle, atlas, story, age, chronology, art, marketing or sponsorship changes. Tests: 56 contract, Normal 27,075, Medium 27,073, Difficult 27,071, native canvas 239 assertions/32 camera cases; browser test added and syntax checked, not executed here. No expenses or publication.",
       "release": "not published",
       "acceptance_r22q": {
         "source": "development/M19_ACCEPTANCE_RECONCILIATION_R22Q.md",
         "status": "reviewed; production blocked",
         "findings": "06: Isolated partial — P0 dependency — Existing shelter/workshop dialogue and physical clue gesture, truthful recognized/helped/unknown variants. M7 required encounter and persistent actual history not wired; no invented gratitude from unknown data."
+      },
+      "acceptance_r22s": {
+        "source": "development/eli-arc/checkpoint-evidence.json",
+        "status": "isolated integration verified; production blocked",
+        "summary": "R22s: shared v2 Eli checkpoint contract requires ordered meet, verified safe arrival of Eli and mother, farewell, then explicit M7 completion. M19 isolated runtime reads the same validated record from session-scoped storage at new session/reload; valid partial/legacy record allows recognition only, missing/corrupt/inconsistent record allows neither recognition nor fabricated gratitude. In-memory M19 checkpoint retains chosen history. Test-only history setter remains for regression coverage, not an authored player interaction. Actual M7 shelter geometry and encounter/event producers, per-campaign durable save adapter across app restarts and production integration remain blocked. No dialogue, puzzle, atlas, story, age, chronology, art, marketing or sponsorship changes. Tests: 56 contract, Normal 27,075, Medium 27,073, Difficult 27,071, native canvas 239 assertions/32 camera cases; browser test added and syntax checked, not executed here. No expenses or publication."
       }
     },
     {

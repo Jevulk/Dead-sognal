@@ -22,3 +22,10 @@ Tests history.cjs/test.cjs and actual M19 test branch; pure state model not an a
 
 
 **Subsequent chronology revision (owner direction):** Mission 19 Both Banks remains August 2048. Mission 20 Against All Odds and Mission 21 Bring Them Home retain their 2049 sequence; spring 2049 (April as an internal working reference) is provisional, not a locked date or required elapsed duration. Seasons progress in natural order, with time passage and persistent world changes shown only as meaningful. Add content only for narrative, emotional, gameplay, consequence or immersion value; never to fill a calendar gap. Mission 21 follows the actionable evidence-wall deduction immediately, with no artificial delay. Prior year-long calendar and player-facing carrier terminology superseded by development/M19_M20_TRANSITION_LOCK.md; exact transport identification and final dialogue remain working. No geographic or core encounter changes.
+
+
+### R22s — Eli checkpoint handoff (case 06, technical evidence)
+
+R22s: shared v2 Eli checkpoint contract requires ordered meet, verified safe arrival of Eli and mother, farewell, then explicit M7 completion. M19 isolated runtime reads the same validated record from session-scoped storage at new session/reload; valid partial/legacy record allows recognition only, missing/corrupt/inconsistent record allows neither recognition nor fabricated gratitude. In-memory M19 checkpoint retains chosen history. Test-only history setter remains for regression coverage, not an authored player interaction. Actual M7 shelter geometry and encounter/event producers, per-campaign durable save adapter across app restarts and production integration remain blocked. No dialogue, puzzle, atlas, story, age, chronology, art, marketing or sponsorship changes. Tests: 56 contract, Normal 27,075, Medium 27,073, Difficult 27,071, native canvas 239 assertions/32 camera cases; browser test added and syntax checked, not executed here. No expenses or publication.
+
+Evidence: `development/eli-arc/checkpoint-evidence.json`.

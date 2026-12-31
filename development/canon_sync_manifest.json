@@ -2540,11 +2540,11 @@
         "clips": 29,
         "frames": 1039,
         "bones": 31,
-        "sourceMaxWristM": 0.000015292744555771518,
-        "sourceMaxGripM": 0.000024909303733823318,
-        "sourceMaxSwitchPadM": 0.00004784413767418028,
+        "sourceMaxWristM": 1.5292744555771518e-05,
+        "sourceMaxGripM": 2.4909303733823318e-05,
+        "sourceMaxSwitchPadM": 4.784413767418028e-05,
         "sourceMinReachMarginM": 0.01722038697332251,
-        "componentQuantizationMaxM": 0.000049993705749429296,
+        "componentQuantizationMaxM": 4.9993705749429296e-05,
         "decodedFrameAssertions": 5226,
         "integratedAssertions": 24843,
         "nativeCanvasDistinctFrames": 5
@@ -2754,6 +2754,11 @@
     "interruption_r22r": {
       "evidence": "development/m19-continuity/interruption-evidence.json",
       "summary": "R22r resolves R22q P0 case 02's isolated inspection interruption gap: candidate five-second inspection clock opens the existing warning while the conversation is active; rapid dialogue advance triggers interruption before final line completes rather than skipping or waiting. Store current interrupted index and exact remaining authored inspection lines, cancel optional speech preview, and prevent dialogue advancement during warning while leaving movement/camera available. No changes to established warning text, roster, approach/destruction sequence, protection or map geometry. Following physical arrival and cleared protection, insert deferred lines after existing emotional safety exchange and before repair departure; replay interrupted current line once, preserve all original dialogue without duplicate completed lines. C1 restores pending interruption; C2 retains original uncommitted dialogue retry semantics; later checkpoints retain completed state. Tests Normal 27,046, Medium 27,044, Difficult 27,042, native scene 239 (fast advance path). Updated mobile spec exercises time-driven path and resumed dialogue; syntax checked. Previous R22q four GitHub gates passed. Technical five-second timing is provisional, actual positional warning audio, realistic combat, final performance, human timing and production campaign integration remain open. No new creative approvals, routes, expenses, or publication."
+    },
+    "eli_r22s": {
+      "source": "development/eli-arc/checkpoint-evidence.json",
+      "status": "isolated integration verified; production blocked",
+      "summary": "R22s: shared v2 Eli checkpoint contract requires ordered meet, verified safe arrival of Eli and mother, farewell, then explicit M7 completion. M19 isolated runtime reads the same validated record from session-scoped storage at new session/reload; valid partial/legacy record allows recognition only, missing/corrupt/inconsistent record allows neither recognition nor fabricated gratitude. In-memory M19 checkpoint retains chosen history. Test-only history setter remains for regression coverage, not an authored player interaction. Actual M7 shelter geometry and encounter/event producers, per-campaign durable save adapter across app restarts and production integration remain blocked. No dialogue, puzzle, atlas, story, age, chronology, art, marketing or sponsorship changes. Tests: 56 contract, Normal 27,075, Medium 27,073, Difficult 27,071, native canvas 239 assertions/32 camera cases; browser test added and syntax checked, not executed here. No expenses or publication."
     }
   }
 }

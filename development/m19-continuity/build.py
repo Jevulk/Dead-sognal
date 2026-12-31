@@ -360,4 +360,7 @@ change("if(s.failed||s.completed||s.encounterElapsed===null)return;\n s.encounte
 change("if(s.stage==='after')return !near(spots.shelter);", "if(s.stage==='warning')return true;\n if(s.stage==='after')return !near(spots.shelter);")
 change("function sceneActionLabel(){", "function sceneActionLabel(){\n if(s.stage==='warning')return 'Watcher warning in progress';")
 
+# R22s: import the same verified event/checkpoint reader used by the M7 adapter.
+change("function reset(){return {stage:'home'", (root.parent/'eli-arc/history.cjs').read_text()+"\nconst eliCampaign=createEliHistory();\nfunction initialEliHistory(){try{return eliCampaign.read(window.sessionStorage)}catch{return 'unknown'}}\nfunction reset(){return {stage:'home'")
+change('eliHistory:"unknown",workerBriefed', 'eliHistory:initialEliHistory(),workerBriefed')
 (root/'index.html').write_text(s)
