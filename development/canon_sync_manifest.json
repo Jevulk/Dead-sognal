@@ -2804,5 +2804,23 @@
       "artwork and marketing",
       "sponsorship"
     ]
+  },
+  "campaignObjectivePersistenceR25": {
+    "revision": "R25",
+    "status": "isolated contract implemented and tested; production integration blocked",
+    "source": "development/objectives/persistence.js",
+    "test": "development/objectives/persistence.test.cjs",
+    "evidence": "development/objectives/persistence-evidence.json",
+    "inventory": "development/objectives/campaign.json",
+    "summary": "R25 implements an isolated, reusable objective persistence contract against the existing 97-node campaign inventory. The active main objective and exact completed prefix, discovery-authorized known markers, accepted/selected optional tracking, committed evidence and matching authored world checkpoint reference persist per rehearsal slot. Reads, free-roam HUD refresh, map/journal inspection and cinematic visibility do not advance the story. Completion requires current-node event plus explicit trusted scene-producer authorization; no producers are registered by default. Success commits only the current node and its evidence, invalidates the stale world checkpoint, and exposes the next objective. Retry policy requires runtime authority; free roam requests safe local respawn without selecting an encounter checkpoint; encounter/critical retry requires a matching authored world reference. Corrupt/incompatible or stale saves fail closed; failed writes do not advance in-memory state. No migration or modification of existing real save files. Single-writer prototype assumes trusted game runtime, is not an anti-tamper system, and does not store or restore physical world state. Tests exercise 95 synthetic ordered transitions through the established M20 entry, not 95 implemented missions. Production scene producers, actual per-campaign durable world-save transaction, cross-session/browser/device validation, safe spawn behavior and live publication remain pending. Existing story, dialogue, atlas/player-map geometry, artwork, timing, sponsorship and costs unchanged.",
+    "tests": {
+      "persistence_assertions": 1809,
+      "synthetic_transitions": 95,
+      "shared_guidance_graph_assertions": 1482,
+      "canon_artifact_tests": 14,
+      "previous_R24b_gates": "all four succeeded: preflight, canon, mobile browser and Command Center refresh",
+      "new_CI": "added to existing mobile regression; pending push"
+    },
+    "scope": "single-writer rehearsal save contract; no production gameplay completion claims"
   }
 }
