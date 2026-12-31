@@ -2018,6 +2018,11 @@
           "component": "scene",
           "location": "development/M19_PLAYABLE_SCENE_R6.md",
           "status": "working dialogue and markers; implementation pending"
+        },
+        {
+          "component": "R22f prototype owner lock and R22g local navigation audit",
+          "location": "development/m19-continuity/README.md",
+          "status": "Owner: Lock it in and proceed; prototype direction locked; dimension, I5 change and production approval not inferred."
         }
       ],
       "contradictions": [

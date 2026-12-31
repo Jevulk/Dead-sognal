@@ -1,0 +1,62 @@
+{
+  "status": "candidate navigation audit only; no canonical geometry change",
+  "sample_spacing_m": 0.25,
+  "player_radius_m": 0.3,
+  "baseline": {
+    "kind": "unchanged candidate E1",
+    "grid_nodes": 71641,
+    "entry_reachable_nodes": 71641,
+    "verified_anchors": 19,
+    "all_pair_reachable": true,
+    "near_tokens": 4,
+    "far_tokens": 5,
+    "legs_m": {
+      "entry_to_bench": 27.21,
+      "bench_to_inspection": 24.97,
+      "inspection_to_shelter": 42.12,
+      "shelter_to_bench": 28.97,
+      "bench_to_plaque": 270.54,
+      "plaque_to_relay": 10.1,
+      "relay_to_farewell": 288.37
+    },
+    "current_spine_m": 654.17,
+    "authored_inspection_spine_m": 692.29,
+    "pickup_route_m": 696.83,
+    "pickup_plus_inspection_m": 734.95,
+    "window_minutes_at_walk_1_4": 8.3,
+    "window_minutes_at_brisk_2_4": 4.84,
+    "crest_crossing_m": 200
+  },
+  "i5": {
+    "kind": "hypothetical I5 only; not implemented",
+    "grid_nodes": 71656,
+    "entry_reachable_nodes": 71656,
+    "verified_anchors": 19,
+    "all_pair_reachable": true,
+    "near_tokens": 4,
+    "far_tokens": 5,
+    "legs_m": {
+      "entry_to_bench": 27.21,
+      "bench_to_inspection": 21.95,
+      "inspection_to_shelter": 34.95,
+      "shelter_to_bench": 28.97,
+      "bench_to_plaque": 266.87,
+      "plaque_to_relay": 10.1,
+      "relay_to_farewell": 288.37
+    },
+    "current_spine_m": 650.5,
+    "authored_inspection_spine_m": 678.43,
+    "pickup_route_m": 696.83,
+    "pickup_plus_inspection_m": 724.76,
+    "window_minutes_at_walk_1_4": 8.3,
+    "window_minutes_at_brisk_2_4": 4.84,
+    "crest_crossing_m": 200
+  },
+  "delta_m": {
+    "current_spine": 3.67,
+    "authored_inspection": 13.86,
+    "pickup": 0,
+    "pickup_plus_inspection": 10.19
+  },
+  "limits": "Grid-sampled shortest paths between exact interaction anchors with intermediate collision samples. Not measured human gameplay, continuous optimum, actor spacing, production doors, sightlines or camera. Excludes engagement, dialogue, clue search, puzzles, regional travel, optional exploration and animation speed tuning. I5 simulated solely in memory."
+}

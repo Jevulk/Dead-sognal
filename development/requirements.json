@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "4ed3a24de817e9141ec5b269e624f33734fee2a8",
+  "source_blob": "c09fcdfcdc35db3f8ca2e50a65428ae942809fbb",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -15013,7 +15013,7 @@
       "test": {
         "id": "TEST-DS-M19-PLAYABLE-01",
         "state": "draft",
-        "method": "Planned scripted/manual graybox acceptance; measured-layout integrated mission logic regression; actual mobile browser smoke checks and saved scene preservation audit; candidate machinery footprint regression and saved mesh bounds checks; R17 existing walk and baked camera static checks, independent saved-frame verification; R18 reopened full-body contact and isolated existing-engine event adapter checks; R19 reopened 29 action clips and 260 exact-script timed mission assertions; R20 exact-script 260 mission assertions and render-only presence/audio state checks; R21 native 3D canvas and exact postbattle gameplay state checks; R22b finite road contact and warning/destruction state, checkpoint and sampled clearance checks; R22e2 exact script arrival order and C2 recovery plus native canvas; R22f physical return, local dialogue range, supervised tag gesture and checkpoint regression",
+        "method": "Planned scripted/manual graybox acceptance; measured-layout integrated mission logic regression; actual mobile browser smoke checks and saved scene preservation audit; candidate machinery footprint regression and saved mesh bounds checks; R17 existing walk and baked camera static checks, independent saved-frame verification; R18 reopened full-body contact and isolated existing-engine event adapter checks; R19 reopened 29 action clips and 260 exact-script timed mission assertions; R20 exact-script 260 mission assertions and render-only presence/audio state checks; R21 native 3D canvas and exact postbattle gameplay state checks; R22b finite road contact and warning/destruction state, checkpoint and sampled clearance checks; R22e2 exact script arrival order and C2 recovery plus native canvas; R22f physical return, local dialogue range, supervised tag gesture and checkpoint regression; R22g exact candidate metric geometry sampled navigation and hypothetical I5 comparison",
         "expected": "Test warning and subtitle order, unrestricted camera/movement, finite roster, exterior origin, protected NPC withdrawal, interior and permitted exterior play, and cleared access. Protection completion is permitted only when finite ground threats are cleared, Jack/Walter/Eli survive, Walter/Eli/Worker A physically reach their existing E2 shelter anchors via collision-checked paths, and Worker B remains available in the safe far-bank vestibule. Before these conditions, keep the protection objective active and prevent postbattle dialogue/C2; do not teleport actors, impose a wait timer, add a worker death failure, or require pursuing a retreating Observer. Verify fast threat-clear before arrival, normal arrival, Jack waiting at shelter, protected-person death or site departure before C2, and checkpoint retry."
       },
       "evidence": [
@@ -15040,7 +15040,9 @@
         "development/m19-map/scene-acceptance.cjs",
         "development/m19-continuity/safe-arrival-evidence.json",
         "development/m19-continuity/test.cjs",
-        "development/m19-continuity/workshop-clue-evidence.json"
+        "development/m19-continuity/workshop-clue-evidence.json",
+        "development/m19-continuity/navigation-audit.cjs",
+        "development/m19-continuity/navigation-evidence.json"
       ]
     },
     {
@@ -15097,7 +15099,7 @@
       "test": {
         "id": "TEST-DS-M19-REPAIR-01",
         "state": "draft",
-        "method": "Planned scripted/manual graybox acceptance; measured-layout integrated mission logic regression; R22f physical return, local dialogue range, supervised tag gesture and checkpoint regression",
+        "method": "Planned scripted/manual graybox acceptance; measured-layout integrated mission logic regression; R22f physical return, local dialogue range, supervised tag gesture and checkpoint regression; R22g exact candidate metric geometry sampled navigation and hypothetical I5 comparison",
         "expected": "Test postcombat dialogue positions and state, distinct accessible clue marks for two banks, correct and wrong pairs, retries, difficulty hints, no premature link, supplies or carrier ID, and farewell completion."
       },
       "evidence": [
@@ -15107,7 +15109,9 @@
         "development/m19-continuity/README.md",
         "development/m19-continuity/test.cjs",
         "development/eli-arc/README.md",
-        "development/m19-continuity/workshop-clue-evidence.json"
+        "development/m19-continuity/workshop-clue-evidence.json",
+        "development/m19-continuity/navigation-audit.cjs",
+        "development/m19-continuity/navigation-evidence.json"
       ],
       "reconciliation_note": "Explicit required Eli M7 encounter is sole exception to optional human arcs. Medical transport terminology per development/eli-arc/README.md; no production closure."
     },
@@ -15201,7 +15205,7 @@
       "test": {
         "id": "TEST-DS-M19-PUZZLE-02",
         "state": "draft",
-        "method": "Integrated logic, terminal and metric navigation checks; planned actual device/game acceptance; independent saved-file skeletal grip/seat/rotation test; switch detent, interruption, input lock and ack tests; measured-layout integrated mission logic regression; R18 reopened full-body contact and isolated existing-engine event adapter checks; R19 reopened 29 action clips and 260 exact-script timed mission assertions; R20 exact-script 260 mission assertions and render-only presence/audio state checks",
+        "method": "Integrated logic, terminal and metric navigation checks; planned actual device/game acceptance; independent saved-file skeletal grip/seat/rotation test; switch detent, interruption, input lock and ack tests; measured-layout integrated mission logic regression; R18 reopened full-body contact and isolated existing-engine event adapter checks; R19 reopened 29 action clips and 260 exact-script timed mission assertions; R20 exact-script 260 mission assertions and render-only presence/audio state checks; R22g exact candidate metric geometry sampled navigation and hypothetical I5 comparison",
         "expected": "Verify nine unique discoverable tokens in mapped props, precise sequence/orientation, no validation while off, red on incorrect/incomplete power-on, green only on valid power-on, manual retry, no auto-placement or hint solution, two-way acknowledgment, preserved checkpoint/mission/map gates; human difficulty, physical UI and production acceptance pending. Verify wall mounting, eye-height calibration, clear door and standing interaction, independent plaque, prop and map parity."
       },
       "evidence": [
@@ -15216,7 +15220,9 @@
         "development/m19-living/test.cjs",
         "development/m19-map/R22D_ACCEPTANCE.md",
         "development/m19-map/test.cjs",
-        "development/m19-map/terminal-acceptance.cjs"
+        "development/m19-map/terminal-acceptance.cjs",
+        "development/m19-continuity/navigation-audit.cjs",
+        "development/m19-continuity/navigation-evidence.json"
       ]
     },
     {
