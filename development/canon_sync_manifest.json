@@ -2922,5 +2922,23 @@
       "production gameplay, physical iPhone and private site verification"
     ],
     "scope": "Documentary reconciliation only. No change to canonical objective graph, geography, mission runtime, dialogue, art, marketing or sponsorship. Proposed creative details are not approved."
+  },
+  "campaignM20IdentificationR31": {
+    "revision": "R31",
+    "status": "approved investigation direction; isolated identification fixture implemented and locally tested; production blocked",
+    "source": "development/M20_IDENTIFICATION_R31.md",
+    "implementation": "development/objectives/m20-identification.js",
+    "entry": "development/m20-entry/index.html",
+    "tests": "development/m19-continuity/test.cjs",
+    "approval": "Owner replied Proceed to R30 recommendation; scope is the proposed identification/recovery/playback sequence, not approval of example serials, documents, exact route, dialogue, yard layout or final trigger.",
+    "verification": {
+      "normal": 27562,
+      "medium": 27560,
+      "difficult": 27558,
+      "previousR30": "all four push workflows passed",
+      "browser": "updated spec syntax checked; latest browser workflow and physical iPhone pending",
+      "generated": "deterministic regenerated page SHA-256 5a58d001554191377e4794a198a0ff0aa9d1c9074d6793b7d46ffad8f381805d"
+    },
+    "scope": "At Refuge after verified M19 completion, R29 map arrival, both evidence summaries and gap review. Sample evidence matching with persistent local rehearsal result, working next objective. Production identity, destination, schedule, facility marker and actionable family intelligence remain unchanged. No geography, graph, chronology, art, canonical dialogue, marketing or sponsorship changes."
   }
 }

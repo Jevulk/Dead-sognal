@@ -385,6 +385,18 @@
       "source_reconciliation_r30": {
         "source": "development/M20_EVIDENCE_RECONCILIATION_R30.md",
         "status": "design source review completed; creative approval and implementation pending"
+      },
+      "acceptance_r31": {
+        "source": "development/M20_IDENTIFICATION_R31.md",
+        "status": "approved investigation direction; isolated identification fixture implemented and locally tested; production blocked",
+        "verification": {
+          "normal": 27562,
+          "medium": 27560,
+          "difficult": 27558,
+          "previousR30": "all four push workflows passed",
+          "browser": "updated spec syntax checked; latest browser workflow and physical iPhone pending",
+          "generated": "deterministic regenerated page SHA-256 5a58d001554191377e4794a198a0ff0aa9d1c9074d6793b7d46ffad8f381805d"
+        }
       }
     },
     {
@@ -462,6 +474,18 @@
       "source_reconciliation_r30": {
         "source": "development/M20_EVIDENCE_RECONCILIATION_R30.md",
         "status": "design source review completed; creative approval and implementation pending"
+      },
+      "acceptance_r31": {
+        "source": "development/M20_IDENTIFICATION_R31.md",
+        "status": "approved investigation direction; isolated identification fixture implemented and locally tested; production blocked",
+        "verification": {
+          "normal": 27562,
+          "medium": 27560,
+          "difficult": 27558,
+          "previousR30": "all four push workflows passed",
+          "browser": "updated spec syntax checked; latest browser workflow and physical iPhone pending",
+          "generated": "deterministic regenerated page SHA-256 5a58d001554191377e4794a198a0ff0aa9d1c9074d6793b7d46ffad8f381805d"
+        }
       }
     },
     {
@@ -1782,6 +1806,18 @@
       "source_reconciliation_r30": {
         "source": "development/M20_EVIDENCE_RECONCILIATION_R30.md",
         "status": "design source review completed; creative approval and implementation pending"
+      },
+      "acceptance_r31": {
+        "source": "development/M20_IDENTIFICATION_R31.md",
+        "status": "approved investigation direction; isolated identification fixture implemented and locally tested; production blocked",
+        "verification": {
+          "normal": 27562,
+          "medium": 27560,
+          "difficult": 27558,
+          "previousR30": "all four push workflows passed",
+          "browser": "updated spec syntax checked; latest browser workflow and physical iPhone pending",
+          "generated": "deterministic regenerated page SHA-256 5a58d001554191377e4794a198a0ff0aa9d1c9074d6793b7d46ffad8f381805d"
+        }
       }
     },
     {
@@ -2000,6 +2036,18 @@
       "source_reconciliation_r30": {
         "source": "development/M20_EVIDENCE_RECONCILIATION_R30.md",
         "status": "design source review completed; creative approval and implementation pending"
+      },
+      "acceptance_r31": {
+        "source": "development/M20_IDENTIFICATION_R31.md",
+        "status": "approved investigation direction; isolated identification fixture implemented and locally tested; production blocked",
+        "verification": {
+          "normal": 27562,
+          "medium": 27560,
+          "difficult": 27558,
+          "previousR30": "all four push workflows passed",
+          "browser": "updated spec syntax checked; latest browser workflow and physical iPhone pending",
+          "generated": "deterministic regenerated page SHA-256 5a58d001554191377e4794a198a0ff0aa9d1c9074d6793b7d46ffad8f381805d"
+        }
       }
     },
     {
@@ -2279,6 +2327,18 @@
           "new_browser": "updated spec syntax checked; latest CI and physical device pending"
         },
         "scope": "M20-O01 regional map arrival rehearsal and bounded opening review; no final principal mission staging or physical travel"
+      },
+      "acceptance_r31": {
+        "source": "development/M20_IDENTIFICATION_R31.md",
+        "status": "approved investigation direction; isolated identification fixture implemented and locally tested; production blocked",
+        "verification": {
+          "normal": 27562,
+          "medium": 27560,
+          "difficult": 27558,
+          "previousR30": "all four push workflows passed",
+          "browser": "updated spec syntax checked; latest browser workflow and physical iPhone pending",
+          "generated": "deterministic regenerated page SHA-256 5a58d001554191377e4794a198a0ff0aa9d1c9074d6793b7d46ffad8f381805d"
+        }
       }
     },
     {
@@ -2354,6 +2414,18 @@
       "source_reconciliation_r30": {
         "source": "development/M20_EVIDENCE_RECONCILIATION_R30.md",
         "status": "design source review completed; creative approval and implementation pending"
+      },
+      "acceptance_r31": {
+        "source": "development/M20_IDENTIFICATION_R31.md",
+        "status": "approved investigation direction; isolated identification fixture implemented and locally tested; production blocked",
+        "verification": {
+          "normal": 27562,
+          "medium": 27560,
+          "difficult": 27558,
+          "previousR30": "all four push workflows passed",
+          "browser": "updated spec syntax checked; latest browser workflow and physical iPhone pending",
+          "generated": "deterministic regenerated page SHA-256 5a58d001554191377e4794a198a0ff0aa9d1c9074d6793b7d46ffad8f381805d"
+        }
       }
     },
     {
@@ -3584,6 +3656,18 @@
           "new_browser": "updated spec syntax checked; latest CI and physical device pending"
         },
         "scope": "M20-O01 regional map arrival rehearsal and bounded opening review; no final principal mission staging or physical travel"
+      },
+      "acceptance_r31": {
+        "source": "development/M20_IDENTIFICATION_R31.md",
+        "status": "approved investigation direction; isolated identification fixture implemented and locally tested; production blocked",
+        "verification": {
+          "normal": 27562,
+          "medium": 27560,
+          "difficult": 27558,
+          "previousR30": "all four push workflows passed",
+          "browser": "updated spec syntax checked; latest browser workflow and physical iPhone pending",
+          "generated": "deterministic regenerated page SHA-256 5a58d001554191377e4794a198a0ff0aa9d1c9074d6793b7d46ffad8f381805d"
+        }
       }
     },
     {
@@ -4905,6 +4989,18 @@
       "source_reconciliation_r30": {
         "source": "development/M20_EVIDENCE_RECONCILIATION_R30.md",
         "status": "design source review completed; creative approval and implementation pending"
+      },
+      "acceptance_r31": {
+        "source": "development/M20_IDENTIFICATION_R31.md",
+        "status": "approved investigation direction; isolated identification fixture implemented and locally tested; production blocked",
+        "verification": {
+          "normal": 27562,
+          "medium": 27560,
+          "difficult": 27558,
+          "previousR30": "all four push workflows passed",
+          "browser": "updated spec syntax checked; latest browser workflow and physical iPhone pending",
+          "generated": "deterministic regenerated page SHA-256 5a58d001554191377e4794a198a0ff0aa9d1c9074d6793b7d46ffad8f381805d"
+        }
       }
     }
   ],
