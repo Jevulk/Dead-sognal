@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "38d7c06935a961bd5a079724943346af420598d7",
+  "source_blob": "f2054be8f7c40b7d8f5b582237df8b53083748ef",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -15100,7 +15100,7 @@
       "test": {
         "id": "TEST-DS-M19-REPAIR-01",
         "state": "draft",
-        "method": "Planned scripted/manual graybox acceptance; measured-layout integrated mission logic regression; R22f physical return, local dialogue range, supervised tag gesture and checkpoint regression; R22g exact candidate metric geometry sampled navigation and hypothetical I5 comparison; R22h contextual timed pickup, inventory commit, powered denial and recovery regression",
+        "method": "Planned scripted/manual graybox acceptance; measured-layout integrated mission logic regression; R22f physical return, local dialogue range, supervised tag gesture and checkpoint regression; R22g exact candidate metric geometry sampled navigation and hypothetical I5 comparison; R22h contextual timed pickup, inventory commit, powered denial and recovery regression; R22i 29 source references, fixture projection and four starting turns, detent/retry and hint policy regression",
         "expected": "Test postcombat dialogue positions and state, distinct accessible clue marks for two banks, correct and wrong pairs, retries, difficulty hints, no premature link, supplies or carrier ID, and farewell completion."
       },
       "evidence": [
@@ -15113,7 +15113,8 @@
         "development/m19-continuity/workshop-clue-evidence.json",
         "development/m19-continuity/navigation-audit.cjs",
         "development/m19-continuity/navigation-evidence.json",
-        "development/m19-continuity/pickup-evidence.json"
+        "development/m19-continuity/pickup-evidence.json",
+        "development/m19-continuity/terminal-contact-evidence.json"
       ],
       "reconciliation_note": "Explicit required Eli M7 encounter is sole exception to optional human arcs. Medical transport terminology per development/eli-arc/README.md; no production closure."
     },
@@ -15207,7 +15208,7 @@
       "test": {
         "id": "TEST-DS-M19-PUZZLE-02",
         "state": "draft",
-        "method": "Integrated logic, terminal and metric navigation checks; planned actual device/game acceptance; independent saved-file skeletal grip/seat/rotation test; switch detent, interruption, input lock and ack tests; measured-layout integrated mission logic regression; R18 reopened full-body contact and isolated existing-engine event adapter checks; R19 reopened 29 action clips and 260 exact-script timed mission assertions; R20 exact-script 260 mission assertions and render-only presence/audio state checks; R22g exact candidate metric geometry sampled navigation and hypothetical I5 comparison; R22h contextual timed pickup, inventory commit, powered denial and recovery regression",
+        "method": "Integrated logic, terminal and metric navigation checks; planned actual device/game acceptance; independent saved-file skeletal grip/seat/rotation test; switch detent, interruption, input lock and ack tests; measured-layout integrated mission logic regression; R18 reopened full-body contact and isolated existing-engine event adapter checks; R19 reopened 29 action clips and 260 exact-script timed mission assertions; R20 exact-script 260 mission assertions and render-only presence/audio state checks; R22g exact candidate metric geometry sampled navigation and hypothetical I5 comparison; R22h contextual timed pickup, inventory commit, powered denial and recovery regression; R22i 29 source references, fixture projection and four starting turns, detent/retry and hint policy regression",
         "expected": "Verify nine unique discoverable tokens in mapped props, precise sequence/orientation, no validation while off, red on incorrect/incomplete power-on, green only on valid power-on, manual retry, no auto-placement or hint solution, two-way acknowledgment, preserved checkpoint/mission/map gates; human difficulty, physical UI and production acceptance pending. Verify wall mounting, eye-height calibration, clear door and standing interaction, independent plaque, prop and map parity."
       },
       "evidence": [
@@ -15226,7 +15227,8 @@
         "development/m19-continuity/navigation-audit.cjs",
         "development/m19-continuity/navigation-evidence.json",
         "development/m19-continuity/pickup-evidence.json",
-        "development/m19-continuity/test.cjs"
+        "development/m19-continuity/test.cjs",
+        "development/m19-continuity/terminal-contact-evidence.json"
       ]
     },
     {

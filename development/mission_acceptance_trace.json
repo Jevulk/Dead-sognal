@@ -1486,6 +1486,41 @@
         "updated real-browser spec syntax checked; new workflow/browser/device and live publication pending"
       ],
       "previousWorkflows": "R22g audit commit: all four completed successfully"
+    },
+    "contact_r22i": {
+      "base": "dbebb5eb3feeed8ecc23430cae520882adc99206",
+      "ownerLock": "Owner: Lock it in and proceed following R22h; approval of contextual pickup prototype direction, not final hand art, skin or production.",
+      "previousWorkflows": "R22h develop commit: canon, mobile browser, workflow preflight, Command Center refresh all completed successfully",
+      "status": "isolated prototype tested; production blocked",
+      "implementation": "development/m19-continuity/index.html",
+      "generator": "development/m19-continuity/build.py",
+      "source": "development/m19-continuity/contact-projection.js",
+      "sourceReferences": [
+        "development/m19-terminal-motion/clips.json",
+        "development/m19-terminal-motion/saved-verification.json"
+      ],
+      "tests": [
+        "development/m19-continuity/test.cjs",
+        "development/m19-continuity/scene-acceptance.cjs",
+        "testing/m19-latest.spec.cjs",
+        "development/m19-map/map-test.cjs",
+        "development/m19-map/terminal-acceptance.cjs"
+      ],
+      "assertions": {
+        "integrated": 24748,
+        "nativeCanvas": 147,
+        "cameraCases": 24,
+        "sharedMap": 403,
+        "terminalEngine": 2416
+      },
+      "coverage": "All 29 reference IDs selected via actual timed action requests; baseline orientations only, deliberately mark rotated starts, unseated rotation and occupied swaps as technical fallback. Fixture proxy approach/contact/commit/release, all four starting orientations, no premature state, cancellation, separate opt-in mechanical cue tone for seat/turn/withdraw, red/green and both-bank acknowledgement; all three hint profiles (not human difficulty).",
+      "limitations": [
+        "Referenced metadata and prior saved rig measurements only, not skeletal playback or new Blender validation",
+        "2D projection uses normalized sample, not measured physical world travel; no final skin, finger/wrist articulation, collision or naturalism certification",
+        "Sound synthesis/cue routing only, not listening acceptance",
+        "Mobile browser spec syntax checked only; local Chromium executable absent. New CI results, physical iPhone, private publication and production gameplay pending"
+      ],
+      "preserved": "No changes to geography, nine tokens, fixtures, glyphs, hints, solution, chronology, dialogue, approved narrative, marketing or sponsorship."
     }
   }
 }

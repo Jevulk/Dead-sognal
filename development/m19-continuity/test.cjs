@@ -27,6 +27,23 @@ eq(rawRotate(),true);t.powerTick(1041);eq(state().terminal.turns[id0],0);t.power
 eq(rawRemove(),true);t.powerTick(1124);eq(state().terminal.cells[0],id0);t.powerTick(1125);eq(state().terminal.cells[0],null);t.powerTick(1500);eq(state().terminal.found.includes(id0),true);
 for(let j=0;j<3;j++)eq(t.rotateToken(),true);eq(state().terminal.turns[id0],0);
 eq(rawPlace(0),true);t.powerTick(375);t.death('Walter');eq(t.powerBusy(),false);t.powerTick(2000);eq(state().terminal.cells[0],null);eq(state().failed,true);t.restore();eq(state().terminal.found.length,9);eq(t.powerBusy(),false);go(...t.positions.relay);
+
+// All 29 source references encountered through actual runtime requests; all four angles supported as projection only.
+eq(t.powerTerminal(),true);eq(t.contactState().binding.clip,'R19_POWER_on');t.powerTick(800);
+eq(t.powerTerminal(),true);eq(t.contactState().binding.clip,'R19_POWER_off');t.powerTick(800);
+eq(t.selectToken(id0),true);
+for(let i=0;i<9;i++){
+ const prefix='R19_S'+String(i+1).padStart(2,'0');
+ eq(rawPlace(i),true);eq(t.contactState().binding.clip,prefix+'_place');eq(t.contactState().binding.frames,37);eq(t.contactState().binding.travelM>.099,true);
+ eq(t.contactSample(0).depth,1);eq(t.contactSample(700).depth>0&&t.contactSample(700).depth<1,true);eq(t.contactSample(1042).depth,0);eq(t.contactSample(1500).frame,37);t.powerTick(1500);
+ eq(rawRotate(),true);eq(t.contactState().binding.clip,prefix+'_rotate');eq(t.contactSample(375).angle,0);eq(t.contactSample(700).angle>0&&t.contactSample(700).angle<90,true);eq(t.contactSample(1042).angle,90);t.powerTick(1500);
+ for(let j=1;j<=3;j++){eq(rawRotate(),true);eq(t.contactState().binding.mode,'technical-fallback');eq(t.contactSample(375).angle,j*90);eq(t.contactSample(1042).angle,(j+1)*90);t.powerTick(1500);}
+ eq(state().terminal.turns[id0],0);eq(rawRemove(),true);eq(t.contactState().binding.clip,prefix+'_remove');eq(t.contactSample(458).depth,0);eq(t.contactSample(1125).depth,1);t.powerTick(1500);eq(state().terminal.cells[i],null);
+}
+eq(rawRotate(),true);eq(t.contactState().binding.clip,null);t.powerTick(1500);
+for(let j=0;j<3;j++)eq(t.rotateToken(),true);
+eq(t.placeToken(0),true);eq(t.selectToken(id1),true);eq(t.placeToken(1),true);eq(rawPlace(0),true);eq(t.contactState().binding.clip,null);t.powerTick(1500);eq(state().terminal.cells[0],id1);eq(state().terminal.cells[1],id0);eq(t.removeToken(),true);eq(t.selectToken(id0),true);eq(t.removeToken(),true);
+eq(t.contactSample(0),null);
 for(let [i,[id,r]] of sol[0].entries())`);
 // R22c checks use the real embedded renderMap against the inherited mock DOM.
 replace("function finish(){", `eq(t.mapPresentation().regional,'hidden');eq(t.mapPresentation().artworkVisible,false);eq(nodes.get('objectiveArtwork').style.opacity,'0');nodes.get('atlasView').click();eq(t.mapPresentation().artworkVisible,true);eq(t.mapPresentation().clip,'none');nodes.get('playerView').click();eq(t.mapPresentation().artworkVisible,false);function finish(){`);

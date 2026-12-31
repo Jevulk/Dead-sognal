@@ -171,4 +171,31 @@ change("const jackVisual={...motion.jack,pos:[s.pos.x,s.pos.y],name:'Jack'};", "
  }""")
 change("if(c.mode==='point'){let reach=reduce?1:c.gesture;", "if(c.mode==='point'||c.mode==='pickup'){let reach=reduce?1:c.gesture;")
 
+
+# R22i: bind verified contact source references; project rigid fixture, not skin.
+clips=json.loads((root.parent/'m19-terminal-motion/clips.json').read_text())
+verified=json.loads((root.parent/'m19-terminal-motion/saved-verification.json').read_text())
+change("const contactTiming=", (root/'contact-projection.js').read_text()+"\nconst contactProjection=createContactProjection("+json.dumps(clips,separators=(',',':'))+","+json.dumps(verified,separators=(',',':'))+");\nconst contactTiming=")
+change("target:!s.terminal.power,gripped:false", "target:!s.terminal.power,binding:contactProjection.bind(kind,payload,s.terminal),gripped:false")
+change("if(elapsed>=t.end){powerMotion=null;update()}","if(elapsed>=t.end){powerMotion=null;update()}else paintContact(elapsed)")
+change("function renderTerminal(){let show=", """let contactCoin=null;
+function paintContact(elapsed){
+ const m=powerMotion;if(!m||!contactCoin)return;
+ const v=contactProjection.sample(m,contactTiming[m.kind],elapsed);
+ const reduced=typeof matchMedia==='function'&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+ contactCoin.style.opacity=m.kind==='place'&&!m.gripped||m.kind==='remove'&&m.detent?'0':'1';
+ contactCoin.style.transform='translateY('+((reduced?0:v.depth)*-24)+'%) scale('+(1+(reduced?0:v.depth)*.18)+') rotate('+((reduced?m.binding.turn*90:v.angle))+'deg)';
+}
+function renderTerminal(){contactCoin=null;let show=""")
+change("if(id)b.append(coin(id));else b.textContent='·';b.onclick", """const m=powerMotion,active=m&&!m.detent&&m.payload.slot===i&&['place','rotate','remove'].includes(m.kind);
+ if(active&&m.kind==='place'&&!id&&m.binding.old<0){contactCoin=coin(m.payload.id);contactCoin.className+=' contact-projection';b.append(contactCoin)}
+ else if(id){const d=coin(id);b.append(d);if(active&&m.kind!=='place'){contactCoin=d;d.className+=' contact-projection'}}
+ else b.textContent='·';b.onclick""")
+change("return b}));\n$('tokenRack')","return b}));\nif(powerMotion)paintContact(Math.max(0,powerMotion.last-powerMotion.start));\n$('tokenRack')")
+change(".coin span{position:absolute}", ".contact-projection{border-radius:50%;background:radial-gradient(circle at 30% 30%,#c0c3b6,#747e75 52%,#a4a99d 75%,#3d4840);color:#121b15;pointer-events:none}.coin span{position:absolute}")
+change("contactState:()=>powerMotion?copy(powerMotion):null,", "contactState:()=>powerMotion?copy(powerMotion):null,contactSample:ms=>powerMotion?contactProjection.sample(powerMotion,contactTiming[powerMotion.kind],ms):null,")
+
+# Distinguish the existing opt-in synthesized mechanical detents.
+change("m.kind==='power'?'switch':'seat'", "m.kind==='power'?'switch':m.kind==='rotate'?'turn':m.kind==='remove'?'withdraw':'seat'")
+change("(kind==='seat'?720:245)", "({seat:720,turn:470,withdraw:340,switch:245,pickup:245}[kind]||245)")
 (root/'index.html').write_text(s)

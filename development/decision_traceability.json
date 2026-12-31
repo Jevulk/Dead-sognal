@@ -2258,6 +2258,11 @@
           "component": "shared atlas/player map",
           "location": "development/ashford_geography.json",
           "status": "unchanged; production consumers pending"
+        },
+        {
+          "component": "R22h owner lock and R22i fixture projection",
+          "location": "development/m19-continuity/terminal-contact-evidence.json",
+          "status": "pickup direction approved; R22i isolated prototype tested, no final art/production approval"
         }
       ],
       "contradictions": [

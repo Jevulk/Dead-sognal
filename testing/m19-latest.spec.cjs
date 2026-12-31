@@ -57,7 +57,16 @@ test('M19 R22h latest prototype: real controls, native browser canvas, complete 
   for(let p of t.tokenProps.filter(p=>p.bank==='far'))pickup(p)
   assert(t.state().terminal.found.length===9,'token collection');go(...t.positions.relay);
   contact(t.powerTerminal);assert(t.state().terminal.result==='red'&&!t.state().failed,'incomplete power retry');contact(t.powerTerminal);
-  for(let [i,[id,r]] of sol.entries()){assert(t.selectToken(id),'token select');contact(t.placeToken,i);for(let j=0;j<r;j++)contact(t.rotateToken)}
+  for(let [i,[id,r]] of sol.entries()){
+   assert(t.selectToken(id),'token select');assert(t.placeToken(i),'place request');
+   const m=t.contactState();assert(m.binding.clip==='R19_S'+String(i+1).padStart(2,'0')+'_place','source reference');
+   const proxy=document.querySelector('#terminalSlots .contact-projection');assert(proxy&&proxy.style.opacity==='0','pre-grip token hidden');
+   t.powerTick(m.start+375);const grip=document.querySelector('#terminalSlots .contact-projection');assert(grip&&grip.style.opacity==='1','grip projection visible');
+   assert(t.state().terminal.cells[i]===null,'no precommit seating');
+   t.powerTick(m.start+1042);assert(t.state().terminal.cells[i]===id&&!document.querySelector('#terminalSlots .contact-projection'),'seat at detent');
+   t.powerTick(m.start+1500);
+   for(let j=0;j<r;j++)contact(t.rotateToken)
+  }
   assert(t.state().terminal.result==='off','no unpowered validation');contact(t.powerTerminal);assert(t.state().terminal.result==='green'&&t.ringState()==='search'&&!t.state().link,'green not acknowledged');
   finish();assert(t.state().link&&t.ringState()==='hidden','both bank ack');
   t.death('Jack');t.restore();assert(t.state().link&&t.state().terminal.found.length===9,'post-link recovery');
@@ -72,3 +81,4 @@ test('M19 R22h latest prototype: real controls, native browser canvas, complete 
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1)).toBe(true);
  expect(errors).toEqual([]);
 });
+
