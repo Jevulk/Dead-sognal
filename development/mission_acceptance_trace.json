@@ -2163,5 +2163,41 @@
     ],
     "test": "development/validate_storyline_continuity.py; development/validate_source_crosswalk.py",
     "status": "source reconciliation; production and publication pending"
+  },
+  "campaign_storyline_reconciliation_r39": {
+    "reference": "development/STORYLINE_RECONCILIATION_R39.md",
+    "requirements": [
+      "DS-STORY-CAPTIVITY-01",
+      "DS-STORY-CAPTIVITY-02",
+      "DS-STORY-CAPTIVITY-03",
+      "DS-STORY-CAPTIVITY-04",
+      "DS-STORY-CAPTIVITY-05",
+      "DS-STORY-WINTER-01"
+    ],
+    "reviewIds": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "J01",
+      "J02",
+      "J03",
+      "J04",
+      "J05",
+      "J06",
+      "J07",
+      "J08",
+      "J09",
+      "J10",
+      "J11",
+      "J12",
+      "J13",
+      "J14",
+      "J15"
+    ],
+    "test": "development/validate_storyline_r39.py",
+    "status": "source review acceptance drafts; no production execution"
   }
 }

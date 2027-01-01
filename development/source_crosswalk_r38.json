@@ -1,21 +1,21 @@
 {
-  "revision": "R38",
-  "masterBlob": "d2d3eb33f95324bc8beb44d7a0f2ecbb2409aa1a",
-  "registryBlob": "ae6e930c67831f01e066572fdb6a919fa4e877dd",
+  "revision": "R39",
+  "masterBlob": "ab560ceae713fa59989e9fa8cbc646ff24fa5179",
+  "registryBlob": "c5cbd81576a0fda4a0686ca8d5a74893c05981e3",
   "scope": "Every current source clause; not historical source approval or gameplay acceptance",
   "summary": {
-    "inventory": 606,
+    "inventory": 612,
     "byMethod": {
       "case_normalized_master": 4,
       "exact_recovered_scene": 46,
-      "literal_master": 516,
+      "literal_master": 522,
       "reconciled_master_summary": 40
     },
     "unmapped": 0,
     "semanticApprovalGate": "open",
     "productionAcceptanceGate": "open",
     "originalRequirementInventory": 598,
-    "additionalStoryAcceptanceRequirements": 8
+    "additionalStoryAcceptanceRequirements": 14
   },
   "items": [
     {
@@ -3483,7 +3483,7 @@
           "sha256": "0642ce81985acdadce126530ffb1ea7d4b8cbb7c855101da7a9a118f57ac0fba"
         }
       ],
-      "note": "Age-table decomposition: Maya 29 in 2042, approximately 42 in 2049, calculate later ages from actual elapsed time."
+      "note": "Age-table decomposition: Maya 29 in 2042, approximately 36 in 2049, calculate later ages from actual elapsed time."
     },
     {
       "id": "DS-CHARACTER-05-007",
@@ -8486,8 +8486,8 @@
       "anchors": [
         {
           "path": "mission_continuity.json",
-          "start": 1885,
-          "end": 1885,
+          "start": 1902,
+          "end": 1902,
           "sha256": "d67a246f43999d8df5e48c9cd2b86f4d7380ad0544c3d642db9913a2a2d2a8e1"
         }
       ],
@@ -8504,8 +8504,8 @@
       "anchors": [
         {
           "path": "mission_continuity.json",
-          "start": 2007,
-          "end": 2007,
+          "start": 2025,
+          "end": 2025,
           "sha256": "7dc00e18c10cfb2311d2fee3fb639cdc5093061bd42e0d3555fadfc2224b20f5"
         }
       ],
@@ -8522,8 +8522,8 @@
       "anchors": [
         {
           "path": "mission_continuity.json",
-          "start": 2077,
-          "end": 2077,
+          "start": 2095,
+          "end": 2095,
           "sha256": "c313aa9d32c4dc3d78fe7b8e61c5eb196ec74665abcd0550fc6277179f7d86b1"
         }
       ],
@@ -8805,6 +8805,90 @@
           "start": 972,
           "end": 972,
           "sha256": "c57c72e25e562a3acb59b645f2bf2b9d2461f885b91a4048d50411f942e3f25b"
+        }
+      ]
+    },
+    {
+      "id": "DS-STORY-CAPTIVITY-01",
+      "sourceClauseSha256": "1e273c9aa0c63444a1642395af842c41cf66f4e11b75ae36013cb182249ea8e3",
+      "approvalStatus": "Source mapping only; individual approval/production acceptance not promoted",
+      "method": "literal_master",
+      "anchors": [
+        {
+          "path": "MASTER_DESIGN_V4_SUPPLEMENT.md",
+          "start": 982,
+          "end": 982,
+          "sha256": "1e273c9aa0c63444a1642395af842c41cf66f4e11b75ae36013cb182249ea8e3"
+        }
+      ]
+    },
+    {
+      "id": "DS-STORY-CAPTIVITY-02",
+      "sourceClauseSha256": "1536dd2ae6395380d6ae8a594a485a2fe4161afb1344059e8f61d7001f5a1277",
+      "approvalStatus": "Source mapping only; individual approval/production acceptance not promoted",
+      "method": "literal_master",
+      "anchors": [
+        {
+          "path": "MASTER_DESIGN_V4_SUPPLEMENT.md",
+          "start": 985,
+          "end": 985,
+          "sha256": "1536dd2ae6395380d6ae8a594a485a2fe4161afb1344059e8f61d7001f5a1277"
+        }
+      ]
+    },
+    {
+      "id": "DS-STORY-CAPTIVITY-03",
+      "sourceClauseSha256": "3cbd28738f7e20d286488b1f10f6f7cdfd39c77fb5bf3d6f9e7c2e3a1fbb2b35",
+      "approvalStatus": "Source mapping only; individual approval/production acceptance not promoted",
+      "method": "literal_master",
+      "anchors": [
+        {
+          "path": "MASTER_DESIGN_V4_SUPPLEMENT.md",
+          "start": 988,
+          "end": 988,
+          "sha256": "3cbd28738f7e20d286488b1f10f6f7cdfd39c77fb5bf3d6f9e7c2e3a1fbb2b35"
+        }
+      ]
+    },
+    {
+      "id": "DS-STORY-CAPTIVITY-04",
+      "sourceClauseSha256": "2fa384095bc61c1dcf995d540d50c913037ae962a0f9afad4c72d82f53458898",
+      "approvalStatus": "Source mapping only; individual approval/production acceptance not promoted",
+      "method": "literal_master",
+      "anchors": [
+        {
+          "path": "MASTER_DESIGN_V4_SUPPLEMENT.md",
+          "start": 991,
+          "end": 991,
+          "sha256": "2fa384095bc61c1dcf995d540d50c913037ae962a0f9afad4c72d82f53458898"
+        }
+      ]
+    },
+    {
+      "id": "DS-STORY-CAPTIVITY-05",
+      "sourceClauseSha256": "ee6296bb06ea84df8f5b508f9343d11e1a4479bd452eeb68e10796391b1d8167",
+      "approvalStatus": "Source mapping only; individual approval/production acceptance not promoted",
+      "method": "literal_master",
+      "anchors": [
+        {
+          "path": "MASTER_DESIGN_V4_SUPPLEMENT.md",
+          "start": 994,
+          "end": 994,
+          "sha256": "ee6296bb06ea84df8f5b508f9343d11e1a4479bd452eeb68e10796391b1d8167"
+        }
+      ]
+    },
+    {
+      "id": "DS-STORY-WINTER-01",
+      "sourceClauseSha256": "44ec026dc40e76f8541b28b34841fab4cc3d8cf3ac4b26340bc5448b516a739b",
+      "approvalStatus": "Source mapping only; individual approval/production acceptance not promoted",
+      "method": "literal_master",
+      "anchors": [
+        {
+          "path": "MASTER_DESIGN_V4_SUPPLEMENT.md",
+          "start": 997,
+          "end": 997,
+          "sha256": "44ec026dc40e76f8541b28b34841fab4cc3d8cf3ac4b26340bc5448b516a739b"
         }
       ]
     }

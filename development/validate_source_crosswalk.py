@@ -40,9 +40,9 @@ def build(root=ROOT):
             a=select('2042 baseline ages: Jack 42');l=files[MASTER][a['start']-1]
             assert '49, 47, 24, 68, 36, 42, 54 and 62' in l and 'subject to birthdays and survival' in l and 'Calculate later ages from actual elapsed time' in l
             index=int(key.rsplit('-',1)[1])-2
-            pairs=[('Jack',42,49),('Claire',40,47),('Emma',17,24),('Walter',61,68),('Maya',29,42),('Ethan',35,42),('Rebecca',47,54),('Voss',55,62)]
+            pairs=[('Jack',42,49),('Claire',40,47),('Emma',17,24),('Walter',61,68),('Maya',29,36),('Ethan',35,42),('Rebecca',47,54),('Voss',55,62)]
             name,base,later=pairs[index]
-            assert name in clause and str(later) in clause and f'{name} {base}' in l
+            assert name in clause and f'approximately {later} in 2049' in clause and f'{name} {base}' in l
             rec.update(method='reconciled_master_summary',anchors=[a],note=f'Age-table decomposition: {name} {base} in 2042, approximately {later} in 2049, calculate later ages from actual elapsed time.')
         elif key.startswith('DS-WORLD-16-SEASONAL-'):
             a=select('Use approved mission chronology in mission_continuity.json for M10–M19.')
@@ -80,7 +80,7 @@ def build(root=ROOT):
             raise AssertionError('Unresolved source: '+key)
         output.append(rec)
     counts=Counter(x['method'] for x in output)
-    return {'revision':'R38','masterBlob':blob(root/MASTER),'registryBlob':blob(root/'requirements.json'),'scope':'Every current source clause; not historical source approval or gameplay acceptance','summary':{'inventory':len(output),'byMethod':dict(sorted(counts.items())),'unmapped':0,'semanticApprovalGate':'open','productionAcceptanceGate':'open','originalRequirementInventory':598,'additionalStoryAcceptanceRequirements':8},'items':output}
+    return {'revision':'R39','masterBlob':blob(root/MASTER),'registryBlob':blob(root/'requirements.json'),'scope':'Every current source clause; not historical source approval or gameplay acceptance','summary':{'inventory':len(output),'byMethod':dict(sorted(counts.items())),'unmapped':0,'semanticApprovalGate':'open','productionAcceptanceGate':'open','originalRequirementInventory':598,'additionalStoryAcceptanceRequirements':len(output)-598},'items':output}
 def validate(root=ROOT):
     expected=build(root)
     actual=read(root,'source_crosswalk_r38.json')

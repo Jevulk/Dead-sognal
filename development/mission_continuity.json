@@ -1699,7 +1699,8 @@
             "objectiveText": null,
             "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
             "implementationStatus": "not verified",
-            "testStatus": "not executed"
+            "testStatus": "not executed",
+            "approvalBoundaryR39": "Start/home and Refuge direction previously reported; direct owner approval recovered for chronology and return home only. Existing sourceAction preserved for traceability, not final scene approval."
           },
           {
             "evidenceId": "M14-E02",
@@ -1729,7 +1730,7 @@
         "coverageGap": "Partial recovered anchors; complete original scene inventory and exact HUD objectives not established."
       },
       "recoveredApprovalEvidence": {
-        "status": "partial historical recovery; exact scenes and dialogue not verified",
+        "status": "Chronology, return home and recovery/retention rules corroborated by owner messages; prior reported start/refuge direction retained as provisional until original scene approval is found.",
         "sources": [
           "2026-12-22T05:24:37Z assistant mission proposal",
           "2026-12-22T05:40:39Z user mission lock and respawn clarification",
@@ -1737,7 +1738,6 @@
         ],
         "approved": [
           "Fall 2044",
-          "Mercer residence start; travel to Refuge",
           "Local safe respawn outside active mission; critical traversal may restart mission",
           "Retain ammo/resources/secured clues; reacquire unsecured mission-critical clues",
           "Home return after mission"
@@ -1755,7 +1755,24 @@
           "Exact dialogue approval",
           "Encounter composition",
           "Home cinematic details"
-        ]
+        ],
+        "approvalBoundaryR39": {
+          "directRecovery": [
+            "2026-12-22 05:40:39 UTC respawn/retention discussion",
+            "2026-12-22 05:45:43 UTC campaign-wide recovery rules",
+            "2026-12-24 06:50:32 UTC fall 2044 and home return"
+          ],
+          "reportedNotOriginalSceneApproval": [
+            "Mercer residence start; Refuge as first destination"
+          ],
+          "candidateNotApproved": [
+            "former dispatch facility",
+            "dated Claire/Emma survival clue",
+            "exact dialogue",
+            "no general timer as scene-specific requirement"
+          ],
+          "gate": "Do not convert working transport or survival clue into E06 or definitive location; full M14 scene, clue and route approval not recovered."
+        }
       },
       "objectiveChain": {
         "entry": "M14-O01",
@@ -1989,7 +2006,8 @@
             "objectiveText": null,
             "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
             "implementationStatus": "not verified",
-            "testStatus": "not executed"
+            "testStatus": "not executed",
+            "approvalBoundaryR39": "Same relief officer returns in M17 directing pursuit per recovered continuity constraint. Exact staging, motivation and ultimate fate remain unresolved."
           },
           {
             "evidenceId": "M17-E02",
@@ -2107,7 +2125,8 @@
             "objectiveText": null,
             "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
             "implementationStatus": "not verified",
-            "testStatus": "not executed"
+            "testStatus": "not executed",
+            "approvedMotiveR39": "M18 approved additions 2026-12-23: Ascended suppress independent healthcare, destroy supplies, prevent self-sufficiency and force GENESIS dependency; exact hospital identity and coordinates unverified. Separate from M20 attack because Jack interferes with forced procedures."
           },
           {
             "evidenceId": "M18-E04",
@@ -2693,8 +2712,9 @@
       {
         "mission": 20,
         "stage": "post-ambush",
-        "knowledge": "Separate captivity video plays automatically after Claire's unintended sabotage causes hostile-machine reversal; dated survival and a new laboratory clue.",
-        "prohibited": "Current family location, address, live contact or assumed video delivery medium"
+        "knowledge": "Jack witnesses the already-hostile machine reverse and permanently fail, then sees the separate automatic captivity video. Dated survival, Voss program link and new laboratory clue; Jack does not yet know Claire caused the reversal.",
+        "prohibited": "Current family location, address, live contact, Claire’s causal role before later explanation, or assumed video delivery medium.",
+        "authorOnlyCause": "Claire’s earlier unknowing sabotage causes the reversal; not available to Jack until later matching evidence."
       },
       {
         "mission": 20,
@@ -3424,10 +3444,20 @@
         "id": "E01",
         "stage": "M6–M7",
         "object": "Claire annex voice record and dispatch diversion",
-        "acquisition": "Earlier annex 20:12 voice record via Jack’s CPA radio at dispatch in M7; independent paper diversion lead",
-        "knowledge": "Dated annex survival only; destination lost; no present family location/fate",
-        "prohibited": "No later captivity video, live family contact or facility address",
-        "source": "Master PDF v5; earlier story locks"
+        "acquisition": "Optional earlier annex 20:12 voice record via Jack’s one CPA radio at dispatch in M7; required paper diversion lead is independent and sufficient without audio.",
+        "knowledge": "If optional audio heard, dated annex survival only; lost destination cannot be reconstructed. Paper diversion establishes route lead, not family destination/fate.",
+        "prohibited": "No mandatory audio, later captivity video, live family contact or facility address",
+        "source": "Story Lock v1.37 B151; v1.25 B92; M07-E03/E04; Master PDF v5",
+        "components": {
+          "optionalAudio": {
+            "scene": "M07-E03",
+            "requirement": "optional; reply once; no destination recovered"
+          },
+          "requiredPaper": {
+            "scene": "M07-E04",
+            "requirement": "independent required route amendment; no audio dependency"
+          }
+        }
       },
       {
         "id": "E02",
@@ -3602,5 +3632,234 @@
       "Exact recovery interval and montage captions remain open (Dec 24 user direction, corroborated Dec 26 audit). Historical 2050–2053 is a reference, not a new approval."
     ],
     "invariant": "Family-first search, agency rather than collective coercion, community rebuilding and humane recovery; no new geographic locations or production approval."
+  },
+  "captivityToRecoveryReviewR39": {
+    "reference": "development/STORYLINE_RECONCILIATION_R39.md",
+    "status": "source-backed review; not newly authored scenes or playable campaign",
+    "reviewIdsAreNotObjectiveIds": true,
+    "authoredCutOrder": null,
+    "physicalVideoConcealment": null,
+    "physicalVideoTransfer": null,
+    "productionVideoSource": null,
+    "machineTrigger": null,
+    "stages": [
+      {
+        "reviewId": "C01",
+        "phase": "captivity",
+        "beat": "Family forcibly removed from annex",
+        "source": "B73/B85",
+        "knowledgeBoundary": "Claire/Emma and their captors witness the removal; Jack later sees dated signatures and papers only.",
+        "prohibited": "Do not confirm the family aboard the sibling van; no current facility address.",
+        "requirement": "DS-STORY-CAPTIVITY-01",
+        "status": "source-backed review only; scene placement, dialogue, runtime and acceptance pending"
+      },
+      {
+        "reviewId": "C02",
+        "phase": "captivity",
+        "beat": "Coerced clinical work; Voss needs independent judgment",
+        "source": "B74–76/B85–86",
+        "knowledgeBoundary": "Claire learns motives, Ellis partnership and later takeover through her own experience.",
+        "prohibited": "No voluntary absence, Claire mind-control claim or predetermined reveal order.",
+        "requirement": "DS-STORY-CAPTIVITY-02",
+        "status": "source-backed review only; scene placement, dialogue, runtime and acceptance pending"
+      },
+      {
+        "reviewId": "C03",
+        "phase": "captivity",
+        "beat": "Claire enables limited access and Emma investigates",
+        "source": "B76/B85/B92",
+        "knowledgeBoundary": "Player experiences playable Claire and Emma resistance; Emma interacts with partly self-aware dissenters.",
+        "prohibited": "No immunity, exact helper identity, location or implication of video custody.",
+        "requirement": "DS-STORY-CAPTIVITY-03",
+        "status": "source-backed review only; scene placement, dialogue, runtime and acceptance pending"
+      },
+      {
+        "reviewId": "C04",
+        "phase": "captivity",
+        "beat": "Fragmentary local radio and carried evidence",
+        "source": "B85/B92",
+        "knowledgeBoundary": "Both sides obtain dated clues; separate damaged radio works only locally; Jack’s CPA radio remains singular.",
+        "prohibited": "No region-wide live family call; optional initial audio is not a gate.",
+        "requirement": "DS-STORY-CAPTIVITY-04",
+        "status": "source-backed review only; scene placement, dialogue, runtime and acceptance pending"
+      },
+      {
+        "reviewId": "C05",
+        "phase": "captivity",
+        "beat": "Claire develops unfinished ORIGIN",
+        "source": "B85/B96/B16.5",
+        "knowledgeBoundary": "Claire knows its medical purpose and missing capability; Jack does not know Claire’s work during the search.",
+        "prohibited": "No finished treatment, involuntary recovery, or son reconstruction conflation.",
+        "requirement": "DS-STORY-CAPTIVITY-05",
+        "status": "source-backed review only; scene placement, dialogue, runtime and acceptance pending"
+      },
+      {
+        "reviewId": "C06",
+        "phase": "captivity",
+        "beat": "Claire sends already-recorded video during earlier interference",
+        "source": "B93; owner 2027-01-01 clarification",
+        "knowledgeBoundary": "Claire does not knowingly arrange the later rescue; player perspective/reveal schedule open.",
+        "prohibited": "No exact recording concealment, device/person, storage relationship, transfer event, or precise machine trigger inferred.",
+        "requirement": "DS-STORY-M20-04",
+        "status": "source-backed review only; scene placement, dialogue, runtime and acceptance pending"
+      },
+      {
+        "reviewId": "J01",
+        "phase": "M20",
+        "beat": "Return to Refuge after M19",
+        "source": "R31; M19-M20 transition lock",
+        "knowledgeBoundary": "Jack has corroborated transport lead, independent of family footage.",
+        "prohibited": "No physical identifier, confirmed location or footage.",
+        "requirement": "DS-STORY-M20-01",
+        "status": "source-backed review only; scene placement, dialogue, runtime and acceptance pending"
+      },
+      {
+        "reviewId": "J02",
+        "phase": "M20",
+        "beat": "Corroborate transport identity, investigate/recover operational evidence",
+        "source": "R31 approved direction; B127",
+        "knowledgeBoundary": "Jack can recognize stable identity on proof; exact records not verified.",
+        "prohibited": "No assumed captive occupants, venue, or video medium.",
+        "requirement": "DS-STORY-M20-01",
+        "status": "source-backed review only; scene placement, dialogue, runtime and acceptance pending"
+      },
+      {
+        "reviewId": "J03",
+        "phase": "M20",
+        "beat": "Establish single exit and playback readiness during playable work",
+        "source": "B78/B87/B95",
+        "knowledgeBoundary": "Jack prepares to inspect evidence; the video’s source remains to be verified.",
+        "prohibited": "No display of Claire’s video or new repair after combat.",
+        "requirement": "DS-STORY-M20-04",
+        "status": "source-backed review only; scene placement, dialogue, runtime and acceptance pending"
+      },
+      {
+        "reviewId": "J04",
+        "phase": "M20",
+        "beat": "Ascended close exit and attack to stop interference with forced procedures",
+        "source": "B78/B87; owner 2027-01-01 clarification",
+        "knowledgeBoundary": "Player witnesses finite hostile action including the same identifiable machine.",
+        "prohibited": "No video-retrieval motive, no mandatory near-death, no infinite waves.",
+        "requirement": "DS-STORY-M20-02",
+        "status": "source-backed review only; scene placement, dialogue, runtime and acceptance pending"
+      },
+      {
+        "reviewId": "J05",
+        "phase": "M20",
+        "beat": "Hostile machine reverses and fails permanently",
+        "source": "B87/B94",
+        "knowledgeBoundary": "Jack sees the reversal, not Claire’s causal role; later matching evidence explains it.",
+        "prohibited": "No deliberate rescue, fresh rescuer, false kill, resurrection, or required low health; resolve human threats separately.",
+        "requirement": "DS-STORY-M20-03",
+        "status": "source-backed review only; scene placement, dialogue, runtime and acceptance pending"
+      },
+      {
+        "reviewId": "J06",
+        "phase": "M20",
+        "beat": "Separate video auto-plays; gate stays shut",
+        "source": "B93/B95/B127",
+        "knowledgeBoundary": "Jack sees Claire and Emma alive when filmed, program connection and new marking.",
+        "prohibited": "No live call, current-status guarantee, address, player knowledge of cause or assumed recorder.",
+        "requirement": "DS-STORY-M20-04",
+        "status": "source-backed review only; scene placement, dialogue, runtime and acceptance pending"
+      },
+      {
+        "reviewId": "J07",
+        "phase": "M20",
+        "beat": "Reflection then distinct HAVEN assistance",
+        "source": "B95/B127",
+        "knowledgeBoundary": "Jack reflects; Breaker clears obstruction, Responder aids; carry committed recorded clue.",
+        "prohibited": "No HAVEN victory in this fight, video skipped without evidence, or exit before reflection.",
+        "requirement": "DS-STORY-M20-04",
+        "status": "source-backed review only; scene placement, dialogue, runtime and acceptance pending"
+      },
+      {
+        "reviewId": "J08",
+        "phase": "M20",
+        "beat": "Reconstruct evidence at Mercer residence",
+        "source": "B127; owner evidence-wall direction",
+        "knowledgeBoundary": "Existing originals, video marking, freight diagram and utility survey support one actionable location.",
+        "prohibited": "No map pin before correct match; no additional collect/sleep or delay; no final coordinate inferred.",
+        "requirement": "DS-STORY-M20-05",
+        "status": "source-backed review only; scene placement, dialogue, runtime and acceptance pending"
+      },
+      {
+        "reviewId": "J09",
+        "phase": "M21",
+        "beat": "Immediate rescue, proximity contact and facility access",
+        "source": "B79/B85/B92/B127",
+        "knowledgeBoundary": "Jack can navigate only after deduction; live contact only near enough and story permits; family contributes from within.",
+        "prohibited": "No early radio call, exact lab marker, or new scene staging.",
+        "requirement": "DS-STORY-M21-01",
+        "status": "source-backed review only; scene placement, dialogue, runtime and acceptance pending"
+      },
+      {
+        "reviewId": "J10",
+        "phase": "M21",
+        "beat": "Injure and restrain Voss alive, uninterrupted family reunion",
+        "source": "B88; B127",
+        "knowledgeBoundary": "Jack sees adult Emma and Claire, their actions and truth; rescue chapter explains motives and ORIGIN purpose.",
+        "prohibited": "No execution, escape, delayed death or late Voss boss; exact custody staging open.",
+        "requirement": "DS-STORY-M21-01",
+        "status": "source-backed review only; scene placement, dialogue, runtime and acceptance pending"
+      },
+      {
+        "reviewId": "J11",
+        "phase": "M21",
+        "beat": "Take unfinished ORIGIN; explain Site Zero capability",
+        "source": "B96; B80",
+        "knowledgeBoundary": "Jack understands what Claire has and what is missing.",
+        "prohibited": "No finished ORIGIN, cure, research retrieval retcon or early Site Zero access.",
+        "requirement": "DS-STORY-CAPTIVITY-05",
+        "status": "source-backed review only; scene placement, dialogue, runtime and acceptance pending"
+      },
+      {
+        "reviewId": "J12",
+        "phase": "finale",
+        "beat": "Two quiet preparations: medical/distribution readiness then reconnaissance",
+        "source": "B97; B89",
+        "knowledgeBoundary": "Jack and Emma’s close Dominion observation precedes the direct fight.",
+        "prohibited": "No mandatory unrelated detour, repeated dam repair or new boss.",
+        "requirement": "DS-STORY-FINALE-01",
+        "status": "source-backed review only; scene placement, dialogue, runtime and acceptance pending"
+      },
+      {
+        "reviewId": "J13",
+        "phase": "finale",
+        "beat": "Player earns Dominion defeat, then distinct Site Zero reveal",
+        "source": "B81/B89; B127",
+        "knowledgeBoundary": "Access opens; reveal Voss’s attempt to reconstruct his son separately from ORIGIN.",
+        "prohibited": "Not ORIGIN, no extra boss; exact form and site choreography open.",
+        "requirement": "DS-STORY-FINALE-01",
+        "status": "source-backed review only; scene placement, dialogue, runtime and acceptance pending"
+      },
+      {
+        "reviewId": "J14",
+        "phase": "finale",
+        "beat": "Claire completes ORIGIN during finite defense; HAVEN intervention then local all-clear",
+        "source": "B81/B89/B94/B98",
+        "knowledgeBoundary": "Jack contributes meaningfully; Emma supports distribution; local area secure not valley-wide recovery.",
+        "prohibited": "No protection bypass, instant universal cure or endless waves.",
+        "requirement": "DS-STORY-FINALE-02",
+        "status": "source-backed review only; scene placement, dialogue, runtime and acceptance pending"
+      },
+      {
+        "reviewId": "J15",
+        "phase": "recovery",
+        "beat": "Voluntary care, rebuilding, Refuge breakfast and Mercer porch at dusk",
+        "source": "B98/B127–128; later timeline approval",
+        "knowledgeBoundary": "Choice, gradual recovery and final two-tap light; exact dates open.",
+        "prohibited": "No new radio ending, fixed recovery years or post-porch scene.",
+        "requirement": "DS-STORY-FINALE-02",
+        "status": "source-backed review only; scene placement, dialogue, runtime and acceptance pending"
+      }
+    ],
+    "optionalWinterRescue": {
+      "source": "B99 supersedes earlier mandatory proposals; B62/B66 retained",
+      "mustNotGateMain": true,
+      "distinctFromRequiredM7Eli": true,
+      "exactWinterOrPerson": null
+    },
+    "M14": "verified chronology/return home and recovery rules only; specific scene and evidence not locked"
   }
 }

@@ -135,7 +135,8 @@
           "source": "MASTER_DESIGN_V4_SUPPLEMENT.md",
           "result": "Current active source conflicts corrected; earlier PDF/story locks remain historical; full PDF restatement/decomposition open.",
           "status": "reviewed at applicable source level; closure pending"
-        }
+        },
+        "r39ReviewReference": "development/STORYLINE_RECONCILIATION_R39.md"
       }
     },
     {
@@ -301,7 +302,9 @@
           "source": "source_crosswalk_r38.json",
           "result": "606 mapped, zero unmapped; 15 priority baseline rows checked; original approval authentication and production readiness open.",
           "status": "reviewed at applicable source level; closure pending"
-        }
+        },
+        "r39ReviewReference": "development/STORYLINE_RECONCILIATION_R39.md",
+        "currentInventoryR39": 612
       }
     },
     {
@@ -390,7 +393,8 @@
           "source": "mission_continuity.json#storylineReconciliationR37",
           "result": "Corrected active evidence and ending timing, all mission spine and knowledge gates; technical delivery exactness open.",
           "status": "reviewed at applicable source level; closure pending"
-        }
+        },
+        "r39ReviewReference": "development/STORYLINE_RECONCILIATION_R39.md"
       }
     },
     {
@@ -463,7 +467,8 @@
           "source": "mission_acceptance_trace.json",
           "result": "Eight late-story negative acceptance requirements; exact scene boundaries and authored runtime remain open.",
           "status": "reviewed at applicable source level; closure pending"
-        }
+        },
+        "r39ReviewReference": "development/STORYLINE_RECONCILIATION_R39.md"
       }
     },
     {
@@ -511,7 +516,8 @@
           "source": "dialogue_reconciled.csv",
           "result": "Checked active scripted dialogue for stale dam/transport/finale terms; no new lines approved; missing exact source and M20–finale scripts pending.",
           "status": "reviewed at applicable source level; closure pending"
-        }
+        },
+        "r39ReviewReference": "development/STORYLINE_RECONCILIATION_R39.md"
       }
     },
     {
@@ -603,7 +609,8 @@
           "source": "ASSET_CANON_REGISTER.md",
           "result": "Age, identity and era wardrobe context corrected; asset-to-scene production mapping and visual model verification open.",
           "status": "reviewed at applicable source level; closure pending"
-        }
+        },
+        "r39ReviewReference": "development/STORYLINE_RECONCILIATION_R39.md"
       }
     },
     {
@@ -707,7 +714,8 @@
           "source": "ashford_geography.json",
           "result": "Original geometry/art/coordinates intentionally unchanged; full physical world and rendered parity open.",
           "status": "reviewed at applicable source level; closure pending"
-        }
+        },
+        "r39ReviewReference": "development/STORYLINE_RECONCILIATION_R39.md"
       }
     },
     {
@@ -811,7 +819,8 @@
           "source": "ashford_geography.json",
           "result": "No geography change; prior M20 wall knowledge gate preserved; physical device and production rendered parity open.",
           "status": "reviewed at applicable source level; closure pending"
-        }
+        },
+        "r39ReviewReference": "development/STORYLINE_RECONCILIATION_R39.md"
       }
     },
     {
@@ -1486,7 +1495,8 @@
           "source": "program_backlog.json",
           "result": "Stale acceptance/action/terminology corrected; eight blocked assignments added; no executable readiness promotion.",
           "status": "reviewed at applicable source level; closure pending"
-        }
+        },
+        "r39ReviewReference": "development/STORYLINE_RECONCILIATION_R39.md"
       }
     },
     {
@@ -1686,7 +1696,8 @@
           "source": "validate_source_crosswalk.py",
           "result": "New guard and updated storyline source regression; exact candidate CI and production acceptance independently tracked.",
           "status": "reviewed at applicable source level; closure pending"
-        }
+        },
+        "r39ReviewReference": "development/STORYLINE_RECONCILIATION_R39.md"
       }
     },
     {
@@ -1958,6 +1969,13 @@
           "source": "unified_command_center.html",
           "result": "Generated four-tab source dashboard updated, published owner site remains independently unverified for current rendered data.",
           "status": "reviewed at applicable source level; closure pending"
+        },
+        "r39ReviewReference": "development/STORYLINE_RECONCILIATION_R39.md",
+        "r38PublicationObservation": {
+          "version": 58,
+          "sourceCommit": "2baa5b4282aaeb42829899e045ccae4c1b780dab",
+          "deployment": "appgdep_6b382a9a4c9081919d81914e865d7c0d",
+          "observed": "R38 rendered storyline, 606 requirements, geography revision 3dfc341494e0, atlas populated, access policy unchanged; not player map parity or R39 release"
         }
       }
     }
@@ -3153,5 +3171,38 @@
     "finaleTiming": "historical planning reference, not re-locked; content-driven",
     "baselinePriorityReviewed": 15,
     "allArtifactCategoriesReviewed": 15
+  },
+  "campaignStorylineReconciliationR39": {
+    "reference": "development/STORYLINE_RECONCILIATION_R39.md",
+    "status": "original source review and draft acceptance recorded, production and publication closure pending",
+    "r38Head": "0f215fe52988e16002732e0b05a7b6efcbad9264",
+    "r38ExactPushResults": {
+      "mobile": 53209625150,
+      "preflight": 53209625103,
+      "canon": 53209625187,
+      "refresh": 53209625088,
+      "conclusion": "success"
+    },
+    "r38SiteObservation": {
+      "version": 58,
+      "sourceCommit": "2baa5b4282aaeb42829899e045ccae4c1b780dab",
+      "deployment": "appgdep_6b382a9a4c9081919d81914e865d7c0d",
+      "observed": "R38 rendered storyline, 606 requirements, geography revision 3dfc341494e0, atlas populated, access policy unchanged; not player map parity or R39 release"
+    },
+    "newRequirements": [
+      "DS-STORY-CAPTIVITY-01",
+      "DS-STORY-CAPTIVITY-02",
+      "DS-STORY-CAPTIVITY-03",
+      "DS-STORY-CAPTIVITY-04",
+      "DS-STORY-CAPTIVITY-05",
+      "DS-STORY-WINTER-01"
+    ],
+    "reviewStages": 21,
+    "sourceCrosswalk": "development/source_crosswalk_r38.json",
+    "remaining": [
+      "Physical video concealment/custody medium and exact sabotage trigger not recovered",
+      "M14 original scene lock not recovered",
+      "Exact mission scenes, runtime, player map, dialogue/assets/tests and current site parity pending"
+    ]
   }
 }

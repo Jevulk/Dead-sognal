@@ -25,11 +25,24 @@
       "decision": "Seven-year family separation",
       "approval_evidence": {
         "reference": "RC-001",
-        "original_source_verification": "pending"
+        "original_source_verification": "Story Lock sections directly reviewed; owner message corroboration where retrieved; verbatim complete original transcript and exact scenes remain pending",
+        "recovered_original_story_lock_sections": [
+          "B83",
+          "B88",
+          "B127–128"
+        ]
       },
       "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
-      "mission_scene_links": [],
-      "requirement_ids": [],
+      "mission_scene_links": [
+        "R39 review C01 (not production scene ID)",
+        "R39 review J10 (not production scene ID)",
+        "R39 review J15 (not production scene ID)"
+      ],
+      "requirement_ids": [
+        "DS-STORY-CAPTIVITY-01",
+        "DS-STORY-M21-01",
+        "DS-STORY-FINALE-02"
+      ],
       "artifact_links": [
         {
           "component": "timeline",
@@ -55,18 +68,30 @@
       "contradictions": [],
       "verification": "partial",
       "implementation": "unverified",
-      "tests": []
+      "tests": [],
+      "reconciliation_r39": {
+        "reference": "development/STORYLINE_RECONCILIATION_R39.md",
+        "status": "source correspondence confirmed, implementation and test pending"
+      }
     },
     {
       "id": "DEC-002",
       "decision": "Forced transfer from annex to Voss facility",
       "approval_evidence": {
         "reference": "RC-002",
-        "original_source_verification": "pending"
+        "original_source_verification": "Story Lock sections directly reviewed; owner message corroboration where retrieved; verbatim complete original transcript and exact scenes remain pending",
+        "recovered_original_story_lock_sections": [
+          "B73",
+          "B85"
+        ]
       },
       "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
-      "mission_scene_links": [],
-      "requirement_ids": [],
+      "mission_scene_links": [
+        "R39 review C01 (not production scene ID)"
+      ],
+      "requirement_ids": [
+        "DS-STORY-CAPTIVITY-01"
+      ],
       "artifact_links": [
         {
           "component": "annex scenes",
@@ -87,18 +112,36 @@
       "contradictions": [],
       "verification": "partial",
       "implementation": "unverified",
-      "tests": []
+      "tests": [],
+      "reconciliation_r39": {
+        "reference": "development/STORYLINE_RECONCILIATION_R39.md",
+        "status": "source correspondence confirmed, implementation and test pending"
+      }
     },
     {
       "id": "DEC-003",
       "decision": "Claire covert sabotage",
       "approval_evidence": {
         "reference": "RC-002",
-        "original_source_verification": "pending"
+        "original_source_verification": "Story Lock sections directly reviewed; owner message corroboration where retrieved; verbatim complete original transcript and exact scenes remain pending",
+        "recovered_original_story_lock_sections": [
+          "B87",
+          "B93",
+          "B95",
+          "2027-01-01 owner correction"
+        ]
       },
       "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
-      "mission_scene_links": [],
-      "requirement_ids": [],
+      "mission_scene_links": [
+        "R39 review C06 (not production scene ID)",
+        "R39 review J05 (not production scene ID)",
+        "R39 review J06 (not production scene ID)"
+      ],
+      "requirement_ids": [
+        "DS-STORY-CAPTIVITY-02",
+        "DS-STORY-M20-03",
+        "DS-STORY-M20-04"
+      ],
       "artifact_links": [
         {
           "component": "captivity",
@@ -119,18 +162,36 @@
       "contradictions": [],
       "verification": "partial",
       "implementation": "unverified",
-      "tests": []
+      "tests": [],
+      "reconciliation_r39": {
+        "reference": "development/STORYLINE_RECONCILIATION_R39.md",
+        "status": "source correspondence confirmed, implementation and test pending"
+      }
     },
     {
       "id": "DEC-004",
       "decision": "Playable Emma stealth",
       "approval_evidence": {
         "reference": "RC-002",
-        "original_source_verification": "pending"
+        "original_source_verification": "Story Lock sections directly reviewed; owner message corroboration where retrieved; verbatim complete original transcript and exact scenes remain pending",
+        "recovered_original_story_lock_sections": [
+          "B76",
+          "B85",
+          "B92",
+          "B120"
+        ]
       },
       "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
-      "mission_scene_links": [],
-      "requirement_ids": [],
+      "mission_scene_links": [
+        "R39 review C02 (not production scene ID)",
+        "R39 review C03 (not production scene ID)",
+        "R39 review C04 (not production scene ID)"
+      ],
+      "requirement_ids": [
+        "DS-STORY-CAPTIVITY-02",
+        "DS-STORY-CAPTIVITY-03",
+        "DS-STORY-CAPTIVITY-04"
+      ],
       "artifact_links": [
         {
           "component": "missions",
@@ -156,18 +217,36 @@
       "contradictions": [],
       "verification": "partial",
       "implementation": "unverified",
-      "tests": []
+      "tests": [],
+      "reconciliation_r39": {
+        "reference": "development/STORYLINE_RECONCILIATION_R39.md",
+        "status": "source correspondence confirmed, implementation and test pending"
+      }
     },
     {
       "id": "DEC-005",
       "decision": "ORIGIN development during captivity",
       "approval_evidence": {
         "reference": "RC-002",
-        "original_source_verification": "pending"
+        "original_source_verification": "Story Lock sections directly reviewed; owner message corroboration where retrieved; verbatim complete original transcript and exact scenes remain pending",
+        "recovered_original_story_lock_sections": [
+          "B80",
+          "B85",
+          "B96",
+          "B98"
+        ]
       },
       "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
-      "mission_scene_links": [],
-      "requirement_ids": [],
+      "mission_scene_links": [
+        "R39 review C05 (not production scene ID)",
+        "R39 review J11 (not production scene ID)",
+        "R39 review J14 (not production scene ID)"
+      ],
+      "requirement_ids": [
+        "DS-STORY-CAPTIVITY-05",
+        "DS-STORY-M21-01",
+        "DS-STORY-FINALE-02"
+      ],
       "artifact_links": [
         {
           "component": "research",
@@ -188,7 +267,11 @@
       "contradictions": [],
       "verification": "partial",
       "implementation": "unverified",
-      "tests": []
+      "tests": [],
+      "reconciliation_r39": {
+        "reference": "development/STORYLINE_RECONCILIATION_R39.md",
+        "status": "source correspondence confirmed, implementation and test pending"
+      }
     },
     {
       "id": "DEC-006",

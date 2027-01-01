@@ -1,6 +1,6 @@
 {
-  "registryBlob": "ae6e930c67831f01e066572fdb6a919fa4e877dd",
-  "scope": "589 inventory rows; batch 11 specifies 24 late mission/strategic records (9 new, 15 existing); semantic closure pending; M19 R6 adds 4 blocked design requirements.; M19 R7 adds 2 blocked objective/puzzle requirements.",
+  "registryBlob": "c5cbd81576a0fda4a0686ca8d5a74893c05981e3",
+  "scope": "612 current inventory rows (598 original, 8 R38 and 6 R39 existing narrative acceptance clauses); source mappings reviewed, individual scene/provenance and engineering acceptance remain open.",
   "policy": "Triage only; no semantic approval or engineering readiness inferred. Existing approval contradictions and omissions block creative closure; future decomposition does not.",
   "items": [
     {
@@ -5782,6 +5782,66 @@
       "engineeringDisposition": "blocked_pending_specification",
       "reviewNote": "Source-backed approved outcome converted to explicit requirement; source/production verification remains open.",
       "reviewedAgainst": "development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications"
+    },
+    {
+      "id": "DS-STORY-CAPTIVITY-01",
+      "source": "R39 recovered original narrative acceptance",
+      "priority": "P0",
+      "reviewLane": "R39 explicit narrative source acceptance",
+      "canonDisposition": "correction_committed_pending_verification",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Existing source-backed outcome decomposed into a draft requirement; production acceptance not promoted.",
+      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R39.md; Story Locks B73; B85; RC-002"
+    },
+    {
+      "id": "DS-STORY-CAPTIVITY-02",
+      "source": "R39 recovered original narrative acceptance",
+      "priority": "P0",
+      "reviewLane": "R39 explicit narrative source acceptance",
+      "canonDisposition": "correction_committed_pending_verification",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Existing source-backed outcome decomposed into a draft requirement; production acceptance not promoted.",
+      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R39.md; Story Locks B74–76; B85–86; RC-002"
+    },
+    {
+      "id": "DS-STORY-CAPTIVITY-03",
+      "source": "R39 recovered original narrative acceptance",
+      "priority": "P0",
+      "reviewLane": "R39 explicit narrative source acceptance",
+      "canonDisposition": "correction_committed_pending_verification",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Existing source-backed outcome decomposed into a draft requirement; production acceptance not promoted.",
+      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R39.md; Story Locks B76; B85; B92; B120"
+    },
+    {
+      "id": "DS-STORY-CAPTIVITY-04",
+      "source": "R39 recovered original narrative acceptance",
+      "priority": "P0",
+      "reviewLane": "R39 explicit narrative source acceptance",
+      "canonDisposition": "correction_committed_pending_verification",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Existing source-backed outcome decomposed into a draft requirement; production acceptance not promoted.",
+      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R39.md; Story Locks B85; B92–93; B127; owner clarification"
+    },
+    {
+      "id": "DS-STORY-CAPTIVITY-05",
+      "source": "R39 recovered original narrative acceptance",
+      "priority": "P0",
+      "reviewLane": "R39 explicit narrative source acceptance",
+      "canonDisposition": "correction_committed_pending_verification",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Existing source-backed outcome decomposed into a draft requirement; production acceptance not promoted.",
+      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R39.md; Story Locks B80; B85; B88–89; B96; B16.5"
+    },
+    {
+      "id": "DS-STORY-WINTER-01",
+      "source": "R39 recovered original narrative acceptance",
+      "priority": "P0",
+      "reviewLane": "R39 explicit narrative source acceptance",
+      "canonDisposition": "correction_committed_pending_verification",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Existing source-backed outcome decomposed into a draft requirement; production acceptance not promoted.",
+      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R39.md; Story Locks B62; B66; B77; B99; Dec 30 Eli-specific approval"
     }
   ],
   "initialCriticalReview": {
@@ -5790,5 +5850,7 @@
     "masterBlob": "8c032e495b028e51fe30f69886790ff0426175f4",
     "registrySourceMatches": true
   },
-  "sourceCrosswalkR38": "development/source_crosswalk_r38.json"
+  "sourceCrosswalkR38": "development/source_crosswalk_r38.json",
+  "sourceCrosswalkR39": "development/source_crosswalk_r38.json (current R39 revision; filename retained for existing consumers)",
+  "historicalScope": "589 inventory rows; batch 11 specifies 24 late mission/strategic records (9 new, 15 existing); semantic closure pending; M19 R6 adds 4 blocked design requirements.; M19 R7 adds 2 blocked objective/puzzle requirements."
 }
