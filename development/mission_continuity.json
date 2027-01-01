@@ -2617,6 +2617,24 @@
         "browser": "updated touch spec syntax checked; actual mobile device and speech not verified"
       },
       "scope": "R33 completion gates existing Refuge–Mercer road and physical wall at residence. Sample mark match, rotation/registration, branch tracing; wrong choices retain objective and Jack self-talk; correct full chain reveals existing provisional Lab anchor in both map modes and previews M21 Bring Them Home. Exact production documents and facility identity, map scale, final voice/acting, physical interactions, actual game release remain open. No new geography, canonical graph, final dialogue, marketing, sponsorship or expenditure."
+    },
+    "wallMotionR35": {
+      "revision": "R35",
+      "status": "contact-order and reaction timing proxy implemented and locally tested; actual retargeting and production blocked",
+      "source": "development/M20_EVIDENCE_WALL_MOTION_R35.md",
+      "implementation": "development/objectives/m20-wall-motion.js",
+      "entry": "development/m20-entry/index.html",
+      "tests": "development/m19-continuity/test.cjs",
+      "approval": "Owner proceeded with R34 recommendation: naturally remove/reposition evidence, close inspection, rotation, expression and emotional handoff. Working pose sequence, timing and extra line variants are technical proposals, not new final canon.",
+      "verification": {
+        "normal": 30524,
+        "medium": 30522,
+        "difficult": 30520,
+        "priorR34": "all four push workflows passed",
+        "generated": "SHA-256 63495632dc5720746fc299d3a9072037b7166af214b05de61d26f0ff17d43dcf",
+        "browser": "updated mobile spec syntax checked; independent local Chromium launch unavailable (missing executable); new remote mobile gate pending"
+      },
+      "scope": "Tack contact order, supported lift, compare/rotate, return, reinsert and release; tracing supported paper. Contact schematic and phase-driven emotional labels; alternating draft negative feedback and local device voice debounce. Async controls locked before contact sequence ends, no partial deduction on reload; reduced-motion mode runs ordered steps immediately. No new art/geography/graph/season, actual hand mesh or facial animation, final recording, production evidence or M21 gameplay. Existing M19 and R34 state preserved. No expenditure."
     }
   },
   "knowledgeGates": {

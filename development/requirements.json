@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "45d7843bdf3e67a998b2b58effea182792d0ae54",
+  "source_blob": "cd44fd86077552cceebfc52eaf8650739bc0b325",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -9313,7 +9313,8 @@
         "development/M20_IDENTIFICATION_R31.md",
         "development/M20_RECOVERY_R32.md",
         "development/M20_ENCOUNTER_R33.md",
-        "development/M20_EVIDENCE_WALL_R34.md"
+        "development/M20_EVIDENCE_WALL_R34.md",
+        "development/M20_EVIDENCE_WALL_MOTION_R35.md"
       ],
       "source_reconciliation_r30": {
         "source": "development/M20_EVIDENCE_RECONCILIATION_R30.md",
@@ -9374,6 +9375,24 @@
           "browser": "updated touch spec syntax checked; actual mobile device and speech not verified"
         },
         "scope": "R33 completion gates existing Refuge–Mercer road and physical wall at residence. Sample mark match, rotation/registration, branch tracing; wrong choices retain objective and Jack self-talk; correct full chain reveals existing provisional Lab anchor in both map modes and previews M21 Bring Them Home. Exact production documents and facility identity, map scale, final voice/acting, physical interactions, actual game release remain open. No new geography, canonical graph, final dialogue, marketing, sponsorship or expenditure."
+      },
+      "acceptance_r35": {
+        "revision": "R35",
+        "status": "contact-order and reaction timing proxy implemented and locally tested; actual retargeting and production blocked",
+        "source": "development/M20_EVIDENCE_WALL_MOTION_R35.md",
+        "implementation": "development/objectives/m20-wall-motion.js",
+        "entry": "development/m20-entry/index.html",
+        "tests": "development/m19-continuity/test.cjs",
+        "approval": "Owner proceeded with R34 recommendation: naturally remove/reposition evidence, close inspection, rotation, expression and emotional handoff. Working pose sequence, timing and extra line variants are technical proposals, not new final canon.",
+        "verification": {
+          "normal": 30524,
+          "medium": 30522,
+          "difficult": 30520,
+          "priorR34": "all four push workflows passed",
+          "generated": "SHA-256 63495632dc5720746fc299d3a9072037b7166af214b05de61d26f0ff17d43dcf",
+          "browser": "updated mobile spec syntax checked; independent local Chromium launch unavailable (missing executable); new remote mobile gate pending"
+        },
+        "scope": "Tack contact order, supported lift, compare/rotate, return, reinsert and release; tracing supported paper. Contact schematic and phase-driven emotional labels; alternating draft negative feedback and local device voice debounce. Async controls locked before contact sequence ends, no partial deduction on reload; reduced-motion mode runs ordered steps immediately. No new art/geography/graph/season, actual hand mesh or facial animation, final recording, production evidence or M21 gameplay. Existing M19 and R34 state preserved. No expenditure."
       }
     },
     {
@@ -11036,7 +11055,8 @@
         "development/M20_IDENTIFICATION_R31.md",
         "development/M20_RECOVERY_R32.md",
         "development/M20_ENCOUNTER_R33.md",
-        "development/M20_EVIDENCE_WALL_R34.md"
+        "development/M20_EVIDENCE_WALL_R34.md",
+        "development/M20_EVIDENCE_WALL_MOTION_R35.md"
       ],
       "feature": "Main objective ownership",
       "acceptance": "Given: Active gameplay and cinematic. When: Complete a scene, attempt to untrack, enter/leave cinematic. Then: Exactly one visible main objective in gameplay; advances once; hidden in cinematic. Negative control: Attempt untrack; no disappearing main or duplicate transition. Free-roam and return negative control: current main persists, points to known next step; advance only after authored success; post-handoff next objective restores.",
@@ -11134,6 +11154,24 @@
           "browser": "updated touch spec syntax checked; actual mobile device and speech not verified"
         },
         "scope": "R33 completion gates existing Refuge–Mercer road and physical wall at residence. Sample mark match, rotation/registration, branch tracing; wrong choices retain objective and Jack self-talk; correct full chain reveals existing provisional Lab anchor in both map modes and previews M21 Bring Them Home. Exact production documents and facility identity, map scale, final voice/acting, physical interactions, actual game release remain open. No new geography, canonical graph, final dialogue, marketing, sponsorship or expenditure."
+      },
+      "acceptance_r35": {
+        "revision": "R35",
+        "status": "contact-order and reaction timing proxy implemented and locally tested; actual retargeting and production blocked",
+        "source": "development/M20_EVIDENCE_WALL_MOTION_R35.md",
+        "implementation": "development/objectives/m20-wall-motion.js",
+        "entry": "development/m20-entry/index.html",
+        "tests": "development/m19-continuity/test.cjs",
+        "approval": "Owner proceeded with R34 recommendation: naturally remove/reposition evidence, close inspection, rotation, expression and emotional handoff. Working pose sequence, timing and extra line variants are technical proposals, not new final canon.",
+        "verification": {
+          "normal": 30524,
+          "medium": 30522,
+          "difficult": 30520,
+          "priorR34": "all four push workflows passed",
+          "generated": "SHA-256 63495632dc5720746fc299d3a9072037b7166af214b05de61d26f0ff17d43dcf",
+          "browser": "updated mobile spec syntax checked; independent local Chromium launch unavailable (missing executable); new remote mobile gate pending"
+        },
+        "scope": "Tack contact order, supported lift, compare/rotate, return, reinsert and release; tracing supported paper. Contact schematic and phase-driven emotional labels; alternating draft negative feedback and local device voice debounce. Async controls locked before contact sequence ends, no partial deduction on reload; reduced-motion mode runs ordered steps immediately. No new art/geography/graph/season, actual hand mesh or facial animation, final recording, production evidence or M21 gameplay. Existing M19 and R34 state preserved. No expenditure."
       }
     },
     {
@@ -11220,7 +11258,8 @@
         "development/M20_IDENTIFICATION_R31.md",
         "development/M20_RECOVERY_R32.md",
         "development/M20_ENCOUNTER_R33.md",
-        "development/M20_EVIDENCE_WALL_R34.md"
+        "development/M20_EVIDENCE_WALL_R34.md",
+        "development/M20_EVIDENCE_WALL_MOTION_R35.md"
       ],
       "feature": "Journal persistence",
       "acceptance": "Given: Main/side missions at mixed statuses. When: Save, load, advance season, inspect journal. Then: Accepted, priority, completed, notes and clues retain state; no puzzle solutions. Negative control: Unaccepted mission and undiscovered clue absent; no duplicate history.",
@@ -11322,6 +11361,24 @@
           "browser": "updated touch spec syntax checked; actual mobile device and speech not verified"
         },
         "scope": "R33 completion gates existing Refuge–Mercer road and physical wall at residence. Sample mark match, rotation/registration, branch tracing; wrong choices retain objective and Jack self-talk; correct full chain reveals existing provisional Lab anchor in both map modes and previews M21 Bring Them Home. Exact production documents and facility identity, map scale, final voice/acting, physical interactions, actual game release remain open. No new geography, canonical graph, final dialogue, marketing, sponsorship or expenditure."
+      },
+      "acceptance_r35": {
+        "revision": "R35",
+        "status": "contact-order and reaction timing proxy implemented and locally tested; actual retargeting and production blocked",
+        "source": "development/M20_EVIDENCE_WALL_MOTION_R35.md",
+        "implementation": "development/objectives/m20-wall-motion.js",
+        "entry": "development/m20-entry/index.html",
+        "tests": "development/m19-continuity/test.cjs",
+        "approval": "Owner proceeded with R34 recommendation: naturally remove/reposition evidence, close inspection, rotation, expression and emotional handoff. Working pose sequence, timing and extra line variants are technical proposals, not new final canon.",
+        "verification": {
+          "normal": 30524,
+          "medium": 30522,
+          "difficult": 30520,
+          "priorR34": "all four push workflows passed",
+          "generated": "SHA-256 63495632dc5720746fc299d3a9072037b7166af214b05de61d26f0ff17d43dcf",
+          "browser": "updated mobile spec syntax checked; independent local Chromium launch unavailable (missing executable); new remote mobile gate pending"
+        },
+        "scope": "Tack contact order, supported lift, compare/rotate, return, reinsert and release; tracing supported paper. Contact schematic and phase-driven emotional labels; alternating draft negative feedback and local device voice debounce. Async controls locked before contact sequence ends, no partial deduction on reload; reduced-motion mode runs ordered steps immediately. No new art/geography/graph/season, actual hand mesh or facial animation, final recording, production evidence or M21 gameplay. Existing M19 and R34 state preserved. No expenditure."
       }
     },
     {
@@ -11459,7 +11516,8 @@
         "development/M20_IDENTIFICATION_R31.md",
         "development/M20_RECOVERY_R32.md",
         "development/M20_ENCOUNTER_R33.md",
-        "development/M20_EVIDENCE_WALL_R34.md"
+        "development/M20_EVIDENCE_WALL_R34.md",
+        "development/M20_EVIDENCE_WALL_MOTION_R35.md"
       ],
       "feature": "Committed-state retention",
       "acceptance": "Given: Secured inventory/progress and unsecured mission evidence. When: Die or be captured before extraction; retry; complete extraction. Then: Committed inventory/resources/clues/objectives/world persist; unsecured mission-critical evidence is reacquired; committed evidence never duplicates. Negative control: Compare committed and unsecured evidence across failure, retry and success.",
@@ -11555,6 +11613,24 @@
           "browser": "updated touch spec syntax checked; actual mobile device and speech not verified"
         },
         "scope": "R33 completion gates existing Refuge–Mercer road and physical wall at residence. Sample mark match, rotation/registration, branch tracing; wrong choices retain objective and Jack self-talk; correct full chain reveals existing provisional Lab anchor in both map modes and previews M21 Bring Them Home. Exact production documents and facility identity, map scale, final voice/acting, physical interactions, actual game release remain open. No new geography, canonical graph, final dialogue, marketing, sponsorship or expenditure."
+      },
+      "acceptance_r35": {
+        "revision": "R35",
+        "status": "contact-order and reaction timing proxy implemented and locally tested; actual retargeting and production blocked",
+        "source": "development/M20_EVIDENCE_WALL_MOTION_R35.md",
+        "implementation": "development/objectives/m20-wall-motion.js",
+        "entry": "development/m20-entry/index.html",
+        "tests": "development/m19-continuity/test.cjs",
+        "approval": "Owner proceeded with R34 recommendation: naturally remove/reposition evidence, close inspection, rotation, expression and emotional handoff. Working pose sequence, timing and extra line variants are technical proposals, not new final canon.",
+        "verification": {
+          "normal": 30524,
+          "medium": 30522,
+          "difficult": 30520,
+          "priorR34": "all four push workflows passed",
+          "generated": "SHA-256 63495632dc5720746fc299d3a9072037b7166af214b05de61d26f0ff17d43dcf",
+          "browser": "updated mobile spec syntax checked; independent local Chromium launch unavailable (missing executable); new remote mobile gate pending"
+        },
+        "scope": "Tack contact order, supported lift, compare/rotate, return, reinsert and release; tracing supported paper. Contact schematic and phase-driven emotional labels; alternating draft negative feedback and local device voice debounce. Async controls locked before contact sequence ends, no partial deduction on reload; reduced-motion mode runs ordered steps immediately. No new art/geography/graph/season, actual hand mesh or facial animation, final recording, production evidence or M21 gameplay. Existing M19 and R34 state preserved. No expenditure."
       }
     },
     {
@@ -11734,7 +11810,8 @@
         "state": "draft"
       },
       "evidence": [
-        "development/M20_EVIDENCE_WALL_R34.md"
+        "development/M20_EVIDENCE_WALL_R34.md",
+        "development/M20_EVIDENCE_WALL_MOTION_R35.md"
       ],
       "acceptance_r34": {
         "revision": "R34",
@@ -11755,6 +11832,24 @@
           "browser": "updated touch spec syntax checked; actual mobile device and speech not verified"
         },
         "scope": "R33 completion gates existing Refuge–Mercer road and physical wall at residence. Sample mark match, rotation/registration, branch tracing; wrong choices retain objective and Jack self-talk; correct full chain reveals existing provisional Lab anchor in both map modes and previews M21 Bring Them Home. Exact production documents and facility identity, map scale, final voice/acting, physical interactions, actual game release remain open. No new geography, canonical graph, final dialogue, marketing, sponsorship or expenditure."
+      },
+      "acceptance_r35": {
+        "revision": "R35",
+        "status": "contact-order and reaction timing proxy implemented and locally tested; actual retargeting and production blocked",
+        "source": "development/M20_EVIDENCE_WALL_MOTION_R35.md",
+        "implementation": "development/objectives/m20-wall-motion.js",
+        "entry": "development/m20-entry/index.html",
+        "tests": "development/m19-continuity/test.cjs",
+        "approval": "Owner proceeded with R34 recommendation: naturally remove/reposition evidence, close inspection, rotation, expression and emotional handoff. Working pose sequence, timing and extra line variants are technical proposals, not new final canon.",
+        "verification": {
+          "normal": 30524,
+          "medium": 30522,
+          "difficult": 30520,
+          "priorR34": "all four push workflows passed",
+          "generated": "SHA-256 63495632dc5720746fc299d3a9072037b7166af214b05de61d26f0ff17d43dcf",
+          "browser": "updated mobile spec syntax checked; independent local Chromium launch unavailable (missing executable); new remote mobile gate pending"
+        },
+        "scope": "Tack contact order, supported lift, compare/rotate, return, reinsert and release; tracing supported paper. Contact schematic and phase-driven emotional labels; alternating draft negative feedback and local device voice debounce. Async controls locked before contact sequence ends, no partial deduction on reload; reduced-motion mode runs ordered steps immediately. No new art/geography/graph/season, actual hand mesh or facial animation, final recording, production evidence or M21 gameplay. Existing M19 and R34 state preserved. No expenditure."
       }
     },
     {
@@ -12349,7 +12444,8 @@
         "development/M20_IDENTIFICATION_R31.md",
         "development/M20_RECOVERY_R32.md",
         "development/M20_ENCOUNTER_R33.md",
-        "development/M20_EVIDENCE_WALL_R34.md"
+        "development/M20_EVIDENCE_WALL_R34.md",
+        "development/M20_EVIDENCE_WALL_MOTION_R35.md"
       ],
       "feature": "Shared geography synchronization",
       "acceptance": "Given: Approved geography revision and both existing map consumers. When: Compare the design atlas and Jack map against the same geographically changed fixture. Then: Same geography revision, routes and landmarks; unchanged approved art unless authorized; player visibility is discovery-gated. Negative control: Stale map revision or independently altered coordinates fails comparison; no future undiscovered locations exposed.",
@@ -12441,6 +12537,24 @@
           "browser": "updated touch spec syntax checked; actual mobile device and speech not verified"
         },
         "scope": "R33 completion gates existing Refuge–Mercer road and physical wall at residence. Sample mark match, rotation/registration, branch tracing; wrong choices retain objective and Jack self-talk; correct full chain reveals existing provisional Lab anchor in both map modes and previews M21 Bring Them Home. Exact production documents and facility identity, map scale, final voice/acting, physical interactions, actual game release remain open. No new geography, canonical graph, final dialogue, marketing, sponsorship or expenditure."
+      },
+      "acceptance_r35": {
+        "revision": "R35",
+        "status": "contact-order and reaction timing proxy implemented and locally tested; actual retargeting and production blocked",
+        "source": "development/M20_EVIDENCE_WALL_MOTION_R35.md",
+        "implementation": "development/objectives/m20-wall-motion.js",
+        "entry": "development/m20-entry/index.html",
+        "tests": "development/m19-continuity/test.cjs",
+        "approval": "Owner proceeded with R34 recommendation: naturally remove/reposition evidence, close inspection, rotation, expression and emotional handoff. Working pose sequence, timing and extra line variants are technical proposals, not new final canon.",
+        "verification": {
+          "normal": 30524,
+          "medium": 30522,
+          "difficult": 30520,
+          "priorR34": "all four push workflows passed",
+          "generated": "SHA-256 63495632dc5720746fc299d3a9072037b7166af214b05de61d26f0ff17d43dcf",
+          "browser": "updated mobile spec syntax checked; independent local Chromium launch unavailable (missing executable); new remote mobile gate pending"
+        },
+        "scope": "Tack contact order, supported lift, compare/rotate, return, reinsert and release; tracing supported paper. Contact schematic and phase-driven emotional labels; alternating draft negative feedback and local device voice debounce. Async controls locked before contact sequence ends, no partial deduction on reload; reduced-motion mode runs ordered steps immediately. No new art/geography/graph/season, actual hand mesh or facial animation, final recording, production evidence or M21 gameplay. Existing M19 and R34 state preserved. No expenditure."
       }
     },
     {
@@ -15883,7 +15997,8 @@
         "development/M20_IDENTIFICATION_R31.md",
         "development/M20_RECOVERY_R32.md",
         "development/M20_ENCOUNTER_R33.md",
-        "development/M20_EVIDENCE_WALL_R34.md"
+        "development/M20_EVIDENCE_WALL_R34.md",
+        "development/M20_EVIDENCE_WALL_MOTION_R35.md"
       ],
       "acceptance_r29": {
         "revision": "R29",
@@ -15962,6 +16077,24 @@
           "browser": "updated touch spec syntax checked; actual mobile device and speech not verified"
         },
         "scope": "R33 completion gates existing Refuge–Mercer road and physical wall at residence. Sample mark match, rotation/registration, branch tracing; wrong choices retain objective and Jack self-talk; correct full chain reveals existing provisional Lab anchor in both map modes and previews M21 Bring Them Home. Exact production documents and facility identity, map scale, final voice/acting, physical interactions, actual game release remain open. No new geography, canonical graph, final dialogue, marketing, sponsorship or expenditure."
+      },
+      "acceptance_r35": {
+        "revision": "R35",
+        "status": "contact-order and reaction timing proxy implemented and locally tested; actual retargeting and production blocked",
+        "source": "development/M20_EVIDENCE_WALL_MOTION_R35.md",
+        "implementation": "development/objectives/m20-wall-motion.js",
+        "entry": "development/m20-entry/index.html",
+        "tests": "development/m19-continuity/test.cjs",
+        "approval": "Owner proceeded with R34 recommendation: naturally remove/reposition evidence, close inspection, rotation, expression and emotional handoff. Working pose sequence, timing and extra line variants are technical proposals, not new final canon.",
+        "verification": {
+          "normal": 30524,
+          "medium": 30522,
+          "difficult": 30520,
+          "priorR34": "all four push workflows passed",
+          "generated": "SHA-256 63495632dc5720746fc299d3a9072037b7166af214b05de61d26f0ff17d43dcf",
+          "browser": "updated mobile spec syntax checked; independent local Chromium launch unavailable (missing executable); new remote mobile gate pending"
+        },
+        "scope": "Tack contact order, supported lift, compare/rotate, return, reinsert and release; tracing supported paper. Contact schematic and phase-driven emotional labels; alternating draft negative feedback and local device voice debounce. Async controls locked before contact sequence ends, no partial deduction on reload; reduced-motion mode runs ordered steps immediately. No new art/geography/graph/season, actual hand mesh or facial animation, final recording, production evidence or M21 gameplay. Existing M19 and R34 state preserved. No expenditure."
       }
     }
   ],
