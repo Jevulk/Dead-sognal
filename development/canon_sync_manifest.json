@@ -2540,11 +2540,11 @@
         "clips": 29,
         "frames": 1039,
         "bones": 31,
-        "sourceMaxWristM": 1.5292744555771518e-05,
-        "sourceMaxGripM": 2.4909303733823318e-05,
-        "sourceMaxSwitchPadM": 4.784413767418028e-05,
+        "sourceMaxWristM": 0.000015292744555771518,
+        "sourceMaxGripM": 0.000024909303733823318,
+        "sourceMaxSwitchPadM": 0.00004784413767418028,
         "sourceMinReachMarginM": 0.01722038697332251,
-        "componentQuantizationMaxM": 4.9993705749429296e-05,
+        "componentQuantizationMaxM": 0.000049993705749429296,
         "decodedFrameAssertions": 5226,
         "integratedAssertions": 24843,
         "nativeCanvasDistinctFrames": 5
@@ -2976,5 +2976,25 @@
       "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
     },
     "scope": "After R32 recorder readiness: finite abstract encounter; degradable cover, ordinary opposition and meaningful hindrance; same previously hostile machine reverses, reserved machine defeats and permanent failure; automatic timed text transcript and skip carry clue; reflection before Breaker/Responder; existing Mercer residence destination after completion. No actual video, final machine model, real-time combat, new facility clue, geographic change, final dialogue, scene time or costs."
+  },
+  "campaignM20EvidenceWallR34": {
+    "revision": "R34",
+    "status": "isolated wall deduction implemented and locally state-tested; reference art generated and inspected; production blocked",
+    "source": "development/M20_EVIDENCE_WALL_R34.md",
+    "implementation": "development/objectives/m20-wall.js",
+    "entry": "development/m20-entry/index.html",
+    "art": "development/m20-entry/art/evidence-wall-reference.webp",
+    "tests": "development/m19-continuity/test.cjs",
+    "approval": "Owner directed realistic evidence wall with worn, bent or lightly torn photographs held by physical pins/tacks only; no connecting objects between evidence. Owner additionally directed Jack's spoken self-reflection on fit, with natural wrong-attempt feedback (e.g. “No, I don’t think that’s right”). Exact other dialogue is draft.",
+    "verification": {
+      "normal": 29061,
+      "medium": 29059,
+      "difficult": 29057,
+      "priorR33": "all four push workflows passed",
+      "generated": "SHA-256 e05a209cf47821c5c987c7fe8f735055f906297840e5edd4ee627578a34aaf15",
+      "art": "1600 × 900 WebP; SHA-256 fc24bbc886b0426bfa3dc2ebbc6efea4982dd7a04092dcdd248dbb633cd0cd63; visually inspected",
+      "browser": "updated touch spec syntax checked; actual mobile device and speech not verified"
+    },
+    "scope": "R33 completion gates existing Refuge–Mercer road and physical wall at residence. Sample mark match, rotation/registration, branch tracing; wrong choices retain objective and Jack self-talk; correct full chain reveals existing provisional Lab anchor in both map modes and previews M21 Bring Them Home. Exact production documents and facility identity, map scale, final voice/acting, physical interactions, actual game release remain open. No new geography, canonical graph, final dialogue, marketing, sponsorship or expenditure."
   }
 }

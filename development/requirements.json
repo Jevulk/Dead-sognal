@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "d7880d03bb8a2b6a591a1ce273c11e2c31ddefb1",
+  "source_blob": "45d7843bdf3e67a998b2b58effea182792d0ae54",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -9312,7 +9312,8 @@
       "evidence": [
         "development/M20_IDENTIFICATION_R31.md",
         "development/M20_RECOVERY_R32.md",
-        "development/M20_ENCOUNTER_R33.md"
+        "development/M20_ENCOUNTER_R33.md",
+        "development/M20_EVIDENCE_WALL_R34.md"
       ],
       "source_reconciliation_r30": {
         "source": "development/M20_EVIDENCE_RECONCILIATION_R30.md",
@@ -9353,6 +9354,26 @@
           "generated": "exact generated page SHA-256 23d69aad6ef0ba4f1758d860e23bd39c332a59bcc14c062bf160665b5ac8dc01",
           "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
         }
+      },
+      "acceptance_r34": {
+        "revision": "R34",
+        "status": "isolated wall deduction implemented and locally state-tested; reference art generated and inspected; production blocked",
+        "source": "development/M20_EVIDENCE_WALL_R34.md",
+        "implementation": "development/objectives/m20-wall.js",
+        "entry": "development/m20-entry/index.html",
+        "art": "development/m20-entry/art/evidence-wall-reference.webp",
+        "tests": "development/m19-continuity/test.cjs",
+        "approval": "Owner directed realistic evidence wall with worn, bent or lightly torn photographs held by physical pins/tacks only; no connecting objects between evidence. Owner additionally directed Jack's spoken self-reflection on fit, with natural wrong-attempt feedback (e.g. “No, I don’t think that’s right”). Exact other dialogue is draft.",
+        "verification": {
+          "normal": 29061,
+          "medium": 29059,
+          "difficult": 29057,
+          "priorR33": "all four push workflows passed",
+          "generated": "SHA-256 e05a209cf47821c5c987c7fe8f735055f906297840e5edd4ee627578a34aaf15",
+          "art": "1600 × 900 WebP; SHA-256 fc24bbc886b0426bfa3dc2ebbc6efea4982dd7a04092dcdd248dbb633cd0cd63; visually inspected",
+          "browser": "updated touch spec syntax checked; actual mobile device and speech not verified"
+        },
+        "scope": "R33 completion gates existing Refuge–Mercer road and physical wall at residence. Sample mark match, rotation/registration, branch tracing; wrong choices retain objective and Jack self-talk; correct full chain reveals existing provisional Lab anchor in both map modes and previews M21 Bring Them Home. Exact production documents and facility identity, map scale, final voice/acting, physical interactions, actual game release remain open. No new geography, canonical graph, final dialogue, marketing, sponsorship or expenditure."
       }
     },
     {
@@ -11014,7 +11035,8 @@
         "development/objectives/m20-travel-evidence.json",
         "development/M20_IDENTIFICATION_R31.md",
         "development/M20_RECOVERY_R32.md",
-        "development/M20_ENCOUNTER_R33.md"
+        "development/M20_ENCOUNTER_R33.md",
+        "development/M20_EVIDENCE_WALL_R34.md"
       ],
       "feature": "Main objective ownership",
       "acceptance": "Given: Active gameplay and cinematic. When: Complete a scene, attempt to untrack, enter/leave cinematic. Then: Exactly one visible main objective in gameplay; advances once; hidden in cinematic. Negative control: Attempt untrack; no disappearing main or duplicate transition. Free-roam and return negative control: current main persists, points to known next step; advance only after authored success; post-handoff next objective restores.",
@@ -11092,6 +11114,26 @@
           "generated": "exact generated page SHA-256 23d69aad6ef0ba4f1758d860e23bd39c332a59bcc14c062bf160665b5ac8dc01",
           "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
         }
+      },
+      "acceptance_r34": {
+        "revision": "R34",
+        "status": "isolated wall deduction implemented and locally state-tested; reference art generated and inspected; production blocked",
+        "source": "development/M20_EVIDENCE_WALL_R34.md",
+        "implementation": "development/objectives/m20-wall.js",
+        "entry": "development/m20-entry/index.html",
+        "art": "development/m20-entry/art/evidence-wall-reference.webp",
+        "tests": "development/m19-continuity/test.cjs",
+        "approval": "Owner directed realistic evidence wall with worn, bent or lightly torn photographs held by physical pins/tacks only; no connecting objects between evidence. Owner additionally directed Jack's spoken self-reflection on fit, with natural wrong-attempt feedback (e.g. “No, I don’t think that’s right”). Exact other dialogue is draft.",
+        "verification": {
+          "normal": 29061,
+          "medium": 29059,
+          "difficult": 29057,
+          "priorR33": "all four push workflows passed",
+          "generated": "SHA-256 e05a209cf47821c5c987c7fe8f735055f906297840e5edd4ee627578a34aaf15",
+          "art": "1600 × 900 WebP; SHA-256 fc24bbc886b0426bfa3dc2ebbc6efea4982dd7a04092dcdd248dbb633cd0cd63; visually inspected",
+          "browser": "updated touch spec syntax checked; actual mobile device and speech not verified"
+        },
+        "scope": "R33 completion gates existing Refuge–Mercer road and physical wall at residence. Sample mark match, rotation/registration, branch tracing; wrong choices retain objective and Jack self-talk; correct full chain reveals existing provisional Lab anchor in both map modes and previews M21 Bring Them Home. Exact production documents and facility identity, map scale, final voice/acting, physical interactions, actual game release remain open. No new geography, canonical graph, final dialogue, marketing, sponsorship or expenditure."
       }
     },
     {
@@ -11177,7 +11219,8 @@
         "development/objectives/m20-travel-evidence.json",
         "development/M20_IDENTIFICATION_R31.md",
         "development/M20_RECOVERY_R32.md",
-        "development/M20_ENCOUNTER_R33.md"
+        "development/M20_ENCOUNTER_R33.md",
+        "development/M20_EVIDENCE_WALL_R34.md"
       ],
       "feature": "Journal persistence",
       "acceptance": "Given: Main/side missions at mixed statuses. When: Save, load, advance season, inspect journal. Then: Accepted, priority, completed, notes and clues retain state; no puzzle solutions. Negative control: Unaccepted mission and undiscovered clue absent; no duplicate history.",
@@ -11259,6 +11302,26 @@
           "generated": "exact generated page SHA-256 23d69aad6ef0ba4f1758d860e23bd39c332a59bcc14c062bf160665b5ac8dc01",
           "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
         }
+      },
+      "acceptance_r34": {
+        "revision": "R34",
+        "status": "isolated wall deduction implemented and locally state-tested; reference art generated and inspected; production blocked",
+        "source": "development/M20_EVIDENCE_WALL_R34.md",
+        "implementation": "development/objectives/m20-wall.js",
+        "entry": "development/m20-entry/index.html",
+        "art": "development/m20-entry/art/evidence-wall-reference.webp",
+        "tests": "development/m19-continuity/test.cjs",
+        "approval": "Owner directed realistic evidence wall with worn, bent or lightly torn photographs held by physical pins/tacks only; no connecting objects between evidence. Owner additionally directed Jack's spoken self-reflection on fit, with natural wrong-attempt feedback (e.g. “No, I don’t think that’s right”). Exact other dialogue is draft.",
+        "verification": {
+          "normal": 29061,
+          "medium": 29059,
+          "difficult": 29057,
+          "priorR33": "all four push workflows passed",
+          "generated": "SHA-256 e05a209cf47821c5c987c7fe8f735055f906297840e5edd4ee627578a34aaf15",
+          "art": "1600 × 900 WebP; SHA-256 fc24bbc886b0426bfa3dc2ebbc6efea4982dd7a04092dcdd248dbb633cd0cd63; visually inspected",
+          "browser": "updated touch spec syntax checked; actual mobile device and speech not verified"
+        },
+        "scope": "R33 completion gates existing Refuge–Mercer road and physical wall at residence. Sample mark match, rotation/registration, branch tracing; wrong choices retain objective and Jack self-talk; correct full chain reveals existing provisional Lab anchor in both map modes and previews M21 Bring Them Home. Exact production documents and facility identity, map scale, final voice/acting, physical interactions, actual game release remain open. No new geography, canonical graph, final dialogue, marketing, sponsorship or expenditure."
       }
     },
     {
@@ -11395,7 +11458,8 @@
         "development/objectives/m20-travel-evidence.json",
         "development/M20_IDENTIFICATION_R31.md",
         "development/M20_RECOVERY_R32.md",
-        "development/M20_ENCOUNTER_R33.md"
+        "development/M20_ENCOUNTER_R33.md",
+        "development/M20_EVIDENCE_WALL_R34.md"
       ],
       "feature": "Committed-state retention",
       "acceptance": "Given: Secured inventory/progress and unsecured mission evidence. When: Die or be captured before extraction; retry; complete extraction. Then: Committed inventory/resources/clues/objectives/world persist; unsecured mission-critical evidence is reacquired; committed evidence never duplicates. Negative control: Compare committed and unsecured evidence across failure, retry and success.",
@@ -11471,6 +11535,26 @@
           "generated": "exact generated page SHA-256 23d69aad6ef0ba4f1758d860e23bd39c332a59bcc14c062bf160665b5ac8dc01",
           "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
         }
+      },
+      "acceptance_r34": {
+        "revision": "R34",
+        "status": "isolated wall deduction implemented and locally state-tested; reference art generated and inspected; production blocked",
+        "source": "development/M20_EVIDENCE_WALL_R34.md",
+        "implementation": "development/objectives/m20-wall.js",
+        "entry": "development/m20-entry/index.html",
+        "art": "development/m20-entry/art/evidence-wall-reference.webp",
+        "tests": "development/m19-continuity/test.cjs",
+        "approval": "Owner directed realistic evidence wall with worn, bent or lightly torn photographs held by physical pins/tacks only; no connecting objects between evidence. Owner additionally directed Jack's spoken self-reflection on fit, with natural wrong-attempt feedback (e.g. “No, I don’t think that’s right”). Exact other dialogue is draft.",
+        "verification": {
+          "normal": 29061,
+          "medium": 29059,
+          "difficult": 29057,
+          "priorR33": "all four push workflows passed",
+          "generated": "SHA-256 e05a209cf47821c5c987c7fe8f735055f906297840e5edd4ee627578a34aaf15",
+          "art": "1600 × 900 WebP; SHA-256 fc24bbc886b0426bfa3dc2ebbc6efea4982dd7a04092dcdd248dbb633cd0cd63; visually inspected",
+          "browser": "updated touch spec syntax checked; actual mobile device and speech not verified"
+        },
+        "scope": "R33 completion gates existing Refuge–Mercer road and physical wall at residence. Sample mark match, rotation/registration, branch tracing; wrong choices retain objective and Jack self-talk; correct full chain reveals existing provisional Lab anchor in both map modes and previews M21 Bring Them Home. Exact production documents and facility identity, map scale, final voice/acting, physical interactions, actual game release remain open. No new geography, canonical graph, final dialogue, marketing, sponsorship or expenditure."
       }
     },
     {
@@ -11649,7 +11733,29 @@
         "expected": "Object anchors: M01-I01 work keys existing mudroom hooks above bench; M01-I02 work jacket proposed adjacent coat hook, clear garage route; M01-I03 family car keys same existing hooks, Claire collects; M01-I04 photo kitchen-facing mudroom partition (future evidence wall); M01-I05 dog bed beneath hooks; M01-I06 porch switch latch side of front door; M01-I07 front door foyer; M01-I08 truck driver door. Source Mercer-Residence.pdf A1. No invented coordinates. Exact asset transforms and vehicle parking positions require validation against approved drawings/atlas.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [
+        "development/M20_EVIDENCE_WALL_R34.md"
+      ],
+      "acceptance_r34": {
+        "revision": "R34",
+        "status": "isolated wall deduction implemented and locally state-tested; reference art generated and inspected; production blocked",
+        "source": "development/M20_EVIDENCE_WALL_R34.md",
+        "implementation": "development/objectives/m20-wall.js",
+        "entry": "development/m20-entry/index.html",
+        "art": "development/m20-entry/art/evidence-wall-reference.webp",
+        "tests": "development/m19-continuity/test.cjs",
+        "approval": "Owner directed realistic evidence wall with worn, bent or lightly torn photographs held by physical pins/tacks only; no connecting objects between evidence. Owner additionally directed Jack's spoken self-reflection on fit, with natural wrong-attempt feedback (e.g. “No, I don’t think that’s right”). Exact other dialogue is draft.",
+        "verification": {
+          "normal": 29061,
+          "medium": 29059,
+          "difficult": 29057,
+          "priorR33": "all four push workflows passed",
+          "generated": "SHA-256 e05a209cf47821c5c987c7fe8f735055f906297840e5edd4ee627578a34aaf15",
+          "art": "1600 × 900 WebP; SHA-256 fc24bbc886b0426bfa3dc2ebbc6efea4982dd7a04092dcdd248dbb633cd0cd63; visually inspected",
+          "browser": "updated touch spec syntax checked; actual mobile device and speech not verified"
+        },
+        "scope": "R33 completion gates existing Refuge–Mercer road and physical wall at residence. Sample mark match, rotation/registration, branch tracing; wrong choices retain objective and Jack self-talk; correct full chain reveals existing provisional Lab anchor in both map modes and previews M21 Bring Them Home. Exact production documents and facility identity, map scale, final voice/acting, physical interactions, actual game release remain open. No new geography, canonical graph, final dialogue, marketing, sponsorship or expenditure."
+      }
     },
     {
       "id": "DS-CANON-DELTA-06",
@@ -12242,7 +12348,8 @@
         "development/objectives/m20-travel-evidence.json",
         "development/M20_IDENTIFICATION_R31.md",
         "development/M20_RECOVERY_R32.md",
-        "development/M20_ENCOUNTER_R33.md"
+        "development/M20_ENCOUNTER_R33.md",
+        "development/M20_EVIDENCE_WALL_R34.md"
       ],
       "feature": "Shared geography synchronization",
       "acceptance": "Given: Approved geography revision and both existing map consumers. When: Compare the design atlas and Jack map against the same geographically changed fixture. Then: Same geography revision, routes and landmarks; unchanged approved art unless authorized; player visibility is discovery-gated. Negative control: Stale map revision or independently altered coordinates fails comparison; no future undiscovered locations exposed.",
@@ -12314,6 +12421,26 @@
           "generated": "exact generated page SHA-256 23d69aad6ef0ba4f1758d860e23bd39c332a59bcc14c062bf160665b5ac8dc01",
           "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
         }
+      },
+      "acceptance_r34": {
+        "revision": "R34",
+        "status": "isolated wall deduction implemented and locally state-tested; reference art generated and inspected; production blocked",
+        "source": "development/M20_EVIDENCE_WALL_R34.md",
+        "implementation": "development/objectives/m20-wall.js",
+        "entry": "development/m20-entry/index.html",
+        "art": "development/m20-entry/art/evidence-wall-reference.webp",
+        "tests": "development/m19-continuity/test.cjs",
+        "approval": "Owner directed realistic evidence wall with worn, bent or lightly torn photographs held by physical pins/tacks only; no connecting objects between evidence. Owner additionally directed Jack's spoken self-reflection on fit, with natural wrong-attempt feedback (e.g. “No, I don’t think that’s right”). Exact other dialogue is draft.",
+        "verification": {
+          "normal": 29061,
+          "medium": 29059,
+          "difficult": 29057,
+          "priorR33": "all four push workflows passed",
+          "generated": "SHA-256 e05a209cf47821c5c987c7fe8f735055f906297840e5edd4ee627578a34aaf15",
+          "art": "1600 × 900 WebP; SHA-256 fc24bbc886b0426bfa3dc2ebbc6efea4982dd7a04092dcdd248dbb633cd0cd63; visually inspected",
+          "browser": "updated touch spec syntax checked; actual mobile device and speech not verified"
+        },
+        "scope": "R33 completion gates existing Refuge–Mercer road and physical wall at residence. Sample mark match, rotation/registration, branch tracing; wrong choices retain objective and Jack self-talk; correct full chain reveals existing provisional Lab anchor in both map modes and previews M21 Bring Them Home. Exact production documents and facility identity, map scale, final voice/acting, physical interactions, actual game release remain open. No new geography, canonical graph, final dialogue, marketing, sponsorship or expenditure."
       }
     },
     {
@@ -15755,7 +15882,8 @@
         "development/objectives/m20-travel-evidence.json",
         "development/M20_IDENTIFICATION_R31.md",
         "development/M20_RECOVERY_R32.md",
-        "development/M20_ENCOUNTER_R33.md"
+        "development/M20_ENCOUNTER_R33.md",
+        "development/M20_EVIDENCE_WALL_R34.md"
       ],
       "acceptance_r29": {
         "revision": "R29",
@@ -15814,6 +15942,26 @@
           "generated": "exact generated page SHA-256 23d69aad6ef0ba4f1758d860e23bd39c332a59bcc14c062bf160665b5ac8dc01",
           "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
         }
+      },
+      "acceptance_r34": {
+        "revision": "R34",
+        "status": "isolated wall deduction implemented and locally state-tested; reference art generated and inspected; production blocked",
+        "source": "development/M20_EVIDENCE_WALL_R34.md",
+        "implementation": "development/objectives/m20-wall.js",
+        "entry": "development/m20-entry/index.html",
+        "art": "development/m20-entry/art/evidence-wall-reference.webp",
+        "tests": "development/m19-continuity/test.cjs",
+        "approval": "Owner directed realistic evidence wall with worn, bent or lightly torn photographs held by physical pins/tacks only; no connecting objects between evidence. Owner additionally directed Jack's spoken self-reflection on fit, with natural wrong-attempt feedback (e.g. “No, I don’t think that’s right”). Exact other dialogue is draft.",
+        "verification": {
+          "normal": 29061,
+          "medium": 29059,
+          "difficult": 29057,
+          "priorR33": "all four push workflows passed",
+          "generated": "SHA-256 e05a209cf47821c5c987c7fe8f735055f906297840e5edd4ee627578a34aaf15",
+          "art": "1600 × 900 WebP; SHA-256 fc24bbc886b0426bfa3dc2ebbc6efea4982dd7a04092dcdd248dbb633cd0cd63; visually inspected",
+          "browser": "updated touch spec syntax checked; actual mobile device and speech not verified"
+        },
+        "scope": "R33 completion gates existing Refuge–Mercer road and physical wall at residence. Sample mark match, rotation/registration, branch tracing; wrong choices retain objective and Jack self-talk; correct full chain reveals existing provisional Lab anchor in both map modes and previews M21 Bring Them Home. Exact production documents and facility identity, map scale, final voice/acting, physical interactions, actual game release remain open. No new geography, canonical graph, final dialogue, marketing, sponsorship or expenditure."
       }
     }
   ],
@@ -16000,6 +16148,23 @@
       "implementation": "168 integrated assertions, 87 terminal assertions, 13 metric walkthrough checks, five mounting checks; 73,176 reachable samples, all 21 named anchors. Close-up and room-context blockout inspected. Actual Jack eye height, hand retarget, physical device, production scene pending.",
       "requirement_ids": [
         "DS-M19-PUZZLE-02"
+      ]
+    },
+    {
+      "id": "DEC-M20-WALL-SELF-TALK-R34-20261231",
+      "title": "Physical Mercer evidence wall and Jack self-talk",
+      "status": "explicitly owner-approved direction; prototype tested; final presentation pending",
+      "source": "development/M20_EVIDENCE_WALL_R34.md",
+      "reference_summary": "Owner directed realistic evidence wall with worn, bent or lightly torn photographs held by physical pins/tacks only; no connecting objects between evidence. Owner additionally directed Jack's spoken self-reflection on fit, with natural wrong-attempt feedback (e.g. “No, I don’t think that’s right”). Exact other dialogue is draft.",
+      "implementation": "isolated wall deduction implemented and locally state-tested; reference art generated and inspected; production blocked",
+      "requirement_ids": [
+        "DS-PLAY-01",
+        "DS-PLAY-03",
+        "DS-PLAY-06",
+        "DS-ATLAS-03",
+        "DS-CANON-DELTA-05",
+        "DS-REFUGE-02",
+        "DS-M19-M20-CALENDAR-01"
       ]
     }
   ]
