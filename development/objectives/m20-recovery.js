@@ -16,8 +16,8 @@
  ['park','Secure the transport on the service pad','Park and secure',[48,19],[48,19],true,'Park before exiting the cab.'],
  ['exit-cab','Exit the parked transport','Exit cab',[48,19],[48,19],false,'Dismount beside the stationary vehicle.'],
  ['approach-interface','Approach the playback interface','Walk to service interface',[49.6,20.8],[48,19],false,'Reach the adjacent local service equipment.'],
- ['connect-recorder','Connect the onboard recorder','Connect recorder',[50,24],[48,19],false,'Connect the local recorder without opening content.'],
- ['test-interface','Confirm playback equipment is ready','Test connection',[50,24],[48,19],false,'Verify connection and playback readiness only. Do not start footage.'],
+ ['connect-recorder','Connect the onboard recorder','Connect recorder',[50,24],[48,19],false,'Connect the transport recorder for transport-record inspection only; no Claire footage or delivery path is implied.'],
+ ['test-interface','Confirm playback equipment is ready','Test connection',[50,24],[48,19],false,'Verify transport connection and separate rehearsal playback readiness only. The physical source of the captivity video is unverified; do not start footage.'],
  [null,'Playback ready · encounter staging pending','Playback ready',[50,24],[48,19],false,'Stop here. Battle and automatic postbattle video remain future work.']
  ].map(([event,objective,action,jack,van,driving,detail])=>({event,objective,action,jack,van,driving,detail}));
  function initial(){return {version,history:[]}}

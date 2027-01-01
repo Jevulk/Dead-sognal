@@ -40,7 +40,7 @@ continuity=json.loads((root/sources[0]).read_text())
 with (root/sources[1]).open(newline="",encoding="utf-8") as f:
     dialogue=list(csv.DictReader(f))
 ids=sorted(set(int(x["Mission"]) for x in dialogue)|set(x["id"] for x in continuity["missions"]))
-d["design"]["storyboard"]={"missions":[{"id":i,"continuity":next((x for x in continuity["missions"] if x["id"]==i),None),"dialogue":[x for x in dialogue if int(x["Mission"])==i]} for i in ids],"finale":continuity.get("finale"),"knowledgeGates":continuity.get("knowledgeGates"),"sourceHashes":{s:hashlib.sha256((root/s).read_bytes()).hexdigest() for s in sources},"status":"Partial source coverage; not approved complete design or release clearance"}
+d["design"]["storyboard"]={"missions":[{"id":i,"continuity":next((x for x in continuity["missions"] if x["id"]==i),None),"dialogue":[x for x in dialogue if int(x["Mission"])==i]} for i in ids],"finale":continuity.get("finale"),"storylineReconciliationR37":continuity.get("storylineReconciliationR37"),"knowledgeGates":continuity.get("knowledgeGates"),"sourceHashes":{s:hashlib.sha256((root/s).read_bytes()).hexdigest() for s in sources},"status":"Partial source coverage; not approved complete design or release clearance"}
 d["proposal"]=json.loads((root.parent/"sponsorship/project_plan.json").read_text())
 d["game"]["milestones"]=data["release_registry"].get("milestones",d["game"]["milestones"])
 payload=json.dumps(d,ensure_ascii=False).replace("<",r"\u003c")

@@ -2425,14 +2425,22 @@
     "year": 2049,
     "sequence": [
       "reunion",
+      "unfinished ORIGIN",
       "preparation",
       "Dominion",
       "Site Zero revelation",
       "ORIGIN defense",
       "HAVEN intervention",
-      "recovery"
+      "local all-clear",
+      "recovery",
+      "Refuge breakfast",
+      "Mercer porch"
     ],
-    "dateBasis": "2049 locked; Mission 20 spring 2049 working reference, immediate Mission 21 after actionable facility deduction; exact subsequent scene days pending."
+    "dateBasis": "Continuous 2049 rescue and final defense; M20 spring working reference not locked, immediate M21 after actionable facility deduction; exact days pending. Gradual recovery 2050–2053 (B128 and master PDF v5).",
+    "recoveryYears": [
+      2050,
+      2053
+    ]
   },
   "transitionPolicy": {
     "approval": "2026-12-24 explicit user approval",
@@ -2674,6 +2682,28 @@
         "stage": "post-reunion",
         "knowledge": "First close Dominion observation with Emma precedes direct engagement; defeat permits Site Zero access.",
         "prohibited": "Premature Site Zero access or earlier direct Dominion engagement"
+      },
+      {
+        "mission": 19,
+        "knowledge": "August 2048 dam communications restored; corroborated medical transport identification.",
+        "prohibited": "Claire video, facility location or live family contact"
+      },
+      {
+        "mission": 20,
+        "stage": "post-ambush",
+        "knowledge": "Separate captivity video plays automatically after Claire's unintended sabotage causes hostile-machine reversal; dated survival and a new laboratory clue.",
+        "prohibited": "Current family location, address, live contact or assumed video delivery medium"
+      },
+      {
+        "mission": 20,
+        "stage": "home deduction",
+        "knowledge": "Existing freight/utility evidence plus recorded clue uniquely establish actionable facility; immediately begin M21.",
+        "prohibited": "Earlier marker or artificial delay"
+      },
+      {
+        "mission": 21,
+        "knowledge": "Jack restrains Voss alive and reunites before preparation and Dominion.",
+        "prohibited": "Late Voss boss or completed ORIGIN before Site Zero"
       }
     ],
     "companionPolicy": "Use DS-COMPANION-07-ADAPTIVE; only witnessed or credibly communicated knowledge; no premature combat or exposure; preserve independent responsibilities."
@@ -3234,5 +3264,340 @@
         }
       ]
     }
+  },
+  "storylineReconciliationR37": {
+    "status": "recorded source-backed reconciliation; production and gate closure pending",
+    "source": "Historical approved Master Game Design PDF v5; Story Locks v1.23 B78, v1.24 B85/B87, v1.25 B92–95, v1.29 B127–128 and v1.37; later explicit owner approvals; M19_M20_TRANSITION_LOCK.md; M20_NARRATIVE_CLOSURE_REVIEW_R36.md (owner clarification).",
+    "missionCoverage": [
+      {
+        "mission": 1,
+        "title": "A Better Tomorrow",
+        "year": 2042,
+        "season": "unverified",
+        "continuityReference": "Existing missions entry with id 1; scene and objective records preserved"
+      },
+      {
+        "mission": 2,
+        "title": "Four Flights",
+        "year": 2042,
+        "season": "late summer",
+        "continuityReference": "Existing missions entry with id 2; scene and objective records preserved"
+      },
+      {
+        "mission": 3,
+        "title": "Routine Maintenance",
+        "year": 2042,
+        "season": "late summer",
+        "continuityReference": "Existing missions entry with id 3; scene and objective records preserved"
+      },
+      {
+        "mission": 4,
+        "title": "System Failure",
+        "year": 2042,
+        "season": "late summer",
+        "continuityReference": "Existing missions entry with id 4; scene and objective records preserved"
+      },
+      {
+        "mission": 5,
+        "title": "The Road Home",
+        "year": 2042,
+        "season": "late summer",
+        "continuityReference": "Existing missions entry with id 5; scene and objective records preserved"
+      },
+      {
+        "mission": 6,
+        "title": "Where Are They?",
+        "year": 2042,
+        "season": "late summer",
+        "continuityReference": "Existing missions entry with id 6; scene and objective records preserved"
+      },
+      {
+        "mission": 7,
+        "title": "The Wrong Destination",
+        "year": 2042,
+        "season": "late summer",
+        "continuityReference": "Existing missions entry with id 7; scene and objective records preserved"
+      },
+      {
+        "mission": 8,
+        "title": "A Helping Hand",
+        "year": 2042,
+        "season": "late summer",
+        "continuityReference": "Existing missions entry with id 8; scene and objective records preserved"
+      },
+      {
+        "mission": 9,
+        "title": "Common Enemies",
+        "year": 2042,
+        "season": "late summer",
+        "continuityReference": "Existing missions entry with id 9; scene and objective records preserved"
+      },
+      {
+        "mission": 10,
+        "title": "Something Isn't Right",
+        "year": 2042,
+        "season": "early fall",
+        "continuityReference": "Existing missions entry with id 10; scene and objective records preserved"
+      },
+      {
+        "mission": 11,
+        "title": "Betrayal",
+        "year": 2042,
+        "season": "fall",
+        "continuityReference": "Existing missions entry with id 11; scene and objective records preserved"
+      },
+      {
+        "mission": 12,
+        "title": "A Trail Gone Cold",
+        "year": 2042,
+        "season": "late fall",
+        "continuityReference": "Existing missions entry with id 12; scene and objective records preserved"
+      },
+      {
+        "mission": 13,
+        "title": "The Extraction",
+        "year": 2043,
+        "season": "winter",
+        "continuityReference": "Existing missions entry with id 13; scene and objective records preserved"
+      },
+      {
+        "mission": 14,
+        "title": "A Trace of Home",
+        "year": 2044,
+        "season": "fall",
+        "continuityReference": "Existing missions entry with id 14; scene and objective records preserved"
+      },
+      {
+        "mission": 15,
+        "title": "The Choice",
+        "year": 2045,
+        "season": "early winter",
+        "continuityReference": "Existing missions entry with id 15; scene and objective records preserved"
+      },
+      {
+        "mission": 16,
+        "title": "Six Answers",
+        "year": 2045,
+        "season": "same winter",
+        "continuityReference": "Existing missions entry with id 16; scene and objective records preserved"
+      },
+      {
+        "mission": 17,
+        "title": "The Return Run",
+        "year": 2046,
+        "season": "late winter",
+        "continuityReference": "Existing missions entry with id 17; scene and objective records preserved"
+      },
+      {
+        "mission": 18,
+        "title": "Right of Way",
+        "year": 2047,
+        "season": "spring",
+        "continuityReference": "Existing missions entry with id 18; scene and objective records preserved"
+      },
+      {
+        "mission": 19,
+        "title": "Both Banks",
+        "year": 2048,
+        "season": "summer",
+        "continuityReference": "Existing missions entry with id 19; scene and objective records preserved"
+      },
+      {
+        "mission": 20,
+        "title": "Against All Odds",
+        "year": 2049,
+        "season": "spring working reference; not locked",
+        "continuityReference": "continuation transport through wall"
+      },
+      {
+        "mission": 21,
+        "title": "Bring Them Home",
+        "year": 2049,
+        "season": "immediately after M20",
+        "continuityReference": "continuation rescue; later finale scene/mission numbers not assigned"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "E01",
+        "stage": "M6–M7",
+        "object": "Claire annex voice record and dispatch diversion",
+        "acquisition": "Earlier annex voice record via CPA radio and paper transport lead",
+        "knowledge": "Claire/Emma were at annex; no confirmed location/fate",
+        "prohibited": "No later captivity video, live family contact or facility address",
+        "source": "Master PDF v5; earlier story locks"
+      },
+      {
+        "id": "E02",
+        "stage": "M7–M9",
+        "object": "Signed transfer and Emma handwriting",
+        "acquisition": "Paper handoff and handwritten correction",
+        "knowledge": "Transfer trail and Emma's trace; follow the lead",
+        "prohibited": "No proof of family destination or vehicle occupants",
+        "source": "Master PDF v5; continuity M7–M9"
+      },
+      {
+        "id": "E03",
+        "stage": "M10–M12",
+        "object": "Clinic sibling van / receiving and freight records",
+        "acquisition": "Investigate the misleading transport trail",
+        "knowledge": "Van lead does not establish Claire/Emma's destination; institutional corruption, missing records",
+        "prohibited": "No personal officer betrayal until M13; no confirmed family location",
+        "source": "Master PDF v5; M11–M13 continuity"
+      },
+      {
+        "id": "E04",
+        "stage": "M16",
+        "object": "Six facility recordings",
+        "acquisition": "Six research recordings",
+        "knowledge": "Definitive Ascended enemy recognition; Nexus order follows",
+        "prohibited": "No family location or early Nexus deployment",
+        "source": "M16 approved continuity"
+      },
+      {
+        "id": "E05",
+        "stage": "M17–M19",
+        "object": "Medical transport identity and operational evidence",
+        "acquisition": "Ethan explains locally retained transport records; Refuge confirms transport identification after communications repair",
+        "knowledge": "Corroborated transport lead; investigate forced medical procedures",
+        "prohibited": "No Claire video, family status/location, live contact or final address",
+        "source": "M17–M19 continuity; R30–R36; owner 2027-01-01 clarification",
+        "exactProductionRecord": null
+      },
+      {
+        "id": "E06",
+        "stage": "M20 post-ambush",
+        "object": "Claire captivity video",
+        "acquisition": "Recorded/sent before battle; automatic playback after designated hostile machine reverses and fails",
+        "knowledge": "Dated survival, Voss program and new laboratory marking",
+        "prohibited": "No live call, current condition guarantee, facility address or assumed storage/delivery path",
+        "source": "B93/B95/B127; owner 2027-01-01 clarification",
+        "physicalDeliveryMedium": null,
+        "concealmentMethod": null,
+        "physicalRelationToTransportRecorder": null
+      },
+      {
+        "id": "E07",
+        "stage": "M20 home",
+        "object": "Evidence-wall deduction",
+        "acquisition": "Match recorded clue to earlier freight and utility evidence at Mercer residence",
+        "knowledge": "Only now actionable facility location; immediate M21",
+        "prohibited": "No earlier map marker, calendar wait, or convenient live call",
+        "source": "B127; R34/R35; M19_M20_TRANSITION_LOCK.md"
+      }
+    ],
+    "continuation": [
+      {
+        "id": "transport",
+        "order": 1,
+        "outcome": "Corroborate and recover medical transport evidence; distinct from Claire's recording",
+        "evidence": "E05",
+        "guard": "No facility mark or footage",
+        "implementation": "source-backed narrative review; production specification and acceptance pending"
+      },
+      {
+        "id": "ambush",
+        "order": 2,
+        "outcome": "Ascended ambush Jack because they recognize his effort to prevent their forced medical procedures",
+        "evidence": null,
+        "guard": "No motive of recording retrieval or destruction",
+        "implementation": "source-backed narrative review; production specification and acceptance pending"
+      },
+      {
+        "id": "reversal",
+        "order": 3,
+        "outcome": "Already-hostile machine malfunctions because of Claire's earlier sabotage; unintentionally it turns against designated remaining machines and fails permanently",
+        "evidence": null,
+        "guard": "No deliberate rescue, new allied attacker, or mandatory health trigger; Jack does not yet know Claire's involvement",
+        "implementation": "source-backed narrative review; production specification and acceptance pending"
+      },
+      {
+        "id": "video",
+        "order": 4,
+        "outcome": "Claire's captivity video plays automatically; dated survival and a new lab marking",
+        "evidence": "E06",
+        "guard": "No live contact, address or verified physical delivery",
+        "implementation": "source-backed narrative review; production specification and acceptance pending"
+      },
+      {
+        "id": "reflection",
+        "order": 5,
+        "outcome": "Exit remains blocked during Jack's reflection; then Breaker clears the exit and Responder assists",
+        "evidence": null,
+        "guard": "Do not skip essential clue",
+        "implementation": "source-backed narrative review; production specification and acceptance pending"
+      },
+      {
+        "id": "wall",
+        "order": 6,
+        "outcome": "At Mercer residence physically match video clue to existing freight and utility evidence",
+        "evidence": "E07",
+        "guard": "Only successful deduction creates actionable facility location",
+        "implementation": "source-backed narrative review; production specification and acceptance pending"
+      },
+      {
+        "id": "rescue",
+        "order": 7,
+        "outcome": "Immediately begin M21; reach facility, restrain injured Voss alive, reunite with Claire and Emma",
+        "evidence": null,
+        "guard": "No calendar delay or prior reunion",
+        "implementation": "source-backed narrative review; production specification and acceptance pending"
+      },
+      {
+        "id": "origin",
+        "order": 8,
+        "outcome": "Claire removes unfinished ORIGIN; compatible Site Zero equipment required",
+        "evidence": null,
+        "guard": "No cure yet",
+        "implementation": "source-backed narrative review; production specification and acceptance pending"
+      },
+      {
+        "id": "prepare",
+        "order": 9,
+        "outcome": "Medical/distribution readiness and reconnaissance; first close Dominion observation with Emma",
+        "evidence": null,
+        "guard": "No premature direct Dominion engagement",
+        "implementation": "source-backed narrative review; production specification and acceptance pending"
+      },
+      {
+        "id": "dominion",
+        "order": 10,
+        "outcome": "Direct Dominion battle; access to Site Zero opens",
+        "evidence": null,
+        "guard": "Permanent defeat; no invented encounter placement",
+        "implementation": "source-backed narrative review; production specification and acceptance pending"
+      },
+      {
+        "id": "site-zero",
+        "order": 11,
+        "outcome": "Discover Voss's attempted artificial reconstruction of his deceased son, separate from ORIGIN",
+        "evidence": null,
+        "guard": "Exact form/consciousness unresolved; not a new boss",
+        "implementation": "source-backed narrative review; production specification and acceptance pending"
+      },
+      {
+        "id": "defense",
+        "order": 12,
+        "outcome": "Claire completes ORIGIN during final finite defense; HAVEN intervenes at established moment; local all-clear",
+        "evidence": null,
+        "guard": "No Voss final boss or endless waves",
+        "implementation": "source-backed narrative review; production specification and acceptance pending"
+      },
+      {
+        "id": "recovery",
+        "order": 13,
+        "outcome": "2050–2053 gradual voluntary clinical restoration and community recovery; Refuge breakfast, then Mercer porch two taps and light holds",
+        "evidence": null,
+        "guard": "No instantaneous global cure or depot radio ending",
+        "implementation": "source-backed narrative review; production specification and acceptance pending"
+      }
+    ],
+    "open": [
+      "Original approval for Claire's exact concealment and physical delivery/playback medium",
+      "Exact transport identification, records, custody and opportunity",
+      "Final sabotage mechanism, roster, choreography, dialogue, scene staging, facility identity and geography",
+      "Exact M20/M21 scene dates and later mission numbering; human playtest, real device, rendered map and publication verification"
+    ],
+    "invariant": "Family-first search, agency rather than collective coercion, community rebuilding and humane recovery; no new geographic locations or production approval."
   }
 }

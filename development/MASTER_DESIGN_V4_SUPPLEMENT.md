@@ -15,10 +15,10 @@ Ascended are enhanced humans, not aliens; distinguish their automated army from 
 | Ch2 2043 | Ascended public presence, Enforcer, HAVEN rescue, Refuge; definitive enemy recognition occurs in M16 (2045) | Organized patrols and automated security; mystery motif |
 | Ch3 2045 | Growing doubts about HAVEN, family still missing, optional unidentified distant Dominion silhouette (no battle) | Controlled territories and coordinated forces; reunion theme and ominous mechanical resonance |
 | Ch4 2047 | Medical corridor restoration; Hawthorne Dam follows in 2048; General Robert Ellis commands Ascended military operations; Elena Cross encounter placement and Helix exploration timing remain subject to mission approval | Territorial conflict, heavy patrols; rebuilding acoustic theme; Dominion sightings remain subject to discovery and knowledge gates |
-| Ch5 after 2049 reunion (date open) | ORIGIN reveal, Simon Hale and Daniel Cole encounter placements remain subject to mission approval; final Dominion battle near Site Zero | Intensified forces; emotional sacrifice and distinct Dominion score; permanent wreck |
-| Ch6 after Dominion (date open) | Defense of ORIGIN, Voss final antagonist, reject forced transformation | Coordinated offensive; climactic orchestral/acoustic reprise |
-| Epilogue after final defense (date open) | Refuge rebuilding, restored individuals, family and final radio message | Hopeful acoustic reprise, recovering natural and human soundscape |
-Exact scene ordering, reunion details, optional encounter placement and final track selections remain open where baseline leaves them open. Each encounter record must specify location, participants, narrative purpose, required/optional status, player choices, dialogue, environmental state, audio/music cue and persistent outcome. Preserve Dominion approved silhouette, optional unidentified 2045 distant sighting and later post-reunion confrontation. Final fight follows reunion and preparation, exact date pending detailed mission review.
+| Ch5 after 2049 reunion | Unfinished ORIGIN revealed; preparation and reconnaissance; Simon Hale and Daniel Cole encounter placements remain subject to mission approval; Dominion battle opens Site Zero | Intensified forces; emotional sacrifice and distinct Dominion score; permanent wreck |
+| Ch6 continuous 2049 finale after Dominion | Separate Site Zero revelation, Claire completes ORIGIN during final defense, HAVEN intervention, local all-clear; reject forced transformation; Voss already restrained alive | Coordinated offensive; climactic orchestral/acoustic reprise |
+| Epilogue 2050–2053 | Refuge rebuilding, voluntary treatment and restored individuals, Refuge breakfast then Mercer porch ending (two taps and light holds) | Hopeful acoustic reprise, recovering natural and human soundscape |
+Preserve the source-backed M20 evidence sequence, immediate M21 rescue and reunion, continuous 2049 finale order and 2050–2053 recovery. Exact scene staging, optional encounter placement, final track selections and unverified details remain open. Each encounter record must specify location, participants, narrative purpose, required/optional status, player choices, dialogue, environmental state, audio/music cue and persistent outcome. Preserve Dominion approved silhouette, optional unidentified 2045 distant sighting and later post-reunion confrontation. Final fight follows reunion and preparation, exact date pending detailed mission review.
 
 ## DS-DIALOGUE — Story delivery
 Natural voiced conversations during gameplay, companion travel, settlements, radio, contextual discoveries, enemy ideology, optional lore and occasional Jack reflections; cinematic dialogue for major emotional beats. Preserve Jack, Claire, Emma, Walter, Maya, Ethan, Rebecca and antagonist identities and aging. Dialogue reveals story through evidence and action without exposition dumps or premature ORIGIN/HAVEN reveals. Context depends on chapter, relationships, discoveries and actions. Important information remains recoverable if interrupted; subtitles, speaker labels, accessible replay/journal and appropriate audio mixing. Include humor, kindness, grief and hope. Acceptance: interrupted critical conversation remains recoverable; optional dialogue never blocks traversal; chapter spoiler gates verified.
@@ -131,33 +131,33 @@ Compare assisted and skipped saves. Only earned dialogue refers to Jack’s help
 
 ### DS-REFUGE-07 · 2045 · Explain the isolation
 
-Scientists explain that a military adaptation of GENESIS links minds and the Ascended intend to force it on everyone. HAVEN cut communications to contain it. Reunite the family by this chapter.
+Scientists explain that a military adaptation of GENESIS links minds and the Ascended intend to force it on everyone. HAVEN cut communications to contain it. The family remains missing; no reunion occurs before the immediate M21 rescue in 2049.
 
-Keep the grid failure and individual disappearances distinct from confirmed isolation. Show Dominion at distance only. No label, combat or ORIGIN explanation.
+Keep the grid failure and individual disappearances distinct from confirmed isolation. Show Dominion at distance only. No label, combat or ORIGIN explanation. The relief officer betrayal remains M13, definitive Ascended recognition M16 and formal HAVEN alliance M18; no reunion in 2045.
 
 ### DS-REFUGE-08 · 2047 · Rebuild the valley
 
-Before reunion restore Hawthorne Dam in M19 (2048); exact mission details pending. After reunion offer a reason to return and improve protection. Show residents operating a clinic, growing food and teaching repairs.
+Before reunion restore Hawthorne Dam in M19 (August 2048). After the 2049 reunion the two approved quiet preparation objectives are medical/distribution readiness and reconnaissance. Show residents operating a clinic, growing food and teaching repairs; distinguish optional aid from essential progression.
 
-Compare 2043, 2045 and 2047 visits. Preserve depot landmarks, distinguish community growth from earned upgrades, show the effect on residents and persist defenses.
+Compare 2043, 2045 and 2047 visits. Preserve depot landmarks, distinguish community growth from earned upgrades, show the effect on residents and persist defenses. Confirm dam restoration before M20, and preparation after M21 reunion.
 
 ### DS-REFUGE-09 · Post-reunion · Give the fight a purpose
 
-Reveal Claire’s ORIGIN work in chapter five. Explain that breaking the link can restore choice without losing medical benefits. Dominion blocks access to Site Zero.
+After the 2049 reunion reveal Claire’s unfinished ORIGIN work. Breaking the link can restore choice without losing GENESIS medical benefits. Voss is restrained alive at the facility before the reunion; Site Zero contains the compatible equipment needed to finish ORIGIN. Close Dominion observation with Emma precedes the direct battle that permits Site Zero access.
 
-Before combat players can name whom the research could help, why the Ascended want it destroyed and why Jack must get through. Preserve Voss as the final antagonist.
+Before direct Dominion combat players can explain whom ORIGIN could help, why the Ascended oppose it and why Jack must reach Site Zero. Verify the prior reunion, Voss restrained alive, unfinished ORIGIN, preparation and reconnaissance in order; reject a later Voss boss or premature Site Zero entry.
 
 ### DS-REFUGE-10 · Final defense · Defend freedom together
 
-Show a thriving Refuge. Voss offers peace at the cost of choice. Defend ORIGIN alongside HAVEN and transmit the research to other communities.
+Show a thriving Refuge. After Dominion and the Site Zero revelation, Claire completes ORIGIN during the final finite defense; HAVEN intervenes at the designated point. Confirm local all-clear and make treatment and distribution available through voluntary care, not compulsory assimilation or an instantaneous global cure.
 
-Show the alliance in action and confirm transmission. Keep recovery gradual and leave individual choices intact.
+Show the alliance in action, Claire completing ORIGIN, the designated HAVEN intervention and local all-clear. Keep recovery gradual, medical benefits and individual choices intact; do not re-stage Voss as a final combatant or treat mere transmission as recovery.
 
 ### DS-REFUGE-11 · Recovery · Make room at the table
 
-Return to the depot for the final radio message. An older resident now welcomes a displaced family. Echo Emma’s breakfast and show people still rebuilding.
+During the 2050–2053 recovery, show Refuge rebuilding and restored individuals with personal choice. Preserve Refuge breakfast before the Mercer home porch ending, two taps and the light holding. An older resident welcoming a displaced family remains a community beat, not a substitute finale.
 
-Compare aided, skipped and restored saves. Recognize the child only when previously met. Players can describe how people learned to help one another beyond Jack’s intervention.
+Compare aided, skipped and restored saves. Recognize the child only when previously met. Players can describe how people learned to help one another beyond Jack’s intervention. Verify gradual recovery, breakfast then porch, not a depot radio message as the ending.
 
 ### Review and evidence
 
@@ -920,3 +920,10 @@ Owner directed realistic evidence wall with worn, bent or lightly torn photograp
 ### R35 — Evidence handling and emotional reaction rehearsal
 
 Owner proceeded with R34 recommendation: naturally remove/reposition evidence, close inspection, rotation, expression and emotional handoff. Working pose sequence, timing and extra line variants are technical proposals, not new final canon. Tack contact order, supported lift, compare/rotate, return, reinsert and release; tracing supported paper. Contact schematic and phase-driven emotional labels; alternating draft negative feedback and local device voice debounce. Async controls locked before contact sequence ends, no partial deduction on reload; reduced-motion mode runs ordered steps immediately. No new art/geography/graph/season, actual hand mesh or facial animation, final recording, production evidence or M21 gameplay. Existing M19 and R34 state preserved. No expenditure. Preserve the approved physical artwork reference and M01-I04 location. Reuse R18/R19 contact-order principles originating in V27, not the door grip itself as a tack pinch. Future production rig must be tested for anatomical grip, paper flex, collisions, balanced stance, and subtle performance; no new 3D clip is claimed. 30524 Normal, 30522 Medium, 30520 Difficult assertions passed; R34 all four GitHub workflows succeeded. See `development/M20_EVIDENCE_WALL_MOTION_R35.md`.
+
+
+### R37 — Source-backed campaign storyline reconciliation (2027-01-01)
+
+The controlling evidence ledger, M01–M21 continuity inventory and finale sequence are recorded in `development/mission_continuity.json#storylineReconciliationR37`. Historical source: Historical approved Master Game Design PDF v5; Story Locks v1.23 B78, v1.24 B85/B87, v1.25 B92–95, v1.29 B127–128 and v1.37; later explicit owner approvals; M19_M20_TRANSITION_LOCK.md; M20_NARRATIVE_CLOSURE_REVIEW_R36.md (owner clarification).
+
+M20 medical transport identity and operational evidence are distinct from Claire’s pre-battle captivity video. Ascended attack because Jack interferes with their forced medical procedures. Claire’s earlier sabotage unintentionally causes the already-hostile machine to malfunction, destroy the designated remaining machines and fail permanently; there is no deliberately programmed rescue. Claire’s video plays automatically after the ambush and reversal; it proves dated survival and supplies a laboratory clue, not an address or live contact. Exact concealment, medium/delivery and physical relationship to the vehicle recorder remain unverified; prior proposal and technical fixture are not canon. Exit remains blocked through reflection, Breaker clears it, Responder assists, and only the Mercer residence evidence wall establishes the unique actionable location. Immediate M21 rescue, Voss restrained alive, reunion, unfinished ORIGIN, preparation and reconnaissance, Dominion, Site Zero separate revelation, ORIGIN completion/final defense, HAVEN intervention/local all-clear, gradual 2050–2053 recovery and breakfast-before-porch ending. No additional story beats, art, geometry, dialogue, sponsor commitments or dates adopted. Historical R30–R36 working assumptions remain provenance, superseded where they conflict. See `development/STORYLINE_RECONCILIATION_R37.md`. No production or release acceptance implied.

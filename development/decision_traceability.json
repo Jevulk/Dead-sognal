@@ -3172,6 +3172,17 @@
       "scope": "Walter water and banks dialogue",
       "recommendation": "M19 Both Banks, subject to exact scene context verification",
       "status": "open"
+    },
+    {
+      "id": "R37-STORYLINE",
+      "scope": "Whole-campaign source chronology and evidence boundaries; latest owner clarification distinct medical transport vs video, forced-procedure attack motive and unintended sabotage.",
+      "criteria": [
+        "Original approval outranks proposal",
+        "Distinct evidence and knowledge gates",
+        "Immediate rescue and source-backed ending",
+        "No new canon or geographic edits"
+      ],
+      "status": "recorded; downstream rendered and production verification pending"
     }
   ]
 }

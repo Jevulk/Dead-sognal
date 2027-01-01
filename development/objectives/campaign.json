@@ -2095,5 +2095,90 @@
       "knowledgeGate": "Per approved mission-specific checkpoint, knowledge and discovery rules; unresolved details remain blocked."
     }
   ],
-  "pendingBeyondM20Entry": "M20 later evidence sequence and M21 immediate facility deduction/next mission require source reconciliation; M22+ final mission definitions not verified. No invented objectives, identifiers or locations."
+  "pendingBeyondM20Entry": "R37 source-backed narrative continuation documented; runtime graph still terminates at M20 entry pending production specification/integration. Do not invent canonical objective IDs, event IDs or locations.",
+  "sourceBackedContinuation": {
+    "from": "M20-O01",
+    "reference": "mission_continuity.json#storylineReconciliationR37",
+    "status": "review sequence only; not executable objectives",
+    "steps": [
+      {
+        "id": "transport",
+        "order": 1,
+        "requires": "M20-O01",
+        "knowledgeBoundary": "No facility mark or footage"
+      },
+      {
+        "id": "ambush",
+        "order": 2,
+        "requires": "transport",
+        "knowledgeBoundary": "No motive of recording retrieval or destruction"
+      },
+      {
+        "id": "reversal",
+        "order": 3,
+        "requires": "ambush",
+        "knowledgeBoundary": "No deliberate rescue, new allied attacker, or mandatory health trigger; Jack does not yet know Claire's involvement"
+      },
+      {
+        "id": "video",
+        "order": 4,
+        "requires": "reversal",
+        "knowledgeBoundary": "No live contact, address or verified physical delivery"
+      },
+      {
+        "id": "reflection",
+        "order": 5,
+        "requires": "video",
+        "knowledgeBoundary": "Do not skip essential clue"
+      },
+      {
+        "id": "wall",
+        "order": 6,
+        "requires": "reflection",
+        "knowledgeBoundary": "Only successful deduction creates actionable facility location"
+      },
+      {
+        "id": "rescue",
+        "order": 7,
+        "requires": "wall",
+        "knowledgeBoundary": "No calendar delay or prior reunion"
+      },
+      {
+        "id": "origin",
+        "order": 8,
+        "requires": "rescue",
+        "knowledgeBoundary": "No cure yet"
+      },
+      {
+        "id": "prepare",
+        "order": 9,
+        "requires": "origin",
+        "knowledgeBoundary": "No premature direct Dominion engagement"
+      },
+      {
+        "id": "dominion",
+        "order": 10,
+        "requires": "prepare",
+        "knowledgeBoundary": "Permanent defeat; no invented encounter placement"
+      },
+      {
+        "id": "site-zero",
+        "order": 11,
+        "requires": "dominion",
+        "knowledgeBoundary": "Exact form/consciousness unresolved; not a new boss"
+      },
+      {
+        "id": "defense",
+        "order": 12,
+        "requires": "site-zero",
+        "knowledgeBoundary": "No Voss final boss or endless waves"
+      },
+      {
+        "id": "recovery",
+        "order": 13,
+        "requires": "defense",
+        "knowledgeBoundary": "No instantaneous global cure or depot radio ending"
+      }
+    ]
+  }
 }

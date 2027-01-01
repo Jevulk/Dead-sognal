@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "cd44fd86077552cceebfc52eaf8650739bc0b325",
+  "source_blob": "039d19635b17d6ea9a69a7f443c5ca60e0382a19",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -619,20 +619,20 @@
     {
       "id": "DS-CAMPAIGN-006",
       "source": "DS-CAMPAIGN",
-      "source_clause": "| Ch5 after 2049 reunion (date open) | ORIGIN reveal, Simon Hale and Daniel Cole encounter placements remain subject to mission approval; final Dominion battle near Site Zero | Intensified forces; emotional sacrifice and distinct Dominion score; permanent wreck |",
+      "source_clause": "| Ch5 after 2049 reunion | Unfinished ORIGIN revealed; preparation and reconnaissance; Simon Hale and Daniel Cole encounter placements remain subject to mission approval; Dominion battle opens Site Zero | Intensified forces; emotional sacrifice and distinct Dominion score; permanent wreck |",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "Latest user chronology direction supersedes fixed legacy finale dates. Preserve event sequence; exact dates pending detailed mission review. Do not implement fixed dates.",
+      "blocker": "Source-backed chronology reconciled; exact scene staging, engineering specification and production acceptance remain blocked.",
       "assignment": {
         "id": "ENG-DS-CAMPAIGN-006",
-        "action": "Decompose and implement applicable behavior: | Ch5 after 2049 reunion (date open) | ORIGIN reveal, Simon Hale and Daniel Cole encounter placements remain subject to mission approval; final Dominion battle near Site Zero | Intensified forces; emotional sacrifice and distinct Dominion score; permanent wreck |",
+        "action": "Decompose and implement applicable behavior: | Ch5 after 2049 reunion | Unfinished ORIGIN revealed; preparation and reconnaissance; Simon Hale and Daniel Cole encounter placements remain subject to mission approval; Dominion battle opens Site Zero | Intensified forces; emotional sacrifice and distinct Dominion score; permanent wreck |",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-CAMPAIGN-006",
         "method": "pending_review",
-        "expected": "| Ch5 after 2049 reunion (date open) | ORIGIN reveal, Simon Hale and Daniel Cole encounter placements remain subject to mission approval; final Dominion battle near Site Zero | Intensified forces; emotional sacrifice and distinct Dominion score; permanent wreck |",
+        "expected": "| Ch5 after 2049 reunion | Unfinished ORIGIN revealed; preparation and reconnaissance; Simon Hale and Daniel Cole encounter placements remain subject to mission approval; Dominion battle opens Site Zero | Intensified forces; emotional sacrifice and distinct Dominion score; permanent wreck |",
         "state": "draft"
       },
       "evidence": []
@@ -640,20 +640,20 @@
     {
       "id": "DS-CAMPAIGN-007",
       "source": "DS-CAMPAIGN",
-      "source_clause": "| Ch6 after Dominion (date open) | Defense of ORIGIN, Voss final antagonist, reject forced transformation | Coordinated offensive; climactic orchestral/acoustic reprise |",
+      "source_clause": "| Ch6 continuous 2049 finale after Dominion | Separate Site Zero revelation, Claire completes ORIGIN during final defense, HAVEN intervention, local all-clear; reject forced transformation; Voss already restrained alive | Coordinated offensive; climactic orchestral/acoustic reprise |",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "Latest user chronology direction supersedes fixed legacy finale dates. Preserve event sequence; exact dates pending detailed mission review. Do not implement fixed dates.",
+      "blocker": "Source-backed chronology reconciled; exact scene staging, engineering specification and production acceptance remain blocked.",
       "assignment": {
         "id": "ENG-DS-CAMPAIGN-007",
-        "action": "Decompose and implement applicable behavior: | Ch6 after Dominion (date open) | Defense of ORIGIN, Voss final antagonist, reject forced transformation | Coordinated offensive; climactic orchestral/acoustic reprise |",
+        "action": "Decompose and implement applicable behavior: | Ch6 continuous 2049 finale after Dominion | Separate Site Zero revelation, Claire completes ORIGIN during final defense, HAVEN intervention, local all-clear; reject forced transformation; Voss already restrained alive | Coordinated offensive; climactic orchestral/acoustic reprise |",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-CAMPAIGN-007",
         "method": "pending_review",
-        "expected": "| Ch6 after Dominion (date open) | Defense of ORIGIN, Voss final antagonist, reject forced transformation | Coordinated offensive; climactic orchestral/acoustic reprise |",
+        "expected": "| Ch6 continuous 2049 finale after Dominion | Separate Site Zero revelation, Claire completes ORIGIN during final defense, HAVEN intervention, local all-clear; reject forced transformation; Voss already restrained alive | Coordinated offensive; climactic orchestral/acoustic reprise |",
         "state": "draft"
       },
       "evidence": []
@@ -661,20 +661,20 @@
     {
       "id": "DS-CAMPAIGN-008",
       "source": "DS-CAMPAIGN",
-      "source_clause": "| Epilogue after final defense (date open) | Refuge rebuilding, restored individuals, family and final radio message | Hopeful acoustic reprise, recovering natural and human soundscape |",
+      "source_clause": "| Epilogue 2050–2053 | Refuge rebuilding, voluntary treatment and restored individuals, Refuge breakfast then Mercer porch ending (two taps and light holds) | Hopeful acoustic reprise, recovering natural and human soundscape |",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "Latest user chronology direction supersedes fixed legacy finale dates. Preserve event sequence; exact dates pending detailed mission review. Do not implement fixed dates.",
+      "blocker": "Source-backed chronology reconciled; exact scene staging, engineering specification and production acceptance remain blocked.",
       "assignment": {
         "id": "ENG-DS-CAMPAIGN-008",
-        "action": "Decompose and implement applicable behavior: | Epilogue after final defense (date open) | Refuge rebuilding, restored individuals, family and final radio message | Hopeful acoustic reprise, recovering natural and human soundscape |",
+        "action": "Decompose and implement applicable behavior: | Epilogue 2050–2053 | Refuge rebuilding, voluntary treatment and restored individuals, Refuge breakfast then Mercer porch ending (two taps and light holds) | Hopeful acoustic reprise, recovering natural and human soundscape |",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-CAMPAIGN-008",
         "method": "pending_review",
-        "expected": "| Epilogue after final defense (date open) | Refuge rebuilding, restored individuals, family and final radio message | Hopeful acoustic reprise, recovering natural and human soundscape |",
+        "expected": "| Epilogue 2050–2053 | Refuge rebuilding, voluntary treatment and restored individuals, Refuge breakfast then Mercer porch ending (two taps and light holds) | Hopeful acoustic reprise, recovering natural and human soundscape |",
         "state": "draft"
       },
       "evidence": []
@@ -682,20 +682,20 @@
     {
       "id": "DS-CAMPAIGN-009",
       "source": "DS-CAMPAIGN",
-      "source_clause": "Exact scene ordering, reunion details, optional encounter placement and final track selections remain open where baseline leaves them open.",
+      "source_clause": "Preserve the source-backed M20 evidence sequence, immediate M21 rescue and reunion, continuous 2049 finale order and 2050–2053 recovery. Exact scene staging, optional encounter placement, final track selections and unverified details remain open.",
       "classification": "pending_semantic_review",
       "status": "blocked",
-      "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
+      "blocker": "Source-backed chronology reconciled; exact scene staging, engineering specification and production acceptance remain blocked.",
       "assignment": {
         "id": "ENG-DS-CAMPAIGN-009",
-        "action": "Decompose and implement applicable behavior: Exact scene ordering, reunion details, optional encounter placement and final track selections remain open where baseline leaves them open.",
+        "action": "Decompose and implement applicable behavior: Preserve the source-backed M20 evidence sequence, immediate M21 rescue and reunion, continuous 2049 finale order and 2050–2053 recovery. Exact scene staging, optional encounter placement, final track selections and unverified details remain open.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-CAMPAIGN-009",
         "method": "pending_review",
-        "expected": "Exact scene ordering, reunion details, optional encounter placement and final track selections remain open where baseline leaves them open.",
+        "expected": "Preserve the source-backed M20 evidence sequence, immediate M21 rescue and reunion, continuous 2049 finale order and 2050–2053 recovery. Exact scene staging, optional encounter placement, final track selections and unverified details remain open.",
         "state": "draft"
       },
       "evidence": []
@@ -9603,7 +9603,7 @@
     {
       "id": "DS-REFUGE-07",
       "source": "DS-REFUGE",
-      "source_clause": "Scientists explain that a military adaptation of GENESIS links minds and the Ascended intend to force it on everyone. HAVEN cut communications to contain it. Reunite the family by this chapter.",
+      "source_clause": "Scientists explain that a military adaptation of GENESIS links minds and the Ascended intend to force it on everyone. HAVEN cut communications to contain it. The family remains missing; no reunion occurs before the immediate M21 rescue in 2049.",
       "classification": "narrative",
       "parents": [
         "DS-CAMPAIGN-004",
@@ -9612,7 +9612,7 @@
       "actor": "Player as Jack Mercer",
       "trigger": "2045 · Explain the isolation",
       "preconditions": "Campaign reaches 2045 with the appropriate discovery and aid history.",
-      "behavior": "Scientists explain that a military adaptation of GENESIS links minds and the Ascended intend to force it on everyone. HAVEN cut communications to contain it. Reunite the family by this chapter.",
+      "behavior": "Scientists explain that a military adaptation of GENESIS links minds and the Ascended intend to force it on everyone. HAVEN cut communications to contain it. The family remains missing; no reunion occurs before the immediate M21 rescue in 2049.",
       "prohibited": "No future reveals, undiscovered locations or credit for skipped actions.",
       "edge_cases": "Repeat interaction, interrupted objective, skipped optional aid and checkpoint reload.",
       "persistence": "Restore chapter, discovered places, family clues, assistance flags, repairs and earned dialogue without duplication.",
@@ -9620,7 +9620,7 @@
       "milestone": "M4",
       "epic": "Humanity and rebuilding",
       "feature": "Explain the isolation",
-      "acceptance": "Keep the grid failure and individual disappearances distinct from confirmed isolation. Show Dominion at distance only. No label, combat or ORIGIN explanation.",
+      "acceptance": "Keep the grid failure and individual disappearances distinct from confirmed isolation. Show Dominion at distance only. No label, combat or ORIGIN explanation. The relief officer betrayal remains M13, definitive Ascended recognition M16 and formal HAVEN alliance M18; no reunion in 2045.",
       "status": "blocked",
       "blocker": "Campaign scenes and narrative playtest pending. Verify save paths, reveal order and physical iPhone readability before acceptance.",
       "assignment": {
@@ -9634,7 +9634,7 @@
       "test": {
         "id": "TEST-DS-REFUGE-07",
         "method": "Blind narrative walkthrough with checkpoint comparisons",
-        "expected": "Keep the grid failure and individual disappearances distinct from confirmed isolation. Show Dominion at distance only. No label, combat or ORIGIN explanation.",
+        "expected": "Keep the grid failure and individual disappearances distinct from confirmed isolation. Show Dominion at distance only. No label, combat or ORIGIN explanation. The relief officer betrayal remains M13, definitive Ascended recognition M16 and formal HAVEN alliance M18; no reunion in 2045.",
         "state": "draft"
       },
       "evidence": []
@@ -9642,7 +9642,7 @@
     {
       "id": "DS-REFUGE-08",
       "source": "DS-REFUGE",
-      "source_clause": "Before reunion restore Hawthorne Dam in M19 (2048); exact mission details pending. After reunion offer a reason to return and improve protection. Show residents operating a clinic, growing food and teaching repairs.",
+      "source_clause": "Before reunion restore Hawthorne Dam in M19 (August 2048). After the 2049 reunion the two approved quiet preparation objectives are medical/distribution readiness and reconnaissance. Show residents operating a clinic, growing food and teaching repairs; distinguish optional aid from essential progression.",
       "classification": "narrative",
       "parents": [
         "DS-CAMPAIGN-005",
@@ -9652,7 +9652,7 @@
       "actor": "Player as Jack Mercer",
       "trigger": "2047 community evolution; M19 dam restoration in 2048; post-reunion return",
       "preconditions": "Appropriate discovery and aid history; dam restoration requires M19; post-reunion return requires reunion.",
-      "behavior": "Before reunion restore Hawthorne Dam in M19 (2048); exact mission details pending. After reunion offer a reason to return and improve protection. Show residents operating a clinic, growing food and teaching repairs.",
+      "behavior": "Before reunion restore Hawthorne Dam in M19 (August 2048). After the 2049 reunion the two approved quiet preparation objectives are medical/distribution readiness and reconnaissance. Show residents operating a clinic, growing food and teaching repairs; distinguish optional aid from essential progression.",
       "prohibited": "No future reveals, undiscovered locations or credit for skipped actions.",
       "edge_cases": "Repeat interaction, interrupted objective, skipped optional aid and checkpoint reload.",
       "persistence": "Restore chapter, discovered places, family clues, assistance flags, repairs and earned dialogue without duplication.",
@@ -9660,7 +9660,7 @@
       "milestone": "M3",
       "epic": "Humanity and rebuilding",
       "feature": "Rebuild the valley",
-      "acceptance": "Compare 2043, 2045 and 2047 visits. Preserve depot landmarks, distinguish community growth from earned upgrades, show the effect on residents and persist defenses.",
+      "acceptance": "Compare 2043, 2045 and 2047 visits. Preserve depot landmarks, distinguish community growth from earned upgrades, show the effect on residents and persist defenses. Confirm dam restoration before M20, and preparation after M21 reunion.",
       "status": "blocked",
       "blocker": "Campaign scenes and narrative playtest pending. Verify save paths, reveal order and physical iPhone readability before acceptance.",
       "assignment": {
@@ -9674,7 +9674,7 @@
       "test": {
         "id": "TEST-DS-REFUGE-08",
         "method": "Blind narrative walkthrough with checkpoint comparisons",
-        "expected": "Compare 2043, 2045 and 2047 visits. Preserve depot landmarks, distinguish community growth from earned upgrades, show the effect on residents and persist defenses.",
+        "expected": "Compare 2043, 2045 and 2047 visits. Preserve depot landmarks, distinguish community growth from earned upgrades, show the effect on residents and persist defenses. Confirm dam restoration before M20, and preparation after M21 reunion.",
         "state": "draft"
       },
       "evidence": []
@@ -9682,7 +9682,7 @@
     {
       "id": "DS-REFUGE-09",
       "source": "DS-REFUGE",
-      "source_clause": "Reveal Claire’s ORIGIN work in chapter five. Explain that breaking the link can restore choice without losing medical benefits. Dominion blocks access to Site Zero.",
+      "source_clause": "After the 2049 reunion reveal Claire’s unfinished ORIGIN work. Breaking the link can restore choice without losing GENESIS medical benefits. Voss is restrained alive at the facility before the reunion; Site Zero contains the compatible equipment needed to finish ORIGIN. Close Dominion observation with Emma precedes the direct battle that permits Site Zero access.",
       "classification": "narrative",
       "parents": [
         "DS-CAMPAIGN-006",
@@ -9691,7 +9691,7 @@
       "actor": "Player as Jack Mercer",
       "trigger": "Post-reunion · Give the fight a purpose",
       "preconditions": "Family reunion completed; ORIGIN and Site Zero prerequisites revealed in approved order.",
-      "behavior": "Reveal Claire’s ORIGIN work in chapter five. Explain that breaking the link can restore choice without losing medical benefits. Dominion blocks access to Site Zero.",
+      "behavior": "After the 2049 reunion reveal Claire’s unfinished ORIGIN work. Breaking the link can restore choice without losing GENESIS medical benefits. Voss is restrained alive at the facility before the reunion; Site Zero contains the compatible equipment needed to finish ORIGIN. Close Dominion observation with Emma precedes the direct battle that permits Site Zero access.",
       "prohibited": "No future reveals, undiscovered locations or credit for skipped actions.",
       "edge_cases": "Repeat interaction, interrupted objective, skipped optional aid and checkpoint reload.",
       "persistence": "Restore chapter, discovered places, family clues, assistance flags, repairs and earned dialogue without duplication.",
@@ -9699,7 +9699,7 @@
       "milestone": "M5",
       "epic": "Humanity and rebuilding",
       "feature": "Give the fight a purpose",
-      "acceptance": "Before combat players can name whom the research could help, why the Ascended want it destroyed and why Jack must get through. Preserve Voss as the final antagonist.",
+      "acceptance": "Before direct Dominion combat players can explain whom ORIGIN could help, why the Ascended oppose it and why Jack must reach Site Zero. Verify the prior reunion, Voss restrained alive, unfinished ORIGIN, preparation and reconnaissance in order; reject a later Voss boss or premature Site Zero entry.",
       "status": "blocked",
       "blocker": "Campaign scenes and narrative playtest pending. Verify save paths, reveal order and physical iPhone readability before acceptance.",
       "assignment": {
@@ -9713,7 +9713,7 @@
       "test": {
         "id": "TEST-DS-REFUGE-09",
         "method": "Blind narrative walkthrough with checkpoint comparisons",
-        "expected": "Before combat players can name whom the research could help, why the Ascended want it destroyed and why Jack must get through. Preserve Voss as the final antagonist.",
+        "expected": "Before direct Dominion combat players can explain whom ORIGIN could help, why the Ascended oppose it and why Jack must reach Site Zero. Verify the prior reunion, Voss restrained alive, unfinished ORIGIN, preparation and reconnaissance in order; reject a later Voss boss or premature Site Zero entry.",
         "state": "draft"
       },
       "evidence": []
@@ -9721,7 +9721,7 @@
     {
       "id": "DS-REFUGE-10",
       "source": "DS-REFUGE",
-      "source_clause": "Show a thriving Refuge. Voss offers peace at the cost of choice. Defend ORIGIN alongside HAVEN and transmit the research to other communities.",
+      "source_clause": "Show a thriving Refuge. After Dominion and the Site Zero revelation, Claire completes ORIGIN during the final finite defense; HAVEN intervenes at the designated point. Confirm local all-clear and make treatment and distribution available through voluntary care, not compulsory assimilation or an instantaneous global cure.",
       "classification": "narrative",
       "parents": [
         "DS-CAMPAIGN-007",
@@ -9730,7 +9730,7 @@
       "actor": "Player as Jack Mercer",
       "trigger": "Final defense · Defend freedom together",
       "preconditions": "Dominion defeated and Site Zero accessed; Claire begins ORIGIN completion.",
-      "behavior": "Show a thriving Refuge. Voss offers peace at the cost of choice. Defend ORIGIN alongside HAVEN and transmit the research to other communities.",
+      "behavior": "Show a thriving Refuge. After Dominion and the Site Zero revelation, Claire completes ORIGIN during the final finite defense; HAVEN intervenes at the designated point. Confirm local all-clear and make treatment and distribution available through voluntary care, not compulsory assimilation or an instantaneous global cure.",
       "prohibited": "No future reveals, undiscovered locations or credit for skipped actions.",
       "edge_cases": "Repeat interaction, interrupted objective, skipped optional aid and checkpoint reload.",
       "persistence": "Restore chapter, discovered places, family clues, assistance flags, repairs and earned dialogue without duplication.",
@@ -9738,7 +9738,7 @@
       "milestone": "M6",
       "epic": "Humanity and rebuilding",
       "feature": "Defend freedom together",
-      "acceptance": "Show the alliance in action and confirm transmission. Keep recovery gradual and leave individual choices intact.",
+      "acceptance": "Show the alliance in action, Claire completing ORIGIN, the designated HAVEN intervention and local all-clear. Keep recovery gradual, medical benefits and individual choices intact; do not re-stage Voss as a final combatant or treat mere transmission as recovery.",
       "status": "blocked",
       "blocker": "Campaign scenes and narrative playtest pending. Verify save paths, reveal order and physical iPhone readability before acceptance.",
       "assignment": {
@@ -9753,7 +9753,7 @@
       "test": {
         "id": "TEST-DS-REFUGE-10",
         "method": "Blind narrative walkthrough with checkpoint comparisons",
-        "expected": "Show the alliance in action and confirm transmission. Keep recovery gradual and leave individual choices intact.",
+        "expected": "Show the alliance in action, Claire completing ORIGIN, the designated HAVEN intervention and local all-clear. Keep recovery gradual, medical benefits and individual choices intact; do not re-stage Voss as a final combatant or treat mere transmission as recovery.",
         "state": "draft"
       },
       "evidence": []
@@ -9761,7 +9761,7 @@
     {
       "id": "DS-REFUGE-11",
       "source": "DS-REFUGE",
-      "source_clause": "Return to the depot for the final radio message. An older resident now welcomes a displaced family. Echo Emma’s breakfast and show people still rebuilding.",
+      "source_clause": "During the 2050–2053 recovery, show Refuge rebuilding and restored individuals with personal choice. Preserve Refuge breakfast before the Mercer home porch ending, two taps and the light holding. An older resident welcoming a displaced family remains a community beat, not a substitute finale.",
       "classification": "narrative",
       "parents": [
         "DS-CAMPAIGN-008",
@@ -9771,7 +9771,7 @@
       "actor": "Player as Jack Mercer",
       "trigger": "Recovery · Make room at the table",
       "preconditions": "Final defense completed, local all-clear confirmed and recovery transition justified.",
-      "behavior": "Return to the depot for the final radio message. An older resident now welcomes a displaced family. Echo Emma’s breakfast and show people still rebuilding.",
+      "behavior": "During the 2050–2053 recovery, show Refuge rebuilding and restored individuals with personal choice. Preserve Refuge breakfast before the Mercer home porch ending, two taps and the light holding. An older resident welcoming a displaced family remains a community beat, not a substitute finale.",
       "prohibited": "No future reveals, undiscovered locations or credit for skipped actions.",
       "edge_cases": "Repeat interaction, interrupted objective, skipped optional aid and checkpoint reload.",
       "persistence": "Restore chapter, discovered places, family clues, assistance flags, repairs and earned dialogue without duplication.",
@@ -9779,7 +9779,7 @@
       "milestone": "M6",
       "epic": "Humanity and rebuilding",
       "feature": "Make room at the table",
-      "acceptance": "Compare aided, skipped and restored saves. Recognize the child only when previously met. Players can describe how people learned to help one another beyond Jack’s intervention.",
+      "acceptance": "Compare aided, skipped and restored saves. Recognize the child only when previously met. Players can describe how people learned to help one another beyond Jack’s intervention. Verify gradual recovery, breakfast then porch, not a depot radio message as the ending.",
       "status": "blocked",
       "blocker": "Campaign scenes and narrative playtest pending. Verify save paths, reveal order and physical iPhone readability before acceptance.",
       "assignment": {
@@ -9794,7 +9794,7 @@
       "test": {
         "id": "TEST-DS-REFUGE-11",
         "method": "Blind narrative walkthrough with checkpoint comparisons",
-        "expected": "Compare aided, skipped and restored saves. Recognize the child only when previously met. Players can describe how people learned to help one another beyond Jack’s intervention.",
+        "expected": "Compare aided, skipped and restored saves. Recognize the child only when previously met. Players can describe how people learned to help one another beyond Jack’s intervention. Verify gradual recovery, breakfast then porch, not a depot radio message as the ending.",
         "state": "draft"
       },
       "evidence": []

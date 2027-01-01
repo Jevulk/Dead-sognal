@@ -26,3 +26,6 @@ jobs:
         run: python development/validate_atlas_sync.py
       - name: Validate requirements
         run: python development/validate_requirements.py
+
+      - name: Validate original narrative evidence and chronology
+        run: python development/validate_storyline_continuity.py

@@ -588,8 +588,8 @@
       "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#DS-REFUGE-07",
       "code_target": "index.html",
       "milestone": "M4",
-      "action": "Scientists explain that a military adaptation of GENESIS links minds and the Ascended intend to force it on everyone. HAVEN cut communications to contain it. Reunite the family by this chapter.",
-      "acceptance": "Keep the grid failure and individual disappearances distinct from confirmed isolation. Show Dominion at distance only. No label, combat or ORIGIN explanation.",
+      "action": "Scientists explain that a military adaptation of GENESIS links minds and the Ascended intend to force it on everyone. HAVEN cut communications to contain it. The family remains missing; no reunion occurs before the immediate M21 rescue in 2049.",
+      "acceptance": "Keep the grid failure and individual disappearances distinct from confirmed isolation. Show Dominion at distance only. No label, combat or ORIGIN explanation. The relief officer betrayal remains M13, definitive Ascended recognition M16 and formal HAVEN alliance M18; no reunion in 2045.",
       "coverage": "Planned campaign work. No gameplay verification yet."
     },
     {
@@ -606,13 +606,13 @@
       "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#DS-REFUGE-08",
       "code_target": "index.html",
       "milestone": "M3",
-      "action": "After reunion offer a reason to return. Restore Mercer Dam and improve protection. Show residents operating a clinic, growing food and teaching repairs.",
-      "acceptance": "Compare 2043, 2045 and 2047 visits. Preserve depot landmarks, distinguish community growth from earned upgrades, show the effect on residents and persist defenses.",
+      "action": "Before reunion restore Hawthorne Dam in M19 (August 2048). After the 2049 reunion the two approved quiet preparation objectives are medical/distribution readiness and reconnaissance. Show residents operating a clinic, growing food and teaching repairs; distinguish optional aid from essential progression.",
+      "acceptance": "Compare 2043, 2045 and 2047 visits. Preserve depot landmarks, distinguish community growth from earned upgrades, show the effect on residents and persist defenses. Confirm dam restoration before M20, and preparation after M21 reunion.",
       "coverage": "Planned campaign work. No gameplay verification yet."
     },
     {
       "id": "ENG-DS-REFUGE-09",
-      "title": "2050 · Give the fight a purpose",
+      "title": "2049 · Give the fight a purpose",
       "track": "A",
       "priority": "P2",
       "status": "planned",
@@ -624,13 +624,13 @@
       "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#DS-REFUGE-09",
       "code_target": "index.html",
       "milestone": "M5",
-      "action": "Reveal Claire’s ORIGIN work in chapter five. Explain that breaking the link can restore choice without losing medical benefits. Dominion blocks access to Site Zero.",
-      "acceptance": "Before combat players can name whom the research could help, why the Ascended want it destroyed and why Jack must get through. Preserve Voss as the final antagonist.",
+      "action": "After the 2049 reunion reveal Claire’s unfinished ORIGIN work. Breaking the link can restore choice without losing GENESIS medical benefits. Voss is restrained alive at the facility before the reunion; Site Zero contains the compatible equipment needed to finish ORIGIN. Close Dominion observation with Emma precedes the direct battle that permits Site Zero access.",
+      "acceptance": "Before direct Dominion combat players can explain whom ORIGIN could help, why the Ascended oppose it and why Jack must reach Site Zero. Verify the prior reunion, Voss restrained alive, unfinished ORIGIN, preparation and reconnaissance in order; reject a later Voss boss or premature Site Zero entry.",
       "coverage": "Planned campaign work. No gameplay verification yet."
     },
     {
       "id": "ENG-DS-REFUGE-10",
-      "title": "2052 · Defend freedom together",
+      "title": "2049 · Defend freedom together",
       "track": "A",
       "priority": "P2",
       "status": "planned",
@@ -643,13 +643,13 @@
       "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#DS-REFUGE-10",
       "code_target": "index.html",
       "milestone": "M6",
-      "action": "Show a thriving Refuge. Voss offers peace at the cost of choice. Defend ORIGIN alongside HAVEN and transmit the research to other communities.",
-      "acceptance": "Show the alliance in action and confirm transmission. Keep recovery gradual and leave individual choices intact.",
+      "action": "Show a thriving Refuge. After Dominion and the Site Zero revelation, Claire completes ORIGIN during the final finite defense; HAVEN intervenes at the designated point. Confirm local all-clear and make treatment and distribution available through voluntary care, not compulsory assimilation or an instantaneous global cure.",
+      "acceptance": "Show the alliance in action, Claire completing ORIGIN, the designated HAVEN intervention and local all-clear. Keep recovery gradual, medical benefits and individual choices intact; do not re-stage Voss as a final combatant or treat mere transmission as recovery.",
       "coverage": "Planned campaign work. No gameplay verification yet."
     },
     {
       "id": "ENG-DS-REFUGE-11",
-      "title": "2053 · Make room at the table",
+      "title": "2050–2053 · Make room at the table",
       "track": "A",
       "priority": "P2",
       "status": "planned",
@@ -662,8 +662,8 @@
       "source": "development/MASTER_DESIGN_V4_SUPPLEMENT.md#DS-REFUGE-11",
       "code_target": "index.html",
       "milestone": "M6",
-      "action": "Return to the depot for the final radio message. An older resident now welcomes a displaced family. Echo Emma’s breakfast and show people still rebuilding.",
-      "acceptance": "Compare aided, skipped and restored saves. Recognize the child only when previously met. Players can describe how people learned to help one another beyond Jack’s intervention.",
+      "action": "During the 2050–2053 recovery, show Refuge rebuilding and restored individuals with personal choice. Preserve Refuge breakfast before the Mercer home porch ending, two taps and the light holding. An older resident welcoming a displaced family remains a community beat, not a substitute finale.",
+      "acceptance": "Compare aided, skipped and restored saves. Recognize the child only when previously met. Players can describe how people learned to help one another beyond Jack’s intervention. Verify gradual recovery, breakfast then porch, not a depot radio message as the ending.",
       "coverage": "Planned campaign work. No gameplay verification yet."
     },
     {

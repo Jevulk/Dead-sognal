@@ -3014,5 +3014,33 @@
       "browser": "updated mobile spec syntax checked; independent local Chromium launch unavailable (missing executable); new remote mobile gate pending"
     },
     "scope": "Tack contact order, supported lift, compare/rotate, return, reinsert and release; tracing supported paper. Contact schematic and phase-driven emotional labels; alternating draft negative feedback and local device voice debounce. Async controls locked before contact sequence ends, no partial deduction on reload; reduced-motion mode runs ordered steps immediately. No new art/geography/graph/season, actual hand mesh or facial animation, final recording, production evidence or M21 gameplay. Existing M19 and R34 state preserved. No expenditure."
+  },
+  "campaignStorylineReconciliationR37": {
+    "reference": "mission_continuity.json#storylineReconciliationR37",
+    "report": "development/STORYLINE_RECONCILIATION_R37.md",
+    "status": "source reconciliation recorded; artifact verification pending; gate open",
+    "affected": [
+      "master",
+      "storyline",
+      "mission requirements",
+      "objective graph review continuation",
+      "engineering backlog",
+      "acceptance",
+      "Command Center source snapshot",
+      "semantic queue"
+    ],
+    "unchanged": [
+      "atlas artwork and coordinates",
+      "player map geometry",
+      "approved dialogue",
+      "sponsorship",
+      "marketing imagery"
+    ],
+    "open": [
+      "Original approval for Claire's exact concealment and physical delivery/playback medium",
+      "Exact transport identification, records, custody and opportunity",
+      "Final sabotage mechanism, roster, choreography, dialogue, scene staging, facility identity and geography",
+      "Exact M20/M21 scene dates and later mission numbering; human playtest, real device, rendered map and publication verification"
+    ]
   }
 }

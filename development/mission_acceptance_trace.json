@@ -2097,5 +2097,29 @@
       "browser": "updated mobile spec syntax checked; independent local Chromium launch unavailable (missing executable); new remote mobile gate pending"
     },
     "scope": "Tack contact order, supported lift, compare/rotate, return, reinsert and release; tracing supported paper. Contact schematic and phase-driven emotional labels; alternating draft negative feedback and local device voice debounce. Async controls locked before contact sequence ends, no partial deduction on reload; reduced-motion mode runs ordered steps immediately. No new art/geography/graph/season, actual hand mesh or facial animation, final recording, production evidence or M21 gameplay. Existing M19 and R34 state preserved. No expenditure."
+  },
+  "campaign_storyline_reconciliation_r37": {
+    "reference": "mission_continuity.json#storylineReconciliationR37",
+    "requirements": [
+      "DS-REFUGE-07",
+      "DS-REFUGE-08",
+      "DS-REFUGE-09",
+      "DS-REFUGE-10",
+      "DS-REFUGE-11",
+      "DS-CAMPAIGN-006",
+      "DS-CAMPAIGN-007",
+      "DS-CAMPAIGN-008",
+      "DS-CAMPAIGN-009"
+    ],
+    "test": "development/validate_storyline_continuity.py",
+    "status": "source-level regression only; no production acceptance",
+    "gates": [
+      "Distinct transport and video evidence and acquisition",
+      "Forced-procedure attack motive and unintentional reversal",
+      "Only wall unlocks M21",
+      "Voss restrained alive pre-reunion; finale and recovery sequence",
+      "No premature map marker or geography mutation",
+      "No promotion of historical proposal to canon"
+    ]
   }
 }

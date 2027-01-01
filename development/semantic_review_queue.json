@@ -1,5 +1,5 @@
 {
-  "registryBlob": "d0f284c2a588159195e4d32e51a684fffc0bcc5a",
+  "registryBlob": "6ad219179329ce3e9e0d0056da42ca52e7298aa5",
   "scope": "589 inventory rows; batch 11 specifies 24 late mission/strategic records (9 new, 15 existing); semantic closure pending; M19 R6 adds 4 blocked design requirements.; M19 R7 adds 2 blocked objective/puzzle requirements.",
   "policy": "Triage only; no semantic approval or engineering readiness inferred. Existing approval contradictions and omissions block creative closure; future decomposition does not.",
   "items": [
@@ -287,38 +287,38 @@
       "reviewLane": "legacy_clause_semantic_review",
       "canonDisposition": "correction_committed_pending_verification",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
-      "reviewNote": "Corrected in current registry; historical provenance and downstream verification remain open."
+      "reviewedAgainst": "R37 recovery of approved master PDF v5 and Story Locks B127–128; later owner chronology and M20 evidence clarification",
+      "reviewNote": "Corrected active clause; downstream scene, rendered and production acceptance remain open."
     },
     {
       "id": "DS-CAMPAIGN-007",
       "source": "DS-CAMPAIGN",
       "priority": "P0",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "canonDisposition": "correction_committed_pending_verification",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
-      "reviewNote": "Initial clause review only; historical provenance and downstream verification remain open."
+      "reviewedAgainst": "R37 recovery of approved master PDF v5 and Story Locks B127–128; later owner chronology and M20 evidence clarification",
+      "reviewNote": "Corrected active clause; downstream scene, rendered and production acceptance remain open."
     },
     {
       "id": "DS-CAMPAIGN-008",
       "source": "DS-CAMPAIGN",
       "priority": "P0",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "canonDisposition": "correction_committed_pending_verification",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
-      "reviewNote": "Initial clause review only; historical provenance and downstream verification remain open."
+      "reviewedAgainst": "R37 recovery of approved master PDF v5 and Story Locks B127–128; later owner chronology and M20 evidence clarification",
+      "reviewNote": "Corrected active clause; downstream scene, rendered and production acceptance remain open."
     },
     {
       "id": "DS-CAMPAIGN-009",
       "source": "DS-CAMPAIGN",
       "priority": "P0",
       "reviewLane": "legacy_clause_semantic_review",
-      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "canonDisposition": "correction_committed_pending_verification",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewedAgainst": "Recovered mission continuity and approved faction persistence baseline; exact historical provenance not independently authenticated in this pass",
-      "reviewNote": "Initial clause review only; historical provenance and downstream verification remain open."
+      "reviewedAgainst": "R37 recovery of approved master PDF v5 and Story Locks B127–128; later owner chronology and M20 evidence clarification",
+      "reviewNote": "Corrected active clause; downstream scene, rendered and production acceptance remain open."
     },
     {
       "id": "DS-CAMPAIGN-010",
@@ -4549,45 +4549,50 @@
       "source": "DS-REFUGE",
       "priority": "P0",
       "reviewLane": "previously_separate_specialist_review",
-      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "canonDisposition": "correction_committed_pending_verification",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Exact master clause and behavior match checked; proposal qualifiers preserved. DS-REFUGE reveal timing and DS-AUDIO-04 optional sighting require downstream scene verification; no semantic closure claimed."
+      "reviewNote": "Corrected active clause; downstream scene, rendered and production acceptance remain open.",
+      "reviewedAgainst": "R37 recovery of approved master PDF v5 and Story Locks B127–128; later owner chronology and M20 evidence clarification"
     },
     {
       "id": "DS-REFUGE-08",
       "source": "DS-REFUGE",
       "priority": "P0",
       "reviewLane": "previously_separate_specialist_review",
-      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "canonDisposition": "correction_committed_pending_verification",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Exact master clause and behavior match checked; proposal qualifiers preserved. DS-REFUGE reveal timing and DS-AUDIO-04 optional sighting require downstream scene verification; no semantic closure claimed."
+      "reviewNote": "Corrected active clause; downstream scene, rendered and production acceptance remain open.",
+      "reviewedAgainst": "R37 recovery of approved master PDF v5 and Story Locks B127–128; later owner chronology and M20 evidence clarification"
     },
     {
       "id": "DS-REFUGE-09",
       "source": "DS-REFUGE",
       "priority": "P0",
       "reviewLane": "previously_separate_specialist_review",
-      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "canonDisposition": "correction_committed_pending_verification",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Exact master clause and behavior match checked; proposal qualifiers preserved. DS-REFUGE reveal timing and DS-AUDIO-04 optional sighting require downstream scene verification; no semantic closure claimed."
+      "reviewNote": "Corrected active clause; downstream scene, rendered and production acceptance remain open.",
+      "reviewedAgainst": "R37 recovery of approved master PDF v5 and Story Locks B127–128; later owner chronology and M20 evidence clarification"
     },
     {
       "id": "DS-REFUGE-10",
       "source": "DS-REFUGE",
       "priority": "P0",
       "reviewLane": "previously_separate_specialist_review",
-      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "canonDisposition": "correction_committed_pending_verification",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Exact master clause and behavior match checked; proposal qualifiers preserved. DS-REFUGE reveal timing and DS-AUDIO-04 optional sighting require downstream scene verification; no semantic closure claimed."
+      "reviewNote": "Corrected active clause; downstream scene, rendered and production acceptance remain open.",
+      "reviewedAgainst": "R37 recovery of approved master PDF v5 and Story Locks B127–128; later owner chronology and M20 evidence clarification"
     },
     {
       "id": "DS-REFUGE-11",
       "source": "DS-REFUGE",
       "priority": "P0",
       "reviewLane": "previously_separate_specialist_review",
-      "canonDisposition": "no_conflict_identified_in_initial_clause_review",
+      "canonDisposition": "correction_committed_pending_verification",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Exact master clause and behavior match checked; proposal qualifiers preserved. DS-REFUGE reveal timing and DS-AUDIO-04 optional sighting require downstream scene verification; no semantic closure claimed."
+      "reviewNote": "Corrected active clause; downstream scene, rendered and production acceptance remain open.",
+      "reviewedAgainst": "R37 recovery of approved master PDF v5 and Story Locks B127–128; later owner chronology and M20 evidence clarification"
     },
     {
       "id": "DS-AUDIO-01",
