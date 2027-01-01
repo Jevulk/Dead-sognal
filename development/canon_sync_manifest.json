@@ -130,6 +130,11 @@
         "cinematicPipelineV1": {
           "source": "sponsorship/cinematic/pipeline/v1/technical-evidence.json",
           "status": "approved workflow; provisional technical test pass; full closure open"
+        },
+        "r38SourceReview": {
+          "source": "MASTER_DESIGN_V4_SUPPLEMENT.md",
+          "result": "Current active source conflicts corrected; earlier PDF/story locks remain historical; full PDF restatement/decomposition open.",
+          "status": "reviewed at applicable source level; closure pending"
         }
       }
     },
@@ -291,6 +296,11 @@
         "cinematicPipelineV1": {
           "source": "sponsorship/cinematic/pipeline/v1/technical-evidence.json",
           "status": "approved workflow; provisional technical test pass; full closure open"
+        },
+        "r38SourceReview": {
+          "source": "source_crosswalk_r38.json",
+          "result": "606 mapped, zero unmapped; 15 priority baseline rows checked; original approval authentication and production readiness open.",
+          "status": "reviewed at applicable source level; closure pending"
         }
       }
     },
@@ -375,6 +385,11 @@
             "M01-I08"
           ],
           "all_campaign_acceptance_unexecuted": true
+        },
+        "r38SourceReview": {
+          "source": "mission_continuity.json#storylineReconciliationR37",
+          "result": "Corrected active evidence and ending timing, all mission spine and knowledge gates; technical delivery exactness open.",
+          "status": "reviewed at applicable source level; closure pending"
         }
       }
     },
@@ -443,6 +458,11 @@
             "M01-I08"
           ],
           "all_campaign_acceptance_unexecuted": true
+        },
+        "r38SourceReview": {
+          "source": "mission_acceptance_trace.json",
+          "result": "Eight late-story negative acceptance requirements; exact scene boundaries and authored runtime remain open.",
+          "status": "reviewed at applicable source level; closure pending"
         }
       }
     },
@@ -486,6 +506,11 @@
         "m19R22q": {
           "source": "development/M19_ACCEPTANCE_RECONCILIATION_R22Q.md",
           "status": "exact CSV hint parity corrected in active engine and latest generated prototype"
+        },
+        "r38SourceReview": {
+          "source": "dialogue_reconciled.csv",
+          "result": "Checked active scripted dialogue for stale dam/transport/finale terms; no new lines approved; missing exact source and M20–finale scripts pending.",
+          "status": "reviewed at applicable source level; closure pending"
         }
       }
     },
@@ -573,6 +598,11 @@
         "jackAnatomicalLeftHandV27": {
           "source": "sponsorship/cinematic/jack/anatomical-left-hand-v27/technical-evidence-v27.json",
           "status": "provisional rig proxy test pass, no photoreal or production acceptance"
+        },
+        "r38SourceReview": {
+          "source": "ASSET_CANON_REGISTER.md",
+          "result": "Age, identity and era wardrobe context corrected; asset-to-scene production mapping and visual model verification open.",
+          "status": "reviewed at applicable source level; closure pending"
         }
       }
     },
@@ -672,6 +702,11 @@
         "m19R22q": {
           "source": "development/M19_ACCEPTANCE_RECONCILIATION_R22Q.md",
           "status": "unchanged master geography, isolated ring parity; production rendered chronology/overlay still open"
+        },
+        "r38SourceReview": {
+          "source": "ashford_geography.json",
+          "result": "Original geometry/art/coordinates intentionally unchanged; full physical world and rendered parity open.",
+          "status": "reviewed at applicable source level; closure pending"
         }
       }
     },
@@ -771,6 +806,11 @@
         "m19R22q": {
           "source": "development/M19_ACCEPTANCE_RECONCILIATION_R22Q.md",
           "status": "unchanged master geography, isolated ring parity; production rendered chronology/overlay still open"
+        },
+        "r38SourceReview": {
+          "source": "ashford_geography.json",
+          "result": "No geography change; prior M20 wall knowledge gate preserved; physical device and production rendered parity open.",
+          "status": "reviewed at applicable source level; closure pending"
         }
       }
     },
@@ -859,6 +899,11 @@
           "landscape_depot_ms": 896,
           "portrait_depot_ms": 882,
           "android_depot_ms": 945
+        },
+        "r38SourceReview": {
+          "source": "requirements.json#DS-PLAY-01",
+          "result": "Baseline HUD fade conflict and engineering free-roam acceptance reconciled; runtime event producers and physical acceptance open.",
+          "status": "reviewed at applicable source level; closure pending"
         }
       }
     },
@@ -976,6 +1021,11 @@
         "cinematicPipelineV1": {
           "source": "sponsorship/cinematic/pipeline/v1/technical-evidence.json",
           "status": "approved workflow; provisional technical test pass; full closure open"
+        },
+        "r38SourceReview": {
+          "source": "ASSET_CANON_REGISTER.md",
+          "result": "Era-specific references and later Dominion audio timing synchronized at source; exact approved art/audio inventory and human quality open.",
+          "status": "reviewed at applicable source level; closure pending"
         }
       }
     },
@@ -1105,6 +1155,11 @@
         "cinematicPipelineV1": {
           "source": "sponsorship/cinematic/pipeline/v1/technical-evidence.json",
           "status": "approved workflow; provisional technical test pass; full closure open"
+        },
+        "r38SourceReview": {
+          "source": "../sponsorship/CREATIVE_LOCK.md",
+          "result": "Existing instruction already preserves seven years and flexible recovery; no new spoilers, marketing assets or claims. Historical Library documents not rewritten.",
+          "status": "reviewed at applicable source level; closure pending"
         }
       }
     },
@@ -1239,6 +1294,11 @@
         "cinematicPipelineV1": {
           "source": "sponsorship/cinematic/pipeline/v1/technical-evidence.json",
           "status": "approved workflow; provisional technical test pass; full closure open"
+        },
+        "r38SourceReview": {
+          "source": "../sponsorship/CREATIVE_LOCK.md",
+          "result": "Workstream and creative lock preserved; site/asset review and separate sponsorship decisions remain open.",
+          "status": "reviewed at applicable source level; closure pending"
         }
       }
     },
@@ -1421,6 +1481,11 @@
         "cinematicPipelineV1": {
           "source": "sponsorship/cinematic/pipeline/v1/technical-evidence.json",
           "status": "approved workflow; provisional technical test pass; full closure open"
+        },
+        "r38SourceReview": {
+          "source": "program_backlog.json",
+          "result": "Stale acceptance/action/terminology corrected; eight blocked assignments added; no executable readiness promotion.",
+          "status": "reviewed at applicable source level; closure pending"
         }
       }
     },
@@ -1616,6 +1681,11 @@
         "cinematicPipelineV1": {
           "source": "sponsorship/cinematic/pipeline/v1/technical-evidence.json",
           "status": "approved workflow; provisional technical test pass; full closure open"
+        },
+        "r38SourceReview": {
+          "source": "validate_source_crosswalk.py",
+          "result": "New guard and updated storyline source regression; exact candidate CI and production acceptance independently tracked.",
+          "status": "reviewed at applicable source level; closure pending"
         }
       }
     },
@@ -1883,6 +1953,11 @@
         "m19R22q": {
           "source": "development/M19_ACCEPTANCE_RECONCILIATION_R22Q.md",
           "status": "snapshot refresh and private site publication distinct; prior artifact verified metadata"
+        },
+        "r38SourceReview": {
+          "source": "unified_command_center.html",
+          "result": "Generated four-tab source dashboard updated, published owner site remains independently unverified for current rendered data.",
+          "status": "reviewed at applicable source level; closure pending"
         }
       }
     }
@@ -2540,11 +2615,11 @@
         "clips": 29,
         "frames": 1039,
         "bones": 31,
-        "sourceMaxWristM": 0.000015292744555771518,
-        "sourceMaxGripM": 0.000024909303733823318,
-        "sourceMaxSwitchPadM": 0.00004784413767418028,
+        "sourceMaxWristM": 1.5292744555771518e-05,
+        "sourceMaxGripM": 2.4909303733823318e-05,
+        "sourceMaxSwitchPadM": 4.784413767418028e-05,
         "sourceMinReachMarginM": 0.01722038697332251,
-        "componentQuantizationMaxM": 0.000049993705749429296,
+        "componentQuantizationMaxM": 4.9993705749429296e-05,
         "decodedFrameAssertions": 5226,
         "integratedAssertions": 24843,
         "nativeCanvasDistinctFrames": 5
@@ -3042,5 +3117,41 @@
       "Final sabotage mechanism, roster, choreography, dialogue, scene staging, facility identity and geography",
       "Exact M20/M21 scene dates and later mission numbering; human playtest, real device, rendered map and publication verification"
     ]
+  },
+  "campaignStorylineReconciliationR38": {
+    "reference": "development/STORYLINE_RECONCILIATION_R38.md",
+    "status": "source audit recorded; production and publication gate open",
+    "priorR37ExactHeadChecks": "All four push workflows passed at c5ecdc0bd1628afb61f5b3617f08e96ca2275de7",
+    "correctedRequirements": [
+      "DS-CAMPAIGN-008",
+      "DS-CAMPAIGN-009",
+      "DS-REFUGE-11",
+      "DS-EMOTION-03A-019",
+      "DS-SETTLEMENT-08-029",
+      "DS-HUMAN-02-001",
+      "DS-HUMAN-02-002",
+      "DS-HUMAN-02-004",
+      "DS-HUMAN-02-005",
+      "DS-HUMAN-02-006",
+      "DS-HUMAN-02-017",
+      "DS-HUMAN-02-018",
+      "DS-M19-REPAIR-01",
+      "DS-CANON-DELTA-05",
+      "DS-CHARACTER-05-015",
+      "DS-AUDIO-04",
+      "DS-PLAY-01",
+      "DS-STORY-M20-01",
+      "DS-STORY-M20-02",
+      "DS-STORY-M20-03",
+      "DS-STORY-M20-04",
+      "DS-STORY-M20-05",
+      "DS-STORY-M21-01",
+      "DS-STORY-FINALE-01",
+      "DS-STORY-FINALE-02"
+    ],
+    "sourceCrosswalk": "development/source_crosswalk_r38.json",
+    "finaleTiming": "historical planning reference, not re-locked; content-driven",
+    "baselinePriorityReviewed": 15,
+    "allArtifactCategoriesReviewed": 15
   }
 }

@@ -2436,11 +2436,13 @@
       "Refuge breakfast",
       "Mercer porch"
     ],
-    "dateBasis": "Continuous 2049 rescue and final defense; M20 spring working reference not locked, immediate M21 after actionable facility deduction; exact days pending. Gradual recovery 2050–2053 (B128 and master PDF v5).",
-    "recoveryYears": [
+    "dateBasis": "Continuous 2049 rescue and final defense; M20 spring working reference not locked, immediate M21 after actionable facility deduction; exact days pending. Gradual recovery follows local all-clear. B128 and master PDF v5 planned 2050–2053; later Dec 24 direction and Dec 26 audit leave exact interval open. No fixed post-reunion years or calendar filler.",
+    "recoveryYears": null,
+    "historicalRecoveryReferenceYears": [
       2050,
       2053
-    ]
+    ],
+    "recoveryDateStatus": "historical planning reference, not re-locked; content-driven"
   },
   "transitionPolicy": {
     "approval": "2026-12-24 explicit user approval",
@@ -3266,7 +3268,7 @@
     }
   },
   "storylineReconciliationR37": {
-    "status": "recorded source-backed reconciliation; production and gate closure pending",
+    "status": "R37 ledger corrected by R38; recorded source-backed reconciliation; production and gate closure pending",
     "source": "Historical approved Master Game Design PDF v5; Story Locks v1.23 B78, v1.24 B85/B87, v1.25 B92–95, v1.29 B127–128 and v1.37; later explicit owner approvals; M19_M20_TRANSITION_LOCK.md; M20_NARRATIVE_CLOSURE_REVIEW_R36.md (owner clarification).",
     "missionCoverage": [
       {
@@ -3422,8 +3424,8 @@
         "id": "E01",
         "stage": "M6–M7",
         "object": "Claire annex voice record and dispatch diversion",
-        "acquisition": "Earlier annex voice record via CPA radio and paper transport lead",
-        "knowledge": "Claire/Emma were at annex; no confirmed location/fate",
+        "acquisition": "Earlier annex 20:12 voice record via Jack’s CPA radio at dispatch in M7; independent paper diversion lead",
+        "knowledge": "Dated annex survival only; destination lost; no present family location/fate",
         "prohibited": "No later captivity video, live family contact or facility address",
         "source": "Master PDF v5; earlier story locks"
       },
@@ -3468,10 +3470,10 @@
         "id": "E06",
         "stage": "M20 post-ambush",
         "object": "Claire captivity video",
-        "acquisition": "Recorded/sent before battle; automatic playback after designated hostile machine reverses and fails",
+        "acquisition": "During Claire’s earlier machine interference she sends the separate video out (B93); predates the Refuge battle; independent of damaged-radio live range. Automatic playback after designated hostile machine reverses and fails.",
         "knowledge": "Dated survival, Voss program and new laboratory marking",
         "prohibited": "No live call, current condition guarantee, facility address or assumed storage/delivery path",
-        "source": "B93/B95/B127; owner 2027-01-01 clarification",
+        "source": "Story Lock v1.25 B93/B95; v1.29 B127; Dec 30 and Jan 1 owner clarification",
         "physicalDeliveryMedium": null,
         "concealmentMethod": null,
         "physicalRelationToTransportRecorder": null
@@ -3586,7 +3588,7 @@
       {
         "id": "recovery",
         "order": 13,
-        "outcome": "2050–2053 gradual voluntary clinical restoration and community recovery; Refuge breakfast, then Mercer porch two taps and light holds",
+        "outcome": "Gradual voluntary clinical restoration and community recovery after 2049 local all-clear, historical 2050–2053 reference not binding; Refuge breakfast, then Mercer porch two taps and light holds",
         "evidence": null,
         "guard": "No instantaneous global cure or depot radio ending",
         "implementation": "source-backed narrative review; production specification and acceptance pending"
@@ -3596,7 +3598,8 @@
       "Original approval for Claire's exact concealment and physical delivery/playback medium",
       "Exact transport identification, records, custody and opportunity",
       "Final sabotage mechanism, roster, choreography, dialogue, scene staging, facility identity and geography",
-      "Exact M20/M21 scene dates and later mission numbering; human playtest, real device, rendered map and publication verification"
+      "Exact M20/M21 scene dates and later mission numbering; human playtest, real device, rendered map and publication verification",
+      "Exact recovery interval and montage captions remain open (Dec 24 user direction, corroborated Dec 26 audit). Historical 2050–2053 is a reference, not a new approval."
     ],
     "invariant": "Family-first search, agency rather than collective coercion, community rebuilding and humane recovery; no new geographic locations or production approval."
   }

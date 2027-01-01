@@ -15,7 +15,8 @@
       "blocker": "Full semantic reconciliation and acceptance coverage pending; existing assignments are partial evidence only",
       "related_source_clauses": [
         "DS-TRACE-006",
-        "DS-SETTLEMENT-08-016"
+        "DS-SETTLEMENT-08-016",
+        "DS-ATLAS-02"
       ],
       "existing_assignment_candidates": [
         "shelter-map",
@@ -92,6 +93,15 @@
           }
         ],
         "blocker": "Inspect executable fixtures and implement missing cases before admission"
+      },
+      "r38SourceReview": {
+        "source": "DEAD_SIGNAL_Master_Game_Design.pdf v5",
+        "pagesChecked": [
+          9
+        ],
+        "comparison": "Undiscovered map areas blank; no question marks, hints, enemy icons or unknown totals.",
+        "controllingCurrentRequirement": "DS-ATLAS-02",
+        "status": "source reviewed; engineering readiness and acceptance remain open"
       }
     },
     {
@@ -106,7 +116,8 @@
       "blocker": "Full semantic reconciliation and acceptance coverage pending; existing assignments are partial evidence only",
       "related_source_clauses": [
         "DS-WORLD-007",
-        "DS-TRACE-006"
+        "DS-TRACE-006",
+        "DS-ATLAS-01"
       ],
       "existing_assignment_candidates": [
         "shelter-marker",
@@ -124,7 +135,16 @@
           "acceptance": "Discover landmark; verify map marker and persistence after recovery",
           "blocker": "Split compound behavior where necessary; confirm source, fixtures and executable test before admission"
         }
-      ]
+      ],
+      "r38SourceReview": {
+        "source": "DEAD_SIGNAL_Master_Game_Design.pdf v5",
+        "pagesChecked": [
+          9
+        ],
+        "comparison": "Physical worn paper map, discovered routes and landmarks; discovered information only.",
+        "controllingCurrentRequirement": "DS-ATLAS-01",
+        "status": "source reviewed; engineering readiness and acceptance remain open"
+      }
     },
     {
       "id": "BASE-TRV-01",
@@ -201,6 +221,15 @@
           "conclusion": "success",
           "scope": "Mobile browser quality gate; not current head or physical acceptance"
         }
+      },
+      "r38SourceReview": {
+        "source": "DEAD_SIGNAL_Master_Game_Design.pdf v5",
+        "pagesChecked": [
+          10
+        ],
+        "comparison": "Contextual ladders and believable surfaces; ascent/descent acceptance remains planned.",
+        "controllingCurrentRequirement": "DS-ANIMATION-06-003",
+        "status": "source reviewed; engineering readiness and acceptance remain open"
       }
     },
     {
@@ -213,7 +242,9 @@
       "assignment_id": "ENG-BASE-TRV-02",
       "test_id": "TEST-BASE-TRV-02",
       "blocker": "Full semantic reconciliation and acceptance coverage pending; existing assignments are partial evidence only",
-      "related_source_clauses": [],
+      "related_source_clauses": [
+        "DS-WORLD-16-SEASONAL-010"
+      ],
       "existing_assignment_candidates": [],
       "reconciliation": "no match in reviewed subset",
       "atomic_drafts": [
@@ -314,6 +345,15 @@
           "portrait_depot_ms": 882,
           "android_depot_ms": 945
         }
+      },
+      "r38SourceReview": {
+        "source": "DEAD_SIGNAL_Master_Game_Design.pdf v5",
+        "pagesChecked": [
+          10
+        ],
+        "comparison": "Natural obstacles and equipment gates instead of invisible walls.",
+        "controllingCurrentRequirement": "DS-WORLD-16-SEASONAL-010",
+        "status": "source reviewed; engineering readiness and acceptance remain open"
       }
     },
     {
@@ -328,7 +368,8 @@
       "blocker": "Full semantic reconciliation and acceptance coverage pending; existing assignments are partial evidence only",
       "related_source_clauses": [
         "DS-WORLD-007",
-        "DS-WORLD-013"
+        "DS-WORLD-013",
+        "CP-05"
       ],
       "existing_assignment_candidates": [
         "shelter-recovery"
@@ -345,7 +386,17 @@
           "acceptance": "Repair route, recover and advance world state; route remains repaired",
           "blocker": "Split compound behavior where necessary; confirm source, fixtures and executable test before admission"
         }
-      ]
+      ],
+      "r38SourceReview": {
+        "source": "DEAD_SIGNAL_Master_Game_Design.pdf v5",
+        "pagesChecked": [
+          10,
+          12
+        ],
+        "comparison": "Persistent shortcuts and visible progress through time jumps; later WP/CP approval controls committed repair.",
+        "controllingCurrentRequirement": "CP-05",
+        "status": "source reviewed; engineering readiness and acceptance remain open"
+      }
     },
     {
       "id": "BASE-SAVE-02",
@@ -359,7 +410,8 @@
       "blocker": "Full semantic reconciliation and acceptance coverage pending; existing assignments are partial evidence only",
       "related_source_clauses": [
         "DS-WORLD-007",
-        "DS-WORLD-013"
+        "DS-WORLD-013",
+        "CP-05"
       ],
       "existing_assignment_candidates": [
         "cache-checkpoint",
@@ -415,6 +467,16 @@
           }
         ],
         "blocker": "Inspect executable fixtures and implement missing cases before admission"
+      },
+      "r38SourceReview": {
+        "source": "DEAD_SIGNAL_Master_Game_Design.pdf v5",
+        "pagesChecked": [
+          9,
+          12
+        ],
+        "comparison": "Discovered map information and restoration progress; later CP-05 and DS-PLAY-06 explicitly preserve secured discoveries.",
+        "controllingCurrentRequirement": "CP-05",
+        "status": "source reviewed; engineering readiness and acceptance remain open"
       }
     },
     {
@@ -428,7 +490,8 @@
       "test_id": "TEST-BASE-SAVE-03",
       "blocker": "Full semantic reconciliation and acceptance coverage pending; existing assignments are partial evidence only",
       "related_source_clauses": [
-        "DS-WORLD-007"
+        "DS-WORLD-007",
+        "CP-05"
       ],
       "existing_assignment_candidates": [],
       "reconciliation": "partial_overlap_not_equivalence",
@@ -461,6 +524,15 @@
         "workflow_preflight_run_id": 52039195388,
         "canon_run_id": 52039195389,
         "command_center_run_id": 52039195454
+      },
+      "r38SourceReview": {
+        "source": "DEAD_SIGNAL_Master_Game_Design.pdf v5",
+        "pagesChecked": [
+          12
+        ],
+        "comparison": "Preserve progress through time jumps; later CP-05 protects committed quest outcomes.",
+        "controllingCurrentRequirement": "CP-05",
+        "status": "source reviewed; engineering readiness and acceptance remain open"
       }
     },
     {
@@ -473,7 +545,9 @@
       "assignment_id": "ENG-BASE-REST-01",
       "test_id": "TEST-BASE-REST-01",
       "blocker": "Full semantic reconciliation and acceptance coverage pending; existing assignments are partial evidence only",
-      "related_source_clauses": [],
+      "related_source_clauses": [
+        "DS-REFUGE-05"
+      ],
       "existing_assignment_candidates": [
         "shelter-repair-cost"
       ],
@@ -505,6 +579,15 @@
           "portrait_depot_ms": 882,
           "android_depot_ms": 945
         }
+      },
+      "r38SourceReview": {
+        "source": "DEAD_SIGNAL_Master_Game_Design.pdf v5",
+        "pagesChecked": [
+          12
+        ],
+        "comparison": "Previously scavenged individual repair parts count, no forced repeat trips.",
+        "controllingCurrentRequirement": "DS-REFUGE-05",
+        "status": "source reviewed; engineering readiness and acceptance remain open"
       }
     },
     {
@@ -571,6 +654,15 @@
           }
         ],
         "blocker": "Inspect executable fixtures and implement missing cases before admission"
+      },
+      "r38SourceReview": {
+        "source": "DEAD_SIGNAL_Master_Game_Design.pdf v5",
+        "pagesChecked": [
+          12
+        ],
+        "comparison": "Only discovered settlements, counts illustrative and no hidden totals.",
+        "controllingCurrentRequirement": "DS-SETTLEMENT-08-016",
+        "status": "source reviewed; engineering readiness and acceptance remain open"
       }
     },
     {
@@ -584,7 +676,8 @@
       "test_id": "TEST-BASE-REST-03",
       "blocker": "Full semantic reconciliation and acceptance coverage pending; existing assignments are partial evidence only",
       "related_source_clauses": [
-        "DS-WORLD-013"
+        "DS-WORLD-013",
+        "DS-SETTLEMENT-08-023"
       ],
       "existing_assignment_candidates": [],
       "reconciliation": "partial_overlap_not_equivalence",
@@ -608,6 +701,15 @@
         "record": "development/MILESTONE_EXECUTION_PLAN.md",
         "verified_commit": "02aa62a5af69c7c2a605726b45cab9f012465058",
         "mobile_run_id": 52042781450
+      },
+      "r38SourceReview": {
+        "source": "DEAD_SIGNAL_Master_Game_Design.pdf v5",
+        "pagesChecked": [
+          12
+        ],
+        "comparison": "Visible repairs, safer routes and meaningful consequences; no repetitive defense.",
+        "controllingCurrentRequirement": "DS-SETTLEMENT-08-023",
+        "status": "source reviewed; engineering readiness and acceptance remain open"
       }
     },
     {
@@ -620,7 +722,9 @@
       "assignment_id": "ENG-BASE-UI-01",
       "test_id": "TEST-BASE-UI-01",
       "blocker": "Full semantic reconciliation and acceptance coverage pending; existing assignments are partial evidence only",
-      "related_source_clauses": [],
+      "related_source_clauses": [
+        "DS-PLAY-06"
+      ],
       "existing_assignment_candidates": [],
       "reconciliation": "no match in reviewed subset",
       "atomic_drafts": [
@@ -634,41 +738,60 @@
           "acceptance": "Attempt discard through inventory controls; critical item remains",
           "blocker": "Split compound behavior where necessary; confirm source, fixtures and executable test before admission"
         }
-      ]
+      ],
+      "r38SourceReview": {
+        "source": "DEAD_SIGNAL_Master_Game_Design.pdf v5",
+        "pagesChecked": [
+          16
+        ],
+        "comparison": "Quest-critical and traversal items cannot be accidentally discarded.",
+        "controllingCurrentRequirement": "DS-PLAY-06",
+        "status": "source reviewed; engineering readiness and acceptance remain open"
+      }
     },
     {
       "id": "BASE-UI-02",
       "source_page": 16,
-      "behavior": "HUD fades during exploration when information is not needed",
-      "acceptance": "Enter safe exploration; verify HUD fades and returns on relevant interaction",
+      "behavior": "Nonessential HUD elements may fade during permitted exploration; the main objective remains visible/pinned during gameplay and is hidden during cinematics.",
+      "acceptance": "Enter safe exploration and free roam; nonessential elements may fade but exactly one main objective persists, returns correctly after cinematics/reload, and never advances from wandering.",
       "priority": "P1",
       "status": "draft",
       "assignment_id": "ENG-BASE-UI-02",
       "test_id": "TEST-BASE-UI-02",
       "blocker": "Full semantic reconciliation and acceptance coverage pending; existing assignments are partial evidence only",
       "related_source_clauses": [
-        "DS-TRACE-006"
+        "DS-TRACE-006",
+        "DS-PLAY-01"
       ],
       "existing_assignment_candidates": [],
-      "reconciliation": "partial_overlap_not_equivalence",
+      "reconciliation": "later_owner_rule_reconciled_pending_acceptance",
       "atomic_drafts": [
         {
           "id": "BASE-UI-02-OBS",
           "actor": "player or world simulation as applicable",
-          "behavior": "HUD fades during exploration when information is not needed",
+          "behavior": "Nonessential HUD elements may fade during permitted exploration; the main objective remains visible/pinned during gameplay and is hidden during cinematics.",
           "source_page": 16,
           "status": "draft",
           "test_id": "TEST-BASE-UI-02-OBS",
-          "acceptance": "Enter safe exploration; verify HUD fades and returns on relevant interaction",
+          "acceptance": "Enter safe exploration and free roam; nonessential elements may fade but exactly one main objective persists, returns correctly after cinematics/reload, and never advances from wandering.",
           "blocker": "Split compound behavior where necessary; confirm source, fixtures and executable test before admission"
         }
-      ]
+      ],
+      "r38SourceReview": {
+        "source": "DEAD_SIGNAL_Master_Game_Design.pdf v5",
+        "pagesChecked": [
+          16
+        ],
+        "comparison": "PDF originally says HUD fades; later owner main-objective ownership supersedes the fading rule only for pinned main objective.",
+        "controllingCurrentRequirement": "DS-PLAY-01",
+        "status": "source reviewed; engineering readiness and acceptance remain open"
+      }
     },
     {
       "id": "BASE-NAR-01",
       "source_page": 7,
-      "behavior": "First Dominion sighting occurs in 2045 without immediate combat or boss label",
-      "acceptance": "Review chapter 3 encounter and verify no combat or boss label",
+      "behavior": "M15 (2045) permits an optional unidentified distant Dominion silhouette, no direct fight or boss label; first close observation follows reunion.",
+      "acceptance": "Review M15 with and without optional sighting, subsequent knowledge gates, and first close observation after reunion; no premature identification, direct engagement or Site Zero access.",
       "priority": "P1",
       "status": "draft",
       "assignment_id": "ENG-BASE-NAR-01",
@@ -679,47 +802,68 @@
         "DS-DOMINION-TERRAIN-012"
       ],
       "existing_assignment_candidates": [],
-      "reconciliation": "partial_overlap_not_equivalence",
+      "reconciliation": "later_owner_rule_reconciled_pending_acceptance",
       "atomic_drafts": [
         {
           "id": "BASE-NAR-01-OBS",
           "actor": "player or world simulation as applicable",
-          "behavior": "First Dominion sighting occurs in 2045 without immediate combat or boss label",
+          "behavior": "M15 (2045) permits an optional unidentified distant Dominion silhouette, no direct fight or boss label; first close observation follows reunion.",
           "source_page": 7,
           "status": "draft",
           "test_id": "TEST-BASE-NAR-01-OBS",
-          "acceptance": "Review chapter 3 encounter and verify no combat or boss label",
+          "acceptance": "Review M15 with and without optional sighting, subsequent knowledge gates, and first close observation after reunion; no premature identification, direct engagement or Site Zero access.",
           "blocker": "Split compound behavior where necessary; confirm source, fixtures and executable test before admission"
         }
-      ]
+      ],
+      "r38SourceReview": {
+        "source": "DEAD_SIGNAL_Master_Game_Design.pdf v5",
+        "pagesChecked": [
+          7,
+          8
+        ],
+        "comparison": "PDF distant unidentified silhouette, later M15 optional unidentified sighting and post-reunion close observation.",
+        "controllingCurrentRequirement": "DS-DOMINION-TERRAIN-012",
+        "status": "source reviewed; engineering readiness and acceptance remain open"
+      }
     },
     {
       "id": "BASE-NAR-02",
       "source_page": 4,
-      "behavior": "Full ORIGIN reveal occurs in chapter five",
-      "acceptance": "Audit chapter scripts and discoverable content for premature full reveal",
+      "behavior": "Jack learns the full purpose of unfinished ORIGIN after the 2049 reunion; preserve Claire’s earlier captive research and playable perspective without leaking Jack’s knowledge.",
+      "acceptance": "Audit chapter scripts, perspective-specific knowledge and discoverable content. Jack gains no premature ORIGIN knowledge; compatible equipment at Site Zero and completion during final defense follow established order.",
       "priority": "P1",
       "status": "draft",
       "assignment_id": "ENG-BASE-NAR-02",
       "test_id": "TEST-BASE-NAR-02",
       "blocker": "Full semantic reconciliation and acceptance coverage pending; existing assignments are partial evidence only",
       "related_source_clauses": [
-        "DS-CAMPAIGN-006"
+        "DS-CAMPAIGN-006",
+        "DS-REFUGE-09"
       ],
       "existing_assignment_candidates": [],
-      "reconciliation": "partial_overlap_not_equivalence",
+      "reconciliation": "later_owner_rule_reconciled_pending_acceptance",
       "atomic_drafts": [
         {
           "id": "BASE-NAR-02-OBS",
           "actor": "player or world simulation as applicable",
-          "behavior": "Full ORIGIN reveal occurs in chapter five",
+          "behavior": "Jack learns the full purpose of unfinished ORIGIN after the 2049 reunion; preserve Claire’s earlier captive research and playable perspective without leaking Jack’s knowledge.",
           "source_page": 4,
           "status": "draft",
           "test_id": "TEST-BASE-NAR-02-OBS",
-          "acceptance": "Audit chapter scripts and discoverable content for premature full reveal",
+          "acceptance": "Audit chapter scripts, perspective-specific knowledge and discoverable content. Jack gains no premature ORIGIN knowledge; compatible equipment at Site Zero and completion during final defense follow established order.",
           "blocker": "Split compound behavior where necessary; confirm source, fixtures and executable test before admission"
         }
-      ]
+      ],
+      "r38SourceReview": {
+        "source": "DEAD_SIGNAL_Master_Game_Design.pdf v5",
+        "pagesChecked": [
+          4,
+          8
+        ],
+        "comparison": "Claire develops ORIGIN in captivity and removes unfinished research; Jack understands its purpose after reunion, compatible Site Zero equipment needed.",
+        "controllingCurrentRequirement": "DS-REFUGE-09",
+        "status": "source reviewed; engineering readiness and acceptance remain open"
+      }
     },
     {
       "id": "BASE-WORLD-01",
@@ -747,7 +891,26 @@
           "acceptance": "Compare 2042 and later chapter environments; ordinary gameplay does not accelerate decade-scale growth",
           "blocker": "Split compound behavior where necessary; confirm source, fixtures and executable test before admission"
         }
-      ]
+      ],
+      "r38SourceReview": {
+        "source": "DEAD_SIGNAL_Master_Game_Design.pdf v5",
+        "pagesChecked": [
+          3,
+          12
+        ],
+        "comparison": "Aging neglect and rebuild across time jumps; DS-WORLD-001 elaborates the timing.",
+        "controllingCurrentRequirement": "DS-WORLD-001",
+        "status": "source reviewed; engineering readiness and acceptance remain open"
+      }
     }
-  ]
+  ],
+  "r38Review": {
+    "inventoryReviewed": 15,
+    "status": "all existing priority baseline rows compared to original PDF v5 pages and current controlling clauses; full PDF decomposition and production acceptance not complete",
+    "corrected": [
+      "BASE-UI-02",
+      "BASE-NAR-01",
+      "BASE-NAR-02"
+    ]
+  }
 }

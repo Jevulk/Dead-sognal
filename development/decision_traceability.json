@@ -3183,6 +3183,17 @@
         "No new canon or geographic edits"
       ],
       "status": "recorded; downstream rendered and production verification pending"
+    },
+    {
+      "id": "R38-FULL-SOURCE-AUDIT",
+      "scope": "Review full source-clause inventory, fix stale radio ending, recovery dates, required Eli arc, wardrobe context, transport handoff and acceptance drift; trace new explicit M20 onward requirements.",
+      "criteria": [
+        "Later explicit owner approval controls",
+        "Source resolution not production verification",
+        "No artwork or spatial mutation",
+        "No automatic promotion of provisional details"
+      ],
+      "status": "recorded; production and full artifact closure remain pending"
     }
   ]
 }

@@ -1,4 +1,4 @@
-"""R37 source-level guard; not proof of production gameplay or publication."""
+"""R37/R38 source-level guard; not proof of production gameplay or publication."""
 import json
 import sys
 from pathlib import Path
@@ -29,7 +29,11 @@ def validate(root=ROOT):
     assert "Immediately" in s[6]["outcome"] and "Voss alive" in s[6]["outcome"]
     assert "separate from ORIGIN" in s[10]["outcome"]
     assert "two taps and light holds" in s[-1]["outcome"]
-    assert c["finale"]["recoveryYears"]==[2050,2053]
+    assert c["finale"]["recoveryYears"] is None
+    assert c["finale"]["historicalRecoveryReferenceYears"]==[2050,2053]
+    assert "not re-locked" in c["finale"]["recoveryDateStatus"]
+    assert "During Claire’s earlier machine interference" in e["E06"]["acquisition"]
+    assert "20:12" in e["E01"]["acquisition"]
     assert [m["mission"] for m in l["missionCoverage"]]==list(range(1,22))
     assert [m["id"] for m in c["missions"]]==list(range(1,20))
     assert c["missions"][18]["year"]==2048
@@ -56,10 +60,25 @@ def validate(root=ROOT):
     assert "Hawthorne Dam" in jobs["ENG-DS-REFUGE-08"]["action"]
     assert "Voss is restrained alive" in rows["DS-REFUGE-09"]["source_clause"]
     assert "Refuge breakfast before" in rows["DS-REFUGE-11"]["source_clause"]
+    assert "radio ending" not in rows["DS-EMOTION-03A-019"]["source_clause"]
+    assert "radio ending" not in rows["DS-SETTLEMENT-08-029"]["source_clause"]
+    assert "required M7 Eli encounter" in rows["DS-HUMAN-02-001"]["source_clause"]
+    assert "required actual safe arrival" in rows["DS-HUMAN-02-005"]["source_clause"]
+    assert "carrier handoff" not in rows["DS-M19-REPAIR-01"]["source_clause"]
+    assert "medical transport identification" in rows["DS-M19-REPAIR-01"]["source_clause"]
+    assert jobs["ENG-DS-AUDIO-04"]["acceptance"]==rows["DS-AUDIO-04"]["test"]["expected"]
+    assert jobs["ENG-DS-PLAY-01"]["acceptance"]==rows["DS-PLAY-01"]["test"]["expected"]
+    assert "approved adjacent coat hook" in rows["DS-CANON-DELTA-05"]["source_clause"]
+    for key in ("DS-STORY-M20-01","DS-STORY-M20-02","DS-STORY-M20-03","DS-STORY-M20-04","DS-STORY-M20-05","DS-STORY-M21-01","DS-STORY-FINALE-01","DS-STORY-FINALE-02"):
+        x=rows[key]; j=jobs["ENG-"+key]
+        assert x["status"]==j["status"]=="blocked"
+        assert x["source_clause"]==j["action"]==x["assignment"]["action"]
+        assert x["source_clause"] in master
+        assert x["acceptance"]==x["test"]["expected"]==j["acceptance"]
     assert read("canon_sync_manifest.json")["gate_status"]!="closed"
     assert "transport-record inspection only" in (root/"objectives/m20-recovery.js").read_text()
     assert "Separate from the medical transport evidence" in (root/"objectives/m20-encounter.js").read_text()
     assert "storylineReconciliationR37" in (root/"refresh_command_center.py").read_text()
-    print("R37 source continuity checks passed; production and publication remain open.")
+    print("R37/R38 source continuity checks passed; production and publication remain open.")
 if __name__=="__main__":
     validate()

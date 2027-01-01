@@ -1004,7 +1004,7 @@
       {
         "id": "DS-M19-REPAIR-01",
         "case": "M19-R6-06,07,08,09",
-        "expected": "Test postcombat dialogue positions and state, distinct accessible clue marks for two banks, correct and wrong pairs, retries, difficulty hints, no premature link, supplies or carrier ID, and farewell completion."
+        "expected": "Test postcombat dialogue positions and state, distinct accessible clue marks for two banks, correct and wrong pairs, retries, difficulty hints, no premature link, supplies or medical transport identification, and farewell completion."
       },
       {
         "id": "DS-M19-OPENING-01",
@@ -1560,11 +1560,11 @@
         "clips": 29,
         "frames": 1039,
         "bones": 31,
-        "sourceMaxWristM": 0.000015292744555771518,
-        "sourceMaxGripM": 0.000024909303733823318,
-        "sourceMaxSwitchPadM": 0.00004784413767418028,
+        "sourceMaxWristM": 1.5292744555771518e-05,
+        "sourceMaxGripM": 2.4909303733823318e-05,
+        "sourceMaxSwitchPadM": 4.784413767418028e-05,
         "sourceMinReachMarginM": 0.01722038697332251,
-        "componentQuantizationMaxM": 0.000049993705749429296,
+        "componentQuantizationMaxM": 4.9993705749429296e-05,
         "decodedFrameAssertions": 5226,
         "integratedAssertions": 24843,
         "nativeCanvasDistinctFrames": 5
@@ -2121,5 +2121,47 @@
       "No premature map marker or geography mutation",
       "No promotion of historical proposal to canon"
     ]
+  },
+  "campaign_storyline_reconciliation_r38": {
+    "reference": "development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications",
+    "requirements": [
+      "DS-STORY-M20-01",
+      "DS-STORY-M20-02",
+      "DS-STORY-M20-03",
+      "DS-STORY-M20-04",
+      "DS-STORY-M20-05",
+      "DS-STORY-M21-01",
+      "DS-STORY-FINALE-01",
+      "DS-STORY-FINALE-02"
+    ],
+    "corrected": [
+      "DS-CAMPAIGN-008",
+      "DS-CAMPAIGN-009",
+      "DS-REFUGE-11",
+      "DS-EMOTION-03A-019",
+      "DS-SETTLEMENT-08-029",
+      "DS-HUMAN-02-001",
+      "DS-HUMAN-02-002",
+      "DS-HUMAN-02-004",
+      "DS-HUMAN-02-005",
+      "DS-HUMAN-02-006",
+      "DS-HUMAN-02-017",
+      "DS-HUMAN-02-018",
+      "DS-M19-REPAIR-01",
+      "DS-CANON-DELTA-05",
+      "DS-CHARACTER-05-015",
+      "DS-AUDIO-04",
+      "DS-PLAY-01",
+      "DS-STORY-M20-01",
+      "DS-STORY-M20-02",
+      "DS-STORY-M20-03",
+      "DS-STORY-M20-04",
+      "DS-STORY-M20-05",
+      "DS-STORY-M21-01",
+      "DS-STORY-FINALE-01",
+      "DS-STORY-FINALE-02"
+    ],
+    "test": "development/validate_storyline_continuity.py; development/validate_source_crosswalk.py",
+    "status": "source reconciliation; production and publication pending"
   }
 }

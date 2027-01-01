@@ -1,5 +1,7 @@
 # R37 — DEAD SIGNAL storyline reconciliation (2027-01-01)
 
+> R38 correction: the 2050–2053 recovery dates below are the historical Story Lock v1.29 / master PDF reference, not re-locked dates. Later Dec 24 direction and Dec 26 audit preserve gradual content-driven recovery with exact interval open. See STORYLINE_RECONCILIATION_R38.md.
+
 ## Authority and scope
 
 Recover the original purpose, not a new plot. Compare approved Master Game Design PDF v5 and Story Locks v1.23 B78, v1.24 B85/B87, v1.25 B92–95, v1.29 B127–128, v1.37, later user approvals, and the develop baseline f26c3c4385b6187bdf85e9781cc8d1f1f881c9dc. Resolve verified contradictions in live source; distinguish recorded narrative from implemented, tested, published and verified production. No budget, map artwork, positions, route or sponsorship change.

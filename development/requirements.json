@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "039d19635b17d6ea9a69a7f443c5ca60e0382a19",
+  "source_blob": "d2d3eb33f95324bc8beb44d7a0f2ecbb2409aa1a",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -661,20 +661,20 @@
     {
       "id": "DS-CAMPAIGN-008",
       "source": "DS-CAMPAIGN",
-      "source_clause": "| Epilogue 2050–2053 | Refuge rebuilding, voluntary treatment and restored individuals, Refuge breakfast then Mercer porch ending (two taps and light holds) | Hopeful acoustic reprise, recovering natural and human soundscape |",
+      "source_clause": "| Epilogue after the 2049 defense (recovery interval open) | Refuge rebuilding, voluntary treatment and restored individuals, Refuge breakfast then Mercer porch ending (two taps and light holds) | Hopeful acoustic reprise, recovering natural and human soundscape |",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Source-backed chronology reconciled; exact scene staging, engineering specification and production acceptance remain blocked.",
       "assignment": {
         "id": "ENG-DS-CAMPAIGN-008",
-        "action": "Decompose and implement applicable behavior: | Epilogue 2050–2053 | Refuge rebuilding, voluntary treatment and restored individuals, Refuge breakfast then Mercer porch ending (two taps and light holds) | Hopeful acoustic reprise, recovering natural and human soundscape |",
+        "action": "Decompose and implement applicable behavior: | Epilogue after the 2049 defense (recovery interval open) | Refuge rebuilding, voluntary treatment and restored individuals, Refuge breakfast then Mercer porch ending (two taps and light holds) | Hopeful acoustic reprise, recovering natural and human soundscape |",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-CAMPAIGN-008",
         "method": "pending_review",
-        "expected": "| Epilogue 2050–2053 | Refuge rebuilding, voluntary treatment and restored individuals, Refuge breakfast then Mercer porch ending (two taps and light holds) | Hopeful acoustic reprise, recovering natural and human soundscape |",
+        "expected": "| Epilogue after the 2049 defense (recovery interval open) | Refuge rebuilding, voluntary treatment and restored individuals, Refuge breakfast then Mercer porch ending (two taps and light holds) | Hopeful acoustic reprise, recovering natural and human soundscape |",
         "state": "draft"
       },
       "evidence": []
@@ -682,20 +682,20 @@
     {
       "id": "DS-CAMPAIGN-009",
       "source": "DS-CAMPAIGN",
-      "source_clause": "Preserve the source-backed M20 evidence sequence, immediate M21 rescue and reunion, continuous 2049 finale order and 2050–2053 recovery. Exact scene staging, optional encounter placement, final track selections and unverified details remain open.",
+      "source_clause": "Preserve the source-backed M20 evidence sequence, immediate M21 rescue and reunion, continuous 2049 finale order and gradual recovery. Historical 2050–2053 reference is not a fixed playable interval; exact recovery interval, scene staging, optional encounter placement, final track selections and unverified details remain open.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Source-backed chronology reconciled; exact scene staging, engineering specification and production acceptance remain blocked.",
       "assignment": {
         "id": "ENG-DS-CAMPAIGN-009",
-        "action": "Decompose and implement applicable behavior: Preserve the source-backed M20 evidence sequence, immediate M21 rescue and reunion, continuous 2049 finale order and 2050–2053 recovery. Exact scene staging, optional encounter placement, final track selections and unverified details remain open.",
+        "action": "Decompose and implement applicable behavior: Preserve the source-backed M20 evidence sequence, immediate M21 rescue and reunion, continuous 2049 finale order and gradual recovery. Historical 2050–2053 reference is not a fixed playable interval; exact recovery interval, scene staging, optional encounter placement, final track selections and unverified details remain open.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-CAMPAIGN-009",
         "method": "pending_review",
-        "expected": "Preserve the source-backed M20 evidence sequence, immediate M21 rescue and reunion, continuous 2049 finale order and 2050–2053 recovery. Exact scene staging, optional encounter placement, final track selections and unverified details remain open.",
+        "expected": "Preserve the source-backed M20 evidence sequence, immediate M21 rescue and reunion, continuous 2049 finale order and gradual recovery. Historical 2050–2053 reference is not a fixed playable interval; exact recovery interval, scene staging, optional encounter placement, final track selections and unverified details remain open.",
         "state": "draft"
       },
       "evidence": []
@@ -2542,20 +2542,20 @@
     {
       "id": "DS-HUMAN-02-001",
       "source": "DS-HUMAN-02",
-      "source_clause": "Develop optional human arcs from 2042 through recovery with recognizable faces, voices, personalities, age-appropriate changes, persistent memory of Jack's significant actions, believable geographic continuity, and later conversations/circumstances reflecting assistance.",
+      "source_clause": "Develop recurring human arcs from 2042 through recovery with recognizable faces, voices, personalities, age-appropriate changes, persistent memory of Jack's significant actions, believable geographic continuity, and later conversations/circumstances reflecting assistance. General human arcs remain optional except the explicitly required M7 Eli encounter.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-HUMAN-02-001",
-        "action": "Decompose and implement applicable behavior: Develop optional human arcs from 2042 through recovery with recognizable faces, voices, personalities, age-appropriate changes, persistent memory of Jack's significant actions, believable geographic continuity, and later conversations/circumstances reflecting assistance.",
+        "action": "Decompose and implement applicable behavior: Develop recurring human arcs from 2042 through recovery with recognizable faces, voices, personalities, age-appropriate changes, persistent memory of Jack's significant actions, believable geographic continuity, and later conversations/circumstances reflecting assistance. General human arcs remain optional except the explicitly required M7 Eli encounter.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-HUMAN-02-001",
         "method": "pending_review",
-        "expected": "Develop optional human arcs from 2042 through recovery with recognizable faces, voices, personalities, age-appropriate changes, persistent memory of Jack's significant actions, believable geographic continuity, and later conversations/circumstances reflecting assistance.",
+        "expected": "Develop recurring human arcs from 2042 through recovery with recognizable faces, voices, personalities, age-appropriate changes, persistent memory of Jack's significant actions, believable geographic continuity, and later conversations/circumstances reflecting assistance. General human arcs remain optional except the explicitly required M7 Eli encounter.",
         "state": "draft"
       },
       "evidence": [
@@ -2566,20 +2566,20 @@
     {
       "id": "DS-HUMAN-02-002",
       "source": "DS-HUMAN-02",
-      "source_clause": "Stories progress at narrative time jumps, have meaningful beginnings and resolutions, and may be observed or engaged without mandatory rewards or blocking the campaign.",
+      "source_clause": "Stories progress at narrative time jumps, have meaningful beginnings and resolutions, and normally may be observed or engaged without mandatory rewards or blocking the campaign; the required M7 Eli encounter is the sole approved exception.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-HUMAN-02-002",
-        "action": "Decompose and implement applicable behavior: Stories progress at narrative time jumps, have meaningful beginnings and resolutions, and may be observed or engaged without mandatory rewards or blocking the campaign.",
+        "action": "Decompose and implement applicable behavior: Stories progress at narrative time jumps, have meaningful beginnings and resolutions, and normally may be observed or engaged without mandatory rewards or blocking the campaign; the required M7 Eli encounter is the sole approved exception.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-HUMAN-02-002",
         "method": "pending_review",
-        "expected": "Stories progress at narrative time jumps, have meaningful beginnings and resolutions, and may be observed or engaged without mandatory rewards or blocking the campaign.",
+        "expected": "Stories progress at narrative time jumps, have meaningful beginnings and resolutions, and normally may be observed or engaged without mandatory rewards or blocking the campaign; the required M7 Eli encounter is the sole approved exception.",
         "state": "draft"
       },
       "evidence": []
@@ -2608,20 +2608,20 @@
     {
       "id": "DS-HUMAN-02-004",
       "source": "DS-HUMAN-02",
-      "source_clause": "Approved arcs: A) mother and eight-year-old son encounter Jack in 2042",
+      "source_clause": "Approved arcs: A) eight-year-old Eli and his mother encounter Jack in M7 (2042)",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-HUMAN-02-004",
-        "action": "Decompose and implement applicable behavior: Approved arcs: A) mother and eight-year-old son encounter Jack in 2042",
+        "action": "Decompose and implement applicable behavior: Approved arcs: A) eight-year-old Eli and his mother encounter Jack in M7 (2042)",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-HUMAN-02-004",
         "method": "pending_review",
-        "expected": "Approved arcs: A) mother and eight-year-old son encounter Jack in 2042",
+        "expected": "Approved arcs: A) eight-year-old Eli and his mother encounter Jack in M7 (2042)",
         "state": "draft"
       },
       "evidence": []
@@ -2629,20 +2629,20 @@
     {
       "id": "DS-HUMAN-02-005",
       "source": "DS-HUMAN-02",
-      "source_clause": "opportunity to help reach safety",
+      "source_clause": "required actual safe arrival at the existing dispatch shelter and completed goodbye before M7 completion",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-HUMAN-02-005",
-        "action": "Decompose and implement applicable behavior: opportunity to help reach safety",
+        "action": "Decompose and implement applicable behavior: required actual safe arrival at the existing dispatch shelter and completed goodbye before M7 completion",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-HUMAN-02-005",
         "method": "pending_review",
-        "expected": "opportunity to help reach safety",
+        "expected": "required actual safe arrival at the existing dispatch shelter and completed goodbye before M7 completion",
         "state": "draft"
       },
       "evidence": []
@@ -2650,20 +2650,20 @@
     {
       "id": "DS-HUMAN-02-006",
       "source": "DS-HUMAN-02",
-      "source_clause": "Boy learns repairs with Walter at Refuge in 2045, later contributes to infrastructure and teaches children when age and elapsed time support it.",
+      "source_clause": "Optional age-11 Refuge callback with Walter in 2045; in M19 (August 2048) age-14 Eli recognizes Jack from the actual M7 history, gives the supervised first clue, and later contributes when age and elapsed time support it.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-HUMAN-02-006",
-        "action": "Decompose and implement applicable behavior: Boy learns repairs with Walter at Refuge in 2045, later contributes to infrastructure and teaches children when age and elapsed time support it.",
+        "action": "Decompose and implement applicable behavior: Optional age-11 Refuge callback with Walter in 2045; in M19 (August 2048) age-14 Eli recognizes Jack from the actual M7 history, gives the supervised first clue, and later contributes when age and elapsed time support it.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-HUMAN-02-006",
         "method": "pending_review",
-        "expected": "Boy learns repairs with Walter at Refuge in 2045, later contributes to infrastructure and teaches children when age and elapsed time support it.",
+        "expected": "Optional age-11 Refuge callback with Walter in 2045; in M19 (August 2048) age-14 Eli recognizes Jack from the actual M7 history, gives the supervised first clue, and later contributes when age and elapsed time support it.",
         "state": "draft"
       },
       "evidence": []
@@ -2881,20 +2881,20 @@
     {
       "id": "DS-HUMAN-02-017",
       "source": "DS-HUMAN-02",
-      "source_clause": "Acceptance: continuity, aging, relevant player memory, credible progression and resolution, optional stories do not obstruct main campaign.",
+      "source_clause": "Acceptance: continuity, aging, relevant player memory, credible progression and resolution; optional stories do not obstruct main campaign, while the required Eli M7 encounter gates M7 completion.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-HUMAN-02-017",
-        "action": "Decompose and implement applicable behavior: Acceptance: continuity, aging, relevant player memory, credible progression and resolution, optional stories do not obstruct main campaign.",
+        "action": "Decompose and implement applicable behavior: Acceptance: continuity, aging, relevant player memory, credible progression and resolution; optional stories do not obstruct main campaign, while the required Eli M7 encounter gates M7 completion.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-HUMAN-02-017",
         "method": "pending_review",
-        "expected": "Acceptance: continuity, aging, relevant player memory, credible progression and resolution, optional stories do not obstruct main campaign.",
+        "expected": "Acceptance: continuity, aging, relevant player memory, credible progression and resolution; optional stories do not obstruct main campaign, while the required Eli M7 encounter gates M7 completion.",
         "state": "draft"
       },
       "evidence": []
@@ -2902,20 +2902,20 @@
     {
       "id": "DS-HUMAN-02-018",
       "source": "DS-HUMAN-02",
-      "source_clause": "Exact supporting names and detailed scripts remain open.",
+      "source_clause": "Exact supporting names and detailed scripts remain open except already approved identities and dialogue, including Eli.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-HUMAN-02-018",
-        "action": "Decompose and implement applicable behavior: Exact supporting names and detailed scripts remain open.",
+        "action": "Decompose and implement applicable behavior: Exact supporting names and detailed scripts remain open except already approved identities and dialogue, including Eli.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-HUMAN-02-018",
         "method": "pending_review",
-        "expected": "Exact supporting names and detailed scripts remain open.",
+        "expected": "Exact supporting names and detailed scripts remain open except already approved identities and dialogue, including Eli.",
         "state": "draft"
       },
       "evidence": []
@@ -3884,20 +3884,20 @@
     {
       "id": "DS-EMOTION-03A-019",
       "source": "DS-EMOTION-03A",
-      "source_clause": "epilogue family overlooking thriving community and established radio ending.",
+      "source_clause": "epilogue voluntary recovery and Refuge breakfast, then the Mercer porch at dusk with two taps and steady light.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Latest user chronology direction supersedes fixed legacy finale dates. Preserve event sequence; exact dates pending detailed mission review. Do not implement fixed dates.",
       "assignment": {
         "id": "ENG-DS-EMOTION-03A-019",
-        "action": "Decompose and implement applicable behavior: epilogue family overlooking thriving community and established radio ending.",
+        "action": "Decompose and implement applicable behavior: epilogue voluntary recovery and Refuge breakfast, then the Mercer porch at dusk with two taps and steady light.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-EMOTION-03A-019",
         "method": "pending_review",
-        "expected": "epilogue family overlooking thriving community and established radio ending.",
+        "expected": "epilogue voluntary recovery and Refuge breakfast, then the Mercer porch at dusk with two taps and steady light.",
         "state": "draft"
       },
       "evidence": []
@@ -5436,20 +5436,20 @@
     {
       "id": "DS-CHARACTER-05-015",
       "source": "DS-CHARACTER-05",
-      "source_clause": "Preserve Jack's signature brown canvas jacket identity.",
+      "source_clause": "Preserve Jack's recognizable identity and context-appropriate wardrobe: early intact-world brown canvas work jacket reference and approved outdoor matte black technical shell/low-crown cap reference. Exact mission-specific wardrobe asset and final model parity remain open.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-CHARACTER-05-015",
-        "action": "Decompose and implement applicable behavior: Preserve Jack's signature brown canvas jacket identity.",
+        "action": "Decompose and implement applicable behavior: Preserve Jack's recognizable identity and context-appropriate wardrobe: early intact-world brown canvas work jacket reference and approved outdoor matte black technical shell/low-crown cap reference. Exact mission-specific wardrobe asset and final model parity remain open.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-CHARACTER-05-015",
         "method": "pending_review",
-        "expected": "Preserve Jack's signature brown canvas jacket identity.",
+        "expected": "Preserve Jack's recognizable identity and context-appropriate wardrobe: early intact-world brown canvas work jacket reference and approved outdoor matte black technical shell/low-crown cap reference. Exact mission-specific wardrobe asset and final model parity remain open.",
         "state": "draft"
       },
       "evidence": []
@@ -8776,20 +8776,20 @@
     {
       "id": "DS-SETTLEMENT-08-029",
       "source": "DS-SETTLEMENT-08",
-      "source_clause": "Preserve epilogue and emotional payoff through visible human recovery, family overlook and original radio ending.",
+      "source_clause": "Preserve epilogue and emotional payoff through visible human recovery, Refuge breakfast and the final Mercer porch two-tap light callback.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Atomicity, applicability, acceptance and baseline reconciliation require review",
       "assignment": {
         "id": "ENG-DS-SETTLEMENT-08-029",
-        "action": "Decompose and implement applicable behavior: Preserve epilogue and emotional payoff through visible human recovery, family overlook and original radio ending.",
+        "action": "Decompose and implement applicable behavior: Preserve epilogue and emotional payoff through visible human recovery, Refuge breakfast and the final Mercer porch two-tap light callback.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-SETTLEMENT-08-029",
         "method": "pending_review",
-        "expected": "Preserve epilogue and emotional payoff through visible human recovery, family overlook and original radio ending.",
+        "expected": "Preserve epilogue and emotional payoff through visible human recovery, Refuge breakfast and the final Mercer porch two-tap light callback.",
         "state": "draft"
       },
       "evidence": []
@@ -9761,7 +9761,7 @@
     {
       "id": "DS-REFUGE-11",
       "source": "DS-REFUGE",
-      "source_clause": "During the 2050–2053 recovery, show Refuge rebuilding and restored individuals with personal choice. Preserve Refuge breakfast before the Mercer home porch ending, two taps and the light holding. An older resident welcoming a displaced family remains a community beat, not a substitute finale.",
+      "source_clause": "During gradual recovery after the 2049 local all-clear, show Refuge rebuilding and restored individuals with personal choice. Preserve Refuge breakfast before the Mercer home porch ending, two taps and the light holding. An older resident welcoming a displaced family remains a community beat, not a substitute finale.",
       "classification": "narrative",
       "parents": [
         "DS-CAMPAIGN-008",
@@ -9771,7 +9771,7 @@
       "actor": "Player as Jack Mercer",
       "trigger": "Recovery · Make room at the table",
       "preconditions": "Final defense completed, local all-clear confirmed and recovery transition justified.",
-      "behavior": "During the 2050–2053 recovery, show Refuge rebuilding and restored individuals with personal choice. Preserve Refuge breakfast before the Mercer home porch ending, two taps and the light holding. An older resident welcoming a displaced family remains a community beat, not a substitute finale.",
+      "behavior": "During gradual recovery after the 2049 local all-clear, show Refuge rebuilding and restored individuals with personal choice. Preserve Refuge breakfast before the Mercer home porch ending, two taps and the light holding. An older resident welcoming a displaced family remains a community beat, not a substitute finale.",
       "prohibited": "No future reveals, undiscovered locations or credit for skipped actions.",
       "edge_cases": "Repeat interaction, interrupted objective, skipped optional aid and checkpoint reload.",
       "persistence": "Restore chapter, discovered places, family clues, assistance flags, repairs and earned dialogue without duplication.",
@@ -11793,7 +11793,7 @@
     {
       "id": "DS-CANON-DELTA-05",
       "source": "2026-12-25/26 master supplement delta",
-      "source_clause": "Object anchors: M01-I01 work keys existing mudroom hooks above bench; M01-I02 work jacket proposed adjacent coat hook, clear garage route; M01-I03 family car keys same existing hooks, Claire collects; M01-I04 photo kitchen-facing mudroom partition (future evidence wall); M01-I05 dog bed beneath hooks; M01-I06 porch switch latch side of front door; M01-I07 front door foyer; M01-I08 truck driver door. Source Mercer-Residence.pdf A1. No invented coordinates. Exact asset transforms and vehicle parking positions require validation against approved drawings/atlas.",
+      "source_clause": "Object anchors: M01-I01 work keys existing mudroom hooks above bench; M01-I02 work jacket approved adjacent coat hook, clear garage route; M01-I03 family car keys same existing hooks, Claire collects; M01-I04 photo kitchen-facing mudroom partition (future evidence wall); M01-I05 dog bed beneath hooks; M01-I06 porch switch latch side of front door; M01-I07 front door foyer; M01-I08 truck driver door. Source Mercer-Residence.pdf A1. No invented coordinates. Exact asset transforms and vehicle parking positions require validation against approved drawings/atlas.",
       "classification": "pending_semantic_review",
       "status": "blocked",
       "blocker": "Detailed requirement decomposition and semantic/downstream verification pending",
@@ -11806,7 +11806,7 @@
       "test": {
         "id": "TEST-DS-CANON-DELTA-05",
         "method": "pending_review",
-        "expected": "Object anchors: M01-I01 work keys existing mudroom hooks above bench; M01-I02 work jacket proposed adjacent coat hook, clear garage route; M01-I03 family car keys same existing hooks, Claire collects; M01-I04 photo kitchen-facing mudroom partition (future evidence wall); M01-I05 dog bed beneath hooks; M01-I06 porch switch latch side of front door; M01-I07 front door foyer; M01-I08 truck driver door. Source Mercer-Residence.pdf A1. No invented coordinates. Exact asset transforms and vehicle parking positions require validation against approved drawings/atlas.",
+        "expected": "Object anchors: M01-I01 work keys existing mudroom hooks above bench; M01-I02 work jacket approved adjacent coat hook, clear garage route; M01-I03 family car keys same existing hooks, Claire collects; M01-I04 photo kitchen-facing mudroom partition (future evidence wall); M01-I05 dog bed beneath hooks; M01-I06 porch switch latch side of front door; M01-I07 front door foyer; M01-I08 truck driver door. Source Mercer-Residence.pdf A1. No invented coordinates. Exact asset transforms and vehicle parking positions require validation against approved drawings/atlas.",
         "state": "draft"
       },
       "evidence": [
@@ -15738,7 +15738,7 @@
     {
       "id": "DS-M19-REPAIR-01",
       "source": "M19 owner-approved playable scene R6",
-      "source_clause": "After the protection encounter, Jack discusses the threat with Walter and the boy, obtains the supervised boy's station-tag clue, crosses to the damaged relay, and reconnects both banks through a fictional visual matching puzzle with two-way acknowledgment before supply coordination and carrier handoff.",
+      "source_clause": "After the protection encounter, Jack discusses the threat with Walter and the boy, obtains the supervised boy's station-tag clue, crosses to the damaged relay, and reconnects both banks through a fictional visual matching puzzle with two-way acknowledgment before supply coordination and verified medical transport identification handoff from Refuge; exact production identifier and independent corroboration remain unresolved; no transport delivery, captivity footage or facility location is asserted.",
       "source_reference": "development/M19_PLAYABLE_SCENE_R6.md",
       "mission": 19,
       "scene_evidence_id": "M19-R6-06,07,08,09",
@@ -15746,18 +15746,18 @@
       "status": "blocked",
       "blocker": "R22q: 06: Isolated partial — P0 dependency — Existing shelter/workshop dialogue and physical clue gesture, truthful recognized/helped/unknown variants. M7 required encounter and persistent actual history not wired; no invented gratitude from unknown data. 08: Isolated tested — Power detent, red retry, green local test, two-way acknowledgment, no early link; actual persistent regional network/world service not bound. 09: Isolated tested; provenance open — Physical arrivals, local dialogue, supply readiness, medical transport report and farewell, scoped handoff only after success. Exact vehicle identity and proof from existing records unresolved; no actual delivery claim. Production acceptance remains blocked; see development/M19_ACCEPTANCE_RECONCILIATION_R22Q.md. Earlier isolated desktop/mobile CI is not physical iPhone or campaign acceptance.",
       "feature": "DS-M19-REPAIR-01",
-      "acceptance": "Test postcombat dialogue positions and state, distinct accessible clue marks for two banks, correct and wrong pairs, retries, difficulty hints, no premature link, supplies or carrier ID, and farewell completion.",
+      "acceptance": "Test postcombat dialogue positions and state, distinct accessible clue marks for two banks, correct and wrong pairs, retries, difficulty hints, no premature link, supplies or medical transport identification, and farewell completion.",
       "assignment": {
         "id": "ENG-DS-M19-REPAIR-01",
         "state": "draft",
-        "action": "After the protection encounter, Jack discusses the threat with Walter and the boy, obtains the supervised boy's station-tag clue, crosses to the damaged relay, and reconnects both banks through a fictional visual matching puzzle with two-way acknowledgment before supply coordination and carrier handoff.",
+        "action": "After the protection encounter, Jack discusses the threat with Walter and the boy, obtains the supervised boy's station-tag clue, crosses to the damaged relay, and reconnects both banks through a fictional visual matching puzzle with two-way acknowledgment before supply coordination and verified medical transport identification handoff from Refuge; exact production identifier and independent corroboration remain unresolved; no transport delivery, captivity footage or facility location is asserted.",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-M19-REPAIR-01",
         "state": "draft",
         "method": "Planned scripted/manual graybox acceptance; measured-layout integrated mission logic regression; R22f physical return, local dialogue range, supervised tag gesture and checkpoint regression; R22g exact candidate metric geometry sampled navigation and hypothetical I5 comparison; R22h contextual timed pickup, inventory commit, powered denial and recovery regression; R22i 29 source references, fixture projection and four starting turns, detent/retry and hint policy regression; R22j regenerated R19, decoded actual skeletal reference and scheduler regression; R22k continuous elbow-pole/wrist-angle screen, preserved contact endpoints and explicit fallback; R22l exact absolute phase deadlines, fractional WebKit regression, locked difficulty and hint knowledge recovery across all three profiles; R22m physical closing arrival/range, in-flight checkpoint and local facing regression; R22n gated completion handoff, checkpoint replay, unknown lead fields; R22o native technical forecourt performance and non-mutating optional view; R22p partial isolated forecourt lighting/contact shadows, local ambient target and mocked lifecycle checks; R22q exact CSV-approved hint parity across three profiles; R22r timed/fast inspection interruption, immutable deferred dialogue and checkpoint replay",
-        "expected": "Test postcombat dialogue positions and state, distinct accessible clue marks for two banks, correct and wrong pairs, retries, difficulty hints, no premature link, supplies or carrier ID, and farewell completion."
+        "expected": "Test postcombat dialogue positions and state, distinct accessible clue marks for two banks, correct and wrong pairs, retries, difficulty hints, no premature link, supplies or medical transport identification, and farewell completion."
       },
       "evidence": [
         "development/m19-vertical-slice/test.cjs",
@@ -16096,6 +16096,286 @@
         },
         "scope": "Tack contact order, supported lift, compare/rotate, return, reinsert and release; tracing supported paper. Contact schematic and phase-driven emotional labels; alternating draft negative feedback and local device voice debounce. Async controls locked before contact sequence ends, no partial deduction on reload; reduced-motion mode runs ordered steps immediately. No new art/geography/graph/season, actual hand mesh or facial animation, final recording, production evidence or M21 gameplay. Existing M19 and R34 state preserved. No expenditure."
       }
+    },
+    {
+      "id": "DS-STORY-M20-01",
+      "source": "R38 source-backed storyline acceptance",
+      "source_clause": "Keep medical transport identity and operational evidence distinct from Claire’s later captivity video. The transport lead alone proves neither present family location nor playback provenance.",
+      "source_reference": "development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications",
+      "mission": 20,
+      "classification": "narrative",
+      "status": "blocked",
+      "blocker": "Existing narrative outcome recovered; exact production scene, evidence provenance, authored runtime, dialogue/art, device and acceptance verification pending. No new creative decision implied.",
+      "actor": "Player / authored campaign",
+      "trigger": "Prior source-backed sequence success",
+      "preconditions": "Respect source-backed order and known evidence",
+      "behavior": "Keep medical transport identity and operational evidence distinct from Claire’s later captivity video. The transport lead alone proves neither present family location nor playback provenance.",
+      "prohibited": "Do not promote proposals, invent unverified evidence, expose undiscovered locations or skip mandated knowledge gates.",
+      "edge_cases": "Retry, interrupted playback, optional exploration, checkpoint restore and invalid objective order.",
+      "persistence": "Retain committed evidence and progression without duplication; no uncommitted success.",
+      "performance": "Target platform readability and human playtest pending.",
+      "milestone": "campaign production pending",
+      "epic": "Story continuity",
+      "feature": "DS-STORY-M20-01",
+      "acceptance": "Compare transport recognition, inspection and failure/reload. No facility pin, footage, live contact or assumed video source before authored later events.",
+      "assignment": {
+        "id": "ENG-DS-STORY-M20-01",
+        "action": "Keep medical transport identity and operational evidence distinct from Claire’s later captivity video. The transport lead alone proves neither present family location nor playback provenance.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-STORY-M20-01",
+        "method": "Authored sequence and negative-control walkthrough against approved source; production pending",
+        "expected": "Compare transport recognition, inspection and failure/reload. No facility pin, footage, live contact or assumed video source before authored later events.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-STORY-M20-02",
+      "source": "R38 source-backed storyline acceptance",
+      "source_clause": "The Ascended ambush Jack because they recognize that he is interfering with their forced medical procedures, not to acquire or destroy Claire’s video.",
+      "source_reference": "development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications",
+      "mission": 20,
+      "classification": "narrative",
+      "status": "blocked",
+      "blocker": "Existing narrative outcome recovered; exact production scene, evidence provenance, authored runtime, dialogue/art, device and acceptance verification pending. No new creative decision implied.",
+      "actor": "Player / authored campaign",
+      "trigger": "Prior source-backed sequence success",
+      "preconditions": "Respect source-backed order and known evidence",
+      "behavior": "The Ascended ambush Jack because they recognize that he is interfering with their forced medical procedures, not to acquire or destroy Claire’s video.",
+      "prohibited": "Do not promote proposals, invent unverified evidence, expose undiscovered locations or skip mandated knowledge gates.",
+      "edge_cases": "Retry, interrupted playback, optional exploration, checkpoint restore and invalid objective order.",
+      "persistence": "Retain committed evidence and progression without duplication; no uncommitted success.",
+      "performance": "Target platform readability and human playtest pending.",
+      "milestone": "campaign production pending",
+      "epic": "Story continuity",
+      "feature": "DS-STORY-M20-02",
+      "acceptance": "Narrative review and authored encounter test: motivation is conveyed consistently; reject recording-retrieval/destruction motive or invented antagonist rationale.",
+      "assignment": {
+        "id": "ENG-DS-STORY-M20-02",
+        "action": "The Ascended ambush Jack because they recognize that he is interfering with their forced medical procedures, not to acquire or destroy Claire’s video.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-STORY-M20-02",
+        "method": "Authored sequence and negative-control walkthrough against approved source; production pending",
+        "expected": "Narrative review and authored encounter test: motivation is conveyed consistently; reject recording-retrieval/destruction motive or invented antagonist rationale.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-STORY-M20-03",
+      "source": "R38 source-backed storyline acceptance",
+      "source_clause": "Claire’s prior sabotage unintentionally causes the already-hostile attacking machine to malfunction and turn on the designated remaining machines; the attacker fails permanently. Claire does not deliberately program a rescue; Jack learns the cause later.",
+      "source_reference": "development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications",
+      "mission": 20,
+      "classification": "narrative",
+      "status": "blocked",
+      "blocker": "Existing narrative outcome recovered; exact production scene, evidence provenance, authored runtime, dialogue/art, device and acceptance verification pending. No new creative decision implied.",
+      "actor": "Player / authored campaign",
+      "trigger": "Prior source-backed sequence success",
+      "preconditions": "Respect source-backed order and known evidence",
+      "behavior": "Claire’s prior sabotage unintentionally causes the already-hostile attacking machine to malfunction and turn on the designated remaining machines; the attacker fails permanently. Claire does not deliberately program a rescue; Jack learns the cause later.",
+      "prohibited": "Do not promote proposals, invent unverified evidence, expose undiscovered locations or skip mandated knowledge gates.",
+      "edge_cases": "Retry, interrupted playback, optional exploration, checkpoint restore and invalid objective order.",
+      "persistence": "Retain committed evidence and progression without duplication; no uncommitted success.",
+      "performance": "Target platform readability and human playtest pending.",
+      "milestone": "campaign production pending",
+      "epic": "Story continuity",
+      "feature": "DS-STORY-M20-03",
+      "acceptance": "Same attacker observed hostile before reversal; finite designated targets; permanent failure and later knowledge gate; no new allied machine, forced low-health trigger or premature cause exposition.",
+      "assignment": {
+        "id": "ENG-DS-STORY-M20-03",
+        "action": "Claire’s prior sabotage unintentionally causes the already-hostile attacking machine to malfunction and turn on the designated remaining machines; the attacker fails permanently. Claire does not deliberately program a rescue; Jack learns the cause later.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-STORY-M20-03",
+        "method": "Authored sequence and negative-control walkthrough against approved source; production pending",
+        "expected": "Same attacker observed hostile before reversal; finite designated targets; permanent failure and later knowledge gate; no new allied machine, forced low-health trigger or premature cause exposition.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-STORY-M20-04",
+      "source": "R38 source-backed storyline acceptance",
+      "source_clause": "Claire sends her separate captivity video during earlier machine interference, before the battle and independent of the damaged radio’s live range. After the reversal it plays automatically, establishes dated survival and a new clue, not an address. Exit stays blocked for reflection, then Breaker clears it and Responder aids. Exact concealment, delivery and playback medium remain unverified.",
+      "source_reference": "development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications",
+      "mission": 20,
+      "classification": "narrative",
+      "status": "blocked",
+      "blocker": "Existing narrative outcome recovered; exact production scene, evidence provenance, authored runtime, dialogue/art, device and acceptance verification pending. No new creative decision implied.",
+      "actor": "Player / authored campaign",
+      "trigger": "Prior source-backed sequence success",
+      "preconditions": "Respect source-backed order and known evidence",
+      "behavior": "Claire sends her separate captivity video during earlier machine interference, before the battle and independent of the damaged radio’s live range. After the reversal it plays automatically, establishes dated survival and a new clue, not an address. Exit stays blocked for reflection, then Breaker clears it and Responder aids. Exact concealment, delivery and playback medium remain unverified.",
+      "prohibited": "Do not promote proposals, invent unverified evidence, expose undiscovered locations or skip mandated knowledge gates.",
+      "edge_cases": "Retry, interrupted playback, optional exploration, checkpoint restore and invalid objective order.",
+      "persistence": "Retain committed evidence and progression without duplication; no uncommitted success.",
+      "performance": "Target platform readability and human playtest pending.",
+      "milestone": "campaign production pending",
+      "epic": "Story continuity",
+      "feature": "DS-STORY-M20-04",
+      "acceptance": "Validate automatic postbattle playback before release/reflection, clue on accessible skip and replay, no live conversation or address, no assumed recorder origin, later assistance only after reflection.",
+      "assignment": {
+        "id": "ENG-DS-STORY-M20-04",
+        "action": "Claire sends her separate captivity video during earlier machine interference, before the battle and independent of the damaged radio’s live range. After the reversal it plays automatically, establishes dated survival and a new clue, not an address. Exit stays blocked for reflection, then Breaker clears it and Responder aids. Exact concealment, delivery and playback medium remain unverified.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-STORY-M20-04",
+        "method": "Authored sequence and negative-control walkthrough against approved source; production pending",
+        "expected": "Validate automatic postbattle playback before release/reflection, clue on accessible skip and replay, no live conversation or address, no assumed recorder origin, later assistance only after reflection.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-STORY-M20-05",
+      "source": "R38 source-backed storyline acceptance",
+      "source_clause": "At the Mercer residence Jack combines the recorded clue with prior freight and utility records on the evidence wall. The successful deduction alone establishes the actionable facility location and immediately initiates M21.",
+      "source_reference": "development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications",
+      "mission": 20,
+      "classification": "narrative",
+      "status": "blocked",
+      "blocker": "Existing narrative outcome recovered; exact production scene, evidence provenance, authored runtime, dialogue/art, device and acceptance verification pending. No new creative decision implied.",
+      "actor": "Player / authored campaign",
+      "trigger": "Prior source-backed sequence success",
+      "preconditions": "Respect source-backed order and known evidence",
+      "behavior": "At the Mercer residence Jack combines the recorded clue with prior freight and utility records on the evidence wall. The successful deduction alone establishes the actionable facility location and immediately initiates M21.",
+      "prohibited": "Do not promote proposals, invent unverified evidence, expose undiscovered locations or skip mandated knowledge gates.",
+      "edge_cases": "Retry, interrupted playback, optional exploration, checkpoint restore and invalid objective order.",
+      "persistence": "Retain committed evidence and progression without duplication; no uncommitted success.",
+      "performance": "Target platform readability and human playtest pending.",
+      "milestone": "campaign production pending",
+      "epic": "Story continuity",
+      "feature": "DS-STORY-M20-05",
+      "acceptance": "Failed matches retain puzzle/known map; only full validated deduction reveals the same facility marker in both views; immediate M21 handoff; no artificial wait or premature release.",
+      "assignment": {
+        "id": "ENG-DS-STORY-M20-05",
+        "action": "At the Mercer residence Jack combines the recorded clue with prior freight and utility records on the evidence wall. The successful deduction alone establishes the actionable facility location and immediately initiates M21.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-STORY-M20-05",
+        "method": "Authored sequence and negative-control walkthrough against approved source; production pending",
+        "expected": "Failed matches retain puzzle/known map; only full validated deduction reveals the same facility marker in both views; immediate M21 handoff; no artificial wait or premature release.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-STORY-M21-01",
+      "source": "R38 source-backed storyline acceptance",
+      "source_clause": "At the facility Jack restrains injured Voss alive, then reunites with Claire and Emma. Claire brings unfinished ORIGIN; compatible Site Zero equipment is necessary to complete it.",
+      "source_reference": "development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications",
+      "mission": 21,
+      "classification": "narrative",
+      "status": "blocked",
+      "blocker": "Existing narrative outcome recovered; exact production scene, evidence provenance, authored runtime, dialogue/art, device and acceptance verification pending. No new creative decision implied.",
+      "actor": "Player / authored campaign",
+      "trigger": "Prior source-backed sequence success",
+      "preconditions": "Respect source-backed order and known evidence",
+      "behavior": "At the facility Jack restrains injured Voss alive, then reunites with Claire and Emma. Claire brings unfinished ORIGIN; compatible Site Zero equipment is necessary to complete it.",
+      "prohibited": "Do not promote proposals, invent unverified evidence, expose undiscovered locations or skip mandated knowledge gates.",
+      "edge_cases": "Retry, interrupted playback, optional exploration, checkpoint restore and invalid objective order.",
+      "persistence": "Retain committed evidence and progression without duplication; no uncommitted success.",
+      "performance": "Target platform readability and human playtest pending.",
+      "milestone": "campaign production pending",
+      "epic": "Story continuity",
+      "feature": "DS-STORY-M21-01",
+      "acceptance": "Verify no reunion or direct family rescue before M21 and no later Voss boss; preserve independent Claire and Emma agency; no completed ORIGIN before Site Zero.",
+      "assignment": {
+        "id": "ENG-DS-STORY-M21-01",
+        "action": "At the facility Jack restrains injured Voss alive, then reunites with Claire and Emma. Claire brings unfinished ORIGIN; compatible Site Zero equipment is necessary to complete it.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-STORY-M21-01",
+        "method": "Authored sequence and negative-control walkthrough against approved source; production pending",
+        "expected": "Verify no reunion or direct family rescue before M21 and no later Voss boss; preserve independent Claire and Emma agency; no completed ORIGIN before Site Zero.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-STORY-FINALE-01",
+      "source": "R38 source-backed storyline acceptance",
+      "source_clause": "After reunion preserve two quiet preparations (medical/distribution readiness and reconnaissance), first close Dominion observation with Emma, then direct Dominion confrontation allowing Site Zero access. The brief Voss-son reconstruction revelation is separate from ORIGIN and is not another boss.",
+      "source_reference": "development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications",
+      "mission": null,
+      "classification": "narrative",
+      "status": "blocked",
+      "blocker": "Existing narrative outcome recovered; exact production scene, evidence provenance, authored runtime, dialogue/art, device and acceptance verification pending. No new creative decision implied.",
+      "actor": "Player / authored campaign",
+      "trigger": "Prior source-backed sequence success",
+      "preconditions": "Respect source-backed order and known evidence",
+      "behavior": "After reunion preserve two quiet preparations (medical/distribution readiness and reconnaissance), first close Dominion observation with Emma, then direct Dominion confrontation allowing Site Zero access. The brief Voss-son reconstruction revelation is separate from ORIGIN and is not another boss.",
+      "prohibited": "Do not promote proposals, invent unverified evidence, expose undiscovered locations or skip mandated knowledge gates.",
+      "edge_cases": "Retry, interrupted playback, optional exploration, checkpoint restore and invalid objective order.",
+      "persistence": "Retain committed evidence and progression without duplication; no uncommitted success.",
+      "performance": "Target platform readability and human playtest pending.",
+      "milestone": "campaign production pending",
+      "epic": "Story continuity",
+      "feature": "DS-STORY-FINALE-01",
+      "acceptance": "Reject premature direct Dominion battle/Site Zero access or added boss; maintain finite encounter, persistent defeat, ordered two preparations and discovery.",
+      "assignment": {
+        "id": "ENG-DS-STORY-FINALE-01",
+        "action": "After reunion preserve two quiet preparations (medical/distribution readiness and reconnaissance), first close Dominion observation with Emma, then direct Dominion confrontation allowing Site Zero access. The brief Voss-son reconstruction revelation is separate from ORIGIN and is not another boss.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-STORY-FINALE-01",
+        "method": "Authored sequence and negative-control walkthrough against approved source; production pending",
+        "expected": "Reject premature direct Dominion battle/Site Zero access or added boss; maintain finite encounter, persistent defeat, ordered two preparations and discovery.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-STORY-FINALE-02",
+      "source": "R38 source-backed storyline acceptance",
+      "source_clause": "Claire completes ORIGIN during the final finite defense, HAVEN intervenes at the established moment, and local all-clear precedes voluntary care and gradual human recovery. Refuge breakfast precedes the final Mercer porch two taps and steady light. Recovery timing remains content-driven; 2050–2053 is historical reference only.",
+      "source_reference": "development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications",
+      "mission": null,
+      "classification": "narrative",
+      "status": "blocked",
+      "blocker": "Existing narrative outcome recovered; exact production scene, evidence provenance, authored runtime, dialogue/art, device and acceptance verification pending. No new creative decision implied.",
+      "actor": "Player / authored campaign",
+      "trigger": "Prior source-backed sequence success",
+      "preconditions": "Respect source-backed order and known evidence",
+      "behavior": "Claire completes ORIGIN during the final finite defense, HAVEN intervenes at the established moment, and local all-clear precedes voluntary care and gradual human recovery. Refuge breakfast precedes the final Mercer porch two taps and steady light. Recovery timing remains content-driven; 2050–2053 is historical reference only.",
+      "prohibited": "Do not promote proposals, invent unverified evidence, expose undiscovered locations or skip mandated knowledge gates.",
+      "edge_cases": "Retry, interrupted playback, optional exploration, checkpoint restore and invalid objective order.",
+      "persistence": "Retain committed evidence and progression without duplication; no uncommitted success.",
+      "performance": "Target platform readability and human playtest pending.",
+      "milestone": "campaign production pending",
+      "epic": "Story continuity",
+      "feature": "DS-STORY-FINALE-02",
+      "acceptance": "Reject forced treatment, instant global cure, endless waves, final radio message, fixed unapproved recovery interval and any content after the approved porch closing.",
+      "assignment": {
+        "id": "ENG-DS-STORY-FINALE-02",
+        "action": "Claire completes ORIGIN during the final finite defense, HAVEN intervenes at the established moment, and local all-clear precedes voluntary care and gradual human recovery. Refuge breakfast precedes the final Mercer porch two taps and steady light. Recovery timing remains content-driven; 2050–2053 is historical reference only.",
+        "state": "draft",
+        "dependencies": []
+      },
+      "test": {
+        "id": "TEST-DS-STORY-FINALE-02",
+        "method": "Authored sequence and negative-control walkthrough against approved source; production pending",
+        "expected": "Reject forced treatment, instant global cure, endless waves, final radio message, fixed unapproved recovery interval and any content after the approved porch closing.",
+        "state": "draft"
+      },
+      "evidence": []
     }
   ],
   "approved_decisions": [

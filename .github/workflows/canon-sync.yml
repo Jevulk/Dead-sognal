@@ -29,3 +29,6 @@ jobs:
 
       - name: Validate original narrative evidence and chronology
         run: python development/validate_storyline_continuity.py
+
+      - name: Validate requirement source crosswalk
+        run: python development/validate_source_crosswalk.py
