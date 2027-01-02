@@ -7,7 +7,10 @@ def check(c):
     assert (v['narrativeIdentity'],v['distinctFrom'])==('E06','E05')
     assert v['display']=='nearby terminal/screen' and v['automaticAfterDesignatedMachineFailure'] and v['sentBeforeBattle'] and v['noSecondRepair'] and v['accessibleAtLastCover']
     assert all(v[k] is None for k in ('concealment','delivery','sourceMedium','physicalRelationToE05','trigger','locationAtPlayback'))
-    assert e['E05']['physicalRelationToE06'] is None and e['E06']['physicalRelationToTransportRecorder'] is None
+    if 'm20CausalContinuityR43' in c:
+        assert z['supersededForVideoAndSabotageBy'] and e['E05']['physicalRelationToE06']==e['E06']['physicalRelationToTransportRecorder'] and 'independently' in e['E05']['physicalRelationToE06']
+    else:
+        assert e['E05']['physicalRelationToE06'] is None and e['E06']['physicalRelationToTransportRecorder'] is None
     assert all('proposed' in x['status'] and 'not custody approval' in x['status'] for x in z['proposalSources'])
     a=z['ambush'];assert a['motive']=='Stop Jack interfering with forced medical procedures' and a['knownToJackAtPlayback'] is False and a['attackingUnitPermanentlyFails']
     m=z['M14'];assert m['sceneApproval'] is None and m['productionRoute'] is None and 'Mercer residence start' in m['provisional'] and 'Refuge direction' in m['provisional']
@@ -34,7 +37,7 @@ def validate(root=ROOT):
     g=read('objectives/campaign.json');assert len(g['nodes'])==97
     assert all(x['mode']=='review_only' and x['runtime']=='not_integrated' for x in g['nodes'] if x['id'] in z['M14']['reviewOnlyObjectiveIds'])
     assert next(x for x in g['nodes'] if x['id']=='M20-O01')['next'] is None
-    assert read('source_crosswalk_r38.json')['revision'] in ('R41','R42')
+    assert read('source_crosswalk_r38.json')['revision'] in ('R41','R42','R43')
     assert read('canon_sync_manifest.json')['gate_status']=='open'
     cases=[('video','delivery','unverified carrier recorder'),('ambush','motive','Recover the recording'),('ambush','knownToJackAtPlayback',True),('M14','sceneApproval','unverified start'),('M13M17','sameOfficerSurvivesM13AndReturnsM17',False)]
     for group,k,val in cases:

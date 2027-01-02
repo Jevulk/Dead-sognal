@@ -22,3 +22,7 @@ Reconciliation: preserve existing master, geography, story/atlas chronology, M19
 ## R42 approval scope clarification
 
 The original Dec 30 contextual exchange records “Proceed” to the identification/recovery direction; it does not lock E06 physical custody, recorder origin, recipient, delivery or cause/trigger. E05 and E06 remain distinct evidence identities. This is clarification of the approval boundary, not a new implementation or owner approval. See development/STORYLINE_RECONCILIATION_R42.md.
+
+## R43 controlling narrative amendment
+
+R43 approves E06 separately, not through the E05 transport recorder. Preserve approved independent E05 operational investigation and sample-only identifiers. See development/STORYLINE_RECONCILIATION_R43.md.

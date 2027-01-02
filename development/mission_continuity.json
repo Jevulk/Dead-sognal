@@ -2741,8 +2741,9 @@
         "mission": 20,
         "stage": "post-ambush",
         "knowledge": "Jack witnesses the already-hostile machine reverse and permanently fail, then sees the separate automatic captivity video. Dated survival, Voss program link and new laboratory clue; Jack does not yet know Claire caused the reversal.",
-        "prohibited": "Current family location, address, live contact, Claire’s causal role before later explanation, or assumed video delivery medium.",
-        "authorOnlyCause": "Claire’s earlier unknowing sabotage causes the reversal; not available to Jack until later matching evidence."
+        "prohibited": "Current family location, address, live contact, Claire’s causal role before later explanation, or invented exact video delivery medium/recipient.",
+        "authorOnlyCause": "Claire’s earlier unknowing sabotage causes the reversal; R43: restoring a patient-protection safeguard inadvertently leaves connected security machine with conflicting instructions; earlier malfunction foreshadows recurrence. Not available to Jack until later matching evidence.",
+        "authorOnlyDelivery": "R43: Claire’s concealed archive recording, Emma-assisted separate copy, sympathetic Ascended worker and established supply network to Refuge; not E05. Exact recipient/hardware and what Jack learns about custody beyond video remain unverified."
       },
       {
         "mission": 20,
@@ -3523,22 +3524,23 @@
         "prohibited": "No Claire video, family status/location, live contact or final address",
         "source": "M17–M19 continuity; R30–R36; owner 2027-01-01 clarification",
         "exactProductionRecord": null,
-        "physicalRelationToE06": null,
-        "recoveredProposalBoundary": "Jack Campaign Review R1/R2 and Next Review v1.25 section 2 give a transport-recorder scenario, expressly proposed; not approved proof of video custody."
+        "physicalRelationToE06": "E06 travels independently of E05 medical transport investigation; E05 vehicle recorder is not the approved E06 source.",
+        "recoveredProposalBoundary": "Jack Campaign Review R1/R2 and Next Review v1.25 section 2 give a transport-recorder scenario, expressly proposed; not approved proof of video custody. R43 approves an independent separate-copy supply-network chain, not the historic carrier-recorder scenario."
       },
       {
         "id": "E06",
         "stage": "M20 post-ambush",
         "object": "Claire captivity video",
-        "acquisition": "During Claire’s earlier machine interference she sends the separate video out (B93); predates the Refuge battle; independent of damaged-radio live range. Automatic playback after designated hostile machine reverses and fails.",
+        "acquisition": "During Claire’s earlier machine interference she secretly records herself and Emma in Voss’s research facility, conceals E06 in a routine research archive, and sends the separate copy out with Emma’s assistance to a sympathetic Ascended worker through the established supply network to Refuge; predates the battle and is independent of E05 and damaged-radio live range. Prepared playback is interrupted by the ambush and begins automatically after designated hostile machines are disabled and the attacker fails permanently.",
         "knowledge": "Dated survival, Voss program and new laboratory marking",
-        "prohibited": "No live call, current condition guarantee, facility address or assumed storage/delivery path",
-        "source": "Story Lock v1.25 B93/B95; v1.29 B127; Dec 30 and Jan 1 owner clarification",
+        "prohibited": "No live call, current condition guarantee, facility address, conflation with E05 vehicle recorder, or invented exact copy medium, worker identity or addressee.",
+        "source": "Story Lock v1.25 B93/B95; v1.29 B127; Dec 30 and Jan 1 owner clarification; explicit Jan 2 2027 R43 owner approval",
         "physicalDeliveryMedium": null,
-        "concealmentMethod": null,
-        "physicalRelationToTransportRecorder": null,
-        "displayPresentation": "Automatic video on a nearby terminal/screen after machines are disabled; exact location in yard, display hardware and source medium unverified. B95: no second repair, prompt or room change; picture/audio/captions accessible from any last cover position.",
-        "recoveredProposalBoundary": "Earlier proposed worker/escort/service-record chain and cradle resume are not approved physical delivery; do not assert same or different physical media."
+        "concealmentMethod": "Routine research archive",
+        "physicalRelationToTransportRecorder": "E06 travels independently of E05 medical transport investigation; E05 vehicle recorder is not the approved E06 source.",
+        "displayPresentation": "Initial playback readiness, disrupted by ambush; automatic nearby terminal/screen after hostile machines are disabled and safe listening; no second repair, prompt or room change. Exact device and resumption implementation unverified; audio/picture/captions accessible from last cover.",
+        "recoveredProposalBoundary": "Historical worker/carrier service-record proposal not approved; R43 newly locks separate copy through established supply network, independent of E05.",
+        "deliveryPath": "Routine research archive → separate copy assisted by Emma and a sympathetic Ascended worker → established supply network → Refuge"
       },
       {
         "id": "E07",
@@ -3556,7 +3558,7 @@
         "order": 1,
         "outcome": "Corroborate and recover medical transport evidence; distinct from Claire's recording",
         "evidence": "E05",
-        "guard": "No facility mark or footage",
+        "guard": "No facility mark or footage; E05 medical transport investigation independent of E06 supply-network copy.",
         "implementation": "source-backed narrative review; production specification and acceptance pending"
       },
       {
@@ -3570,7 +3572,7 @@
       {
         "id": "reversal",
         "order": 3,
-        "outcome": "Already-hostile machine malfunctions because of Claire's earlier sabotage; unintentionally it turns against designated remaining machines and fails permanently",
+        "outcome": "Already-hostile machine malfunctions because of Claire's earlier sabotage; unintentionally it turns against designated remaining machines and fails permanently. R43: patient-protection safeguard unintentionally caused conflicting instructions, foreshadowed by earlier malfunction; conflicting commands during ambush cause recurrence.",
         "evidence": null,
         "guard": "No deliberate rescue, new allied attacker, or mandatory health trigger; Jack does not yet know Claire's involvement; no false kill or visible damage reset, no repair/recruitment/reactivation; same identifiable attacker remains permanently failed on return/reload.",
         "implementation": "source-backed narrative review; production specification and acceptance pending"
@@ -3578,9 +3580,9 @@
       {
         "id": "video",
         "order": 4,
-        "outcome": "Claire's captivity video plays automatically; dated survival and a new lab marking",
+        "outcome": "Claire's captivity video plays automatically after the machines are disabled; dated survival and a new lab marking. R43: Claire concealed it in a routine research archive; Emma assisted a sympathetic Ascended worker with a separate copy via established supply network to Refuge; initial playback was interrupted by the attack.",
         "evidence": "E06",
-        "guard": "No live contact, address or verified physical delivery; playback readiness is established during initial work, not evidence of a particular recording source; hostile personnel resolved so listening is safe.",
+        "guard": "No live contact, address, E05 recorder origin, or invented physical copy hardware/recipient. Playback readiness is established during initial work; hostile personnel resolved so listening is safe.",
         "implementation": "source-backed narrative review; production specification and acceptance pending"
       },
       {
@@ -3657,13 +3659,16 @@
       }
     ],
     "open": [
-      "Original approval for Claire's exact concealment and physical delivery/playback medium",
+      "Exact archive implementation, recording device or physical copy medium, worker identity and intended addressee, specific handoff logistics and playback hardware",
       "Exact transport identification, records, custody and opportunity",
-      "Final sabotage mechanism, roster, choreography, dialogue, scene staging, facility identity and geography",
+      "Exact timing and playable placement of captivity actions and earlier malfunction; exact technical implementation of safeguard/conflicting instructions",
+      "Production yard design, enemy roster, machine identity/model, interruption/resumption implementation, authored video and dialogue, later matching explanation",
+      "Exact laboratory clue, freight/utility originals and verified facility geography; player map/atlas parity before releasing facility marker",
       "Exact M20/M21 scene dates and later mission numbering; human playtest, real device, rendered map and publication verification",
       "Exact recovery interval and montage captions remain open (Dec 24 user direction, corroborated Dec 26 audit). Historical 2050–2053 is a reference, not a new approval."
     ],
-    "invariant": "Family-first search, agency rather than collective coercion, community rebuilding and humane recovery; no new geographic locations or production approval."
+    "invariant": "Family-first search, agency rather than collective coercion, community rebuilding and humane recovery; no new geographic locations or production approval.",
+    "r43CurrentApproval": "development/STORYLINE_RECONCILIATION_R43.md"
   },
   "captivityToRecoveryReviewR39": {
     "reference": "development/STORYLINE_RECONCILIATION_R39.md",
@@ -3893,7 +3898,8 @@
       "exactWinterOrPerson": null
     },
     "M14": "verified chronology/return home and recovery rules only; specific scene and evidence not locked",
-    "M14HistoricalSupersession": "M14 chronology-only assessment superseded by mission14RecoveryR41"
+    "M14HistoricalSupersession": "M14 chronology-only assessment superseded by mission14RecoveryR41",
+    "supersededForVideoAndSabotageBy": "m20CausalContinuityR43 (new explicit approval); historical source boundaries and all unrelated rules retained."
   },
   "evidenceProvenanceR40": {
     "reference": "development/STORYLINE_RECONCILIATION_R40.md",
@@ -3991,7 +3997,8 @@
       "Original concealment/delivery/sabotage trigger and physical relationship of E05/E06",
       "M14 original scene lock",
       "Production staging, complete semantic review and real-device/playtest acceptance"
-    ]
+    ],
+    "supersededForVideoAndSabotageBy": "m20CausalContinuityR43 (new explicit approval); historical source boundaries and all unrelated rules retained."
   },
   "mission14RecoveryR41": {
     "status": "Original package approval recovered; production blocked",
@@ -4181,6 +4188,163 @@
       "E06 delivery path, recipient, source medium and physical relationship to E05",
       "Exact earlier sabotage action and technical reversal trigger",
       "Actual production yard, display, footage, roster, dialogue and matched later explanation"
+    ],
+    "productionApproved": false,
+    "supersededForVideoAndSabotageBy": "m20CausalContinuityR43 (new explicit approval); historical source boundaries and all unrelated rules retained."
+  },
+  "m20CausalContinuityR43": {
+    "reference": "development/STORYLINE_RECONCILIATION_R43.md",
+    "status": "explicitly owner-approved narrative mechanics; recorded; production blocked",
+    "ownerApproval": {
+      "quote": "Lock it in and continue reconciliation",
+      "dateLocal": "2027-01-02",
+      "scope": "Both preceding R43 proposed resolutions, video recording and unintentional sabotage.",
+      "newApprovalNotHistoricalRecovery": true
+    },
+    "video": {
+      "identity": "E06",
+      "distinctFrom": "E05",
+      "recordedBy": "Claire",
+      "subjects": [
+        "Claire",
+        "Emma"
+      ],
+      "recordedAt": "Voss research facility",
+      "concealedIn": "routine research archive",
+      "separateCopy": true,
+      "emmaAssists": true,
+      "helperRole": "sympathetic Ascended worker",
+      "helperIdentity": null,
+      "intendedAddressee": null,
+      "route": "established supply network to Refuge",
+      "deliveryIndependentOfMedicalTransportInvestigation": true,
+      "medicalTransportRecorderIsSource": false,
+      "exactRecordingDevice": null,
+      "exactCopyMedium": null,
+      "exactHandoffLogistics": null,
+      "sentBeforeBattleDuringEarlierInterference": true,
+      "independentOfDamagedRadioLiveRange": true,
+      "preparedDuringInitialWork": true,
+      "attackInterruptsPreparedPlaybackEquipment": true,
+      "automaticAfterHostileMachinesDisabled": true,
+      "personnelResolvedBeforeListening": true,
+      "display": "nearby terminal/screen",
+      "exactPlaybackHardware": null,
+      "exactRestorationImplementation": null,
+      "secondRepairPromptOrRoomChange": false,
+      "datedSurvivalAndLabClueOnly": true,
+      "currentFamilyLocationOrConditionKnown": false,
+      "homeDeductionRequired": true
+    },
+    "sabotage": {
+      "intention": "Prevent a forced medical procedure",
+      "action": "Restore a patient-protection safeguard",
+      "machineConnection": "Ascended security machine connected to facility systems",
+      "effect": "conflicting instructions",
+      "claireKnowsMachineAffected": false,
+      "deliberateRescue": false,
+      "earlierMalfunctionForeshadows": true,
+      "exactForeshadowPlacement": null,
+      "m20Trigger": "conflicting commands cause malfunction again",
+      "sameIdentifiableAlreadyHostileUnit": true,
+      "destroysDesignatedOtherMachines": true,
+      "permanentFailureOnReturnAndReload": true,
+      "jackKnowsCauseAtPlayback": false,
+      "laterMatchingEvidenceExplainsCause": true,
+      "exactTechnicalImplementation": null,
+      "mandatoryLowHealthFailureOrWastedAmmo": false
+    },
+    "ambushMotive": "Stop Jack interfering with forced medical procedures",
+    "reviewIdsAreNotObjectiveIds": true,
+    "authoredCutOrder": null,
+    "reviewBeats": [
+      {
+        "reviewId": "R43-C01",
+        "phase": "Captivity",
+        "heading": "Claire’s patient-protection safeguard",
+        "approvedOutcome": "Claire attempts to prevent a forced medical procedure through authorized clinical work; her action unknowingly affects a connected Ascended security machine, resulting in conflicting instructions.",
+        "knowledgeAndProhibition": "Claire intends to protect patients, not knowingly sabotage this machine or arrange Jack’s rescue. Jack remains unaware.",
+        "requirement": "DS-STORY-CAPTIVITY-02",
+        "production": "unverified"
+      },
+      {
+        "reviewId": "R43-C02",
+        "phase": "Captivity",
+        "heading": "Record and conceal separate E06",
+        "approvedOutcome": "Claire secretly records herself and Emma within Voss’s facility and conceals the recording in a routine research archive before the battle.",
+        "knowledgeAndProhibition": "No finalized camera, exact recording line, date, archive device, address, or designated final recipient.",
+        "requirement": "DS-STORY-M20-04",
+        "production": "unverified"
+      },
+      {
+        "reviewId": "R43-C03",
+        "phase": "Captivity",
+        "heading": "Emma assists separate copy",
+        "approvedOutcome": "Emma helps an existing-role sympathetic Ascended worker get a separate copy out; the established supply network takes it to Refuge independently of E05.",
+        "knowledgeAndProhibition": "No new named contact, exact route, carrier recorder, communication breakthrough, or guarantee of delivery to Jack personally.",
+        "requirement": "DS-STORY-CAPTIVITY-03",
+        "production": "unverified"
+      },
+      {
+        "reviewId": "R43-J01",
+        "phase": "Search",
+        "heading": "Earlier malfunction foreshadowing",
+        "approvedOutcome": "The affected machine malfunctions earlier; use subtle foreshadowing, not explanation. Exact placement remains unverified.",
+        "knowledgeAndProhibition": "Do not introduce a second rescue, disclose Claire’s role, or fix an unapproved mission/cut order.",
+        "requirement": "DS-STORY-M20-03",
+        "production": "unverified"
+      },
+      {
+        "reviewId": "R43-J02",
+        "phase": "M20",
+        "heading": "Playback readiness and ambush",
+        "approvedOutcome": "Initial playable work prepares the nearby playback equipment without revealing E06; the Ascended attack to stop Jack interfering with forced medical procedures and interrupt prepared playback.",
+        "knowledgeAndProhibition": "No recording-retrieval motive; no second repair; exact hardware, roster and local layout remain unverified.",
+        "requirement": "DS-STORY-M20-04",
+        "production": "unverified"
+      },
+      {
+        "reviewId": "R43-J03",
+        "phase": "M20",
+        "heading": "Reversal and permanent failure",
+        "approvedOutcome": "Conflicting commands cause the same already-hostile identifiable machine to malfunction again, destroy the designated other machines and permanently fail.",
+        "knowledgeAndProhibition": "Meaningful player survival and hindrance, no false kill, new rescuer, deliberate failure, forced low health or premature explanation.",
+        "requirement": "DS-STORY-M20-03",
+        "production": "unverified"
+      },
+      {
+        "reviewId": "R43-J04",
+        "phase": "M20",
+        "heading": "Automatic playback",
+        "approvedOutcome": "Once hostile machines are disabled and personnel accounted for, Claire’s E06 video automatically plays on the nearby screen; Jack sees dated survival and a new lab clue.",
+        "knowledgeAndProhibition": "No second repair, prompt, room change, live contact, current condition guarantee or actionable address. Picture/audio/captions accessible from last cover.",
+        "requirement": "DS-STORY-M20-04",
+        "production": "unverified"
+      },
+      {
+        "reviewId": "R43-J05",
+        "phase": "Later family perspective",
+        "heading": "Explain the matching cause",
+        "approvedOutcome": "Later matching evidence explains how Claire’s earlier safeguard action caused the reversal; preserve Jack’s lack of knowledge during playback.",
+        "knowledgeAndProhibition": "Exact placement, dialogue and perspective cuts remain open; no revised reunion, ORIGIN, M21 or finale.",
+        "requirement": "DS-STORY-M20-03",
+        "production": "unverified"
+      }
+    ],
+    "preserved": [
+      "E01–E07 existing evidence IDs; M14 dated survival independent",
+      "R42 B94 only two protected defeat encounters, Dominion player-earned",
+      "B95 reflection then Breaker and Responder; B127 home deduction immediately M21",
+      "97 objective nodes; M20-O01 terminal; no release of an unverified facility marker",
+      "same atlas/player map geography and artwork; no new location or named character",
+      "no new final dialogue, production footage, sponsorship or marketing claim"
+    ],
+    "open": [
+      "Exact archive implementation, recording device or physical copy medium, worker identity and intended addressee, specific handoff logistics and playback hardware",
+      "Exact timing and playable placement of captivity actions and earlier malfunction; exact technical implementation of safeguard/conflicting instructions",
+      "Production yard design, enemy roster, machine identity/model, interruption/resumption implementation, authored video and dialogue, later matching explanation",
+      "Exact laboratory clue, freight/utility originals and verified facility geography; player map/atlas parity before releasing facility marker",
+      "Full campaign objectives, checkpoint integration, human playtest and production/device acceptance"
     ],
     "productionApproved": false
   }

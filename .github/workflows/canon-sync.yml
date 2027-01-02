@@ -42,3 +42,5 @@ jobs:
         run: python development/validate_storyline_r41.py
       - name: Validate R42 causal scope and protected defeats
         run: python development/validate_storyline_r42.py
+      - name: Validate R43 owner-approved custody and causal lock
+        run: python development/validate_storyline_r43.py

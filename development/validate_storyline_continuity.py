@@ -17,7 +17,10 @@ def validate(root=ROOT):
     assert e["E05"]["id"]!=e["E06"]["id"]
     assert "No Claire video" in e["E05"]["prohibited"]
     assert "dated survival" in s[3]["outcome"].lower()
-    assert all(e["E06"][k] is None for k in ("physicalDeliveryMedium","concealmentMethod","physicalRelationToTransportRecorder"))
+    if "m20CausalContinuityR43" in c:
+        assert e["E06"]["physicalDeliveryMedium"] is None and e["E06"]["concealmentMethod"]=="Routine research archive" and "independently" in e["E06"]["physicalRelationToTransportRecorder"]
+    else:
+        assert all(e["E06"][k] is None for k in ("physicalDeliveryMedium","concealmentMethod","physicalRelationToTransportRecorder"))
     assert e["E05"]["exactProductionRecord"] is None
     assert [x["id"] for x in s]==expected
     assert [x["order"] for x in s]==list(range(1,len(s)+1))

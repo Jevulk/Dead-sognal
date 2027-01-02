@@ -3248,6 +3248,54 @@
       "verification": "Source-level contextual recovery; production blocked",
       "implementation": "unverified",
       "tests": "development/validate_storyline_r41.py"
+    },
+    {
+      "id": "DEC-M20-CAUSAL-LOCK-20270102-R43",
+      "decision": "Lock the R43 separate archive/copy video chain and unintentional safeguard/conflicting-instructions machine reversal; retain established ambush motive and M20-to-M21 sequence.",
+      "approval_evidence": "2027-01-02 owner: “Lock it in and continue reconciliation” in direct response to the R43 proposal containing both video custody and unintentional sabotage resolutions.",
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md — R43",
+      "mission_scene_links": [
+        "R43-C01",
+        "R43-C02",
+        "R43-C03",
+        "R43-J01",
+        "R43-J02",
+        "R43-J03",
+        "R43-J04",
+        "R43-J05"
+      ],
+      "requirement_ids": [
+        "DS-STORY-CAPTIVITY-02",
+        "DS-STORY-CAPTIVITY-03",
+        "DS-STORY-CAPTIVITY-04",
+        "DS-STORY-M20-01",
+        "DS-STORY-M20-03",
+        "DS-STORY-M20-04"
+      ],
+      "affected_artifacts": [
+        "master",
+        "mission continuity",
+        "captivity/mission 20 review",
+        "requirements",
+        "engineering backlog and acceptance tests",
+        "dialogue/storyboard and asset impact",
+        "atlas and player map discovery hold",
+        "Command Center",
+        "marketing/sponsorship scope guard"
+      ],
+      "artifact_links": [
+        "development/STORYLINE_RECONCILIATION_R43.md",
+        "development/mission_continuity.json",
+        "development/mission_acceptance_trace.json",
+        "development/asset_artifact_trace.json"
+      ],
+      "contradictions": [
+        "R39/R40/R42 historical open concealment and causal scope now superseded by explicit new approval; exact production details not approved.",
+        "Older transport-recorder proposals conflict with independent copy path and remain historical."
+      ],
+      "verification": "New explicit owner approval, source-level regression pending; production blocked",
+      "implementation": "unverified",
+      "tests": "development/validate_storyline_r43.py"
     }
   ],
   "dialogue_audit": {
@@ -3339,6 +3387,18 @@
         "DS-STORY-FINALE-01",
         "DS-STORY-FINALE-02"
       ]
+    },
+    {
+      "id": "R43-CAUSAL-LOCK",
+      "scope": "Explicit new owner approvals and downstream trace; preserve prior source history and verified outcome constraints.",
+      "criteria": [
+        "E05 independent from E06",
+        "No deliberate rescue or prior Jack cause knowledge",
+        "Playback interrupted then automatic; no second repair",
+        "No unverified physical details, coordinates or final dialogue",
+        "Existing protected defeat and instant M21 transition preserved"
+      ],
+      "status": "recorded, source validation and production separately gated"
     }
   ]
 }

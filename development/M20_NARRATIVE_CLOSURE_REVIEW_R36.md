@@ -72,3 +72,7 @@ Gate for future review: each evidence object must have a separate source anchor,
 ## R42 cross-check
 
 The R31 approval exchange and original B87/B94 were reread/recovered. E05 transport proof, E06 physical custody and the playback-ready condition are separate review obligations. B94 reserves only designated defeats in M20 and final Site Zero defense, not Dominion; player damage and progress remain meaningful and persistent. See development/STORYLINE_RECONCILIATION_R42.md for the current source boundary; no new creative approval.
+
+## R43 controlling narrative amendment
+
+R43 new explicit owner approval supersedes earlier open narrative concealment, delivery chain and causal mechanism holds: independent archive/copy supply-network route and patient-protection safeguard’s conflicting instructions. Do not keep asking for these approved elements. Actual handoff details, equipment, exact timing, later explanation, production acceptance and facility placement remain open. See development/STORYLINE_RECONCILIATION_R43.md.

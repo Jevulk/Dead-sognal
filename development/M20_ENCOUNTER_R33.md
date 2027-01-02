@@ -27,3 +27,7 @@ Next: author and test the return-to-home and evidence-wall deduction without add
 ## R42 source boundary
 
 The ordinary-opposition threshold and text addressed to Jack are rehearsal choices only. The enemy motive is confirmed: stop Jack interfering with forced medical procedures. Preserve B87/B94: same identifiable already-hostile unit, permanent failure on return/reload, no repair/recruitment/reactivation; meaningful player damage/hindrance without false kill or reset, no required failure/low health/wasted ammunition. Only M20 and final defense reserve designated defeats; Dominion is earned by the player. See development/STORYLINE_RECONCILIATION_R42.md.
+
+## R43 controlling narrative amendment
+
+R43 establishes safeguard/conflicting-instruction cause, earlier glitch and recurrence; same active hostile unit, permanent failure and later explanation unchanged. Earlier fixture threshold, assumed recipient, physical equipment, transcript lines and cinematic are not final. R43 approves initial playback interruption and automatic playback after machines disabled. See development/STORYLINE_RECONCILIATION_R43.md.

@@ -1,5 +1,5 @@
 {
-  "registryBlob": "08f12f60d5030a3a1378b421cb34507a8983afdd",
+  "registryBlob": "cb63d7aad9aa4c9a36b949017071614c41e0e1e4",
   "scope": "612 current inventory rows (598 original, 8 R38 and 6 R39 existing narrative acceptance clauses); source mappings reviewed, individual scene/provenance and engineering acceptance remain open.",
   "policy": "Triage only; no semantic approval or engineering readiness inferred. Existing approval contradictions and omissions block creative closure; future decomposition does not.",
   "items": [
@@ -5711,8 +5711,8 @@
       "reviewLane": "R38 explicit narrative source acceptance",
       "canonDisposition": "correction_committed_pending_verification",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "R42 directly checked B87/B93–B95/B127 and approval scope; strengthened draft acceptance, no production promotion.",
-      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R42.md; Story Lock v1.24 B87; v1.25 B93–B95; v1.29 B127; Dec 30 2026 R30 investigation approval context (21:04:44Z proposal, 21:10:22Z owner Proceed), Jan 1 2027 owner corrections"
+      "reviewNote": "R43 explicit owner lock; approved narrative mechanics synchronized, final authored production blocked.",
+      "reviewedAgainst": "development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications; development/STORYLINE_RECONCILIATION_R43.md; 2027-01-02 owner: “Lock it in and continue reconciliation” in direct response to the R43 proposal containing both video custody and unintentional sabotage resolutions."
     },
     {
       "id": "DS-STORY-M20-02",
@@ -5731,8 +5731,8 @@
       "reviewLane": "R38 explicit narrative source acceptance",
       "canonDisposition": "correction_committed_pending_verification",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "R42 directly checked B87/B93–B95/B127 and approval scope; strengthened draft acceptance, no production promotion.",
-      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R42.md; Story Lock v1.24 B87; v1.25 B93–B95; v1.29 B127; Dec 30 2026 R30 investigation approval context (21:04:44Z proposal, 21:10:22Z owner Proceed), Jan 1 2027 owner corrections"
+      "reviewNote": "R43 explicit owner lock; approved narrative mechanics synchronized, final authored production blocked.",
+      "reviewedAgainst": "development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications; development/STORYLINE_RECONCILIATION_R43.md; 2027-01-02 owner: “Lock it in and continue reconciliation” in direct response to the R43 proposal containing both video custody and unintentional sabotage resolutions."
     },
     {
       "id": "DS-STORY-M20-04",
@@ -5741,8 +5741,8 @@
       "reviewLane": "R38 explicit narrative source acceptance",
       "canonDisposition": "correction_committed_pending_verification",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "R42 directly checked B87/B93–B95/B127 and approval scope; strengthened draft acceptance, no production promotion.",
-      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R42.md; Story Lock v1.24 B87; v1.25 B93–B95; v1.29 B127; Dec 30 2026 R30 investigation approval context (21:04:44Z proposal, 21:10:22Z owner Proceed), Jan 1 2027 owner corrections"
+      "reviewNote": "R43 explicit owner lock; approved narrative mechanics synchronized, final authored production blocked.",
+      "reviewedAgainst": "development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications; development/STORYLINE_RECONCILIATION_R43.md; 2027-01-02 owner: “Lock it in and continue reconciliation” in direct response to the R43 proposal containing both video custody and unintentional sabotage resolutions."
     },
     {
       "id": "DS-STORY-M20-05",
@@ -5801,8 +5801,8 @@
       "reviewLane": "R39 explicit narrative source acceptance",
       "canonDisposition": "correction_committed_pending_verification",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Existing source-backed outcome decomposed into a draft requirement; production acceptance not promoted.",
-      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R39.md; Story Locks B74–76; B85–86; RC-002"
+      "reviewNote": "R43 explicit owner lock; approved narrative mechanics synchronized, final authored production blocked.",
+      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R39.md; Story Locks B74–76; B85–86; RC-002; development/STORYLINE_RECONCILIATION_R43.md; 2027-01-02 owner: “Lock it in and continue reconciliation” in direct response to the R43 proposal containing both video custody and unintentional sabotage resolutions."
     },
     {
       "id": "DS-STORY-CAPTIVITY-03",
@@ -5811,8 +5811,8 @@
       "reviewLane": "R39 explicit narrative source acceptance",
       "canonDisposition": "correction_committed_pending_verification",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Existing source-backed outcome decomposed into a draft requirement; production acceptance not promoted.",
-      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R39.md; Story Locks B76; B85; B92; B120"
+      "reviewNote": "R43 explicit owner lock; approved narrative mechanics synchronized, final authored production blocked.",
+      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R39.md; Story Locks B76; B85; B92; B120; development/STORYLINE_RECONCILIATION_R43.md; 2027-01-02 owner: “Lock it in and continue reconciliation” in direct response to the R43 proposal containing both video custody and unintentional sabotage resolutions."
     },
     {
       "id": "DS-STORY-CAPTIVITY-04",
@@ -5821,8 +5821,8 @@
       "reviewLane": "R39 explicit narrative source acceptance",
       "canonDisposition": "correction_committed_pending_verification",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Existing source-backed outcome decomposed into a draft requirement; production acceptance not promoted.",
-      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R39.md; Story Locks B85; B92–93; B127; owner clarification"
+      "reviewNote": "R43 explicit owner lock; approved narrative mechanics synchronized, final authored production blocked.",
+      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R39.md; Story Locks B85; B92–93; B127; owner clarification; development/STORYLINE_RECONCILIATION_R43.md; 2027-01-02 owner: “Lock it in and continue reconciliation” in direct response to the R43 proposal containing both video custody and unintentional sabotage resolutions."
     },
     {
       "id": "DS-STORY-CAPTIVITY-05",
@@ -5901,5 +5901,9 @@
   "sourceCrosswalkR42": {
     "inventory": 616,
     "scope": "Direct reread of B87/B93–B95/B127 and contextual approval provenance; acceptance semantics strengthened, production blocked."
+  },
+  "sourceCrosswalkR43": {
+    "inventory": 616,
+    "scope": "Explicit owner approval; six existing clauses and draft tests synchronized; production blocked."
   }
 }

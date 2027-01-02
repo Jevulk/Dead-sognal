@@ -21,3 +21,7 @@ Next: decide and lock exact service-handoff provenance and physical recording de
 ## R42 fixture boundary
 
 The actual recovery script already describes transport-record inspection only and expressly leaves E06 source unverified. This document now agrees with that boundary. The interface and recorder are rehearsal equipment, not approved physical E06 custody. The original trigger and concealment/delivery remain unresolved; playback readiness during initial work is approved. See development/STORYLINE_RECONCILIATION_R42.md.
+
+## R43 controlling narrative amendment
+
+R32 transport-record connection stays an isolated inspection fixture; R43 newly establishes E06 independent copy, initial playback readiness, attack interruption and automatic resumption after machines disabled. Exact hardware and code are not approved. See development/STORYLINE_RECONCILIATION_R43.md.

@@ -1,7 +1,7 @@
 {
-  "revision": "R42",
-  "masterBlob": "c5ef9fb33aa8f841ad632aa0429c8a6bb084c503",
-  "registryBlob": "08f12f60d5030a3a1378b421cb34507a8983afdd",
+  "revision": "R43",
+  "masterBlob": "60de63ccd941c198480a2a596e9010add67eec34",
+  "registryBlob": "cb63d7aad9aa4c9a36b949017071614c41e0e1e4",
   "scope": "Every current source clause; not historical source approval or gameplay acceptance",
   "summary": {
     "inventory": 616,
@@ -8694,15 +8694,15 @@
     },
     {
       "id": "DS-STORY-M20-01",
-      "sourceClauseSha256": "e49d0950a3d823a97fa4b8192de34d261dc854ff38db4e4704eaa0ba475ad583",
+      "sourceClauseSha256": "195aa52d8ae868d71dc8b90e40aff2f0fdd98c44279fc34493bca430b8edfb75",
       "approvalStatus": "Source mapping only; individual approval/production acceptance not promoted",
       "method": "literal_master",
       "anchors": [
         {
           "path": "MASTER_DESIGN_V4_SUPPLEMENT.md",
-          "start": 937,
-          "end": 937,
-          "sha256": "e49d0950a3d823a97fa4b8192de34d261dc854ff38db4e4704eaa0ba475ad583"
+          "start": 1053,
+          "end": 1053,
+          "sha256": "195aa52d8ae868d71dc8b90e40aff2f0fdd98c44279fc34493bca430b8edfb75"
         }
       ]
     },
@@ -8722,29 +8722,29 @@
     },
     {
       "id": "DS-STORY-M20-03",
-      "sourceClauseSha256": "705ce531bb1e8d78199ede6c1dc5ee702cdd4e9c0959fb1adfad6cb2c24171bf",
+      "sourceClauseSha256": "3c5bd916e8babf8c27c84fde7694ae5601b21775478e5469013829e07333fbf9",
       "approvalStatus": "Source mapping only; individual approval/production acceptance not promoted",
       "method": "literal_master",
       "anchors": [
         {
           "path": "MASTER_DESIGN_V4_SUPPLEMENT.md",
-          "start": 947,
-          "end": 947,
-          "sha256": "705ce531bb1e8d78199ede6c1dc5ee702cdd4e9c0959fb1adfad6cb2c24171bf"
+          "start": 1058,
+          "end": 1058,
+          "sha256": "3c5bd916e8babf8c27c84fde7694ae5601b21775478e5469013829e07333fbf9"
         }
       ]
     },
     {
       "id": "DS-STORY-M20-04",
-      "sourceClauseSha256": "d57c3f4095699736ee40b9eaa6919d86eeb14c976458ee62072805be0377a96b",
+      "sourceClauseSha256": "8f625744a6c2818154c0c7c3a6ab24d76d73e8f4887d91de2cf528bf6400dfff",
       "approvalStatus": "Source mapping only; individual approval/production acceptance not promoted",
       "method": "literal_master",
       "anchors": [
         {
           "path": "MASTER_DESIGN_V4_SUPPLEMENT.md",
-          "start": 952,
-          "end": 952,
-          "sha256": "d57c3f4095699736ee40b9eaa6919d86eeb14c976458ee62072805be0377a96b"
+          "start": 1063,
+          "end": 1063,
+          "sha256": "8f625744a6c2818154c0c7c3a6ab24d76d73e8f4887d91de2cf528bf6400dfff"
         }
       ]
     },
@@ -8820,43 +8820,43 @@
     },
     {
       "id": "DS-STORY-CAPTIVITY-02",
-      "sourceClauseSha256": "1536dd2ae6395380d6ae8a594a485a2fe4161afb1344059e8f61d7001f5a1277",
+      "sourceClauseSha256": "1af2cbb68774ca8d9caba0224444d9956c88d6f6ac003ded4f95ccda5119d98c",
       "approvalStatus": "Source mapping only; individual approval/production acceptance not promoted",
       "method": "literal_master",
       "anchors": [
         {
           "path": "MASTER_DESIGN_V4_SUPPLEMENT.md",
-          "start": 985,
-          "end": 985,
-          "sha256": "1536dd2ae6395380d6ae8a594a485a2fe4161afb1344059e8f61d7001f5a1277"
+          "start": 1038,
+          "end": 1038,
+          "sha256": "1af2cbb68774ca8d9caba0224444d9956c88d6f6ac003ded4f95ccda5119d98c"
         }
       ]
     },
     {
       "id": "DS-STORY-CAPTIVITY-03",
-      "sourceClauseSha256": "3cbd28738f7e20d286488b1f10f6f7cdfd39c77fb5bf3d6f9e7c2e3a1fbb2b35",
+      "sourceClauseSha256": "9f9dd6a9437cef21aa9e4a70a2cae879f0407143a8ab45177c17190e8d4fca51",
       "approvalStatus": "Source mapping only; individual approval/production acceptance not promoted",
       "method": "literal_master",
       "anchors": [
         {
           "path": "MASTER_DESIGN_V4_SUPPLEMENT.md",
-          "start": 988,
-          "end": 988,
-          "sha256": "3cbd28738f7e20d286488b1f10f6f7cdfd39c77fb5bf3d6f9e7c2e3a1fbb2b35"
+          "start": 1043,
+          "end": 1043,
+          "sha256": "9f9dd6a9437cef21aa9e4a70a2cae879f0407143a8ab45177c17190e8d4fca51"
         }
       ]
     },
     {
       "id": "DS-STORY-CAPTIVITY-04",
-      "sourceClauseSha256": "2fa384095bc61c1dcf995d540d50c913037ae962a0f9afad4c72d82f53458898",
+      "sourceClauseSha256": "4e3860c2b15b958ad84eac3fd0c75045d517296ba62aefd601f7552a192279e0",
       "approvalStatus": "Source mapping only; individual approval/production acceptance not promoted",
       "method": "literal_master",
       "anchors": [
         {
           "path": "MASTER_DESIGN_V4_SUPPLEMENT.md",
-          "start": 991,
-          "end": 991,
-          "sha256": "2fa384095bc61c1dcf995d540d50c913037ae962a0f9afad4c72d82f53458898"
+          "start": 1048,
+          "end": 1048,
+          "sha256": "4e3860c2b15b958ad84eac3fd0c75045d517296ba62aefd601f7552a192279e0"
         }
       ]
     },

@@ -344,5 +344,25 @@
     "prototype": "development/m19-encounter/index.html",
     "test": "development/m19-encounter/test.cjs",
     "limitations": "Provisional 5 proxy m/s and 39.2s approach; timing and early player interception need playtesting. Warning-stage ground interaction remains disabled; no actual projectile, machine assets, dynamic actor collision, real browser/device, spatial audio, photorealism or production acceptance. No geography or story/dialogue/token changes; R21 3D scene assets untouched."
+  },
+  "m20R43NarrativeAssets": {
+    "status": "Approved narrative direction; exact assets, final rendered sequence and release unverified. No new art created.",
+    "source": "development/STORYLINE_RECONCILIATION_R43.md",
+    "requirements": [
+      "DS-STORY-CAPTIVITY-02",
+      "DS-STORY-CAPTIVITY-03",
+      "DS-STORY-CAPTIVITY-04",
+      "DS-STORY-M20-01",
+      "DS-STORY-M20-03",
+      "DS-STORY-M20-04"
+    ],
+    "storyboardContinuity": [
+      "Claire’s ordinary coerced clinical work and routine archive concealment; no invented hardware or final video shot",
+      "Emma assists existing-role sympathetic worker and independent copy; no visual association implying E05 recorder",
+      "Same identifiable Ascended security machine in earlier malfunction and active attack/reversal; persistent damage and terminal failure, no redesign or HAVEN identification",
+      "Interrupted prepared playback, nearby screen video and safe reflection; no premature causal reveal or facility address; later matching explanation"
+    ],
+    "noNewApprovedAsset": true,
+    "marketing": "Keep twist spoilers private; existing approved non-spoiler marketing and separate sponsorship untouched."
   }
 }

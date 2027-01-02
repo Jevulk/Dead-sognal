@@ -108,3 +108,7 @@ R21 owner authorized representative 3D postbattle integration, not new art. R20 
 
 ### R38 storyline-dependent asset check
 Preserve existing approved era-specific references: early intact-world brown canvas work jacket concept (V23), and matte black technical shell and low-crown cap in the approved outdoor/marketing reference. Do not globally replace wardrobe or infer final production outfit from one concept. Preserve age, identity and GENESIS clinical history; calculate recovery age from actual elapsed time, not a fixed 2053 pose. Keep the final porch scene and evidence wall staging consistent with the approved ledger. Exact asset-to-scene inventory, final model and live rendered parity remain open. No new artwork or geography.
+
+## R43 approved narrative continuity — production assets pending
+
+The owner locked Claire’s routine archive concealment, Emma-assisted independent separate-copy path and safeguard/conflicting-instruction reversal. Review storyboard, character/worker continuity, same machine lineage and terminal failure, prepared interrupted playback and photo/lab clue against development/STORYLINE_RECONCILIATION_R43.md. No new named worker, machine model, exact recording frame, dialogue, art, audio, geographic location or promotional shot approved. Actual assets and rendered performance remain unverified.

@@ -3215,7 +3215,8 @@
       "Physical video concealment/custody medium and exact sabotage trigger not recovered",
       "M14 original scene lock not recovered",
       "Exact mission scenes, runtime, player map, dialogue/assets/tests and current site parity pending"
-    ]
+    ],
+    "historicalCustodyAndCauseHoldSupersededBy": "campaignStorylineReconciliationR43; other rules and historical verification preserved"
   },
   "campaignStorylineReconciliationR40": {
     "reference": "development/STORYLINE_RECONCILIATION_R40.md",
@@ -3251,7 +3252,8 @@
       "recorded dialogue",
       "all playable runtime and assets",
       "sponsorship"
-    ]
+    ],
+    "historicalCustodyAndCauseHoldSupersededBy": "campaignStorylineReconciliationR43; other rules and historical verification preserved"
   },
   "campaignStorylineReconciliationR41": {
     "reference": "development/STORYLINE_RECONCILIATION_R41.md",
@@ -3317,6 +3319,47 @@
       "atlas and Jack map geography/art",
       "final recorded dialogue and playable runtime",
       "sponsorship and marketing"
+    ],
+    "historicalCustodyAndCauseHoldSupersededBy": "campaignStorylineReconciliationR43; other rules and historical verification preserved"
+  },
+  "campaignStorylineReconciliationR43": {
+    "reference": "development/STORYLINE_RECONCILIATION_R43.md",
+    "approval": "2027-01-02 owner: “Lock it in and continue reconciliation” in direct response to the R43 proposal containing both video custody and unintentional sabotage resolutions.",
+    "status": "approved narrative mechanics recorded and source reconciled; production and publication closure open",
+    "r42Head": "5d75e859bc4577b21bd096ad4147af7ceb10d19e",
+    "r42ExactPushResults": {
+      "preflight": 53243053186,
+      "canon": 53243053175,
+      "refresh": 53243053182,
+      "mobile": 53243053152,
+      "conclusion": "success"
+    },
+    "inventory": 616,
+    "requirements": [
+      "DS-STORY-CAPTIVITY-02",
+      "DS-STORY-CAPTIVITY-03",
+      "DS-STORY-CAPTIVITY-04",
+      "DS-STORY-M20-01",
+      "DS-STORY-M20-03",
+      "DS-STORY-M20-04"
+    ],
+    "open": [
+      "Exact archive implementation, recording device or physical copy medium, worker identity and intended addressee, specific handoff logistics and playback hardware",
+      "Exact timing and playable placement of captivity actions and earlier malfunction; exact technical implementation of safeguard/conflicting instructions",
+      "Production yard design, enemy roster, machine identity/model, interruption/resumption implementation, authored video and dialogue, later matching explanation",
+      "Exact laboratory clue, freight/utility originals and verified facility geography; player map/atlas parity before releasing facility marker",
+      "Full campaign objectives, checkpoint integration, human playtest and production/device acceptance"
+    ],
+    "supersedes": [
+      "R39/R40/R42 physical custody and cause narrative approval holds; older proposals retained as history"
+    ],
+    "unchanged": [
+      "E01–E07 existing evidence IDs; M14 dated survival independent",
+      "R42 B94 only two protected defeat encounters, Dominion player-earned",
+      "B95 reflection then Breaker and Responder; B127 home deduction immediately M21",
+      "97 objective nodes; M20-O01 terminal; no release of an unverified facility marker",
+      "same atlas/player map geography and artwork; no new location or named character",
+      "no new final dialogue, production footage, sponsorship or marketing claim"
     ]
   }
 }

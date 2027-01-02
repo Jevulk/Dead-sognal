@@ -2040,7 +2040,8 @@
       "generated": "deterministic regenerated page SHA-256 5a58d001554191377e4794a198a0ff0aa9d1c9074d6793b7d46ffad8f381805d"
     },
     "scope": "At Refuge after verified M19 completion, R29 map arrival, both evidence summaries and gap review. Sample evidence matching with persistent local rehearsal result, working next objective. Production identity, destination, schedule, facility marker and actionable family intelligence remain unchanged. No geography, graph, chronology, art, canonical dialogue, marketing or sponsorship changes.",
-    "clarificationR42": "Recovered contextual approval 2026-12-30 21:10:22Z: Proceed to identification/recovery direction only. Playback readiness and later E06 reveal remain sequential milestones, not approval of a recorder as source, exact E06 custody or named recipient."
+    "clarificationR42": "Recovered contextual approval 2026-12-30 21:10:22Z: Proceed to identification/recovery direction only. Playback readiness and later E06 reveal remain sequential milestones, not approval of a recorder as source, exact E06 custody or named recipient.",
+    "clarificationR43": "E05 investigation/recovery approved separately; E06 independent archive/copy route in R43. Historical sample identity/record not approved."
   },
   "campaign_m20_recovery_r32": {
     "revision": "R32",
@@ -2059,7 +2060,8 @@
       "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
     },
     "scope": "After R31 sample record match; ordered local staged approach, physical plate/seal confirmation, custody, local vehicle approach, parking and connection readiness without opening video. Existing Refuge anchor preserved; no canonical exact pickup, route, times, final dialogue, geographic edits, evidence revelation, combat or final acting. No expenditure.",
-    "clarificationR42": "Transport recorder readiness is an inspection fixture only; independent E06 delivery/path, device and exact trigger are not established."
+    "clarificationR42": "Transport recorder readiness is an inspection fixture only; independent E06 delivery/path, device and exact trigger are not established.",
+    "clarificationR43": "R32 transport recorder remains inspection fixture only; separate E06 supply-network copy, prior readiness and attack interruption are canonical narrative, exact equipment not verified."
   },
   "campaign_m20_encounter_r33": {
     "revision": "R33",
@@ -2078,7 +2080,8 @@
       "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
     },
     "scope": "After R32 recorder readiness: finite abstract encounter; degradable cover, ordinary opposition and meaningful hindrance; same previously hostile machine reverses, reserved machine defeats and permanent failure; automatic timed text transcript and skip carry clue; reflection before Breaker/Responder; existing Mercer residence destination after completion. No actual video, final machine model, real-time combat, new facility clue, geographic change, final dialogue, scene time or costs.",
-    "clarificationR42": "Same already-hostile attacker, reserved defeats and automatic playback are approved outcomes. Opponent counts, ordinary-opposition threshold, draft words addressed to Jack and exact trigger are not production facts. Motive is stopping Jack’s interference with forced medical procedures."
+    "clarificationR42": "Same already-hostile attacker, reserved defeats and automatic playback are approved outcomes. Opponent counts, ordinary-opposition threshold, draft words addressed to Jack and exact trigger are not production facts. Motive is stopping Jack’s interference with forced medical procedures.",
+    "clarificationR43": "Conflict caused by restored patient-protection safeguard locked R43; earlier glitch foreshadow and recurrence, no exact authored command/controller mechanism. Interrupted prepared playback resumes automatically after failure; fixture threshold, wording and hardware remain draft."
   },
   "campaign_m20_evidence_wall_r34": {
     "revision": "R34",
@@ -2218,7 +2221,8 @@
       "J15"
     ],
     "test": "development/validate_storyline_r39.py",
-    "status": "source review acceptance drafts; no production execution"
+    "status": "source review acceptance drafts; no production execution",
+    "clarificationR43": "R43 supersedes only historic holds for E06 concealment/transfer and reversal narrative cause; exact cut order remains open."
   },
   "campaign_storyline_reconciliation_r40": {
     "reference": "development/STORYLINE_RECONCILIATION_R40.md",
@@ -2243,7 +2247,8 @@
       "M14 original scene lock",
       "Production staging, complete semantic review and real-device/playtest acceptance"
     ],
-    "historicalM14Supersession": "R41 recovered package approval; R40 preserved as historical"
+    "historicalM14Supersession": "R41 recovered package approval; R40 preserved as historical",
+    "clarificationR43": "R43 approves archive concealment and independent supply network, not E05 carrier-recorder scenario. R40 nulls are historic."
   },
   "campaign_storyline_reconciliation_r41": {
     "reference": "development/STORYLINE_RECONCILIATION_R41.md",
@@ -2301,6 +2306,44 @@
       "Exact earlier sabotage action and technical reversal trigger",
       "Actual production yard, display, footage, roster, dialogue and matched later explanation"
     ],
-    "unchangedObjectiveNodes": 97
+    "unchangedObjectiveNodes": 97,
+    "clarificationR43": "R43 new owner approval closes narrative concealment/delivery and safeguard/conflicting-command cause; historical nulls and protected-defeat policy preserved."
+  },
+  "campaign_storyline_reconciliation_r43": {
+    "reference": "development/STORYLINE_RECONCILIATION_R43.md",
+    "approval": "2027-01-02 owner: “Lock it in and continue reconciliation” in direct response to the R43 proposal containing both video custody and unintentional sabotage resolutions.",
+    "status": "explicit owner narrative lock, source synchronized; production blocked",
+    "requirements": [
+      "DS-STORY-CAPTIVITY-02",
+      "DS-STORY-CAPTIVITY-03",
+      "DS-STORY-CAPTIVITY-04",
+      "DS-STORY-M20-01",
+      "DS-STORY-M20-03",
+      "DS-STORY-M20-04"
+    ],
+    "reviewIds": [
+      "R43-C01",
+      "R43-C02",
+      "R43-C03",
+      "R43-J01",
+      "R43-J02",
+      "R43-J03",
+      "R43-J04",
+      "R43-J05"
+    ],
+    "evidenceIds": [
+      "E05",
+      "E06",
+      "E07"
+    ],
+    "open": [
+      "Exact archive implementation, recording device or physical copy medium, worker identity and intended addressee, specific handoff logistics and playback hardware",
+      "Exact timing and playable placement of captivity actions and earlier malfunction; exact technical implementation of safeguard/conflicting instructions",
+      "Production yard design, enemy roster, machine identity/model, interruption/resumption implementation, authored video and dialogue, later matching explanation",
+      "Exact laboratory clue, freight/utility originals and verified facility geography; player map/atlas parity before releasing facility marker",
+      "Full campaign objectives, checkpoint integration, human playtest and production/device acceptance"
+    ],
+    "objectiveNodesPreserved": 97,
+    "scope": "Review beats, not executable objective IDs; exact production placement remains open."
   }
 }
