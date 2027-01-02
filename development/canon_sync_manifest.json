@@ -3443,6 +3443,28 @@
       "finite encounter roster, Voss custody and injury, scene/blocking, final VO and acting",
       "actual browser rerun and production integration"
     ],
-    "mobileR46Failure": "stale expected provisional label; corrected test, CI pending"
+    "mobileR46Failure": "stale expected provisional label; corrected test, CI pending",
+    "recommendationsResolvedBy": "development/STORYLINE_RECONCILIATION_R48.md"
+  },
+  "campaignStorylineReconciliationR48": {
+    "reference": "development/STORYLINE_RECONCILIATION_R48.md",
+    "status": "Three explicitly approved refinements; semantic and production gates open",
+    "inventory": 616,
+    "requirements": [
+      "DS-STORY-M20-03",
+      "DS-STORY-M21-01",
+      "DS-REFUGE-09",
+      "DS-STORY-FINALE-01"
+    ],
+    "priorMobileVerification": "R47 exact-commit mobile gate success (53270613772)",
+    "open": [
+      "Helix approach and survey, facility and encounter staging, custodian/access/medical logistics, exact evidence and final dialogue, ridge blocking; human playtest and production integration"
+    ],
+    "unchanged": [
+      "original atlas geometry and artwork",
+      "97-node graph",
+      "no added mission, route or footage",
+      "sponsorship and public marketing"
+    ]
   }
 }

@@ -428,5 +428,17 @@
       "Site Zero hidden reconstruction separate after earned defeat"
     ],
     "exactSceneAssetsApproved": false
+  },
+  "m21R48Refinements": {
+    "reference": "development/STORYLINE_RECONCILIATION_R48.md",
+    "noNewApprovedAsset": true,
+    "approvedDesignDirection": [
+      "Voss restrained alive with separate credible safe custody handoff",
+      "post-reunion debrief with matching patient-protection evidence",
+      "single shared ridge reveal with Jack, Claire and Emma"
+    ],
+    "finalDialogueApproved": false,
+    "exactSceneAssetsApproved": false,
+    "geographyChanged": false
   }
 }

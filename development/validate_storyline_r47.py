@@ -18,7 +18,7 @@ def check(c):
  assert 'first quiet resource' in b[6]['success'] and 'then reconnaissance' in b[6]['success']
  assert 'Jack and Emma' in b[7]['success'] and 'Claire also sees guard for first time' in b[7]['success'] and 'player earns' in b[7]['success']
  assert 'Inside only' in b[7]['success'] and 'no reveal of secret work before entry' in b[7]['guard']
- assert [x['id'] for x in r['recommendations']]==['R47-P01','R47-P02','R47-P03'] and all(x['status']=='proposed_pending' for x in r['recommendations'])
+ assert [x['id'] for x in r['recommendations']]==['R47-P01','R47-P02','R47-P03'] and all(x['status']==('approved_R48' if 'mission21RefinementsLockR48' in c else 'proposed_pending') for x in r['recommendations'])
  assert r['testCorrection']['failureRun']==53269286892 and not r['testCorrection']['productionAcceptance']
  return r
 def validate():
@@ -30,7 +30,7 @@ def validate():
  assert t['reviewIds']==[x['id'] for x in r['beats']]
  graph=read('objectives/campaign')['nodes'];assert len(graph)==97 and next(x for x in graph if x['id']=='M20-O01')['next'] is None and not any(x['id'] in t['reviewIds'] for x in graph)
  assert read('asset_artifact_trace')['m21R47Rescue']['noNewApprovedAsset']
- assert read('source_crosswalk_r38')['revision']=='R47' and read('canon_sync_manifest')['gate_status']=='open'
+ assert read('source_crosswalk_r38')['revision'] in ('R47','R48') and read('canon_sync_manifest')['gate_status']=='open'
  with (P/'dialogue_reconciled.csv').open() as f:
   lines=[x for x in csv.DictReader(f) if x['Mission']=='21']
  assert len(lines)==1 and lines[0]['Line']=='I’m so sorry it took me this long.' and 'performance pending' in lines[0]['Approval']

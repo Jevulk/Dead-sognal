@@ -37,7 +37,7 @@ def validate(root=ROOT):
     assert not any(x['id'] in [b['id'] for b in z['beats']] for x in g['nodes'])
     assert all(x['mode']=='review_only' and x['runtime']=='not_integrated' for x in g['nodes'] if x['id'] in ['M14-O01','M14-O02','M14-O03'])
     assert next(x for x in g['nodes'] if x['id']=='M20-O01')['next'] is None
-    assert read('source_crosswalk_r38.json')['revision'] in ('R41','R42','R43','R44','R45','R46','R47') and read('canon_sync_manifest.json')['gate_status']=='open'
+    assert read('source_crosswalk_r38.json')['revision'] in ('R41','R42','R43','R44','R45','R46','R47','R48') and read('canon_sync_manifest.json')['gate_status']=='open'
     cases=[('ownerApprovalQuote','invented'),('productionRoute','invented'),('detailedD3ThroughD7','invented'),('definitiveAscendedRecognitionBeforeM16',True),('finalDialogueApproval','invented')]
     for k,v in cases:
         n=copy.deepcopy(c);n['mission14RecoveryR41'][k]=v

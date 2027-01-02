@@ -3629,7 +3629,8 @@
         "outcome": "Already-hostile machine malfunctions because of Claire's earlier sabotage; unintentionally it turns against designated remaining machines and fails permanently. R43: patient-protection safeguard unintentionally caused conflicting instructions, foreshadowed by earlier malfunction; conflicting commands during ambush cause recurrence.",
         "evidence": null,
         "guard": "No deliberate rescue, new allied attacker, or mandatory health trigger; Jack does not yet know Claire's involvement; no false kill or visible damage reset, no repair/recruitment/reactivation; same identifiable attacker remains permanently failed on return/reload.",
-        "implementation": "source-backed narrative review; production specification and acceptance pending"
+        "implementation": "source-backed narrative review; production specification and acceptance pending",
+        "r48Explanation": "After uninterrupted M21 reunion, existing safety/debrief beat; matching evidence explains unintended consequence; Jack does not know cause in M20."
       },
       {
         "id": "video",
@@ -3662,7 +3663,8 @@
         "evidence": null,
         "guard": "No calendar delay or prior reunion; E07 and verified facility discovery commit together with the immediate M21 objective; live contact only at proximity.",
         "implementation": "source-backed narrative review; production specification and acceptance pending",
-        "r47ReviewReference": "development/STORYLINE_RECONCILIATION_R47.md"
+        "r47ReviewReference": "development/STORYLINE_RECONCILIATION_R47.md",
+        "r48CustodyAndDebrief": "development/STORYLINE_RECONCILIATION_R48.md#approved-decisions"
       },
       {
         "id": "origin",
@@ -3675,11 +3677,11 @@
       {
         "id": "prepare",
         "order": 9,
-        "outcome": "Medical/distribution readiness and reconnaissance; first close Dominion observation with Emma",
+        "outcome": "Medical/distribution readiness then reconnaissance; one shared first identifying ridge observation with Jack, Emma and Claire. Jack recognizes earlier fragments; Claire sees the guard for the first time.",
         "evidence": null,
         "guard": "No premature direct Dominion engagement",
         "implementation": "source-backed narrative review; production specification and acceptance pending",
-        "r47ContinuityGuard": "Jack and Emma observation preserved; B105 and master require Claire seeing guard first time during same approach. Exact shared ridge blocking pending."
+        "r47ContinuityGuard": "R48 owner-approved shared view; exact ridge geometry/blocking pending."
       },
       {
         "id": "dominion",
@@ -4402,7 +4404,8 @@
       "Exact laboratory clue, freight/utility originals and verified facility geography; player map/atlas parity before releasing facility marker",
       "Full campaign objectives, checkpoint integration, human playtest and production/device acceptance"
     ],
-    "productionApproved": false
+    "productionApproved": false,
+    "explanationTimingR48": "Post-reunion existing Helix safety/debrief beat with matching evidence; exact record and dialogue remain open."
   },
   "m20EvidenceDeductionR44": {
     "reference": "development/STORYLINE_RECONCILIATION_R44.md",
@@ -4854,18 +4857,24 @@
     "recommendations": [
       {
         "id": "R47-P01",
-        "status": "proposed_pending",
-        "description": "Keep Voss medically stabilized, restrained, and handed to a credible trusted security/relief custodian using the already-established Refuge/medical network when the lab is safe. No family escort detour, new faction or unearned teleported team; verify actual access/communications and continuity before selecting custodian."
+        "status": "approved_R48",
+        "description": "Keep Voss medically stabilized, restrained, and handed to a credible trusted security/relief custodian using the already-established Refuge/medical network when the lab is safe. No family escort detour, new faction or unearned teleported team; verify actual access/communications and continuity before selecting custodian.",
+        "historicalStatus": "proposed_pending",
+        "approvalDecision": "DEC-M21-REFINEMENTS-20270102-R48"
       },
       {
         "id": "R47-P02",
-        "status": "proposed_pending",
-        "description": "After the uninterrupted reunion and in the existing safety/debrief beat, explain sabotage with matching evidence from Claire’s patient-protection safeguard and the earlier machine incident. Do not add a collectible or conflate the video with the medical transport."
+        "status": "approved_R48",
+        "description": "After the uninterrupted reunion and in the existing safety/debrief beat, explain sabotage with matching evidence from Claire’s patient-protection safeguard and the earlier machine incident. Do not add a collectible or conflate the video with the medical transport.",
+        "historicalStatus": "proposed_pending",
+        "approvalDecision": "DEC-M21-REFINEMENTS-20270102-R48"
       },
       {
         "id": "R47-P03",
-        "status": "proposed_pending",
-        "description": "At reconnaissance, stage Jack and Emma together on the ridge with Claire joining the same view, satisfying original shared Jack/Claire discovery and current Jack/Emma observation without introducing a second reveal. Exact blocking remains pending."
+        "status": "approved_R48",
+        "description": "At reconnaissance, stage Jack and Emma together on the ridge with Claire joining the same view, satisfying original shared Jack/Claire discovery and current Jack/Emma observation without introducing a second reveal. Exact blocking remains pending.",
+        "historicalStatus": "proposed_pending",
+        "approvalDecision": "DEC-M21-REFINEMENTS-20270102-R48"
       }
     ],
     "missionCompletion": "Source-backed narrative sequence reconciled, not full scene/gameplay specification. No advance to new numbered mission design until Helix approach, encounters, support and custody staging resolved.",
@@ -4873,7 +4882,68 @@
       "failureRun": 53269286892,
       "cause": "Three mobile test profiles expected retired provisional marker; actual label Helix",
       "repair": "Test correct Helix only after successful E07; assert raw marker position parity between Jack map and atlas and persistence across reload; wrong branch retains Mercer residence",
-      "productionAcceptance": false
-    }
+      "productionAcceptance": false,
+      "verifiedR47": {
+        "commit": "ca15784b92e56a828f5770169fd3053bf18107ea",
+        "runId": 53270613772,
+        "conclusion": "success",
+        "scope": "mobile browser quality gate, not production gameplay"
+      }
+    },
+    "recommendationsResolvedBy": "development/STORYLINE_RECONCILIATION_R48.md"
+  },
+  "mission21RefinementsLockR48": {
+    "reference": "development/STORYLINE_RECONCILIATION_R48.md",
+    "decisionId": "DEC-M21-REFINEMENTS-20270102-R48",
+    "ownerQuote": "I approve, lock it in.",
+    "approvedDirection": [
+      {
+        "id": "R47-P01",
+        "topic": "Voss custody",
+        "scope": "Jack injures and restrains Voss alive, secures Helix and allows the uninterrupted reunion. Stabilize and transfer Voss separately to a credible trusted security/relief custodian via the established Refuge support network once feasible and safe, before the family departs; verify access and communications. No family escort detour, new faction, unexplained arrival, execution, escape or later Voss boss.",
+        "custodian": null,
+        "exactHandoffLocation": null,
+        "exactInjuryStaging": null
+      },
+      {
+        "id": "R47-P02",
+        "topic": "Sabotage explanation",
+        "scope": "After the uninterrupted reunion, in the existing safety/debrief beat, Claire explains her earlier attempt to protect patients; matching evidence connects restoration of the patient-protection safeguard to the earlier malfunction and the M20 reversal. Jack recognizes an unintended consequence, not a deliberate rescue. Keep E05 medical transport evidence distinct from E06 recording. No new collectible, additional trip, premature knowledge or invented precise corroborating record.",
+        "exactEvidence": null,
+        "finalDialogue": null,
+        "exactBlocking": null
+      },
+      {
+        "id": "R47-P03",
+        "topic": "First identifying Dominion observation",
+        "scope": "After the quiet equipment/transport/distribution preparation, during the reconnaissance objective Jack and Emma share the ridge observation with Claire joining the same view. Jack recognizes earlier fragments; Claire sees the guard for the first time. One shared identifying reveal, not two scenes or a premature disclosure; no name or defensive assignment in earlier rescue briefing, journal or map. The player earns the subsequent direct defeat; Site Zero access and hidden reconstruction revelation follow separately.",
+        "exactRidgePosition": null,
+        "exactBlocking": null,
+        "exactApproachRoute": null
+      }
+    ],
+    "reviewIdsAreNotObjectiveIds": true,
+    "productionApproved": false,
+    "geographyChanged": false,
+    "priorMobileVerification": {
+      "commit": "ca15784b92e56a828f5770169fd3053bf18107ea",
+      "runId": 53270613772,
+      "conclusion": "success",
+      "scope": "mobile browser quality gate, not production gameplay"
+    },
+    "heldDetails": {
+      "routeGeometry": null,
+      "radioRange": null,
+      "facilityLayout": null,
+      "combatRoster": null,
+      "accessPuzzle": null,
+      "vossCustodian": null,
+      "vossInjuryStaging": null,
+      "sabotageExplanationExactPlacement": null,
+      "ridgeBlocking": null,
+      "finaleMissionNumbers": null,
+      "finalDialoguePerformance": null
+    },
+    "scope": "Explicit approval of the three R47 refinements; not new physical placement, final acting, exact record, named custodian, route, mission number or production approval"
   }
 }

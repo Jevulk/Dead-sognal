@@ -3418,6 +3418,46 @@
       "verification": "R46 reaffirmed; R47 source review; production pending",
       "implementation": "unverified",
       "tests": "development/validate_storyline_r47.py"
+    },
+    {
+      "id": "DEC-M21-REFINEMENTS-20270102-R48",
+      "decision": "Explicit lock of R47-P01 Voss separate custody via established Refuge network, R47-P02 post-reunion matching-evidence sabotage debrief, R47-P03 shared Jack/Emma/Claire ridge reveal.",
+      "approval_evidence": "2027-01-02 owner “I approve, lock it in.” in direct response to all three R47 refinements.",
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md — R48",
+      "mission_scene_links": [
+        "R47-S04",
+        "R47-S05",
+        "R47-S06",
+        "R47-S07",
+        "R47-S08"
+      ],
+      "requirement_ids": [
+        "DS-STORY-M20-03",
+        "DS-STORY-M21-01",
+        "DS-REFUGE-09",
+        "DS-STORY-FINALE-01"
+      ],
+      "affected_artifacts": [
+        "master",
+        "mission continuity",
+        "requirements",
+        "engineering and test contracts",
+        "dialogue and storyboard direction",
+        "art/asset trace",
+        "atlas and player map continuity",
+        "Command Center"
+      ],
+      "artifact_links": [
+        "development/STORYLINE_RECONCILIATION_R48.md",
+        "development/mission_continuity.json",
+        "development/mission_acceptance_trace.json"
+      ],
+      "contradictions": [
+        "Supersedes R47 proposed status; no extra escort or forced new collectible; one shared Dominion view reconciles older Jack/Claire and newer Jack/Emma."
+      ],
+      "verification": "Explicit owner approval; source/consistency verification; production staging remains open",
+      "implementation": "unverified",
+      "tests": "development/validate_storyline_r48.py"
     }
   ],
   "dialogue_audit": {
@@ -3441,7 +3481,8 @@
       "M17 Walter water/banks line entry 131 may belong to M19; verify original approval before moving",
       "M9/M10 dialogue status differs from later mission approval; recover exact final wording"
     ],
-    "r47ReunionLineSource": "Master PDF v5 p.8 / Campaign v1.37 p.11; B88 preserves apology. Final performance unresolved."
+    "r47ReunionLineSource": "Master PDF v5 p.8 / Campaign v1.37 p.11; B88 preserves apology. Final performance unresolved.",
+    "r48Direction": "After uninterrupted reunion Claire explains unintended sabotage using matching evidence; final wording and exact evidence remain open."
   },
   "reconciliation_reviews": [
     {

@@ -2443,6 +2443,23 @@
       "R47-S08"
     ],
     "objectiveNodesPreserved": 97,
-    "status": "Source-backed narrative; exact staging, custody and production blocked; mobile regression strengthened"
+    "status": "Source-backed narrative; exact staging, custody and production blocked; mobile regression strengthened",
+    "recommendationsResolvedBy": "development/STORYLINE_RECONCILIATION_R48.md"
+  },
+  "campaign_storyline_reconciliation_r48": {
+    "reference": "development/STORYLINE_RECONCILIATION_R48.md",
+    "requirements": [
+      "DS-STORY-M20-03",
+      "DS-STORY-M21-01",
+      "DS-REFUGE-09",
+      "DS-STORY-FINALE-01"
+    ],
+    "approvedProposalIds": [
+      "R47-P01",
+      "R47-P02",
+      "R47-P03"
+    ],
+    "objectiveNodesPreserved": 97,
+    "status": "Three approved design refinements; exact staging and production blocked; R47 mobile passed"
   }
 }
