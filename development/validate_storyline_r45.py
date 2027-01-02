@@ -33,7 +33,7 @@ def validate(root=ROOT):
     t=read('mission_acceptance_trace.json')['campaign_storyline_reconciliation_r45'];assert t['requirements']==KEYS and t['reviewIds']==[x['id'] for x in z['candidates']]
     graph=read('objectives/campaign.json');assert len(graph['nodes'])==97 and next(v for v in graph['nodes'] if v['id']=='M20-O01')['next'] is None and not any(v['id'] in t['reviewIds'] for v in graph['nodes'])
     assert read('asset_artifact_trace.json')['m20R45EvidenceProvenance']['noNewApprovedAsset']
-    assert read('source_crosswalk_r38.json')['revision'] in ('R45','R46','R47','R48') and read('canon_sync_manifest.json')['gate_status']=='open'
+    assert read('source_crosswalk_r38.json')['revision'] in ('R45','R46','R47','R48','R49') and read('canon_sync_manifest.json')['gate_status']=='open'
     trials=[('knownBoundaries','exactFreightAcquisition','invented'),('knownBoundaries','exactUtilityAcquisition','invented'),('knownBoundaries','exactMark','invented'),('knownBoundaries','mandatoryFacilityIndex',True),('knownBoundaries','noRequiredPostM19HomeStop',False),('knownBoundaries','m19ImmediateRefuge',False),('knownBoundaries','productionApproved',True),('locationReview','approvedFacilityIdentity','Lab'),('locationReview','approvedFacilityCoordinates',[658,177]),('locationReview','approachRoadGeometryVerified',True),('locationReview','explicitOwnerDesignationRequired',False),('locationReview','releaseOnBothMapsOnlyAfterE07',False),('ownerApproval','scope','all R45 proposals')]
     for group,key,value in trials:
         bad=copy.deepcopy(c);bad['m20EvidenceProvenanceR45'][group][key]=value

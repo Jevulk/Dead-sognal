@@ -440,5 +440,14 @@
     "finalDialogueApproved": false,
     "exactSceneAssetsApproved": false,
     "geographyChanged": false
+  },
+  "m21R49PhysicalReview": {
+    "reference": "development/STORYLINE_RECONCILIATION_R49.md",
+    "noNewApprovedAsset": true,
+    "existingAtlasArtworkVerified": true,
+    "artHash": "3a122083dcecb9cff7722e39fb1370d5e0476fc9e1b7fe200e82b17db3ea5809",
+    "geographyChanged": false,
+    "candidateFacilityInterpretation": "wooded approach marker, same uphill campus; pending owner approval",
+    "newFloorPlanApproved": false
   }
 }

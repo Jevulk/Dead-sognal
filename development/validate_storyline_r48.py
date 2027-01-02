@@ -27,7 +27,7 @@ def validate():
  assert t['approvedProposalIds']==[x['id'] for x in r['approvedDirection']]
  g=read('ashford_geography');assert g['facilityResolution']['name']=='Helix' and g['facilityResolution']['siteZeroAnchor']=='Zero' and g['facilityResolution']['productionReleaseBlocked']
  graph=read('objectives/campaign')['nodes'];assert len(graph)==97 and next(x for x in graph if x['id']=='M20-O01')['next'] is None and not any(x['id'] in t['approvedProposalIds'] for x in graph)
- assert read('asset_artifact_trace')['m21R48Refinements']['noNewApprovedAsset'] and read('source_crosswalk_r38')['revision']=='R48' and read('canon_sync_manifest')['gate_status']=='open'
+ assert read('asset_artifact_trace')['m21R48Refinements']['noNewApprovedAsset'] and read('source_crosswalk_r38')['revision'] in ('R48','R49') and read('canon_sync_manifest')['gate_status']=='open'
  tests=[(0,'custodian','invented'),(0,'scope','Voss escapes'),(1,'exactEvidence','invented'),(1,'scope','Claire planned rescue; E05 is E06'),(2,'exactRidgePosition',[1,2]),(2,'scope','Reveal Dominion at Helix')]
  for i,k,v in tests:
   bad=copy.deepcopy(c);bad['mission21RefinementsLockR48']['approvedDirection'][i][k]=v

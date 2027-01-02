@@ -1,5 +1,5 @@
 {
-  "registryBlob": "e494f3046580a6cac39122c5137852091c473d15",
+  "registryBlob": "ab05e7756cdcd480e393f1fb6696f003f0bd73c1",
   "scope": "612 current inventory rows (598 original, 8 R38 and 6 R39 existing narrative acceptance clauses); source mappings reviewed, individual scene/provenance and engineering acceptance remain open.",
   "policy": "Triage only; no semantic approval or engineering readiness inferred. Existing approval contradictions and omissions block creative closure; future decomposition does not.",
   "items": [
@@ -5966,5 +5966,16 @@
     ],
     "inventory": 616,
     "status": "Three explicit design approvals; production blocked"
+  },
+  "sourceCrosswalkR49": {
+    "reference": "development/STORYLINE_RECONCILIATION_R49.md",
+    "requirements": [
+      "DS-STORY-M20-03",
+      "DS-STORY-M21-01",
+      "DS-REFUGE-09",
+      "DS-STORY-FINALE-01"
+    ],
+    "inventory": 616,
+    "status": "R48 reaffirmed; ten proposals; no changed active acceptance clauses; physical interpretation pending"
   }
 }

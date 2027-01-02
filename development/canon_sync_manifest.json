@@ -3466,5 +3466,25 @@
       "no added mission, route or footage",
       "sponsorship and public marketing"
     ]
+  },
+  "campaignStorylineReconciliationR49": {
+    "reference": "development/STORYLINE_RECONCILIATION_R49.md",
+    "status": "R48 reaffirmed; source and visual review of 10 candidate beats; geographic interpretation requires owner decision; production open",
+    "inventory": 616,
+    "requirements": [
+      "DS-STORY-M20-03",
+      "DS-STORY-M21-01",
+      "DS-REFUGE-09",
+      "DS-STORY-FINALE-01"
+    ],
+    "open": [
+      "Owner approval of one-marker campus interpretation and candidate staging; actual route/facility geometry, radio, encounters, custody and debrief details; later production acceptance"
+    ],
+    "unchanged": [
+      "original atlas art/geometry and active marker",
+      "616 active requirement clauses and 97 objective nodes",
+      "all R43/R46/R48 approved decisions",
+      "public marketing and sponsorship"
+    ]
   }
 }

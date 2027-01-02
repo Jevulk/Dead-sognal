@@ -56,3 +56,5 @@ jobs:
         run: python development/validate_storyline_r47.py
       - name: Validate R48 owner-approved rescue refinements
         run: python development/validate_storyline_r48.py
+      - name: Validate R49 physical review and proposal boundaries
+        run: python development/validate_storyline_r49.py

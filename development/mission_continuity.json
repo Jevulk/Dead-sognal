@@ -4944,6 +4944,197 @@
       "finaleMissionNumbers": null,
       "finalDialoguePerformance": null
     },
-    "scope": "Explicit approval of the three R47 refinements; not new physical placement, final acting, exact record, named custodian, route, mission number or production approval"
+    "scope": "Explicit approval of the three R47 refinements; not new physical placement, final acting, exact record, named custodian, route, mission number or production approval",
+    "ownerReaffirmationR49": {
+      "decisionId": "DEC-R48-REAFFIRM-20270102-R49",
+      "quote": "Lock it in and proceed",
+      "scope": "R48 three owner-approved design decisions reaffirmed; R49 geography interpretation and staged mission recommendations not approved"
+    }
+  },
+  "mission21PhysicalReviewR49": {
+    "reference": "development/STORYLINE_RECONCILIATION_R49.md",
+    "ownerReaffirmation": {
+      "decisionId": "DEC-R48-REAFFIRM-20270102-R49",
+      "quote": "Lock it in and proceed",
+      "scope": "R48 three owner-approved design decisions reaffirmed; R49 geography interpretation and staged mission recommendations not approved"
+    },
+    "sourceReview": [
+      "Master Game Design PDF v5 pp.6–8, directly verified in R47",
+      "Story Lock v1.24 B84–89, v1.25 B92/B96–97, v1.26 B101/B105–107, v1.29 B127 (R47 direct reads)",
+      "Campaign Review 01 p.23 (21 Dec explicitly proposed Brookhaven → Ashford City → Voss lab TBD, close radio, access puzzles; not surveyed or approved staging)",
+      "Seven-Year-Campaign-Review.md (20 Dec explicitly private working proposals; direct read 2027-01-02, facility contested wings, Claire creates access, Emma internal control point, Jack defeats defenses, restrains Voss; named custodian etc open; superseded carrier-recorder scene excluded)",
+      "Context search for prior exact approvals 2027-01-02 retrieved no approved room layout, access road, radio range or precise confrontation/custodian; prior proposed service/underground options not locks",
+      "Direct visual review of existing verified atlas valley.webp (1536×1024, mapped to 780×520 frame; artwork hash recorded)"
+    ],
+    "geographicReview": {
+      "status": "genuine visual/semantic placement issue; owner resolution required; no geography change",
+      "source": "development/atlas-art/valley.webp",
+      "sha256": "3a122083dcecb9cff7722e39fb1370d5e0476fc9e1b7fe200e82b17db3ea5809",
+      "sourcePixels": [
+        1536,
+        1024
+      ],
+      "frame": [
+        780,
+        520
+      ],
+      "activeAnchor": [
+        658,
+        177
+      ],
+      "retiredAnchor": [
+        706,
+        131
+      ],
+      "siteZero": [
+        432,
+        45
+      ],
+      "legacyTopology": [
+        "Home",
+        "Ash",
+        "Lab"
+      ],
+      "knownRoadReference": "Home Ash",
+      "missingRoadReference": "Ash Lab",
+      "observation": "Active R46 Helix anchor is on a wooded slope adjacent to the painted uphill road, not centered on a visible facility. A large drawn campus farther uphill aligns with the retired Helix Campus reference. The artwork does not establish building dimensions, terrain clearance or a real world road.",
+      "recommendedResolution": "Retain one active Helix marker at approved [658,177] as the arrival/approach marker for the SAME Helix installation represented by the existing uphill campus artwork. Do not reactivate the retired marker as a second pin, move either raw coordinate, repaint artwork, or invent a new laboratory. Campus footprint interpretation is proposed; physical perimeter and access model remain pending.",
+      "alternative": "If the owner intends [658,177] to be the actual building footprint rather than a mission arrival marker, a visual/geographic correction is needed; do not move the marker or alter the art without approval.",
+      "routeCandidate": "Preserve existing Home–Ash topology; review the painted city-to-upland roadway near Millstone as a candidate approach corridor (not a required stop, Fort detour or surveyed route). Reach the wooded approach then continue to the same campus if owner approves. Actual bends, barriers, road class, travel mode, time, distance and access remain unverified.",
+      "productionMarkerReleaseBlocked": true,
+      "newWaypointCoordinates": null,
+      "surveyedDistance": null,
+      "actualBuildingFootprint": null,
+      "geometryRevision": "3dfc341494e0df8481ef11e4710fb144278f71b4e0d4eb5d45c7754cce997140",
+      "facilityResolutionRevision": "29b82ee0adf2861b95b26fef9aeba7c3edc0cb78e2c6ad41af7bbfb543284c0b"
+    },
+    "candidateBeats": [
+      {
+        "id": "R49-P01",
+        "workingObjective": "Reach Helix",
+        "precondition": "E07 solved; M21 active",
+        "recommendation": "Follow approved shared marker; use existing Home–Ash segment and proposed uphill corridor; keep travel purposeful. No obligatory city/settlement stop.",
+        "boundary": "Encounter-free arrival unless finite opposition is justified; no early radio, no new location revealed, no physical distance/time.",
+        "draftAcceptance": "Verify map parity; wrong/partial E07 holds at residence; reload restores pinned objective.",
+        "approval": "proposal_pending",
+        "executableObjective": false
+      },
+      {
+        "id": "R49-P02",
+        "workingObjective": "Establish contact / confirm access",
+        "precondition": "Reach verified wooded approach at correct rescue phase",
+        "recommendation": "Local radio connects only at plausible proximity. Claire identifies safe service access; Emma confirms local internal control; show both women actively contributing without implying the regional network created live contact.",
+        "boundary": "Radio range/channel/lines, exact access and whether play shifts perspectives are pending. No new family proof before contact.",
+        "draftAcceptance": "Out-of-range call fails safely; contact after proximity advances once; essential clue preserved after skip/reload.",
+        "approval": "proposal_pending",
+        "executableObjective": false
+      },
+      {
+        "id": "R49-P03",
+        "workingObjective": "Reach the service entrance",
+        "precondition": "Contact established",
+        "recommendation": "Use cover and terrain around the campus perimeter. Preserve the original HAVEN blockade history and later alliance; coercive security defends Helix, but neutral patients, staff and dissenters are not hostile by affiliation.",
+        "boundary": "No second lab, mandatory Fort Resolute fight, infinite reinforcements, disposable captivity characters or exact perimeter/entrance orientation yet.",
+        "draftAcceptance": "Declare finite encounter roster when designed; stealthful approach before required resistance can remain viable; retry before commitment.",
+        "approval": "proposal_pending",
+        "executableObjective": false
+      },
+      {
+        "id": "R49-P04",
+        "workingObjective": "Open safe access",
+        "precondition": "At intended service entry; inside contact verified",
+        "recommendation": "Propose a compact service-door interlock puzzle: Claire authorizes safe clinical/service access from within, Emma reaches the local control point, Jack uses the exterior maintenance controls to restore only the intended service-access circuit; correct state opens an actual traversable route. No new missing item or long detour.",
+        "boundary": "Not M19 token puzzle again; no harmful clinical-system shutdown, universal password, exact code or proven panel design. Exact room, interactive controls and fail states pending.",
+        "draftAcceptance": "Wrong state does not advance; readable highlight, difficulty-dependent hints, reload after confirmed success; access persists; normal world state unchanged.",
+        "approval": "proposal_pending",
+        "executableObjective": false
+      },
+      {
+        "id": "R49-P05",
+        "workingObjective": "Clear resistance toward research wing",
+        "precondition": "Service entry open",
+        "recommendation": "Logical internal zone order only: service entrance → operational/security corridor → controlled research/clinical zone → Voss confrontation and secure reunion space. Finite security resistance tied to preserving control; patients/workers/dissenters remain separate. Claire/Emma assist concretely through interior gates or local information.",
+        "boundary": "Not a floor plan or approved rooms, numbers, dimensions, stairwells, enemy counts/classes, exact locks or cut order. Civilians not targets; no reserved machine defeat or forced low health.",
+        "draftAcceptance": "Check spatial path continuity, nav and cover; finite enemies; success cannot occur while necessary threats remain; protected civilians not used as combat fodder.",
+        "approval": "proposal_pending",
+        "executableObjective": false
+      },
+      {
+        "id": "R49-P06",
+        "workingObjective": "Restrain Voss alive",
+        "precondition": "Required threats resolved; confrontation available",
+        "recommendation": "Recommend playable control through Jack’s defeat of security/defenses, then short authored confrontation in which Jack injures Voss, prevents continued control, and visibly restrains him alive. No full Voss boss fight.",
+        "boundary": "No killing branch, delayed death, escape, or invented weapon/precise injury choreography. Stabilize when safe.",
+        "draftAcceptance": "Fail/retry only for mission failure; no permanent success before restraint; no false kill or second boss; preserve nonlethal capture even after reload.",
+        "approval": "proposal_pending",
+        "executableObjective": false
+      },
+      {
+        "id": "R49-P07",
+        "workingObjective": "Reunite with Claire and Emma",
+        "precondition": "Voss secured alive; local space safe",
+        "recommendation": "Keep Claire and Emma’s agency visible; uninterrupted emotional reunion, adult Emma, source-backed apology. Hold objective progression until both reunions are complete.",
+        "boundary": "No combat interruption, new exact lines, mandatory touching interaction or abrupt time jump.",
+        "draftAcceptance": "Cinematic skip preserves both reunions and relevant knowledge; no double-award or repeat capture; final acting/human playtest required.",
+        "approval": "proposal_pending",
+        "executableObjective": false
+      },
+      {
+        "id": "R49-P08",
+        "workingObjective": "Explain the truth and unfinished ORIGIN",
+        "precondition": "Reunion complete",
+        "recommendation": "Existing safety/debrief: explain abduction and military takeover, HAVEN purpose, separate E05/E06 and the unintended sabotage through matching evidence; Claire carries unfinished ORIGIN and explains Site Zero’s compatible hardware/software.",
+        "boundary": "No early Dominion identity, secret reconstruction, finished treatment, new evidence errand or invented record. Exact physical matching evidence and final dialogue pending.",
+        "draftAcceptance": "Knowledge gates tested before/after; correct E05/E06 distinctions; no cure or expanded map knowledge prematurely.",
+        "approval": "proposal_pending",
+        "executableObjective": false
+      },
+      {
+        "id": "R49-P09",
+        "workingObjective": "Secure separate custody / ready departure",
+        "precondition": "Voss alive; local safety and debrief established",
+        "recommendation": "Use restored Refuge network when access/communications make a credible handoff possible; request/support separate relief-security custody as the family prepares. Voss receives necessary stabilization; named custodian and verified route still pending. No time-consuming escort mission for Jack.",
+        "boundary": "No teleport, unearned support or additional obligatory trip; custody confirmed before family departs. Do not lock exact team identity or timed arrival.",
+        "draftAcceptance": "Handoff once and retained on reload; separate responsibility; if access cannot be justified, redesign staging before production approval.",
+        "approval": "proposal_pending",
+        "executableObjective": false
+      },
+      {
+        "id": "R49-P10",
+        "workingObjective": "Transition into two quiet preparations",
+        "precondition": "Confirmed rescue outcomes; unfinished ORIGIN; custody separated before departure",
+        "recommendation": "First medical equipment/transport/distribution readiness, then reconnaissance. Keep immediate continuous 2049 operation, existing resources and shared Jack/Emma/Claire Dominion reveal on later approach.",
+        "boundary": "No invented next mission number, fixed time jump, early Dominion combat, second lab or early secret project. Exact prep location and subsequent route remain pending.",
+        "draftAcceptance": "Journal, maps and HUD point to next objective; no forced sleep/errand, no hidden new required collectible.",
+        "approval": "proposal_pending",
+        "executableObjective": false
+      }
+    ],
+    "candidateStatus": "proposal_pending",
+    "candidateIdsAreNotObjectiveIds": true,
+    "productionApproved": false,
+    "heldDetails": {
+      "actualApproachGeometry": null,
+      "facilityFootprint": null,
+      "radioRange": null,
+      "perimeter": null,
+      "floorPlan": null,
+      "combatRoster": null,
+      "panelDesign": null,
+      "custodian": null,
+      "vossInjuryStaging": null,
+      "exactMatchingEvidence": null,
+      "finalDialogue": null,
+      "checkpointPlacement": null,
+      "productionRuntime": null
+    },
+    "existingDesignProtected": [
+      "R46 sole Helix and distinct Site Zero",
+      "R43 separate E05/E06, attack motive and unintended sabotage",
+      "E07 immediate M21",
+      "R48 separate safe custody, post-reunion matching-evidence explanation and shared later Dominion reveal",
+      "B94 finite forces, player-earned Dominion",
+      "No extra errand, new lab or new numbered mission"
+    ]
   }
 }

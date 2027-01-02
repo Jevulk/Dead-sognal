@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "d769a5c24147c94037d9e269bb5dbd85a8b05164",
+  "source_blob": "46baac1e308a7d52367cc0e518f491c7d871dc9d",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -17135,6 +17135,46 @@
       "verification": "Explicit owner approval; source/consistency verification; production staging remains open",
       "implementation": "unverified",
       "tests": "development/validate_storyline_r48.py"
+    },
+    {
+      "id": "DEC-R48-REAFFIRM-20270102-R49",
+      "decision": "Explicit reaffirmation of R48 owner-approved custody, post-reunion sabotage debrief and shared Dominion discovery; R49 physical design recommendations and geography interpretation remain proposed.",
+      "approval_evidence": "2027-01-02 owner “Lock it in and proceed” in direct response to R48 locked decisions.",
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md — R49",
+      "mission_scene_links": [
+        "R47-S04",
+        "R47-S05",
+        "R47-S06",
+        "R47-S07",
+        "R47-S08"
+      ],
+      "requirement_ids": [
+        "DS-STORY-M20-03",
+        "DS-STORY-M21-01",
+        "DS-REFUGE-09",
+        "DS-STORY-FINALE-01"
+      ],
+      "affected_artifacts": [
+        "master",
+        "mission continuity",
+        "requirements trace",
+        "engineering and test review",
+        "dialogue/storyboard design",
+        "atlas and player map visual review",
+        "asset trace",
+        "Command Center"
+      ],
+      "artifact_links": [
+        "development/STORYLINE_RECONCILIATION_R49.md",
+        "development/mission_continuity.json",
+        "development/ashford_geography.json"
+      ],
+      "contradictions": [
+        "Approved arrival marker at wooded slope, visible campus uphill at historical retired marker. Do not relocate either or classify campus interpretation as approved."
+      ],
+      "verification": "R48 reaffirmation and source/visual design audit; geographic interpretation and R49 candidate staging require approval; no production acceptance",
+      "implementation": "unverified",
+      "tests": "development/validate_storyline_r49.py"
     }
   ]
 }
