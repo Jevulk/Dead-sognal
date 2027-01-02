@@ -3296,6 +3296,44 @@
       "verification": "New explicit owner approval, source-level regression pending; production blocked",
       "implementation": "unverified",
       "tests": "development/validate_storyline_r43.py"
+    },
+    {
+      "id": "DEC-M20-WALL-LOCK-20270102-R45",
+      "decision": "Explicitly reaffirm R44 prior home originals, physical marking/road/branch evidence-wall deduction, same-geometry discovery and immediate M21 handoff. R45 provenance/mark/location recommendations not approved.",
+      "approval_evidence": "2027-01-02 owner “Lock it in and proceed” in direct response to R44 evidence-wall and immediate M21 handoff reconciliation. Reaffirms existing B127/R34/R35 and R44 scope only, not the R45 candidates or facility identity.",
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md — R45",
+      "mission_scene_links": [
+        "R44-W01",
+        "R44-W02",
+        "R44-W03",
+        "R44-W04",
+        "R44-W05",
+        "R44-W06"
+      ],
+      "requirement_ids": [
+        "DS-STORY-M20-05",
+        "DS-STORY-M21-01"
+      ],
+      "affected_artifacts": [
+        "master",
+        "mission continuity",
+        "requirements",
+        "engineering and test contracts",
+        "art/asset trace",
+        "atlas and player-map discovery",
+        "Command Center"
+      ],
+      "artifact_links": [
+        "development/STORYLINE_RECONCILIATION_R45.md",
+        "development/mission_continuity.json",
+        "development/mission_acceptance_trace.json"
+      ],
+      "contradictions": [
+        "Prior proposed M14 shipment encounter superseded by R41 dispatch mission; no mandatory home travel after M19; historical lab TBD is not approved facility."
+      ],
+      "verification": "R44 owner reaffirmation recorded; R45 source audit and verification hold; no new production approval.",
+      "implementation": "unverified",
+      "tests": "development/validate_storyline_r45.py"
     }
   ],
   "dialogue_audit": {

@@ -46,3 +46,5 @@ jobs:
         run: python development/validate_storyline_r43.py
       - name: Validate R44 evidence-wall deduction and rescue handoff
         run: python development/validate_storyline_r44.py
+      - name: Validate R45 evidence provenance and designation boundaries
+        run: python development/validate_storyline_r45.py

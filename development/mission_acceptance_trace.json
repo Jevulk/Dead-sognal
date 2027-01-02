@@ -2372,5 +2372,32 @@
       "Exact final lines/voice, art authenticity, hand contact/acting, camera, difficulty hints and human playtest",
       "Production event producers, save integration and M21 playable handoff; existing isolated prototype is not campaign acceptance"
     ]
+  },
+  "campaign_storyline_reconciliation_r45": {
+    "reference": "development/STORYLINE_RECONCILIATION_R45.md",
+    "status": "R44 reaffirmed; six candidate review anchors, pending design decision; production blocked",
+    "requirements": [
+      "DS-STORY-M20-05",
+      "DS-STORY-M21-01"
+    ],
+    "reviewIds": [
+      "R45-P01",
+      "R45-P02",
+      "R45-P03",
+      "R45-P04",
+      "R45-P05",
+      "R45-P06"
+    ],
+    "evidenceIds": [
+      "E05",
+      "E06",
+      "E07"
+    ],
+    "objectiveNodesPreserved": 97,
+    "approvalNeeded": "Single coherent evidence-provenance and existing Lab designation package; exact asset, road calibration/route, final marking and production remain subject to verification.",
+    "open": [
+      "No exact source-backed freight or utility acquisition scene, lab mark, facility designation or route geometry.",
+      "No production integration or final asset approval."
+    ]
   }
 }

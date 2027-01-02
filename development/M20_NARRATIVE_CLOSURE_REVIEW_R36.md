@@ -81,3 +81,8 @@ R43 new explicit owner approval supersedes earlier open narrative concealment, d
 ## R44 controlling evidence-wall acceptance
 
 B127 directly verifies that the large originals remain at home, journal lacks spatial detail, marking-to-freight, road-to-survey and unique branch deduction occur physically; accessible difficulty, saved placement and credible alternate clue access are mandatory. No new collectible, sleep, time jump or errand; immediate M21, contact at proximity. Existing provisional Lab pin remains non-production. See development/STORYLINE_RECONCILIATION_R44.md for six source-backed review beats, not executable IDs.
+
+
+## R45 trace closure review
+
+R44 explicitly reaffirmed; earlier Campaign Review 01 proposed old M14 shipment and M19 utility survey. Later approved M14 dispatch and M19 immediate Refuge handoff control. Candidate provenance and provisional Lab designation require owner decision; no historical approval recovered. See development/STORYLINE_RECONCILIATION_R45.md.

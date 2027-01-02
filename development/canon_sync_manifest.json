@@ -3384,5 +3384,26 @@
       "97 graph nodes, M20-O01 terminal",
       "no new dialogue, artwork, marketing, sponsorship or expense"
     ]
+  },
+  "campaignStorylineReconciliationR45": {
+    "reference": "development/STORYLINE_RECONCILIATION_R45.md",
+    "status": "R44 owner reaffirmed; provenance and geographic designation pending owner decision; production and publication closure open",
+    "r44Head": "6570f7d73f77952fb104c5fe9822f0bd0baef06c",
+    "inventory": 616,
+    "requirements": [
+      "DS-STORY-M20-05",
+      "DS-STORY-M21-01"
+    ],
+    "open": [
+      "No exact source-backed freight or utility acquisition scene, lab mark, facility designation or route geometry.",
+      "No production integration or final asset approval."
+    ],
+    "unchanged": [
+      "R43 recording and sabotage",
+      "R41 M14 former dispatch facility",
+      "M19 immediate Refuge; no mandatory return home before video",
+      "existing atlas/player map shared geometry and 97 objective nodes; no new facility marker",
+      "no final dialogue, assets, marketing or sponsorship change"
+    ]
   }
 }

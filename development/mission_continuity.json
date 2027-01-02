@@ -4465,6 +4465,155 @@
       "Physical marking, freight diagram, utility survey, unique solution and facility identity/coordinates; reconcile same two map consumers before marker release",
       "Exact final lines/voice, art authenticity, hand contact/acting, camera, difficulty hints and human playtest",
       "Production event producers, save integration and M21 playable handoff; existing isolated prototype is not campaign acceptance"
-    ]
+    ],
+    "ownerReaffirmation": "2027-01-02 owner “Lock it in and proceed” in direct response to R44 evidence-wall and immediate M21 handoff reconciliation. Reaffirms existing B127/R34/R35 and R44 scope only, not the R45 candidates or facility identity."
+  },
+  "m20EvidenceProvenanceR45": {
+    "reference": "development/STORYLINE_RECONCILIATION_R45.md",
+    "status": "R44 explicitly reaffirmed; R45 provenance/placement recommendations pending owner approval",
+    "ownerApproval": {
+      "decisionId": "DEC-M20-WALL-LOCK-20270102-R45",
+      "quote": "Lock it in and proceed",
+      "dateLocal": "2027-01-02",
+      "scope": "R44 existing outcome, not R45 recommendations"
+    },
+    "sourceAudit": [
+      {
+        "reference": "DEAD-SIGNAL-Story-Lock-v1.29.md B127 lines 15–20",
+        "status": "approved outcome, already verified R44",
+        "role": "Physical home originals, marking/road/branch deduction, no errand/wait, proximity contact."
+      },
+      {
+        "reference": "DEAD-SIGNAL-Campaign-Review-01.pdf pp.3, 16, 18–19, 21–23 (21 Dec 2026)",
+        "status": "explicitly PROPOSED STAGING, legacy scene numbers; not approval",
+        "role": "Candidate freight docket in old A Trace of Home, Fort list, Ethan building marks, dam utility survey, distinct Voss lab TBD and Home–Ash–Lab route. Superseded M14 scene and M19 calendar/home detour must not return."
+      },
+      {
+        "reference": "development/STORYLINE_RECONCILIATION_R41.md; mission_continuity.json#mission14RecoveryR41",
+        "status": "recovered original owner approval",
+        "role": "Current M14 former transportation dispatch facility independently reached via Refuge; survival evidence only, home return."
+      },
+      {
+        "reference": "development/mission_continuity.json#transitionPolicy/m19ToM20; development/M19_M20_TRANSITION_LOCK.md",
+        "status": "approved chronology and handoff",
+        "role": "M18 home return precedes M19; August 2048 M19 immediate Refuge, M20 principal 2049 flexible, no forced wait after E07."
+      },
+      {
+        "reference": "development/ashford_geography.json#atlas",
+        "status": "existing recovered planning geography, unchanged",
+        "role": "Legacy scene 19 (current M21) Home–Ash–Lab; Lab separate from Helix and Site Zero; no verified production Voss site."
+      },
+      {
+        "reference": "Personal context retrieval 2027-01-02 (targeted original approvals)",
+        "status": "no exact provenance, mark, facility or placement approval located",
+        "role": "Retains prior approved B127 only; historical review cannot prove final scene approval."
+      }
+    ],
+    "candidateReviewIdsAreNotObjectiveIds": true,
+    "candidates": [
+      {
+        "id": "R45-P01",
+        "mission": 14,
+        "item": "Full freight diagram",
+        "recommendation": "Acquire alongside existing authenticated dispatch records at the approved former transportation dispatch facility, retain once safe, file during existing home return. Not the historical shipment encounter.",
+        "existingOutcome": "Dated survival only; independent Refuge lead; existing engineering puzzle; home return.",
+        "approval": "proposal_pending",
+        "newMandatoryTravel": false,
+        "exactRecord": null
+      },
+      {
+        "id": "R45-P02",
+        "mission": 16,
+        "item": "Facilities index (corroboration only)",
+        "recommendation": "If source-backed placement is confirmed, include multi-site reference alongside existing Fort Resolute research records. Do not require a separate objective or make its absence block B127 deduction.",
+        "existingOutcome": "Six recordings and definitive enemy recognition; no family address, no Site Zero entry.",
+        "approval": "proposal_pending",
+        "newMandatoryTravel": false,
+        "exactRecord": null
+      },
+      {
+        "id": "R45-P03",
+        "mission": 17,
+        "item": "Permanent building marking distinction",
+        "recommendation": "Use existing Ethan interactions to explain distinction between rotating vehicle identifier and fixed building marking, if owner approves. No new code or address; preserve Ethan as persistent Refuge contact.",
+        "existingOutcome": "Early GENESIS, finite pursuit, bridge repair, return to Refuge and home.",
+        "approval": "proposal_pending",
+        "newMandatoryTravel": false,
+        "exactRecord": null
+      },
+      {
+        "id": "R45-P04",
+        "mission": 18,
+        "item": "Full regional utility survey",
+        "recommendation": "Establish the survey during existing regional medical/infrastructure work or its existing home-return transition. Place the full original at home before M19 departure, not via a new post-M19 trip. Exact record source and transfer are pending.",
+        "existingOutcome": "County Route 6, Cedar Guardian repair, medical delivery, HAVEN alliance, approved home return.",
+        "approval": "proposal_pending",
+        "newMandatoryTravel": false,
+        "exactRecord": null
+      },
+      {
+        "id": "R45-P05",
+        "mission": 19,
+        "item": "Continuity check only",
+        "recommendation": "Do not reinstate the older dam-survey acquisition plus mandatory home stop; retain original August 2048 dam outcome and immediate Refuge handoff, with E05 operational transport evidence only.",
+        "existingOutcome": "Communications and medical transport lead; no E06 video, address or live contact.",
+        "approval": "existing_guard_not_new_proposal",
+        "newMandatoryTravel": false,
+        "exactRecord": null
+      },
+      {
+        "id": "R45-P06",
+        "mission": 20,
+        "item": "Laboratory marking",
+        "recommendation": "Consider a fixed non-unique loading-bay marking visible in Claire’s separate E06 recording (historical bay-code proposal), matched to the freight diagram, then shared loading-road alignment and unique service branch. Exact code and graphics remain unapproved.",
+        "existingOutcome": "R43 E06 separate, post-ambush automatic playback; B127 physical home deduction only.",
+        "approval": "proposal_pending",
+        "newMandatoryTravel": false,
+        "exactRecord": null
+      }
+    ],
+    "locationReview": {
+      "approvedFacilityIdentity": null,
+      "approvedFacilityCoordinates": null,
+      "recommendedPlanningAnchor": "Lab • provisional",
+      "existingAtlasReference": [
+        658,
+        177
+      ],
+      "coordinateUnits": "existing 780×520 artwork pixels; not calibrated world position",
+      "helixAnchor": [
+        706,
+        131
+      ],
+      "siteZeroAnchor": [
+        432,
+        45
+      ],
+      "legacyRoute": [
+        "Home",
+        "Ash",
+        "Lab"
+      ],
+      "legacyScene": 19,
+      "currentMission": 21,
+      "explicitOwnerDesignationRequired": true,
+      "recommendation": "Confirm existing provisional Lab as the separate Voss facility without changing marker or artwork; only if user approves designation and geography/road validation succeeds. Do not designate Helix Campus or Site Zero.",
+      "approachRoadGeometryVerified": false,
+      "noRoadWaypointAshLab": true,
+      "releaseOnBothMapsOnlyAfterE07": true,
+      "noGeographyChange": true
+    },
+    "knownBoundaries": {
+      "exactFreightAcquisition": null,
+      "exactUtilityAcquisition": null,
+      "exactMark": null,
+      "m14DatedEvidenceDistinctFromE05E06": true,
+      "m19ImmediateRefuge": true,
+      "noRequiredPostM19HomeStop": true,
+      "mandatoryFacilityIndex": false,
+      "noLiveContactBeforeProximity": true,
+      "productionApproved": false
+    },
+    "approvalNeeded": "Single coherent evidence-provenance and existing Lab designation package; exact asset, road calibration/route, final marking and production remain subject to verification."
   }
 }

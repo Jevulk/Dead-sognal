@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "45842d5f9c9163c7b1aeb0993cc2af8882ab2f77",
+  "source_blob": "fdfea929beb32d087eef1ed5c947b66545c0d8b2",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -16288,7 +16288,8 @@
         "acceptance": "Failed matches retain puzzle/known map; only full validated deduction reveals the same facility marker in both views; immediate M21 handoff; no artificial wait or premature release.",
         "source_reference": "development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications"
       },
-      "reconciliation_note_r44": "R44: Recovered existing approval only; all production acceptance draft and blocked; no newly approved identity, coordinates, record or dialogue."
+      "reconciliation_note_r44": "R44: Recovered existing approval only; all production acceptance draft and blocked; no newly approved identity, coordinates, record or dialogue.",
+      "reconciliation_note_r45": "R44 explicit owner reaffirmation; review development/STORYLINE_RECONCILIATION_R45.md for pending provenance/placement recommendations, no production or candidate approval."
     },
     {
       "id": "DS-STORY-M21-01",
@@ -16329,7 +16330,8 @@
         "acceptance": "Verify no reunion or direct family rescue before M21 and no later Voss boss; preserve independent Claire and Emma agency; no completed ORIGIN before Site Zero.",
         "source_reference": "development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications"
       },
-      "reconciliation_note_r44": "R44: Recovered existing approval only; all production acceptance draft and blocked; no newly approved identity, coordinates, record or dialogue."
+      "reconciliation_note_r44": "R44: Recovered existing approval only; all production acceptance draft and blocked; no newly approved identity, coordinates, record or dialogue.",
+      "reconciliation_note_r45": "R44 explicit owner reaffirmation; review development/STORYLINE_RECONCILIATION_R45.md for pending provenance/placement recommendations, no production or candidate approval."
     },
     {
       "id": "DS-STORY-FINALE-01",
@@ -16984,6 +16986,18 @@
         "DS-STORY-M20-01",
         "DS-STORY-M20-03",
         "DS-STORY-M20-04"
+      ]
+    },
+    {
+      "id": "DEC-M20-WALL-LOCK-20270102-R45",
+      "title": "R44 home evidence deduction and M21 handoff reaffirmed",
+      "status": "explicit owner reaffirmation of recovered R44 outcome; R45 proposed provenance/location not approved; production blocked",
+      "source": "development/STORYLINE_RECONCILIATION_R45.md",
+      "reference_summary": "2027-01-02 owner “Lock it in and proceed” in direct response to R44 evidence-wall and immediate M21 handoff reconciliation. Reaffirms existing B127/R34/R35 and R44 scope only, not the R45 candidates or facility identity.",
+      "implementation": "unverified",
+      "requirement_ids": [
+        "DS-STORY-M20-05",
+        "DS-STORY-M21-01"
       ]
     }
   ]

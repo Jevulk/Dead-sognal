@@ -386,5 +386,21 @@
       "Exact final lines/voice, art authenticity, hand contact/acting, camera, difficulty hints and human playtest",
       "Production event producers, save integration and M21 playable handoff; existing isolated prototype is not campaign acceptance"
     ]
+  },
+  "m20R45EvidenceProvenance": {
+    "reference": "development/STORYLINE_RECONCILIATION_R45.md",
+    "status": "R44 existing approved art direction reaffirmed; R45 potential prop provenance and mark not approved",
+    "requirements": [
+      "DS-STORY-M20-05",
+      "DS-STORY-M21-01"
+    ],
+    "noNewApprovedAsset": true,
+    "pending": [
+      "source-backed large freight diagram",
+      "source-backed large utility survey",
+      "exact laboratory marking",
+      "unique match against verified shared geography",
+      "production appearance/contact/acting"
+    ]
   }
 }

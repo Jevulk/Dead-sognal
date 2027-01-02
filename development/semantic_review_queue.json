@@ -1,5 +1,5 @@
 {
-  "registryBlob": "7eb8b6806f41ae0efcc18258b93a95a54dfe54b6",
+  "registryBlob": "80e1d2797d04951c75b267f2d00c401983990e1f",
   "scope": "612 current inventory rows (598 original, 8 R38 and 6 R39 existing narrative acceptance clauses); source mappings reviewed, individual scene/provenance and engineering acceptance remain open.",
   "policy": "Triage only; no semantic approval or engineering readiness inferred. Existing approval contradictions and omissions block creative closure; future decomposition does not.",
   "items": [
@@ -5914,5 +5914,14 @@
     ],
     "inventory": 616,
     "status": "source review, not production acceptance"
+  },
+  "sourceCrosswalkR45": {
+    "reference": "development/STORYLINE_RECONCILIATION_R45.md",
+    "requirements": [
+      "DS-STORY-M20-05",
+      "DS-STORY-M21-01"
+    ],
+    "inventory": 616,
+    "status": "R44 explicit owner reaffirmation; R45 source review, proposed provenance and facility designation not approved"
   }
 }
