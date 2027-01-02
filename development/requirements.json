@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "6f44013c86d29c68ff45b503fda57dff2f8e94c2",
+  "source_blob": "4b0a92cbc54231adb602d36ddc80a0b98b6393ad",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -9682,7 +9682,7 @@
     {
       "id": "DS-REFUGE-09",
       "source": "DS-REFUGE",
-      "source_clause": "After the 2049 reunion reveal Claire’s unfinished ORIGIN work. Breaking the link can restore choice without losing GENESIS medical benefits. Voss is restrained alive at the facility before the reunion; Site Zero contains the compatible equipment needed to finish ORIGIN. Close Dominion observation with Emma precedes the direct battle that permits Site Zero access.",
+      "source_clause": "After the 2049 reunion reveal Claire’s unfinished ORIGIN work. Breaking the link can restore choice without losing GENESIS medical benefits. Voss is restrained alive at the facility before the reunion; Site Zero contains the compatible equipment needed to finish ORIGIN. Close Dominion observation with Emma precedes the direct battle that permits Site Zero access. Preserve the same unfinished ORIGIN carried from Helix; do not send the family to Site Zero to recover a missing original treatment. Claire explains the equipment/software requirement without warning of Dominion; separate custody must not delay the continuous finale. No compulsory witness retrieval or premature reconstruction revelation.",
       "classification": "narrative",
       "parents": [
         "DS-CAMPAIGN-006",
@@ -9691,7 +9691,7 @@
       "actor": "Player as Jack Mercer",
       "trigger": "Post-reunion · Give the fight a purpose",
       "preconditions": "Family reunion completed; ORIGIN and Site Zero prerequisites revealed in approved order.",
-      "behavior": "After the 2049 reunion reveal Claire’s unfinished ORIGIN work. Breaking the link can restore choice without losing GENESIS medical benefits. Voss is restrained alive at the facility before the reunion; Site Zero contains the compatible equipment needed to finish ORIGIN. Close Dominion observation with Emma precedes the direct battle that permits Site Zero access.",
+      "behavior": "After the 2049 reunion reveal Claire’s unfinished ORIGIN work. Breaking the link can restore choice without losing GENESIS medical benefits. Voss is restrained alive at the facility before the reunion; Site Zero contains the compatible equipment needed to finish ORIGIN. Close Dominion observation with Emma precedes the direct battle that permits Site Zero access. Preserve the same unfinished ORIGIN carried from Helix; do not send the family to Site Zero to recover a missing original treatment. Claire explains the equipment/software requirement without warning of Dominion; separate custody must not delay the continuous finale. No compulsory witness retrieval or premature reconstruction revelation.",
       "prohibited": "No future reveals, undiscovered locations or credit for skipped actions.",
       "edge_cases": "Repeat interaction, interrupted objective, skipped optional aid and checkpoint reload.",
       "persistence": "Restore chapter, discovered places, family clues, assistance flags, repairs and earned dialogue without duplication.",
@@ -9699,12 +9699,12 @@
       "milestone": "M5",
       "epic": "Humanity and rebuilding",
       "feature": "Give the fight a purpose",
-      "acceptance": "Before direct Dominion combat players can explain whom ORIGIN could help, why the Ascended oppose it and why Jack must reach Site Zero. Verify the prior reunion, Voss restrained alive, unfinished ORIGIN, preparation and reconnaissance in order; reject a later Voss boss or premature Site Zero entry.",
+      "acceptance": "Before direct Dominion combat players can explain whom ORIGIN could help, why the Ascended oppose it and why Jack must reach Site Zero. Verify the prior reunion, Voss restrained alive, unfinished ORIGIN, preparation and reconnaissance in order; reject a later Voss boss or premature Site Zero entry. R47 verify: Preserve the same unfinished ORIGIN carried from Helix; do not send the family to Site Zero to recover a missing original treatment. Claire explains the equipment/software requirement without warning of Dominion; separate custody must not delay the continuous finale. No compulsory witness retrieval or premature reconstruction revelation.",
       "status": "blocked",
       "blocker": "Campaign scenes and narrative playtest pending. Verify save paths, reveal order and physical iPhone readability before acceptance.",
       "assignment": {
         "id": "ENG-DS-REFUGE-09",
-        "action": "Give the fight a purpose",
+        "action": "After the 2049 reunion reveal Claire’s unfinished ORIGIN work. Breaking the link can restore choice without losing GENESIS medical benefits. Voss is restrained alive at the facility before the reunion; Site Zero contains the compatible equipment needed to finish ORIGIN. Close Dominion observation with Emma precedes the direct battle that permits Site Zero access. Preserve the same unfinished ORIGIN carried from Helix; do not send the family to Site Zero to recover a missing original treatment. Claire explains the equipment/software requirement without warning of Dominion; separate custody must not delay the continuous finale. No compulsory witness retrieval or premature reconstruction revelation.",
         "state": "draft",
         "dependencies": [
           "ENG-DS-REFUGE-07"
@@ -9713,10 +9713,12 @@
       "test": {
         "id": "TEST-DS-REFUGE-09",
         "method": "Blind narrative walkthrough with checkpoint comparisons",
-        "expected": "Before direct Dominion combat players can explain whom ORIGIN could help, why the Ascended oppose it and why Jack must reach Site Zero. Verify the prior reunion, Voss restrained alive, unfinished ORIGIN, preparation and reconnaissance in order; reject a later Voss boss or premature Site Zero entry.",
+        "expected": "Before direct Dominion combat players can explain whom ORIGIN could help, why the Ascended oppose it and why Jack must reach Site Zero. Verify the prior reunion, Voss restrained alive, unfinished ORIGIN, preparation and reconnaissance in order; reject a later Voss boss or premature Site Zero entry. R47 verify: Preserve the same unfinished ORIGIN carried from Helix; do not send the family to Site Zero to recover a missing original treatment. Claire explains the equipment/software requirement without warning of Dominion; separate custody must not delay the continuous finale. No compulsory witness retrieval or premature reconstruction revelation.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "source_reference": "development/STORYLINE_RECONCILIATION_R47.md; DS-REFUGE",
+      "reconciliation_note_r47": "Source-backed scope, no new staging approval; production blocked."
     },
     {
       "id": "DS-REFUGE-10",
@@ -16295,8 +16297,8 @@
     {
       "id": "DS-STORY-M21-01",
       "source": "R38 source-backed storyline acceptance",
-      "source_clause": "Immediately initiate M21 — Bring Them Home when the completed E07 deduction establishes the verified actionable facility location; retain the pinned main objective and same discovered destination in the atlas and Jack’s map without an intervening errand, sleep or time jump. Live contact requires proximity. At the facility Jack restrains injured Voss alive, then reunites with Claire and Emma. Claire brings unfinished ORIGIN; compatible Site Zero equipment is necessary to complete it. Only completed E07 exposes Helix on the two synchronized maps and advances immediately to Mission 21; no errand, sleep or live contact before proximity. Site Zero remains a separate location. The approved Helix atlas anchor is not surveyed production geometry.",
-      "source_reference": "development/STORYLINE_RECONCILIATION_R46.md; development/STORYLINE_RECONCILIATION_R44.md; B127; R34/R35; R43; development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications",
+      "source_clause": "Immediately initiate M21 — Bring Them Home when the completed E07 deduction establishes the verified actionable facility location; retain the pinned main objective and same discovered destination in the atlas and Jack’s map without an intervening errand, sleep or time jump. Live contact requires proximity. At the facility Jack restrains injured Voss alive, then reunites with Claire and Emma. Claire brings unfinished ORIGIN; compatible Site Zero equipment is necessary to complete it. Only completed E07 exposes Helix on the two synchronized maps and advances immediately to Mission 21; no errand, sleep or live contact before proximity. Site Zero remains a separate location. The approved Helix atlas anchor is not surveyed production geometry. At Helix the family coordinates through the established damaged radio only at physical proximity and appropriate rescue stage. Jack resolves finite armed resistance without treating neutral patients, dissenters or clinical staff as targets by affiliation. Secure injured Voss alive before an uninterrupted reunion with Claire and adult Emma; preserve the apology and separate responsibility for custody before departure. By rescue end explain abduction, Voss’s ambition, Ellis’s military takeover, HAVEN’s purpose and ORIGIN’s restorative purpose; preserve the later matching-evidence sabotage explanation, exact staging open. Claire carries unfinished ORIGIN out and explains the only compatible Site Zero hardware/software; Site Zero is a distinct military location, not another lab. Exact route, contact, confrontation, custody, performance and objective boundaries remain unverified.",
+      "source_reference": "development/STORYLINE_RECONCILIATION_R47.md; development/STORYLINE_RECONCILIATION_R46.md; development/STORYLINE_RECONCILIATION_R44.md; B127; R34/R35; R43; development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications",
       "mission": 21,
       "classification": "narrative",
       "status": "blocked",
@@ -16304,7 +16306,7 @@
       "actor": "Player / authored campaign",
       "trigger": "Prior source-backed sequence success",
       "preconditions": "Respect source-backed order and known evidence",
-      "behavior": "Immediately initiate M21 — Bring Them Home when the completed E07 deduction establishes the verified actionable facility location; retain the pinned main objective and same discovered destination in the atlas and Jack’s map without an intervening errand, sleep or time jump. Live contact requires proximity. At the facility Jack restrains injured Voss alive, then reunites with Claire and Emma. Claire brings unfinished ORIGIN; compatible Site Zero equipment is necessary to complete it. Only completed E07 exposes Helix on the two synchronized maps and advances immediately to Mission 21; no errand, sleep or live contact before proximity. Site Zero remains a separate location. The approved Helix atlas anchor is not surveyed production geometry.",
+      "behavior": "Immediately initiate M21 — Bring Them Home when the completed E07 deduction establishes the verified actionable facility location; retain the pinned main objective and same discovered destination in the atlas and Jack’s map without an intervening errand, sleep or time jump. Live contact requires proximity. At the facility Jack restrains injured Voss alive, then reunites with Claire and Emma. Claire brings unfinished ORIGIN; compatible Site Zero equipment is necessary to complete it. Only completed E07 exposes Helix on the two synchronized maps and advances immediately to Mission 21; no errand, sleep or live contact before proximity. Site Zero remains a separate location. The approved Helix atlas anchor is not surveyed production geometry. At Helix the family coordinates through the established damaged radio only at physical proximity and appropriate rescue stage. Jack resolves finite armed resistance without treating neutral patients, dissenters or clinical staff as targets by affiliation. Secure injured Voss alive before an uninterrupted reunion with Claire and adult Emma; preserve the apology and separate responsibility for custody before departure. By rescue end explain abduction, Voss’s ambition, Ellis’s military takeover, HAVEN’s purpose and ORIGIN’s restorative purpose; preserve the later matching-evidence sabotage explanation, exact staging open. Claire carries unfinished ORIGIN out and explains the only compatible Site Zero hardware/software; Site Zero is a distinct military location, not another lab. Exact route, contact, confrontation, custody, performance and objective boundaries remain unverified.",
       "prohibited": "Do not promote proposals, invent unverified evidence, expose undiscovered locations or skip mandated knowledge gates.",
       "edge_cases": "Retry, interrupted playback, optional exploration, checkpoint restore and invalid objective order.",
       "persistence": "Retain committed evidence and progression without duplication; no uncommitted success.",
@@ -16312,17 +16314,17 @@
       "milestone": "campaign production pending",
       "epic": "Story continuity",
       "feature": "DS-STORY-M21-01",
-      "acceptance": "Test E07 incomplete, wrong, skipped or invalid deduction: M21 does not begin or disclose facility. On successful E07 and verified facility mapping, commit same known destination and pinned M21 objective exactly once; resume it after reload, cinematic skip or permitted free roam, without new mandatory wait, trip or rest. No premature live contact/current condition claim; proximity required. Verify no reunion or direct family rescue before M21 and no later Voss boss; preserve independent Claire and Emma agency, Voss restrained alive before reunion, unfinished ORIGIN until Site Zero. R46: verify Only completed E07 exposes Helix on the two synchronized maps and advances immediately to Mission 21; no errand, sleep or live contact before proximity. Site Zero remains a separate location. The approved Helix atlas anchor is not surveyed production geometry.",
+      "acceptance": "Test E07 incomplete, wrong, skipped or invalid deduction: M21 does not begin or disclose facility. On successful E07 and verified facility mapping, commit same known destination and pinned M21 objective exactly once; resume it after reload, cinematic skip or permitted free roam, without new mandatory wait, trip or rest. No premature live contact/current condition claim; proximity required. Verify no reunion or direct family rescue before M21 and no later Voss boss; preserve independent Claire and Emma agency, Voss restrained alive before reunion, unfinished ORIGIN until Site Zero. R46: verify Only completed E07 exposes Helix on the two synchronized maps and advances immediately to Mission 21; no errand, sleep or live contact before proximity. Site Zero remains a separate location. The approved Helix atlas anchor is not surveyed production geometry. R47 verify: At Helix the family coordinates through the established damaged radio only at physical proximity and appropriate rescue stage. Jack resolves finite armed resistance without treating neutral patients, dissenters or clinical staff as targets by affiliation. Secure injured Voss alive before an uninterrupted reunion with Claire and adult Emma; preserve the apology and separate responsibility for custody before departure. By rescue end explain abduction, Voss’s ambition, Ellis’s military takeover, HAVEN’s purpose and ORIGIN’s restorative purpose; preserve the later matching-evidence sabotage explanation, exact staging open. Claire carries unfinished ORIGIN out and explains the only compatible Site Zero hardware/software; Site Zero is a distinct military location, not another lab. Exact route, contact, confrontation, custody, performance and objective boundaries remain unverified.",
       "assignment": {
         "id": "ENG-DS-STORY-M21-01",
-        "action": "Immediately initiate M21 — Bring Them Home when the completed E07 deduction establishes the verified actionable facility location; retain the pinned main objective and same discovered destination in the atlas and Jack’s map without an intervening errand, sleep or time jump. Live contact requires proximity. At the facility Jack restrains injured Voss alive, then reunites with Claire and Emma. Claire brings unfinished ORIGIN; compatible Site Zero equipment is necessary to complete it. Only completed E07 exposes Helix on the two synchronized maps and advances immediately to Mission 21; no errand, sleep or live contact before proximity. Site Zero remains a separate location. The approved Helix atlas anchor is not surveyed production geometry.",
+        "action": "Immediately initiate M21 — Bring Them Home when the completed E07 deduction establishes the verified actionable facility location; retain the pinned main objective and same discovered destination in the atlas and Jack’s map without an intervening errand, sleep or time jump. Live contact requires proximity. At the facility Jack restrains injured Voss alive, then reunites with Claire and Emma. Claire brings unfinished ORIGIN; compatible Site Zero equipment is necessary to complete it. Only completed E07 exposes Helix on the two synchronized maps and advances immediately to Mission 21; no errand, sleep or live contact before proximity. Site Zero remains a separate location. The approved Helix atlas anchor is not surveyed production geometry. At Helix the family coordinates through the established damaged radio only at physical proximity and appropriate rescue stage. Jack resolves finite armed resistance without treating neutral patients, dissenters or clinical staff as targets by affiliation. Secure injured Voss alive before an uninterrupted reunion with Claire and adult Emma; preserve the apology and separate responsibility for custody before departure. By rescue end explain abduction, Voss’s ambition, Ellis’s military takeover, HAVEN’s purpose and ORIGIN’s restorative purpose; preserve the later matching-evidence sabotage explanation, exact staging open. Claire carries unfinished ORIGIN out and explains the only compatible Site Zero hardware/software; Site Zero is a distinct military location, not another lab. Exact route, contact, confrontation, custody, performance and objective boundaries remain unverified.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-STORY-M21-01",
         "method": "Authored sequence and negative-control walkthrough against approved source; production pending",
-        "expected": "Test E07 incomplete, wrong, skipped or invalid deduction: M21 does not begin or disclose facility. On successful E07 and verified facility mapping, commit same known destination and pinned M21 objective exactly once; resume it after reload, cinematic skip or permitted free roam, without new mandatory wait, trip or rest. No premature live contact/current condition claim; proximity required. Verify no reunion or direct family rescue before M21 and no later Voss boss; preserve independent Claire and Emma agency, Voss restrained alive before reunion, unfinished ORIGIN until Site Zero. R46: verify Only completed E07 exposes Helix on the two synchronized maps and advances immediately to Mission 21; no errand, sleep or live contact before proximity. Site Zero remains a separate location. The approved Helix atlas anchor is not surveyed production geometry.",
+        "expected": "Test E07 incomplete, wrong, skipped or invalid deduction: M21 does not begin or disclose facility. On successful E07 and verified facility mapping, commit same known destination and pinned M21 objective exactly once; resume it after reload, cinematic skip or permitted free roam, without new mandatory wait, trip or rest. No premature live contact/current condition claim; proximity required. Verify no reunion or direct family rescue before M21 and no later Voss boss; preserve independent Claire and Emma agency, Voss restrained alive before reunion, unfinished ORIGIN until Site Zero. R46: verify Only completed E07 exposes Helix on the two synchronized maps and advances immediately to Mission 21; no errand, sleep or live contact before proximity. Site Zero remains a separate location. The approved Helix atlas anchor is not surveyed production geometry. R47 verify: At Helix the family coordinates through the established damaged radio only at physical proximity and appropriate rescue stage. Jack resolves finite armed resistance without treating neutral patients, dissenters or clinical staff as targets by affiliation. Secure injured Voss alive before an uninterrupted reunion with Claire and adult Emma; preserve the apology and separate responsibility for custody before departure. By rescue end explain abduction, Voss’s ambition, Ellis’s military takeover, HAVEN’s purpose and ORIGIN’s restorative purpose; preserve the later matching-evidence sabotage explanation, exact staging open. Claire carries unfinished ORIGIN out and explains the only compatible Site Zero hardware/software; Site Zero is a distinct military location, not another lab. Exact route, contact, confrontation, custody, performance and objective boundaries remain unverified.",
         "state": "draft"
       },
       "evidence": [],
@@ -16333,13 +16335,14 @@
       },
       "reconciliation_note_r44": "R44: Recovered existing approval only; all production acceptance draft and blocked; no newly approved identity, coordinates, record or dialogue.",
       "reconciliation_note_r45": "R44 explicit owner reaffirmation; review development/STORYLINE_RECONCILIATION_R45.md for pending provenance/placement recommendations, no production or candidate approval.",
-      "reconciliation_note_r46": "Approved R46 design; physical records, route and production blocked."
+      "reconciliation_note_r46": "Approved R46 design; physical records, route and production blocked.",
+      "reconciliation_note_r47": "Source-backed scope, no new staging approval; production blocked."
     },
     {
       "id": "DS-STORY-FINALE-01",
       "source": "R38 source-backed storyline acceptance",
-      "source_clause": "After reunion preserve two quiet preparations (medical/distribution readiness and reconnaissance), first close Dominion observation with Emma, then direct Dominion confrontation allowing Site Zero access. The brief Voss-son reconstruction revelation is separate from ORIGIN and is not another boss.",
-      "source_reference": "development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications",
+      "source_clause": "After reunion preserve two quiet preparations (medical/distribution readiness and reconnaissance), first close Dominion observation with Emma, then direct Dominion confrontation allowing Site Zero access. The brief Voss-son reconstruction revelation is separate from ORIGIN and is not another boss. Preserve the original B105 shared Jack/Claire discovery at reconnaissance and the current Jack/Emma observation; Claire sees the guard for the first time during the approach. Exact common ridge blocking is open. Do not disclose the guard’s name or assignment in the rescue briefing or earlier journal/menu. Site Zero is a distinct military installation, not another laboratory; hidden reconstruction discovery only after earned Dominion defeat and entry; neither Ellis nor Claire knew.",
+      "source_reference": "development/STORYLINE_RECONCILIATION_R47.md; development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications",
       "mission": null,
       "classification": "narrative",
       "status": "blocked",
@@ -16347,7 +16350,7 @@
       "actor": "Player / authored campaign",
       "trigger": "Prior source-backed sequence success",
       "preconditions": "Respect source-backed order and known evidence",
-      "behavior": "After reunion preserve two quiet preparations (medical/distribution readiness and reconnaissance), first close Dominion observation with Emma, then direct Dominion confrontation allowing Site Zero access. The brief Voss-son reconstruction revelation is separate from ORIGIN and is not another boss.",
+      "behavior": "After reunion preserve two quiet preparations (medical/distribution readiness and reconnaissance), first close Dominion observation with Emma, then direct Dominion confrontation allowing Site Zero access. The brief Voss-son reconstruction revelation is separate from ORIGIN and is not another boss. Preserve the original B105 shared Jack/Claire discovery at reconnaissance and the current Jack/Emma observation; Claire sees the guard for the first time during the approach. Exact common ridge blocking is open. Do not disclose the guard’s name or assignment in the rescue briefing or earlier journal/menu. Site Zero is a distinct military installation, not another laboratory; hidden reconstruction discovery only after earned Dominion defeat and entry; neither Ellis nor Claire knew.",
       "prohibited": "Do not promote proposals, invent unverified evidence, expose undiscovered locations or skip mandated knowledge gates.",
       "edge_cases": "Retry, interrupted playback, optional exploration, checkpoint restore and invalid objective order.",
       "persistence": "Retain committed evidence and progression without duplication; no uncommitted success.",
@@ -16355,21 +16358,22 @@
       "milestone": "campaign production pending",
       "epic": "Story continuity",
       "feature": "DS-STORY-FINALE-01",
-      "acceptance": "Reject premature direct Dominion battle/Site Zero access or added boss; maintain finite encounter, persistent defeat, ordered two preparations and discovery. Dominion defeat must be earned by the player, never reserved for Claire’s sabotaged machine, HAVEN or an automatic rescue.",
+      "acceptance": "Reject premature direct Dominion battle/Site Zero access or added boss; maintain finite encounter, persistent defeat, ordered two preparations and discovery. Dominion defeat must be earned by the player, never reserved for Claire’s sabotaged machine, HAVEN or an automatic rescue. R47 verify: Preserve the original B105 shared Jack/Claire discovery at reconnaissance and the current Jack/Emma observation; Claire sees the guard for the first time during the approach. Exact common ridge blocking is open. Do not disclose the guard’s name or assignment in the rescue briefing or earlier journal/menu. Site Zero is a distinct military installation, not another laboratory; hidden reconstruction discovery only after earned Dominion defeat and entry; neither Ellis nor Claire knew.",
       "assignment": {
         "id": "ENG-DS-STORY-FINALE-01",
-        "action": "After reunion preserve two quiet preparations (medical/distribution readiness and reconnaissance), first close Dominion observation with Emma, then direct Dominion confrontation allowing Site Zero access. The brief Voss-son reconstruction revelation is separate from ORIGIN and is not another boss.",
+        "action": "After reunion preserve two quiet preparations (medical/distribution readiness and reconnaissance), first close Dominion observation with Emma, then direct Dominion confrontation allowing Site Zero access. The brief Voss-son reconstruction revelation is separate from ORIGIN and is not another boss. Preserve the original B105 shared Jack/Claire discovery at reconnaissance and the current Jack/Emma observation; Claire sees the guard for the first time during the approach. Exact common ridge blocking is open. Do not disclose the guard’s name or assignment in the rescue briefing or earlier journal/menu. Site Zero is a distinct military installation, not another laboratory; hidden reconstruction discovery only after earned Dominion defeat and entry; neither Ellis nor Claire knew.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-STORY-FINALE-01",
         "method": "Authored sequence and negative-control walkthrough against approved source; production pending",
-        "expected": "Reject premature direct Dominion battle/Site Zero access or added boss; maintain finite encounter, persistent defeat, ordered two preparations and discovery. Dominion defeat must be earned by the player, never reserved for Claire’s sabotaged machine, HAVEN or an automatic rescue.",
+        "expected": "Reject premature direct Dominion battle/Site Zero access or added boss; maintain finite encounter, persistent defeat, ordered two preparations and discovery. Dominion defeat must be earned by the player, never reserved for Claire’s sabotaged machine, HAVEN or an automatic rescue. R47 verify: Preserve the original B105 shared Jack/Claire discovery at reconnaissance and the current Jack/Emma observation; Claire sees the guard for the first time during the approach. Exact common ridge blocking is open. Do not disclose the guard’s name or assignment in the rescue briefing or earlier journal/menu. Site Zero is a distinct military installation, not another laboratory; hidden reconstruction discovery only after earned Dominion defeat and entry; neither Ellis nor Claire knew.",
         "state": "draft"
       },
       "evidence": [],
-      "reconciliation_note_r42": "development/STORYLINE_RECONCILIATION_R42.md; Story Lock v1.24 B87; v1.25 B93–B95; v1.29 B127; Dec 30 2026 R30 investigation approval context (21:04:44Z proposal, 21:10:22Z owner Proceed), Jan 1 2027 owner corrections; source-backed acceptance only, no production claim."
+      "reconciliation_note_r42": "development/STORYLINE_RECONCILIATION_R42.md; Story Lock v1.24 B87; v1.25 B93–B95; v1.29 B127; Dec 30 2026 R30 investigation approval context (21:04:44Z proposal, 21:10:22Z owner Proceed), Jan 1 2027 owner corrections; source-backed acceptance only, no production claim.",
+      "reconciliation_note_r47": "Source-backed scope, no new staging approval; production blocked."
     },
     {
       "id": "DS-STORY-FINALE-02",
@@ -17045,6 +17049,48 @@
       "verification": "Design consistency; production not verified",
       "implementation": "unverified",
       "tests": "development/validate_storyline_r46.py"
+    },
+    {
+      "id": "DEC-R46-REAFFIRM-20270102-R47",
+      "decision": "Explicit reaffirmation of R46 sole Helix designation, separate Site Zero and approved cross-mission evidence integration; R47 recovers existing M21 source-backed outcomes, not new staging approval.",
+      "approval_evidence": "2027-01-02 owner “Lock it in and Proceed” in direct response to R46 published design.",
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md — R47",
+      "mission_scene_links": [
+        "R47-S01",
+        "R47-S02",
+        "R47-S03",
+        "R47-S04",
+        "R47-S05",
+        "R47-S06",
+        "R47-S07",
+        "R47-S08"
+      ],
+      "requirement_ids": [
+        "DS-STORY-M21-01",
+        "DS-REFUGE-09",
+        "DS-STORY-FINALE-01"
+      ],
+      "affected_artifacts": [
+        "master",
+        "mission continuity",
+        "requirements",
+        "engineering and test contracts",
+        "dialogue",
+        "art/asset trace",
+        "atlas and player map",
+        "Command Center"
+      ],
+      "artifact_links": [
+        "development/STORYLINE_RECONCILIATION_R47.md",
+        "development/mission_continuity.json",
+        "testing/m19-latest.spec.cjs"
+      ],
+      "contradictions": [
+        "Obsolete provisional label in mobile test; older B96 guard statement is author knowledge, B105 prohibits disclosure; retain separate military Site Zero and distinct hidden project."
+      ],
+      "verification": "R46 reaffirmed; R47 source review; production pending",
+      "implementation": "unverified",
+      "tests": "development/validate_storyline_r47.py"
     }
   ]
 }

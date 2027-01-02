@@ -3661,7 +3661,8 @@
         "outcome": "Immediately begin M21; reach facility, restrain injured Voss alive, reunite with Claire and Emma",
         "evidence": null,
         "guard": "No calendar delay or prior reunion; E07 and verified facility discovery commit together with the immediate M21 objective; live contact only at proximity.",
-        "implementation": "source-backed narrative review; production specification and acceptance pending"
+        "implementation": "source-backed narrative review; production specification and acceptance pending",
+        "r47ReviewReference": "development/STORYLINE_RECONCILIATION_R47.md"
       },
       {
         "id": "origin",
@@ -3677,7 +3678,8 @@
         "outcome": "Medical/distribution readiness and reconnaissance; first close Dominion observation with Emma",
         "evidence": null,
         "guard": "No premature direct Dominion engagement",
-        "implementation": "source-backed narrative review; production specification and acceptance pending"
+        "implementation": "source-backed narrative review; production specification and acceptance pending",
+        "r47ContinuityGuard": "Jack and Emma observation preserved; B105 and master require Claire seeing guard first time during same approach. Exact shared ridge blocking pending."
       },
       {
         "id": "dominion",
@@ -4736,6 +4738,142 @@
     "exactFreightRecord": null,
     "exactUtilityRecord": null,
     "productionApproved": false,
-    "reviewStatus": "approved canon; draft production contracts; physical and release gates open"
+    "reviewStatus": "approved canon; draft production contracts; physical and release gates open",
+    "ownerReaffirmationR47": {
+      "decisionId": "DEC-R46-REAFFIRM-20270102-R47",
+      "quote": "Lock it in and Proceed",
+      "scope": "R46 sole Helix and evidence integration reaffirmed; not approval of new R47 staging"
+    }
+  },
+  "mission21RescueReconciliationR47": {
+    "reference": "development/STORYLINE_RECONCILIATION_R47.md",
+    "ownerReaffirmation": {
+      "decisionId": "DEC-R46-REAFFIRM-20270102-R47",
+      "quote": "Lock it in and Proceed",
+      "scope": "R46 sole Helix and evidence integration reaffirmed; not approval of new R47 staging"
+    },
+    "sources": [
+      "Story Lock v1.24 B83–89 (direct Library read; B88 pp/lines 34–38)",
+      "Story Lock v1.25 B92–97 (direct Library read; B96–97 unfinished ORIGIN, two preparations, separate custody)",
+      "Story Lock v1.26 B101, B104–107 (direct Library read, lines 12–16, 40–58)",
+      "Story Lock v1.29 B127–128 (lines 15–23)",
+      "Master Game Design PDF v5 pp.6–8 (direct read)",
+      "Campaign v1.37 pp.8, 11–13 (direct read)",
+      "Campaign Review 01 pp.23–26 (PROPOSED STAGING, old scene numbers 19–22; not approved road/puzzle/placement)",
+      "Prior conversation recovery 2027-01-02 (context excerpts, not full transcript); R43/R46 and current reaffirmation"
+    ],
+    "reviewIdsAreNotObjectiveIds": true,
+    "productionApproved": false,
+    "beats": [
+      {
+        "id": "R47-S01",
+        "workingObjective": "Depart for Helix",
+        "precondition": "E07 validated",
+        "success": "Immediate M21, pinned Helix destination in both maps; no forced home rest, elapsed time or new errand.",
+        "guard": "Helix known; current condition unknown. Exact road, scale and access unverified.",
+        "sources": "B127; R46",
+        "status": "source-backed review; not executable objective or approved final wording"
+      },
+      {
+        "id": "R47-S02",
+        "workingObjective": "Establish contact when in range",
+        "precondition": "Approach to Helix verified; physical proximity and rescue story stage",
+        "success": "Use established damaged local radio at permitted proximity. Claire and Emma coordinate from within; no network-wide magic or earlier direct contact.",
+        "guard": "Exact range, contact initiator, channel, lines, inside access and local routing pending.",
+        "sources": "B92; master p.8",
+        "status": "source-backed review; not executable objective or approved final wording"
+      },
+      {
+        "id": "R47-S03",
+        "workingObjective": "Reach the family through armed resistance",
+        "precondition": "Proximity contact; safe approach objective",
+        "success": "Jack fights a finite, authored hostile force while Claire and Emma independently assist with access and information. Preserve neutral patients, dissenters and clinical staff; HAVEN blockade history and alliance remain distinct.",
+        "guard": "No new horde or forced medical harm; no final roster, access puzzle, door layout, phase script or camera locked.",
+        "sources": "B84–85, B101; master pp.6–8",
+        "status": "source-backed review; not executable objective or approved final wording"
+      },
+      {
+        "id": "R47-S04",
+        "workingObjective": "Secure Voss alive",
+        "precondition": "Hostile resistance resolved as required; Voss confrontation",
+        "success": "Jack injures, restrains and takes Voss alive; secure the working lab. Preserve Jack’s humanity, no execution choice, escape, delayed death or later boss.",
+        "guard": "Voss scientist, not new boss; exact defensive behavior and injury staging open. Separate custody before departure, no new escort detour.",
+        "sources": "B88; B107; master pp.6,8",
+        "status": "source-backed review; not executable objective or approved final wording"
+      },
+      {
+        "id": "R47-S05",
+        "workingObjective": "Reunite with Claire and Emma",
+        "precondition": "Voss restrained alive; secure lab",
+        "success": "Both reunions have uninterrupted emotional space. Jack apologizes (“I’m so sorry it took me this long.”); Emma responds as an adult. The family has worked toward this moment from both sides.",
+        "guard": "2049 near-seven-year separation; approximate ages 49/47/24 subject to birthdays; no exact performance or new lines.",
+        "sources": "B83–85, B88; master p.8; Campaign p.11",
+        "status": "source-backed review; not executable objective or approved final wording"
+      },
+      {
+        "id": "R47-S06",
+        "workingObjective": "Understand the truth and unfinished ORIGIN",
+        "precondition": "Reunion given room",
+        "success": "By rescue end establish abduction, Voss’s ambition, Ellis’s military takeover, HAVEN’s purpose and ORIGIN’s restorative purpose. Preserve later matching-evidence explanation of Claire’s unintentional sabotage; exact placement pending. Claire carries unfinished ORIGIN out; explain why only Site Zero’s unique hardware/software can complete it.",
+        "guard": "No live call before proximity, no finished cure at Helix, no Dominion name/assignment or Voss hidden reconstruction disclosure. Site Zero is a military location, not a second lab/research facility.",
+        "sources": "B88, B93, B96, B105–107; R43/R46",
+        "status": "source-backed review; not executable objective or approved final wording"
+      },
+      {
+        "id": "R47-S07",
+        "workingObjective": "Prepare to move the unfinished work",
+        "precondition": "Secure custody separately; reunion and explanation complete",
+        "success": "Proceed promptly; first quiet resource objective for medical equipment, transport and distribution readiness, then reconnaissance. Preserve family participation, established world progress and no extra compulsory witness trip.",
+        "guard": "No unrelated detour, repeat dam repair, fixed dates, or mission numbers beyond M21. Exact safe transfer, custody and route staging remain open.",
+        "sources": "B89, B96–97, B105–107",
+        "status": "source-backed review; not executable objective or approved final wording"
+      },
+      {
+        "id": "R47-S08",
+        "workingObjective": "Preserve the separate later reveals",
+        "precondition": "Two ordered preparations; approach survey",
+        "success": "First close observation of Dominion with Jack and Emma, Claire also sees guard for first time during approach (B105). Jack recognizes earlier fragments. The player earns the subsequent direct defeat; access to Site Zero follows. Inside only: brief hidden reconstruction reveal; then ORIGIN work and defense.",
+        "guard": "No early Dominion identification, no protected defeat, no additional boss, no reveal of secret work before entry, no claim Ellis knew. Exact shared ridge blocking pending and no final mission numbering.",
+        "sources": "B94, B104–107; master pp.6,8; current R37",
+        "status": "source-backed review; not executable objective or approved final wording"
+      }
+    ],
+    "heldDetails": {
+      "routeGeometry": null,
+      "radioRange": null,
+      "facilityLayout": null,
+      "combatRoster": null,
+      "accessPuzzle": null,
+      "vossCustodian": null,
+      "vossInjuryStaging": null,
+      "sabotageExplanationExactPlacement": null,
+      "ridgeBlocking": null,
+      "finaleMissionNumbers": null,
+      "finalDialoguePerformance": null
+    },
+    "recommendations": [
+      {
+        "id": "R47-P01",
+        "status": "proposed_pending",
+        "description": "Keep Voss medically stabilized, restrained, and handed to a credible trusted security/relief custodian using the already-established Refuge/medical network when the lab is safe. No family escort detour, new faction or unearned teleported team; verify actual access/communications and continuity before selecting custodian."
+      },
+      {
+        "id": "R47-P02",
+        "status": "proposed_pending",
+        "description": "After the uninterrupted reunion and in the existing safety/debrief beat, explain sabotage with matching evidence from Claire’s patient-protection safeguard and the earlier machine incident. Do not add a collectible or conflate the video with the medical transport."
+      },
+      {
+        "id": "R47-P03",
+        "status": "proposed_pending",
+        "description": "At reconnaissance, stage Jack and Emma together on the ridge with Claire joining the same view, satisfying original shared Jack/Claire discovery and current Jack/Emma observation without introducing a second reveal. Exact blocking remains pending."
+      }
+    ],
+    "missionCompletion": "Source-backed narrative sequence reconciled, not full scene/gameplay specification. No advance to new numbered mission design until Helix approach, encounters, support and custody staging resolved.",
+    "testCorrection": {
+      "failureRun": 53269286892,
+      "cause": "Three mobile test profiles expected retired provisional marker; actual label Helix",
+      "repair": "Test correct Helix only after successful E07; assert raw marker position parity between Jack map and atlas and persistence across reload; wrong branch retains Mercer residence",
+      "productionAcceptance": false
+    }
   }
 }

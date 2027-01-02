@@ -1,5 +1,5 @@
 {
-  "registryBlob": "811399610687f4b7192f4cfbb79db65ac30fc584",
+  "registryBlob": "df4b0212f32464fa170b5539361f4511bebae8a0",
   "scope": "612 current inventory rows (598 original, 8 R38 and 6 R39 existing narrative acceptance clauses); source mappings reviewed, individual scene/provenance and engineering acceptance remain open.",
   "policy": "Triage only; no semantic approval or engineering readiness inferred. Existing approval contradictions and omissions block creative closure; future decomposition does not.",
   "items": [
@@ -4583,7 +4583,8 @@
       "canonDisposition": "correction_committed_pending_verification",
       "engineeringDisposition": "blocked_pending_specification",
       "reviewNote": "Corrected active clause; downstream scene, rendered and production acceptance remain open.",
-      "reviewedAgainst": "R37 recovery of approved master PDF v5 and Story Locks B127–128; later owner chronology and M20 evidence clarification"
+      "reviewedAgainst": "R37 recovery of approved master PDF v5 and Story Locks B127–128; later owner chronology and M20 evidence clarification",
+      "reconciliationNoteR47": "Source-backed mission review; production blocked."
     },
     {
       "id": "DS-REFUGE-10",
@@ -5764,7 +5765,8 @@
       "engineeringDisposition": "blocked_pending_specification",
       "reviewNote": "R44 B127/R34/R35 source outcome reconciled, exact records/geography and production acceptance blocked.",
       "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R44.md; B127; R34/R35; R43; development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications",
-      "reconciliationNoteR46": "R46 approved design scope; production blocked."
+      "reconciliationNoteR46": "R46 approved design scope; production blocked.",
+      "reconciliationNoteR47": "Source-backed mission review; production blocked."
     },
     {
       "id": "DS-STORY-FINALE-01",
@@ -5774,7 +5776,8 @@
       "canonDisposition": "correction_committed_pending_verification",
       "engineeringDisposition": "blocked_pending_specification",
       "reviewNote": "R42 directly checked B87/B93–B95/B127 and approval scope; strengthened draft acceptance, no production promotion.",
-      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R42.md; Story Lock v1.24 B87; v1.25 B93–B95; v1.29 B127; Dec 30 2026 R30 investigation approval context (21:04:44Z proposal, 21:10:22Z owner Proceed), Jan 1 2027 owner corrections"
+      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R42.md; Story Lock v1.24 B87; v1.25 B93–B95; v1.29 B127; Dec 30 2026 R30 investigation approval context (21:04:44Z proposal, 21:10:22Z owner Proceed), Jan 1 2027 owner corrections",
+      "reconciliationNoteR47": "Source-backed mission review; production blocked."
     },
     {
       "id": "DS-STORY-FINALE-02",
@@ -5938,5 +5941,15 @@
     ],
     "inventory": 616,
     "status": "Approved design scope; production blocked"
+  },
+  "sourceCrosswalkR47": {
+    "reference": "development/STORYLINE_RECONCILIATION_R47.md",
+    "requirements": [
+      "DS-STORY-M21-01",
+      "DS-REFUGE-09",
+      "DS-STORY-FINALE-01"
+    ],
+    "inventory": 616,
+    "status": "R46 reaffirmed; M21 source review; production blocked"
   }
 }

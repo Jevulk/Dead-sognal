@@ -3376,6 +3376,48 @@
       "verification": "Design consistency; production not verified",
       "implementation": "unverified",
       "tests": "development/validate_storyline_r46.py"
+    },
+    {
+      "id": "DEC-R46-REAFFIRM-20270102-R47",
+      "decision": "Explicit reaffirmation of R46 sole Helix designation, separate Site Zero and approved cross-mission evidence integration; R47 recovers existing M21 source-backed outcomes, not new staging approval.",
+      "approval_evidence": "2027-01-02 owner “Lock it in and Proceed” in direct response to R46 published design.",
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md — R47",
+      "mission_scene_links": [
+        "R47-S01",
+        "R47-S02",
+        "R47-S03",
+        "R47-S04",
+        "R47-S05",
+        "R47-S06",
+        "R47-S07",
+        "R47-S08"
+      ],
+      "requirement_ids": [
+        "DS-STORY-M21-01",
+        "DS-REFUGE-09",
+        "DS-STORY-FINALE-01"
+      ],
+      "affected_artifacts": [
+        "master",
+        "mission continuity",
+        "requirements",
+        "engineering and test contracts",
+        "dialogue",
+        "art/asset trace",
+        "atlas and player map",
+        "Command Center"
+      ],
+      "artifact_links": [
+        "development/STORYLINE_RECONCILIATION_R47.md",
+        "development/mission_continuity.json",
+        "testing/m19-latest.spec.cjs"
+      ],
+      "contradictions": [
+        "Obsolete provisional label in mobile test; older B96 guard statement is author knowledge, B105 prohibits disclosure; retain separate military Site Zero and distinct hidden project."
+      ],
+      "verification": "R46 reaffirmed; R47 source review; production pending",
+      "implementation": "unverified",
+      "tests": "development/validate_storyline_r47.py"
     }
   ],
   "dialogue_audit": {
@@ -3398,7 +3440,8 @@
       "M3–M5 Watcher speaker naming rectified by DEC-HAVEN-FLEET-20261226; playback pending",
       "M17 Walter water/banks line entry 131 may belong to M19; verify original approval before moving",
       "M9/M10 dialogue status differs from later mission approval; recover exact final wording"
-    ]
+    ],
+    "r47ReunionLineSource": "Master PDF v5 p.8 / Campaign v1.37 p.11; B88 preserves apology. Final performance unresolved."
   },
   "reconciliation_reviews": [
     {

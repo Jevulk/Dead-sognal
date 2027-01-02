@@ -415,5 +415,18 @@
     ],
     "exactPhysicalMark": null,
     "productionArtVerified": false
+  },
+  "m21R47Rescue": {
+    "reference": "development/STORYLINE_RECONCILIATION_R47.md",
+    "noNewApprovedAsset": true,
+    "direction": [
+      "Helix sole facility and age-appropriate reunion",
+      "finite hostile resistance, neutral patients/staff and dissenters distinguishable",
+      "Voss alive restrained, no later boss",
+      "Claire carries unfinished ORIGIN",
+      "Dominion full identifying view deferred until approach",
+      "Site Zero hidden reconstruction separate after earned defeat"
+    ],
+    "exactSceneAssetsApproved": false
   }
 }

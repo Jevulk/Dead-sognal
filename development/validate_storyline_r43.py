@@ -45,7 +45,7 @@ def validate(root=ROOT):
     art=read('asset_artifact_trace.json')['m20R43NarrativeAssets'];assert art['noNewApprovedAsset'] and art['requirements']==KEYS
     g=read('objectives/campaign.json');assert len(g['nodes'])==97 and next(x for x in g['nodes'] if x['id']=='M20-O01')['next'] is None
     assert not any(x['id'] in t['reviewIds'] for x in g['nodes'])
-    assert read('source_crosswalk_r38.json')['revision'] in ('R43','R44','R45','R46') and read('canon_sync_manifest.json')['gate_status']=='open'
+    assert read('source_crosswalk_r38.json')['revision'] in ('R43','R44','R45','R46','R47') and read('canon_sync_manifest.json')['gate_status']=='open'
     trials=[('video','concealedIn','transport recorder'),('video','medicalTransportRecorderIsSource',True),('video','emmaAssists',False),('video','route','invented route'),('video','exactCopyMedium','invented device'),('video','helperIdentity','invented name'),('video','attackInterruptsPreparedPlaybackEquipment',False),('video','secondRepairPromptOrRoomChange',True),('video','currentFamilyLocationOrConditionKnown',True),('video','homeDeductionRequired',False),('sabotage','action','program Jack rescue'),('sabotage','claireKnowsMachineAffected',True),('sabotage','earlierMalfunctionForeshadows',False),('sabotage','m20Trigger','health threshold'),('sabotage','sameIdentifiableAlreadyHostileUnit',False),('sabotage','jackKnowsCauseAtPlayback',True),('sabotage','permanentFailureOnReturnAndReload',False),('sabotage','mandatoryLowHealthFailureOrWastedAmmo',True)]
     for group,key,value in trials:
         n=copy.deepcopy(c);n['m20CausalContinuityR43'][group][key]=value

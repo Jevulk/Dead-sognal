@@ -3427,5 +3427,22 @@
       "original raw atlas geometry and art",
       "97 objective nodes"
     ]
+  },
+  "campaignStorylineReconciliationR47": {
+    "reference": "development/STORYLINE_RECONCILIATION_R47.md",
+    "status": "R46 owner reaffirmed; eight source-backed review beats; production and publication open",
+    "inventory": 616,
+    "requirements": [
+      "DS-STORY-M21-01",
+      "DS-REFUGE-09",
+      "DS-STORY-FINALE-01"
+    ],
+    "open": [
+      "Facility approach and local design",
+      "radio/contact staging",
+      "finite encounter roster, Voss custody and injury, scene/blocking, final VO and acting",
+      "actual browser rerun and production integration"
+    ],
+    "mobileR46Failure": "stale expected provisional label; corrected test, CI pending"
   }
 }

@@ -52,3 +52,5 @@ jobs:
         run: |
           python development/validate_storyline_r46.py
           node development/objectives/helix-geography.test.cjs
+      - name: Validate R47 rescue and source-backed handoff
+        run: python development/validate_storyline_r47.py

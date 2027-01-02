@@ -30,7 +30,7 @@ def validate():
  assert next(x for x in r['approved_decisions'] if x['id']==z['decisionId'])['requirement_ids']==t['requirements']
  graph=read('objectives/campaign')['nodes'];assert len(graph)==97 and next(x for x in graph if x['id']=='M20-O01')['next'] is None and not any(x['id'] in t['reviewIds'] for x in graph)
  assert read('asset_artifact_trace')['m20R46HelixEvidence']['noNewApprovedAsset']
- assert read('source_crosswalk_r38')['revision']=='R46'
+ assert read('source_crosswalk_r38')['revision'] in ('R46','R47')
  for k,v in [('name','Lab'),('anchor','Helix'),('siteZeroAnchor','Lab'),('soleResearchFacility',False),('discoverAfter','E06'),('productionReleaseBlocked',False)]:
   bad=copy.deepcopy(g);bad['facilityResolution'][k]=v
   try:check(bad,c)

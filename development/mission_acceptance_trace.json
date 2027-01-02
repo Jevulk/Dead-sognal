@@ -2424,5 +2424,25 @@
     ],
     "objectiveNodesPreserved": 97,
     "status": "Approved design; draft production contracts; physical and release gates open"
+  },
+  "campaign_storyline_reconciliation_r47": {
+    "reference": "development/STORYLINE_RECONCILIATION_R47.md",
+    "requirements": [
+      "DS-STORY-M21-01",
+      "DS-REFUGE-09",
+      "DS-STORY-FINALE-01"
+    ],
+    "reviewIds": [
+      "R47-S01",
+      "R47-S02",
+      "R47-S03",
+      "R47-S04",
+      "R47-S05",
+      "R47-S06",
+      "R47-S07",
+      "R47-S08"
+    ],
+    "objectiveNodesPreserved": 97,
+    "status": "Source-backed narrative; exact staging, custody and production blocked; mobile regression strengthened"
   }
 }
