@@ -1,0 +1,215 @@
+{
+  "baseline": "60af546421333a9298c175a7477cc45a16f4d5bf",
+  "notes": "Layout derivatives only; generated originals were not copied into the repository. No final scene/model approval is implied.",
+  "art": {
+    "cover-jack.webp": {
+      "status": "approved reference",
+      "source": "Command Center approved Jack likeness",
+      "sourceOriginal": "Jack-Outdoor-Primary-Approved.jpeg",
+      "originalSHA256": "459f84f4ca98162cc8ae49ae0856199e0c71f8433582a2a2f3f170e7ab296439",
+      "derivativeSHA256": "fb3b7cbd801be543261fddb770da9e36c561f75c8170ee688ec89bf9537af35a"
+    },
+    "f01.webp": {
+      "status": "existing concept",
+      "source": "Command Center existing Refuge visual concept",
+      "sourceOriginal": "scene-refuge0.jpg",
+      "originalSHA256": "d8133e9bcef0b2590bfb639fb53d2b675ede9ea049a91b0055e5aa4d152a2432",
+      "derivativeSHA256": "1b862431bef3e45690df7371cbe5bc5c2a56f47d3b37a7ff66938c1b09cacadf"
+    },
+    "f02.webp": {
+      "status": "new concept",
+      "source": "Original distant mountain silhouette; referenced existing Dominion concept and approved Jack reference",
+      "sourceOriginal": "exec-9a417e10-4039-437e-a3ea-b1895e4e2b6b.png",
+      "originalSHA256": "d4d84f86c8d7bceae695786c3a9bef2d01effee677c54373e1b6b75080a37df4",
+      "derivativeSHA256": "b14d891d203d852a0649729987f7c3110dc3e3fdc156b43663afe0965383ab6b",
+      "referenceLibraryFileId": "libfile_20a64a15ae248191b301741e7124dedc"
+    },
+    "f03.webp": {
+      "status": "new concept",
+      "source": "Original generated scene concept, using project reference images where relevant",
+      "sourceOriginal": "exec-5666f971-d169-4493-83f9-771113eba500.png",
+      "originalSHA256": "d04292e17aa08a9531fc6d84877565c8c06ea27019ba7a5bb4aae06fa35e8a3b",
+      "derivativeSHA256": "54eb06ef6fa0a62efa62f5d8445bbcbc03be45d408fae055f577641bfe030750",
+      "panel": "lower left"
+    },
+    "f04.webp": {
+      "status": "new concept",
+      "source": "Original generated closing scene concept",
+      "sourceOriginal": "exec-a829cb99-5435-4d3e-bc62-835fbff6aabb.png",
+      "originalSHA256": "c4c39a1cc48b87b877fb5a73df59f9a1c110a6e02a17cc766b0e4fa8744ecb30",
+      "derivativeSHA256": "5b9f010b00a48595926b6e8593f962910f362d83300396023a6c57b37fa68be0"
+    },
+    "m01.webp": {
+      "status": "approved reference",
+      "source": "Command Center approved family reference",
+      "sourceOriginal": "Family-Breakfast.png",
+      "originalSHA256": "5f0f3ba399a0ff490354fab67e4084063a651e989712b39b355bc30f10621930",
+      "derivativeSHA256": "bab522e5c8ea8cc8577448048fdc3de40960982b854e6b3a875d06264b9b5c7d"
+    },
+    "m02.webp": {
+      "status": "new concept",
+      "source": "Original generated scene concept, using project reference images where relevant",
+      "sourceOriginal": "exec-2d712fc2-c0e1-4127-8ad0-d99f45663763.png",
+      "originalSHA256": "c4ff256800d742bb0c2e4b37f9ebed07496612fb560c2c5f8d04fee04f37741b",
+      "derivativeSHA256": "5d6ba686e31517aee0eeab3baa269f54b4b545586fe897bdffadf42747b5c46b",
+      "panel": "upper left"
+    },
+    "m03.webp": {
+      "status": "new concept",
+      "source": "Original generated scene concept, using project reference images where relevant",
+      "sourceOriginal": "exec-2d712fc2-c0e1-4127-8ad0-d99f45663763.png",
+      "originalSHA256": "c4ff256800d742bb0c2e4b37f9ebed07496612fb560c2c5f8d04fee04f37741b",
+      "derivativeSHA256": "e0ba296ff266ff3235fe1a300381f14b5c44deada29a46b1e6a71517ab6451bf",
+      "panel": "upper right"
+    },
+    "m04.webp": {
+      "status": "existing concept",
+      "source": "Command Center existing blackout visual concept",
+      "sourceOriginal": "Watcher-V6-poster.jpg",
+      "originalSHA256": "36a14446e1c880942da544582748283c410afe0d3cf9aa4611a239faf138253d",
+      "derivativeSHA256": "3feef8f0adc9518d0f4cc917925b95f4e51fb2b2a8602cf44585a8f759149b74"
+    },
+    "m05.webp": {
+      "status": "new concept",
+      "source": "Original generated scene concept, using project reference images where relevant",
+      "sourceOriginal": "exec-2d712fc2-c0e1-4127-8ad0-d99f45663763.png",
+      "originalSHA256": "c4ff256800d742bb0c2e4b37f9ebed07496612fb560c2c5f8d04fee04f37741b",
+      "derivativeSHA256": "aae60a7b0553976f952b41960a2d3c4870d83efdbe230f89fbbf19678329fd82",
+      "panel": "lower left"
+    },
+    "m06.webp": {
+      "status": "new concept",
+      "source": "Original generated scene concept, using project reference images where relevant",
+      "sourceOriginal": "exec-2d712fc2-c0e1-4127-8ad0-d99f45663763.png",
+      "originalSHA256": "c4ff256800d742bb0c2e4b37f9ebed07496612fb560c2c5f8d04fee04f37741b",
+      "derivativeSHA256": "c137f69c2a38f3deadb3fc047bd84f8e6b43c465f0307fff052bc1687a259f66",
+      "panel": "lower right"
+    },
+    "m07.webp": {
+      "status": "new concept",
+      "source": "Original generated scene concept, using project reference images where relevant",
+      "sourceOriginal": "exec-e6d119ce-4a09-419f-9553-d9c1b8a88a83.png",
+      "originalSHA256": "7650b0406ee3e306e4a900e9c1cc678a282601e769e4f96fe18f31707a2d2f1d",
+      "derivativeSHA256": "b014adeabb93b64f993d2450cf024e42c1ddacaf401fd9fb64e4d8839ff0887b",
+      "panel": "upper left"
+    },
+    "m08.webp": {
+      "status": "new concept",
+      "source": "Original service walkway confrontation concept; referenced approved Guardian design and approved Jack likeness",
+      "sourceOriginal": "exec-3606179c-03bd-4f52-abca-d83bb9578a79.png",
+      "originalSHA256": "479715553c4df8e0152fe669b59f10ffb92525000c5cb85d6074253be931158f",
+      "derivativeSHA256": "04264311615fc0ec903a6a93df587ff42e2820453ece78f576096a9e4a4ba58e"
+    },
+    "m09.webp": {
+      "status": "new concept",
+      "source": "Original generated scene concept, using project reference images where relevant",
+      "sourceOriginal": "exec-e6d119ce-4a09-419f-9553-d9c1b8a88a83.png",
+      "originalSHA256": "7650b0406ee3e306e4a900e9c1cc678a282601e769e4f96fe18f31707a2d2f1d",
+      "derivativeSHA256": "bf94f5e1d32736b446519d692851b484d20eaf53cdec875329feaea0ce5f849b",
+      "panel": "lower left"
+    },
+    "m10.webp": {
+      "status": "new concept",
+      "source": "Original generated scene concept, using project reference images where relevant",
+      "sourceOriginal": "exec-e6d119ce-4a09-419f-9553-d9c1b8a88a83.png",
+      "originalSHA256": "7650b0406ee3e306e4a900e9c1cc678a282601e769e4f96fe18f31707a2d2f1d",
+      "derivativeSHA256": "0a627f38fce99d097aeca50e9d602ec74b54e709b5320e6fa1f6e5485e14a760",
+      "panel": "lower right"
+    },
+    "m11.webp": {
+      "status": "new concept",
+      "source": "Original generated scene concept, using project reference images where relevant",
+      "sourceOriginal": "exec-62c16f6c-5508-4276-947f-8e8daae9d4dd.png",
+      "originalSHA256": "f81e48c91758dd9a1038169bec7cafa0c2aa5a93305166292573c7f67f38ea64",
+      "derivativeSHA256": "8807597873e59312e46a017f4e04cfc7c11769160f03ca364f63361db1b217ce",
+      "panel": "upper left"
+    },
+    "m12.webp": {
+      "status": "new concept",
+      "source": "Original generated scene concept, using project reference images where relevant",
+      "sourceOriginal": "exec-62c16f6c-5508-4276-947f-8e8daae9d4dd.png",
+      "originalSHA256": "f81e48c91758dd9a1038169bec7cafa0c2aa5a93305166292573c7f67f38ea64",
+      "derivativeSHA256": "538d00d6e175bdcb3b3cd4dc148ec1172cb135c8fb10a24d466af9b58920d14d",
+      "panel": "upper right"
+    },
+    "m13.webp": {
+      "status": "new concept",
+      "source": "Original generated scene concept, using project reference images where relevant",
+      "sourceOriginal": "exec-62c16f6c-5508-4276-947f-8e8daae9d4dd.png",
+      "originalSHA256": "f81e48c91758dd9a1038169bec7cafa0c2aa5a93305166292573c7f67f38ea64",
+      "derivativeSHA256": "78f49551df70e0281ea376a1eae6a6f989e171d6ba2eec5126192e08e5bc8acd",
+      "panel": "lower left"
+    },
+    "m14.webp": {
+      "status": "new concept",
+      "source": "Original generated scene concept, using project reference images where relevant",
+      "sourceOriginal": "exec-62c16f6c-5508-4276-947f-8e8daae9d4dd.png",
+      "originalSHA256": "f81e48c91758dd9a1038169bec7cafa0c2aa5a93305166292573c7f67f38ea64",
+      "derivativeSHA256": "96b3a875b5b3aadd00421c2817f4de1a6bef828934b1c0a9a0bad961f2b8fda6",
+      "panel": "lower right"
+    },
+    "m15.webp": {
+      "status": "new concept",
+      "source": "Original generated scene concept, using project reference images where relevant",
+      "sourceOriginal": "exec-3dc2a189-197b-4b0f-aef6-cac37fa920f6.png",
+      "originalSHA256": "0e39001851be02d3bba417d856757f1b7f7ec1be90606ef361471785d0ed4673",
+      "derivativeSHA256": "70c7a9ec3d7bea15cfd8deb8a5c0a9ba3e5dee1e73346b5f13f33c508158b3fd",
+      "panel": "upper left"
+    },
+    "m16.webp": {
+      "status": "new concept",
+      "source": "Original generated scene concept, using project reference images where relevant",
+      "sourceOriginal": "exec-3dc2a189-197b-4b0f-aef6-cac37fa920f6.png",
+      "originalSHA256": "0e39001851be02d3bba417d856757f1b7f7ec1be90606ef361471785d0ed4673",
+      "derivativeSHA256": "b37d6c8751bce7ec6c5595bad3feb45dcd33df73185691f9f0ba7bb5f7569d94",
+      "panel": "upper right"
+    },
+    "m17.webp": {
+      "status": "new concept",
+      "source": "Original generated scene concept, using project reference images where relevant",
+      "sourceOriginal": "exec-3dc2a189-197b-4b0f-aef6-cac37fa920f6.png",
+      "originalSHA256": "0e39001851be02d3bba417d856757f1b7f7ec1be90606ef361471785d0ed4673",
+      "derivativeSHA256": "ae733ed1fc5a74be1cf61980423625047af6e56a30e4349ea9c2c6f53fadbdf2",
+      "panel": "lower left"
+    },
+    "m18.webp": {
+      "status": "new concept",
+      "source": "Original generated scene concept, using project reference images where relevant",
+      "sourceOriginal": "exec-3dc2a189-197b-4b0f-aef6-cac37fa920f6.png",
+      "originalSHA256": "0e39001851be02d3bba417d856757f1b7f7ec1be90606ef361471785d0ed4673",
+      "derivativeSHA256": "cac4c7886e509a22cda920441be757b20943455d4ade2b66549a990c01ef026d",
+      "panel": "lower right"
+    },
+    "m19.webp": {
+      "status": "new concept",
+      "source": "Original generated scene concept, using project reference images where relevant",
+      "sourceOriginal": "exec-5666f971-d169-4493-83f9-771113eba500.png",
+      "originalSHA256": "d04292e17aa08a9531fc6d84877565c8c06ea27019ba7a5bb4aae06fa35e8a3b",
+      "derivativeSHA256": "e23d3b2d2881d034daee7612dcedcb1c6646406c664326e9406569e9617e5503",
+      "panel": "upper left"
+    },
+    "m20.webp": {
+      "status": "existing concept",
+      "source": "Library existing evidence-wall concept",
+      "sourceOriginal": "Quiet Clues on the Farmhouse Wall.png",
+      "originalSHA256": "300a939bab1b78b252ba636272024c732702496a0e63663c6893b07fb47564ea",
+      "derivativeSHA256": "7ce372eae240d47c4aa2178be02f037c7d953f0fde74a4a40e4ae02c82b40025",
+      "libraryFileId": "libfile_061d0b0d73c8819183cb4984951df0df"
+    },
+    "m21.webp": {
+      "status": "new concept",
+      "source": "Original generated scene concept, using project reference images where relevant",
+      "sourceOriginal": "exec-5666f971-d169-4493-83f9-771113eba500.png",
+      "originalSHA256": "d04292e17aa08a9531fc6d84877565c8c06ea27019ba7a5bb4aae06fa35e8a3b",
+      "derivativeSHA256": "e2c9139baad3bec674ca79189cb3f8a310e78dc7ddb81a2d3848d9e8b0dfb404",
+      "panel": "upper right"
+    },
+    "valley.webp": {
+      "status": "existing context",
+      "source": "Command Center existing valley artwork; context only, no geographic change",
+      "sourceOriginal": "valley.webp",
+      "originalSHA256": "3a122083dcecb9cff7722e39fb1370d5e0476fc9e1b7fe200e82b17db3ea5809",
+      "derivativeSHA256": "aaaa35a2b98a8eff0245c1b4ea1de7c7107ae7b22ca96151db1be78ea4787e59"
+    }
+  }
+}
