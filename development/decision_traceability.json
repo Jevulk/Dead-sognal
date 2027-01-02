@@ -129,7 +129,8 @@
           "B93",
           "B95",
           "2027-01-01 owner correction"
-        ]
+        ],
+        "r40_provenance_boundary": "B93/B95 and owner corrections establish sending, unknowing sabotage and automatic playback on nearby screen; concealment, storage, transfer and exact trigger not recovered. Two named earlier treatments are explicitly proposed."
       },
       "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md",
       "mission_scene_links": [
@@ -553,7 +554,8 @@
       "decision": "Relief officer rescue and reciprocal relationship",
       "approval_evidence": {
         "reference": "Dialogue v1.37 entries 85–87; M9 working lines 120–123 (not locked dialogue)",
-        "original_source_verification": "library source excerpts inspected; later supersession audit pending"
+        "original_source_verification": "library source excerpts inspected; later supersession audit pending",
+        "r40_continuity_boundary": "Same relief officer survives M13 and returns in M17 to direct pursuit; exact survival/return choreography and ultimate fate remain unverified."
       },
       "master_location": null,
       "mission_scene_links": [

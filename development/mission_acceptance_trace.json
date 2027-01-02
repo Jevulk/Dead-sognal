@@ -330,7 +330,7 @@
         "TEST-DS-LATE-M13-03",
         "TEST-DS-LATE-M13-04"
       ],
-      "gap": "Full evacuation success and Guardian intervention acceptance, officer fate and route pending.",
+      "gap": "Escape and home return, same officer survival through M13 and M17 return constraints retained; exact scenes, route, survival choreography and ultimate fate not verified.",
       "execution": "not verified"
     },
     {
@@ -347,7 +347,7 @@
         "TEST-DS-PLAY-07",
         "TEST-DS-LATE-M14-01"
       ],
-      "gap": "General respawn and retention explicit; mission-specific evidence and location pending.",
+      "gap": "Fall 2044, home return and recovery rules corroborated; exact start/Refuge direction, sequence, route, clue, location and timing of objectives remain unapproved.",
       "execution": "not verified"
     },
     {
@@ -741,7 +741,7 @@
       {
         "mission": 13,
         "evidence_id": "M13-E05",
-        "source_action": "Evacuate to safety; home return approved; exact escort route and officer fate unresolved.",
+        "source_action": "Evacuate to safety; home return approved; same relief officer survives M13 and returns in M17; exact escort route, survival choreography and ultimate fate unresolved.",
         "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
         "requirement_ids": [
           "DS-LATE-M13-04"
@@ -751,7 +751,7 @@
       {
         "mission": 14,
         "evidence_id": "M14-E01",
-        "source_action": "Approved start and home return; dispatch facility route proposed, not exact placement.",
+        "source_action": "Fall 2044 and return home after M14 are approved; initial departure, Refuge direction and dispatch facility route are provisional, not scene approvals.",
         "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
         "requirement_ids": [
           "DS-LATE-M14-01"
@@ -814,7 +814,7 @@
       {
         "mission": 17,
         "evidence_id": "M17-E01",
-        "source_action": "Same winter; Ethan early incomplete independent GENESIS and finite difficulty-scaled pursuit; officer identity/fate unresolved.",
+        "source_action": "Same winter; Ethan early incomplete independent GENESIS and finite difficulty-scaled pursuit; same relief officer returns to direct pursuit; exact staging, motive and ultimate fate unresolved.",
         "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
         "requirement_ids": [
           "DS-MISSION-M17-02"
@@ -948,6 +948,8 @@
       }
     ],
     "m14_proposal_hold": [
+      "Mercer residence start",
+      "Refuge direction",
       "Former transportation dispatch facility",
       "Dated Claire/Emma survival records",
       "No general timer",
@@ -2199,5 +2201,29 @@
     ],
     "test": "development/validate_storyline_r39.py",
     "status": "source review acceptance drafts; no production execution"
+  },
+  "campaign_storyline_reconciliation_r40": {
+    "reference": "development/STORYLINE_RECONCILIATION_R40.md",
+    "status": "source-corrected, production and exact provenance blocked",
+    "correctedRequirements": [
+      "DS-LATE-M14-01",
+      "DS-LATE-M13-04",
+      "DS-STORY-M20-04"
+    ],
+    "correctedScenes": [
+      "M14-E01",
+      "M13-E05",
+      "M17-E01"
+    ],
+    "evidenceIds": [
+      "E05",
+      "E06"
+    ],
+    "preservedObjectiveNodes": 97,
+    "open": [
+      "Original concealment/delivery/sabotage trigger and physical relationship of E05/E06",
+      "M14 original scene lock",
+      "Production staging, complete semantic review and real-device/playtest acceptance"
+    ]
   }
 }

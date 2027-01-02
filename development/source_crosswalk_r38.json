@@ -1,7 +1,7 @@
 {
-  "revision": "R39",
-  "masterBlob": "ab560ceae713fa59989e9fa8cbc646ff24fa5179",
-  "registryBlob": "c5cbd81576a0fda4a0686ca8d5a74893c05981e3",
+  "revision": "R40",
+  "masterBlob": "1a452ab54d2f0055cb62627a5c81252024c8d46c",
+  "registryBlob": "88971c0298a9bf844e5585496a9d8590a81c6a49",
   "scope": "Every current source clause; not historical source approval or gameplay acceptance",
   "summary": {
     "inventory": 612,
@@ -8442,7 +8442,7 @@
     },
     {
       "id": "DS-LATE-M13-04",
-      "sourceClauseSha256": "cf51515b5ef8bf77b73080af2d355229299b12feea64ef4aa0b1a400e6257403",
+      "sourceClauseSha256": "877ffc448503a54f5b329871016d68b03c23d56bf176b2104b63fe254843b6ba",
       "approvalStatus": "Source mapping only; individual approval/production acceptance not promoted",
       "method": "exact_recovered_scene",
       "mission": 13,
@@ -8460,7 +8460,7 @@
     },
     {
       "id": "DS-LATE-M14-01",
-      "sourceClauseSha256": "f3d10b474478ccc98735b3d4d9bfe1f01a367b6b9755f1dd40f3d330d8869262",
+      "sourceClauseSha256": "9ece6ee4e0d49cc83d34d27574f7d0d75db2844db8cd77bfc1bf635e5811b0bd",
       "approvalStatus": "Source mapping only; individual approval/production acceptance not promoted",
       "method": "exact_recovered_scene",
       "mission": 14,
@@ -8468,8 +8468,8 @@
       "anchors": [
         {
           "path": "mission_continuity.json",
-          "start": 1693,
-          "end": 1693,
+          "start": 1695,
+          "end": 1695,
           "sha256": "7d92981d368ffed069c2b9d31be52a84f8b4df0be93f2f1d4bc64982e1164334"
         }
       ],
@@ -8486,8 +8486,8 @@
       "anchors": [
         {
           "path": "mission_continuity.json",
-          "start": 1902,
-          "end": 1902,
+          "start": 1906,
+          "end": 1906,
           "sha256": "d67a246f43999d8df5e48c9cd2b86f4d7380ad0544c3d642db9913a2a2d2a8e1"
         }
       ],
@@ -8504,8 +8504,8 @@
       "anchors": [
         {
           "path": "mission_continuity.json",
-          "start": 2025,
-          "end": 2025,
+          "start": 2030,
+          "end": 2030,
           "sha256": "7dc00e18c10cfb2311d2fee3fb639cdc5093061bd42e0d3555fadfc2224b20f5"
         }
       ],
@@ -8522,8 +8522,8 @@
       "anchors": [
         {
           "path": "mission_continuity.json",
-          "start": 2095,
-          "end": 2095,
+          "start": 2100,
+          "end": 2100,
           "sha256": "c313aa9d32c4dc3d78fe7b8e61c5eb196ec74665abcd0550fc6277179f7d86b1"
         }
       ],

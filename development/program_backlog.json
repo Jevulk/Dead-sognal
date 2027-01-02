@@ -3493,7 +3493,7 @@
     },
     {
       "id": "ENG-DS-LATE-M13-04",
-      "title": "M13 · Evacuation and home return",
+      "title": "M13 · Extraction safety, home return and officer continuity",
       "track": "A",
       "priority": "P0",
       "status": "blocked",
@@ -3505,19 +3505,19 @@
       "requirement": "DS-LATE-M13-04",
       "test_id": "TEST-DS-LATE-M13-04",
       "source": "development/mission_continuity.json#M13-E05",
-      "action": "Specify and implement only confirmed behavior: Evacuation and home return",
+      "action": "Specify and implement only confirmed behavior: Extraction safety, home return and officer continuity",
       "code_target": "Campaign scene/runtime target, unimplemented",
-      "acceptance": "Given/when: Complete extraction and reach safe destination. Then: Refuge safe destination and home return per approved chronology; committed progress retained. Negative control: No fabricated route or officer fate; no success before safety.",
-      "blocker": "Exact evacuation route, success criteria and officer fate pending",
+      "acceptance": "Given/when: Complete extraction and later M17 pursuit. Then: Refuge safe destination, home return and committed progress retained; same relief officer survives M13 and directs pursuit in M17. Negative control: No fabricated escort route, scripted escape, ultimate fate or success before safety.",
+      "blocker": "Exact evacuation route, success criteria and officer survival/return staging and ultimate fate pending",
       "coverage": "Draft scenario; no runtime execution",
       "late_engineering_review": {
         "status": "specified_blocked",
         "cases": [
           {
             "case": "Positive scenario and negative control",
-            "given_when": "Complete extraction and reach safe destination",
-            "expected": "Refuge safe destination and home return per approved chronology; committed progress retained",
-            "negative_control": "No fabricated route or officer fate; no success before safety"
+            "given_when": "Complete extraction and later M17 pursuit",
+            "expected": "Refuge safe destination, home return and committed progress retained; same relief officer survives M13 and directs pursuit in M17",
+            "negative_control": "No fabricated escort route, scripted escape, ultimate fate or success before safety"
           },
           {
             "case": "Officer continuity",
@@ -3525,7 +3525,7 @@
             "expected": "Preserve same relief officer survival and return in M17 per recovered approval direction; no invented escape, final fate or motivation"
           }
         ],
-        "remaining": "Exact evacuation route, success criteria and officer survival staging and final fate pending",
+        "remaining": "Exact evacuation route, success criteria and officer survival/return staging and ultimate fate pending",
         "dependency_requirements": [
           "DS-MISSION-M13-01",
           "DS-LATE-M13-03",
@@ -3536,7 +3536,7 @@
     },
     {
       "id": "ENG-DS-LATE-M14-01",
-      "title": "M14 · Fall 2044 start and home return",
+      "title": "M14 · Fall 2044 and post-mission home return",
       "track": "A",
       "priority": "P0",
       "status": "blocked",
@@ -3548,22 +3548,22 @@
       "requirement": "DS-LATE-M14-01",
       "test_id": "TEST-DS-LATE-M14-01",
       "source": "development/mission_continuity.json#M14-E01",
-      "action": "Specify and implement only confirmed behavior: Fall 2044 start and home return",
+      "action": "Specify and implement only confirmed behavior: Fall 2044 and post-mission home return",
       "code_target": "Campaign scene/runtime target, unimplemented",
-      "acceptance": "Given/when: Begin M14 at Mercer residence and travel to Refuge; complete investigation. Then: Approved start and home return retained; dispatch facility route remains proposed. Negative control: No unapproved facility location, dated records dialogue or shortcut to family.",
-      "blocker": "Exact dispatch site, route, investigation evidence and cinematic staging pending",
+      "acceptance": "Given/when: Complete M14 after an independently approved scene sequence. Then: Fall 2044 and post-mission home return retained; exact start, Refuge direction, site and route remain provisional. Negative control: Reject approval of a departure point, facility, dated survival clue, dialogue or shortcut to the family absent source or explicit user lock.",
+      "blocker": "Original M14 scene inventory, initial departure, route, clue, encounters and staging not recovered",
       "coverage": "Draft scenario; no runtime execution",
       "late_engineering_review": {
         "status": "specified_blocked",
         "cases": [
           {
             "case": "Positive scenario and negative control",
-            "given_when": "Begin M14 at Mercer residence and travel to Refuge; complete investigation",
-            "expected": "Approved start and home return retained; dispatch facility route remains proposed",
-            "negative_control": "No unapproved facility location, dated records dialogue or shortcut to family"
+            "given_when": "Complete M14 after an independently approved scene sequence",
+            "expected": "Fall 2044 and post-mission home return retained; exact start, Refuge direction, site and route remain provisional",
+            "negative_control": "Reject approval of a departure point, facility, dated survival clue, dialogue or shortcut to the family absent source or explicit user lock"
           }
         ],
-        "remaining": "Exact dispatch site, route, investigation evidence and cinematic staging pending",
+        "remaining": "Original M14 scene inventory, initial departure, route, clue, encounters and staging not recovered",
         "dependency_requirements": [
           "DS-PLAY-01",
           "DS-ATLAS-03",
@@ -5531,7 +5531,7 @@
       "code_target": "Production campaign not implemented; isolated rehearsal does not prove canon or acceptance",
       "milestone": "campaign production pending",
       "action": "Claire sends her separate captivity video during earlier machine interference, before the battle and independent of the damaged radio’s live range. After the reversal it plays automatically, establishes dated survival and a new clue, not an address. Exit stays blocked for reflection, then Breaker clears it and Responder aids. Exact concealment, delivery and playback medium remain unverified.",
-      "acceptance": "Validate automatic postbattle playback before release/reflection, clue on accessible skip and replay, no live conversation or address, no assumed recorder origin, later assistance only after reflection."
+      "acceptance": "Verify automatic postbattle playback on a nearby terminal/screen after the designated machines fall; picture, audio and captions reach any last cover position, without a second repair, prompt or room change. Exit remains blocked through reflection, then Breaker clears and Responder assists. Skip/replay retain dated clue; no live call, address, current-survival guarantee or assumed physical recorder origin."
     },
     {
       "id": "ENG-DS-STORY-M20-05",

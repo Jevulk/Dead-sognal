@@ -1603,12 +1603,14 @@
             "heading": "Refuge and home return",
             "source": "development/CANON_RECOVERY_M10_M13.md; recoveredApprovalEvidence",
             "boundaryStatus": "recovered event/cue; final scene boundary unverified",
-            "sourceAction": "Evacuate to safety; home return approved; exact escort route and officer fate unresolved.",
+            "sourceAction": "Evacuate to safety; home return approved; same relief officer survives M13 and returns in M17; exact escort route, survival choreography and ultimate fate unresolved.",
             "dialogueRows": [],
             "objectiveText": null,
             "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
             "implementationStatus": "not verified",
-            "testStatus": "not executed"
+            "testStatus": "not executed",
+            "previousSourceActionR40": "Evacuate to safety; home return approved; exact escort route and officer fate unresolved.",
+            "approvalBoundaryR40": "Recovered M13 survival/M17 return constraint is not approval of an escape method or ultimate fate."
           }
         ],
         "coverageGap": "Partial recovered anchors; complete original scene inventory and exact HUD objectives not established.",
@@ -1691,16 +1693,17 @@
         "sceneCoverage": [
           {
             "evidenceId": "M14-E01",
-            "heading": "Mercer residence to Refuge",
+            "heading": "Provisional start and travel (Mercer residence to Refuge)",
             "source": "development/CANON_RECOVERY_M14_M18.md; recoveredApprovalEvidence",
             "boundaryStatus": "recovered event/cue; final scene boundary unverified",
-            "sourceAction": "Approved start and home return; dispatch facility route proposed, not exact placement.",
+            "sourceAction": "Fall 2044 and return home after M14 are approved; initial departure, Refuge direction and dispatch facility route are provisional, not scene approvals.",
             "dialogueRows": [],
             "objectiveText": null,
             "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
             "implementationStatus": "not verified",
             "testStatus": "not executed",
-            "approvalBoundaryR39": "Start/home and Refuge direction previously reported; direct owner approval recovered for chronology and return home only. Existing sourceAction preserved for traceability, not final scene approval."
+            "approvalBoundaryR39": "Direct approval recovered for chronology and return home only; Mercer-residence start and Refuge direction are prior reported working staging, not final scene approval.",
+            "previousSourceActionR40": "Approved start and home return; dispatch facility route proposed, not exact placement."
           },
           {
             "evidenceId": "M14-E02",
@@ -1727,7 +1730,7 @@
             "testStatus": "not executed"
           }
         ],
-        "coverageGap": "Partial recovered anchors; complete original scene inventory and exact HUD objectives not established."
+        "coverageGap": "Fall 2044, return home and recovery constraints verified; start, destination, full scene inventory, clue and exact HUD objectives not established."
       },
       "recoveredApprovalEvidence": {
         "status": "Chronology, return home and recovery/retention rules corroborated by owner messages; prior reported start/refuge direction retained as provisional until original scene approval is found.",
@@ -1778,7 +1781,8 @@
         "entry": "M14-O01",
         "exit": "M14-O03",
         "source": "development/objectives/campaign.json",
-        "status": "working source linked; not verified for production"
+        "status": "working source linked; not verified for production",
+        "approvalBoundaryR40": "Existing review-only objective chain and draft Refuge marker are preserved for traceability, not final location, sequence or objective approval. No production marker may be released from this proposal."
       }
     },
     {
@@ -2001,13 +2005,14 @@
             "heading": "Fort–Refuge–Interchange",
             "source": "development/CANON_RECOVERY_M14_M18.md; master supplement chronology",
             "boundaryStatus": "recovered event/cue; final scene boundary unverified",
-            "sourceAction": "Same winter; Ethan early incomplete independent GENESIS and finite difficulty-scaled pursuit; officer identity/fate unresolved.",
+            "sourceAction": "Same winter; Ethan early incomplete independent GENESIS and finite difficulty-scaled pursuit; same relief officer returns to direct pursuit; exact staging, motive and ultimate fate unresolved.",
             "dialogueRows": [],
             "objectiveText": null,
             "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
             "implementationStatus": "not verified",
             "testStatus": "not executed",
-            "approvalBoundaryR39": "Same relief officer returns in M17 directing pursuit per recovered continuity constraint. Exact staging, motivation and ultimate fate remain unresolved."
+            "approvalBoundaryR39": "Same relief officer returns in M17 directing pursuit per recovered continuity constraint. Exact staging, motivation and ultimate fate remain unresolved.",
+            "previousSourceActionR40": "Same winter; Ethan early incomplete independent GENESIS and finite difficulty-scaled pursuit; officer identity/fate unresolved."
           },
           {
             "evidenceId": "M17-E02",
@@ -3494,7 +3499,9 @@
         "knowledge": "Corroborated transport lead; investigate forced medical procedures",
         "prohibited": "No Claire video, family status/location, live contact or final address",
         "source": "M17–M19 continuity; R30–R36; owner 2027-01-01 clarification",
-        "exactProductionRecord": null
+        "exactProductionRecord": null,
+        "physicalRelationToE06": null,
+        "recoveredProposalBoundary": "Jack Campaign Review R1/R2 and Next Review v1.25 section 2 give a transport-recorder scenario, expressly proposed; not approved proof of video custody."
       },
       {
         "id": "E06",
@@ -3506,7 +3513,9 @@
         "source": "Story Lock v1.25 B93/B95; v1.29 B127; Dec 30 and Jan 1 owner clarification",
         "physicalDeliveryMedium": null,
         "concealmentMethod": null,
-        "physicalRelationToTransportRecorder": null
+        "physicalRelationToTransportRecorder": null,
+        "displayPresentation": "Automatic video on a nearby terminal/screen after machines are disabled; exact location in yard, display hardware and source medium unverified. B95: no second repair, prompt or room change; picture/audio/captions accessible from any last cover position.",
+        "recoveredProposalBoundary": "Earlier proposed worker/escort/service-record chain and cradle resume are not approved physical delivery; do not assert same or different physical media."
       },
       {
         "id": "E07",
@@ -3861,5 +3870,102 @@
       "exactWinterOrPerson": null
     },
     "M14": "verified chronology/return home and recovery rules only; specific scene and evidence not locked"
+  },
+  "evidenceProvenanceR40": {
+    "reference": "development/STORYLINE_RECONCILIATION_R40.md",
+    "status": "source-corrected, production and exact provenance blocked",
+    "priorHead": "3c6575258effcaf102f2684f15358773577e0894",
+    "evidenceRefs": {
+      "earlyVoiceAndPaper": "E01",
+      "signedHandoff": "E02",
+      "siblingVan": "E03",
+      "sixResearchRecordings": "E04",
+      "medicalTransport": "E05",
+      "captivityVideo": "E06",
+      "homeDeduction": "E07"
+    },
+    "video": {
+      "narrativeIdentity": "E06",
+      "distinctFrom": "E05",
+      "sentBeforeBattle": true,
+      "automaticAfterDesignatedMachineFailure": true,
+      "display": "nearby terminal/screen",
+      "noSecondRepair": true,
+      "accessibleAtLastCover": true,
+      "concealment": null,
+      "delivery": null,
+      "sourceMedium": null,
+      "physicalRelationToE05": null,
+      "trigger": null,
+      "locationAtPlayback": null
+    },
+    "ambush": {
+      "motive": "Stop Jack interfering with forced medical procedures",
+      "notMotive": "Recover/destroy video or recorder",
+      "cause": "Claire’s earlier unknowing sabotage",
+      "knownToJackAtPlayback": false,
+      "attackingUnitPermanentlyFails": true
+    },
+    "proposalSources": [
+      {
+        "name": "DEAD-SIGNAL-Jack-Campaign-Review.md",
+        "libraryId": "libfile_06bda9db599081919434644967ee8e47",
+        "lines": "3–24",
+        "status": "explicitly proposed; superseded in conflicting outcomes/dates; not custody approval"
+      },
+      {
+        "name": "DEAD-SIGNAL-Next-Review-v1.25.md",
+        "libraryId": "libfile_7854bcfe36288191bb514291ae88befe",
+        "section": "2",
+        "status": "explicitly proposed; not custody approval"
+      }
+    ],
+    "approvedSources": [
+      "Story Lock v1.25 B93/B95 lines 27–47",
+      "Owner corrections Dec 20, Dec 30 and Jan 1 recovered through contextual search",
+      "Story Lock v1.29 B127"
+    ],
+    "M14": {
+      "fixed": [
+        "fall 2044",
+        "post-mission home return",
+        "campaign recovery and retention rules"
+      ],
+      "provisional": [
+        "Mercer residence start",
+        "Refuge direction",
+        "former dispatch facility",
+        "dated survival clue",
+        "exact dialogue",
+        "actual HUD objectives"
+      ],
+      "sceneApproval": null,
+      "productionRoute": null,
+      "reviewOnlyObjectiveIds": [
+        "M14-O01",
+        "M14-O02",
+        "M14-O03"
+      ]
+    },
+    "M13M17": {
+      "sameOfficerSurvivesM13AndReturnsM17": true,
+      "directsPursuit": true,
+      "ultimateFate": null,
+      "survivalChoreography": null
+    },
+    "unchanged": [
+      "97 candidate/working objective nodes",
+      "M20-O01 terminal",
+      "612 blocked requirements",
+      "atlas and player map geography",
+      "recorded dialogue",
+      "all playable runtime and assets",
+      "sponsorship"
+    ],
+    "open": [
+      "Original concealment/delivery/sabotage trigger and physical relationship of E05/E06",
+      "M14 original scene lock",
+      "Production staging, complete semantic review and real-device/playtest acceptance"
+    ]
   }
 }

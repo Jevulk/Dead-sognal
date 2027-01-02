@@ -1,5 +1,5 @@
 {
-  "registryBlob": "c5cbd81576a0fda4a0686ca8d5a74893c05981e3",
+  "registryBlob": "88971c0298a9bf844e5585496a9d8590a81c6a49",
   "scope": "612 current inventory rows (598 original, 8 R38 and 6 R39 existing narrative acceptance clauses); source mappings reviewed, individual scene/provenance and engineering acceptance remain open.",
   "policy": "Triage only; no semantic approval or engineering readiness inferred. Existing approval contradictions and omissions block creative closure; future decomposition does not.",
   "items": [
@@ -5536,7 +5536,7 @@
       "reviewLane": "late_mission_source_review",
       "canonDisposition": "pending",
       "engineeringDisposition": "specified_blocked",
-      "reviewNote": "Approved direction and recovered source, exact scene/runtime verification pending."
+      "reviewNote": "Existing recovered M13/M17 survival and return constraint governs; choreography and ultimate fate unverified."
     },
     {
       "id": "DS-LATE-M14-01",
@@ -5545,7 +5545,7 @@
       "reviewLane": "late_mission_source_review",
       "canonDisposition": "pending",
       "engineeringDisposition": "specified_blocked",
-      "reviewNote": "Approved direction and recovered source, exact scene/runtime verification pending."
+      "reviewNote": "Corrected false approval promotion; verified chronology and home return only, recovery rules separately controlled."
     },
     {
       "id": "DS-LATE-M16-01",
@@ -5740,7 +5740,7 @@
       "reviewLane": "R38 explicit narrative source acceptance",
       "canonDisposition": "correction_committed_pending_verification",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Source-backed approved outcome converted to explicit requirement; source/production verification remains open.",
+      "reviewNote": "Display presentation is established; source medium, concealment, transfer, exact placement and model are not. B95 and recovered Dec 30 owner clarification.",
       "reviewedAgainst": "development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications"
     },
     {

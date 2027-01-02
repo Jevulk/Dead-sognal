@@ -35,3 +35,6 @@ jobs:
 
       - name: Validate captivity and evidence perspective reconciliation
         run: python development/validate_storyline_r39.py
+
+      - name: Validate evidence provenance and late mission approval boundaries
+        run: python development/validate_storyline_r40.py
