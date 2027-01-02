@@ -38,3 +38,5 @@ jobs:
 
       - name: Validate evidence provenance and late mission approval boundaries
         run: python development/validate_storyline_r40.py
+      - name: Validate R41 recovered package
+        run: python development/validate_storyline_r41.py

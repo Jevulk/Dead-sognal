@@ -27,3 +27,7 @@ Automatic home transition after M17, elapsed seasons montage, Rosco/evidence wal
 
 
 **2026-12-30 owner lock and nomenclature clarification:** M7 2042 at existing dispatch shelter before established rest, M15-era 2045 optional Refuge/Walter callback, M19 2048 face-to-face recognition and supervised first clue. Existing geography, route, clue positions, failure rules, chronology and other optional arcs unchanged. Medical transport vehicle is target; its onboard transfer recorder is evidence. Verified vehicle identification via Refuge after restored communications; precise number, provenance and schedule unresolved. No live family contact or facility reveal in M19. Earlier historical terminology remains provenance only. See development/eli-arc/README.md.
+
+## R41 correction to historical M14 source hold
+
+2026-12-22T05:24:37Z assistant M14 proposal; 2026-12-22T05:40:39Z owner package approval and recovery clarification; 2026-12-24T06:50:32Z chronology/home return. “I like it, lock it in.” The five recovered package beats and later recovery/home-return directives now control; see development/STORYLINE_RECONCILIATION_R41.md. Prior M14 proposal hold is historical. No promotion to final coordinates, HUD, dialogue, roster or production acceptance. The dated survival records do not establish present whereabouts and are not E05 or E06.

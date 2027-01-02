@@ -1,21 +1,21 @@
 {
-  "revision": "R40",
-  "masterBlob": "1a452ab54d2f0055cb62627a5c81252024c8d46c",
-  "registryBlob": "88971c0298a9bf844e5585496a9d8590a81c6a49",
+  "revision": "R41",
+  "masterBlob": "1c9850cf76dc625b7e6d59c68573a3294ec6048f",
+  "registryBlob": "a0d12e86e5c8975fb5a5ca08367eb983d3c7e036",
   "scope": "Every current source clause; not historical source approval or gameplay acceptance",
   "summary": {
-    "inventory": 612,
+    "inventory": 616,
     "byMethod": {
       "case_normalized_master": 4,
-      "exact_recovered_scene": 46,
-      "literal_master": 522,
+      "exact_recovered_scene": 45,
+      "literal_master": 527,
       "reconciled_master_summary": 40
     },
     "unmapped": 0,
     "semanticApprovalGate": "open",
     "productionAcceptanceGate": "open",
     "originalRequirementInventory": 598,
-    "additionalStoryAcceptanceRequirements": 14
+    "additionalStoryAcceptanceRequirements": 18
   },
   "items": [
     {
@@ -8460,21 +8460,17 @@
     },
     {
       "id": "DS-LATE-M14-01",
-      "sourceClauseSha256": "9ece6ee4e0d49cc83d34d27574f7d0d75db2844db8cd77bfc1bf635e5811b0bd",
+      "sourceClauseSha256": "d6e3cc3f1771ca5593845a6bba5303421cf6e8e9cadd508dfd1089667b872994",
       "approvalStatus": "Source mapping only; individual approval/production acceptance not promoted",
-      "method": "exact_recovered_scene",
-      "mission": 14,
-      "sceneEvidenceId": "M14-E01",
+      "method": "literal_master",
       "anchors": [
         {
-          "path": "mission_continuity.json",
-          "start": 1695,
-          "end": 1695,
-          "sha256": "7d92981d368ffed069c2b9d31be52a84f8b4df0be93f2f1d4bc64982e1164334"
+          "path": "MASTER_DESIGN_V4_SUPPLEMENT.md",
+          "start": 1007,
+          "end": 1007,
+          "sha256": "d6e3cc3f1771ca5593845a6bba5303421cf6e8e9cadd508dfd1089667b872994"
         }
-      ],
-      "originalReference": "development/CANON_RECOVERY_M14_M18.md; recoveredApprovalEvidence",
-      "note": "Exact sourceAction in recovered mission register; underlying scene approval/implementation remains unverified."
+      ]
     },
     {
       "id": "DS-LATE-M16-01",
@@ -8486,8 +8482,8 @@
       "anchors": [
         {
           "path": "mission_continuity.json",
-          "start": 1906,
-          "end": 1906,
+          "start": 1923,
+          "end": 1923,
           "sha256": "d67a246f43999d8df5e48c9cd2b86f4d7380ad0544c3d642db9913a2a2d2a8e1"
         }
       ],
@@ -8504,8 +8500,8 @@
       "anchors": [
         {
           "path": "mission_continuity.json",
-          "start": 2030,
-          "end": 2030,
+          "start": 2047,
+          "end": 2047,
           "sha256": "7dc00e18c10cfb2311d2fee3fb639cdc5093061bd42e0d3555fadfc2224b20f5"
         }
       ],
@@ -8522,8 +8518,8 @@
       "anchors": [
         {
           "path": "mission_continuity.json",
-          "start": 2100,
-          "end": 2100,
+          "start": 2117,
+          "end": 2117,
           "sha256": "c313aa9d32c4dc3d78fe7b8e61c5eb196ec74665abcd0550fc6277179f7d86b1"
         }
       ],
@@ -8889,6 +8885,62 @@
           "start": 997,
           "end": 997,
           "sha256": "44ec026dc40e76f8541b28b34841fab4cc3d8cf3ac4b26340bc5448b516a739b"
+        }
+      ]
+    },
+    {
+      "id": "DS-STORY-M14-01",
+      "sourceClauseSha256": "d7a9c8b6214267af3cbbfb165b44b38002d6930ec7d3623b7b833d1a07bc929d",
+      "approvalStatus": "Source mapping only; individual approval/production acceptance not promoted",
+      "method": "literal_master",
+      "anchors": [
+        {
+          "path": "MASTER_DESIGN_V4_SUPPLEMENT.md",
+          "start": 1010,
+          "end": 1010,
+          "sha256": "d7a9c8b6214267af3cbbfb165b44b38002d6930ec7d3623b7b833d1a07bc929d"
+        }
+      ]
+    },
+    {
+      "id": "DS-STORY-M14-02",
+      "sourceClauseSha256": "c73ba15513173967e1a09d92dabad293bb3c93f3cf4984c116b06157c1964895",
+      "approvalStatus": "Source mapping only; individual approval/production acceptance not promoted",
+      "method": "literal_master",
+      "anchors": [
+        {
+          "path": "MASTER_DESIGN_V4_SUPPLEMENT.md",
+          "start": 1015,
+          "end": 1015,
+          "sha256": "c73ba15513173967e1a09d92dabad293bb3c93f3cf4984c116b06157c1964895"
+        }
+      ]
+    },
+    {
+      "id": "DS-STORY-M14-03",
+      "sourceClauseSha256": "6db4a5467f321f16ad662fdaf4e03b47d32a50a3a33a37574caf4d6d4608f844",
+      "approvalStatus": "Source mapping only; individual approval/production acceptance not promoted",
+      "method": "literal_master",
+      "anchors": [
+        {
+          "path": "MASTER_DESIGN_V4_SUPPLEMENT.md",
+          "start": 1020,
+          "end": 1020,
+          "sha256": "6db4a5467f321f16ad662fdaf4e03b47d32a50a3a33a37574caf4d6d4608f844"
+        }
+      ]
+    },
+    {
+      "id": "DS-STORY-M14-04",
+      "sourceClauseSha256": "4342d06360b7766bbf34f209b5be1a303571c4a8dce5fca22a1951e06890e278",
+      "approvalStatus": "Source mapping only; individual approval/production acceptance not promoted",
+      "method": "literal_master",
+      "anchors": [
+        {
+          "path": "MASTER_DESIGN_V4_SUPPLEMENT.md",
+          "start": 1025,
+          "end": 1025,
+          "sha256": "4342d06360b7766bbf34f209b5be1a303571c4a8dce5fca22a1951e06890e278"
         }
       ]
     }

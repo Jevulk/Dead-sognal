@@ -999,3 +999,29 @@ Preserve the separately approved optional winter gate rescue: personal gate oper
 ### R40 — Source provenance and late-mission acceptance boundary
 The nearby terminal/screen presentation of Claire’s separate video is established by the recovered Dec 30 owner direction and Story Lock v1.25 B93/B95. The physical display is not evidence of where or how the video was concealed, stored, transferred or played; those details and the specific reversal trigger remain unverified. The original Jack Campaign Review R1/R2 and Next Review v1.25 section 2 explicitly proposed the vehicle-recorder chain; neither locks that chain, the pursuit-for-recorder motive or the 2045 staging. E05 operational transport evidence and E06 captivity video are narratively distinct; their physical relationship remains unknown. Preserve the automatic playback, safe listening from any last cover, blocked exit/reflection, Breaker/Responder and home deduction; Claire’s unknowing sabotage remains a later explanation, not Jack’s knowledge at playback.
 M14 fall 2044 and return home are approved; earlier reported Mercer residence start, Refuge travel, former dispatch facility, dated survival clue, exact dialogue and objective sequence remain provisional. The corrected DS-LATE-M14-01 acceptance does not impose the proposed route. Same relief officer survives M13 and returns in M17 to direct pursuit; exact survival/return staging and ultimate fate remain unverified. No authored mission, runtime, dialogue, game map, art, sponsorship or cost change. See development/STORYLINE_RECONCILIATION_R40.md.
+
+## R41 — Recovered Mission 14 package approval
+
+R41 supersedes the historical R39/R40 M14 chronology-only assessment, not the E05/E06 or other boundaries. 2026-12-22T05:24:37Z assistant M14 proposal; 2026-12-22T05:40:39Z owner package approval and recovery clarification; 2026-12-24T06:50:32Z chronology/home return. Owner: “I like it, lock it in.” Contextual retrieval, not full verbatim transcript. The recovered narrative sequence is departure from Mercer residence, Refuge independent lead, former transportation dispatch facility, terminal engineering puzzle and dated survival records, escape and evidence commitment, then approved home return. Package direction recovered; complete original transcript, detailed D3–D7 wording, exact location/route, encounter roster, final dialogue/HUD, authored scene and production tests pending.
+
+Fall 2044, Mercer residence departure, Refuge first destination and post-mission home return are recovered package approvals; exact dispatch facility placement and route remain unverified.
+
+### DS-STORY-M14-01
+Refuge provides independent survivor intelligence leading Jack from his Mercer residence departure to the former transportation dispatch facility; preserve Refuge’s evolving community without inventing additional mandatory detours.
+
+Draft acceptance: Verify ordered residence departure, Refuge lead and subsequent dispatch destination. Reject bypassing the independent intelligence, guessed informant or mandatory side activity.
+
+### DS-STORY-M14-02
+Jack reaches the former transportation dispatch facility and accesses the dispatch office through stealth or finite combat; active mission recovery uses approved checkpoint/restart rules and no general timer.
+
+Draft acceptance: Verify both planned approaches, finite forces, death/capture recovery and valid route order. Reject invented coordinates, final roster, endless reinforcements or generic timer.
+
+### DS-STORY-M14-03
+Jack restores the dispatch terminal through an engineering puzzle and authenticates dated records confirming Claire and Emma survived the original transfer; this clue is separate from E05 operational medical transport evidence and E06 captivity video.
+
+Draft acceptance: Verify authentication, retry and dated survival only; reject current whereabouts or condition, Voss responsibility, live contact, E05/E06 substitution, immediate family facility or invented physical record details.
+
+### DS-STORY-M14-04
+Jack escapes to safety, commits the dated survival clue to his journal, retains independently secured progress and returns home after Mission 14; unsecured mission-critical evidence must be reacquired on failed attempts.
+
+Draft acceptance: Verify safe escape, one-time journal commit, failed attempt recovery, retained independent resources, skippable viewed cinematics and home transition; reject duplicate or premature clue commitment.

@@ -1,5 +1,5 @@
 {
-  "registryBlob": "88971c0298a9bf844e5585496a9d8590a81c6a49",
+  "registryBlob": "a0d12e86e5c8975fb5a5ca08367eb983d3c7e036",
   "scope": "612 current inventory rows (598 original, 8 R38 and 6 R39 existing narrative acceptance clauses); source mappings reviewed, individual scene/provenance and engineering acceptance remain open.",
   "policy": "Triage only; no semantic approval or engineering readiness inferred. Existing approval contradictions and omissions block creative closure; future decomposition does not.",
   "items": [
@@ -5545,7 +5545,8 @@
       "reviewLane": "late_mission_source_review",
       "canonDisposition": "pending",
       "engineeringDisposition": "specified_blocked",
-      "reviewNote": "Corrected false approval promotion; verified chronology and home return only, recovery rules separately controlled."
+      "reviewNote": "R41 recovers original package approval; production specification remains blocked.",
+      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R41.md"
     },
     {
       "id": "DS-LATE-M16-01",
@@ -5842,6 +5843,46 @@
       "engineeringDisposition": "blocked_pending_specification",
       "reviewNote": "Existing source-backed outcome decomposed into a draft requirement; production acceptance not promoted.",
       "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R39.md; Story Locks B62; B66; B77; B99; Dec 30 Eli-specific approval"
+    },
+    {
+      "id": "DS-STORY-M14-01",
+      "source": "R41 recovered original M14 package approval",
+      "priority": "P0",
+      "reviewLane": "R41 recovered M14 package",
+      "canonDisposition": "correction_committed_pending_verification",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Recovered package scope; no production approval.",
+      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R41.md; 2026-12-22T05:24:37Z assistant M14 proposal; 2026-12-22T05:40:39Z owner package approval and recovery clarification; 2026-12-24T06:50:32Z chronology/home return"
+    },
+    {
+      "id": "DS-STORY-M14-02",
+      "source": "R41 recovered original M14 package approval",
+      "priority": "P0",
+      "reviewLane": "R41 recovered M14 package",
+      "canonDisposition": "correction_committed_pending_verification",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Recovered package scope; no production approval.",
+      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R41.md; 2026-12-22T05:24:37Z assistant M14 proposal; 2026-12-22T05:40:39Z owner package approval and recovery clarification; 2026-12-24T06:50:32Z chronology/home return"
+    },
+    {
+      "id": "DS-STORY-M14-03",
+      "source": "R41 recovered original M14 package approval",
+      "priority": "P0",
+      "reviewLane": "R41 recovered M14 package",
+      "canonDisposition": "correction_committed_pending_verification",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Recovered package scope; no production approval.",
+      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R41.md; 2026-12-22T05:24:37Z assistant M14 proposal; 2026-12-22T05:40:39Z owner package approval and recovery clarification; 2026-12-24T06:50:32Z chronology/home return"
+    },
+    {
+      "id": "DS-STORY-M14-04",
+      "source": "R41 recovered original M14 package approval",
+      "priority": "P0",
+      "reviewLane": "R41 recovered M14 package",
+      "canonDisposition": "correction_committed_pending_verification",
+      "engineeringDisposition": "blocked_pending_specification",
+      "reviewNote": "Recovered package scope; no production approval.",
+      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R41.md; 2026-12-22T05:24:37Z assistant M14 proposal; 2026-12-22T05:40:39Z owner package approval and recovery clarification; 2026-12-24T06:50:32Z chronology/home return"
     }
   ],
   "initialCriticalReview": {
@@ -5852,5 +5893,9 @@
   },
   "sourceCrosswalkR38": "development/source_crosswalk_r38.json",
   "sourceCrosswalkR39": "development/source_crosswalk_r38.json (current R39 revision; filename retained for existing consumers)",
-  "historicalScope": "589 inventory rows; batch 11 specifies 24 late mission/strategic records (9 new, 15 existing); semantic closure pending; M19 R6 adds 4 blocked design requirements.; M19 R7 adds 2 blocked objective/puzzle requirements."
+  "historicalScope": "589 inventory rows; batch 11 specifies 24 late mission/strategic records (9 new, 15 existing); semantic closure pending; M19 R6 adds 4 blocked design requirements.; M19 R7 adds 2 blocked objective/puzzle requirements.",
+  "sourceCrosswalkR41": {
+    "inventory": 616,
+    "scope": "R41 recovered source package; production acceptance remains open"
+  }
 }

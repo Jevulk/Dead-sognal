@@ -1693,47 +1693,50 @@
         "sceneCoverage": [
           {
             "evidenceId": "M14-E01",
-            "heading": "Provisional start and travel (Mercer residence to Refuge)",
-            "source": "development/CANON_RECOVERY_M14_M18.md; recoveredApprovalEvidence",
+            "heading": "Mercer residence departure and Refuge",
+            "source": "development/STORYLINE_RECONCILIATION_R41.md; 2026-12-22T05:24:37Z assistant M14 proposal; 2026-12-22T05:40:39Z owner package approval and recovery clarification; 2026-12-24T06:50:32Z chronology/home return",
             "boundaryStatus": "recovered event/cue; final scene boundary unverified",
-            "sourceAction": "Fall 2044 and return home after M14 are approved; initial departure, Refuge direction and dispatch facility route are provisional, not scene approvals.",
+            "sourceAction": "Fall 2044, Mercer residence departure, Refuge first destination and post-mission home return are recovered package approvals; exact dispatch facility placement and route remain unverified.",
             "dialogueRows": [],
             "objectiveText": null,
-            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "approvalStatus": "Recovered original package approval; exact scene boundaries and final production HUD/dialogue unverified",
             "implementationStatus": "not verified",
             "testStatus": "not executed",
             "approvalBoundaryR39": "Direct approval recovered for chronology and return home only; Mercer-residence start and Refuge direction are prior reported working staging, not final scene approval.",
-            "previousSourceActionR40": "Approved start and home return; dispatch facility route proposed, not exact placement."
+            "previousSourceActionR40": "Approved start and home return; dispatch facility route proposed, not exact placement.",
+            "historicalSourceActionR40": "Fall 2044 and return home after M14 are approved; initial departure, Refuge direction and dispatch facility route are provisional, not scene approvals."
           },
           {
             "evidenceId": "M14-E02",
-            "heading": "Investigation and secured evidence",
-            "source": "development/CANON_RECOVERY_M14_M18.md; recoveredApprovalEvidence",
+            "heading": "Dispatch investigation and dated survival evidence",
+            "source": "development/STORYLINE_RECONCILIATION_R41.md; 2026-12-22T05:24:37Z assistant M14 proposal; 2026-12-22T05:40:39Z owner package approval and recovery clarification; 2026-12-24T06:50:32Z chronology/home return",
             "boundaryStatus": "recovered event/cue; final scene boundary unverified",
-            "sourceAction": "Dated survival-record proposal; precise objective and dialogue not verified. Free exploration local safe respawn; encounter checkpoint; critical traversal may restart.",
+            "sourceAction": "Refuge lead to former transportation dispatch facility; engineering puzzle authenticates dated Claire/Emma survival records, not current whereabouts. Free exploration local safe respawn; encounter checkpoint; critical traversal may restart.",
             "dialogueRows": [],
             "objectiveText": null,
-            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "approvalStatus": "Recovered original package approval; exact scene boundaries and final production HUD/dialogue unverified",
             "implementationStatus": "not verified",
-            "testStatus": "not executed"
+            "testStatus": "not executed",
+            "historicalSourceActionR40": "Dated survival-record proposal; precise objective and dialogue not verified. Free exploration local safe respawn; encounter checkpoint; critical traversal may restart."
           },
           {
             "evidenceId": "M14-E03",
-            "heading": "Return home",
-            "source": "development/CANON_RECOVERY_M14_M18.md; recoveredApprovalEvidence",
+            "heading": "Escape, secured clue and home return",
+            "source": "development/STORYLINE_RECONCILIATION_R41.md; 2026-12-22T05:24:37Z assistant M14 proposal; 2026-12-22T05:40:39Z owner package approval and recovery clarification; 2026-12-24T06:50:32Z chronology/home return",
             "boundaryStatus": "recovered event/cue; final scene boundary unverified",
-            "sourceAction": "Retain independently secured progress; reacquire unsecured mission-critical evidence. Viewed cinematics skippable.",
+            "sourceAction": "Escape to safety and commit dated survival evidence; retain independently secured progress and reacquire unsecured mission-critical evidence; viewed cinematics skippable; return home after M14.",
             "dialogueRows": [],
             "objectiveText": null,
-            "approvalStatus": "mixed source evidence; individual scene approval and final HUD verification pending",
+            "approvalStatus": "Recovered original package approval; exact scene boundaries and final production HUD/dialogue unverified",
             "implementationStatus": "not verified",
-            "testStatus": "not executed"
+            "testStatus": "not executed",
+            "historicalSourceActionR40": "Retain independently secured progress; reacquire unsecured mission-critical evidence. Viewed cinematics skippable."
           }
         ],
-        "coverageGap": "Fall 2044, return home and recovery constraints verified; start, destination, full scene inventory, clue and exact HUD objectives not established."
+        "coverageGap": "Package direction recovered; complete original transcript, detailed D3–D7 wording, exact location/route, encounter roster, final dialogue/HUD, authored scene and production tests pending."
       },
       "recoveredApprovalEvidence": {
-        "status": "Chronology, return home and recovery/retention rules corroborated by owner messages; prior reported start/refuge direction retained as provisional until original scene approval is found.",
+        "status": "Recovered original package approval; exact scene boundaries and final production HUD/dialogue unverified",
         "sources": [
           "2026-12-22T05:24:37Z assistant mission proposal",
           "2026-12-22T05:40:39Z user mission lock and respawn clarification",
@@ -1743,20 +1746,18 @@
           "Fall 2044",
           "Local safe respawn outside active mission; critical traversal may restart mission",
           "Retain ammo/resources/secured clues; reacquire unsecured mission-critical clues",
-          "Home return after mission"
-        ],
-        "proposalContext": [
-          "Former transportation dispatch facility",
-          "Dated Claire/Emma survival records",
-          "No general timer",
-          "Dialogue: You're alive. / I'm coming. I promise."
+          "Home return after mission",
+          "Mercer residence start; travel to Refuge",
+          "Refuge survivor lead to former transportation dispatch facility",
+          "Restore terminal and authenticate dated Claire/Emma survival records",
+          "Escape with secured evidence; no general timer and finite encounter forces"
         ],
         "supersession": "Later explicit home return overrides earlier optional return proposal. Earlier working campaign route via Interchange/Brookhaven and legacy mission numbering are not authoritative.",
         "unresolved": [
-          "Exact dispatch facility location and route",
-          "Scene inventory and HUD objectives",
-          "Exact dialogue approval",
-          "Encounter composition",
+          "Exact dispatch facility placement and route",
+          "Original detailed D3–D7 wording and exact final scene boundaries",
+          "Exact HUD and final dialogue staging",
+          "Final enemy roster and encounter implementation",
           "Home cinematic details"
         ],
         "approvalBoundaryR39": {
@@ -1774,7 +1775,22 @@
             "exact dialogue",
             "no general timer as scene-specific requirement"
           ],
-          "gate": "Do not convert working transport or survival clue into E06 or definitive location; full M14 scene, clue and route approval not recovered."
+          "gate": "Do not convert working transport or survival clue into E06 or definitive location; full M14 scene, clue and route approval not recovered.",
+          "supersededBy": "R41 contextual recovery of adjacent original package approval; historical assessment only"
+        },
+        "historicalProposalContextR40": [
+          "Former transportation dispatch facility",
+          "Dated Claire/Emma survival records",
+          "No general timer",
+          "Dialogue: You're alive. / I'm coming. I promise."
+        ],
+        "approvalBoundaryR41": {
+          "source": "2026-12-22T05:24:37Z assistant M14 proposal; 2026-12-22T05:40:39Z owner package approval and recovery clarification; 2026-12-24T06:50:32Z chronology/home return",
+          "quote": "I like it, lock it in.",
+          "scope": "Five recovered proposal beats approved as a package, with explicit recovery clarification and subsequent home return; contextual retrieval, not complete transcript.",
+          "detailedD3ThroughD7": null,
+          "finalDialogueApproval": null,
+          "exactFacilityPlacement": null
         }
       },
       "objectiveChain": {
@@ -1782,7 +1798,8 @@
         "exit": "M14-O03",
         "source": "development/objectives/campaign.json",
         "status": "working source linked; not verified for production",
-        "approvalBoundaryR40": "Existing review-only objective chain and draft Refuge marker are preserved for traceability, not final location, sequence or objective approval. No production marker may be released from this proposal."
+        "approvalBoundaryR40": "Existing review-only objective chain and draft Refuge marker are preserved for traceability, not final location, sequence or objective approval. No production marker may be released from this proposal.",
+        "approvalBoundaryR41": "Recovered narrative package, not executable objective approval; preserve existing review-only M14-O01..03, no production pin or route."
       }
     },
     {
@@ -2688,6 +2705,11 @@
         "mission": 13,
         "knowledge": "Officer personally betrays Jack; Guardian protects civilians; Jack questions HAVEN hostility.",
         "prohibited": "Formal alliance or definitive Ascended recognition"
+      },
+      {
+        "mission": 14,
+        "knowledge": "Dated authenticated records confirm Claire and Emma survived original transfer. No confirmed current location, condition or Voss responsibility.",
+        "prohibited": "E05 operational transport intelligence, E06 captivity video, live contact, actionable family facility or definitive Ascended enemy recognition before M16."
       },
       {
         "mission": 15,
@@ -3869,7 +3891,8 @@
       "distinctFromRequiredM7Eli": true,
       "exactWinterOrPerson": null
     },
-    "M14": "verified chronology/return home and recovery rules only; specific scene and evidence not locked"
+    "M14": "verified chronology/return home and recovery rules only; specific scene and evidence not locked",
+    "M14HistoricalSupersession": "M14 chronology-only assessment superseded by mission14RecoveryR41"
   },
   "evidenceProvenanceR40": {
     "reference": "development/STORYLINE_RECONCILIATION_R40.md",
@@ -3945,7 +3968,8 @@
         "M14-O01",
         "M14-O02",
         "M14-O03"
-      ]
+      ],
+      "supersededBy": "mission14RecoveryR41; R40 retained as historical evidence boundary"
     },
     "M13M17": {
       "sameOfficerSurvivesM13AndReturnsM17": true,
@@ -3967,5 +3991,79 @@
       "M14 original scene lock",
       "Production staging, complete semantic review and real-device/playtest acceptance"
     ]
+  },
+  "mission14RecoveryR41": {
+    "status": "Original package approval recovered; production blocked",
+    "source": "2026-12-22T05:24:37Z assistant M14 proposal; 2026-12-22T05:40:39Z owner package approval and recovery clarification; 2026-12-24T06:50:32Z chronology/home return",
+    "ownerApprovalQuote": "I like it, lock it in.",
+    "contextRetrievalNotFullTranscript": true,
+    "reviewIdsAreNotObjectiveIds": true,
+    "beats": [
+      {
+        "id": "M14-R41-S01",
+        "title": "Departure and Refuge",
+        "action": "Leave Mercer residence for Refuge; speak to survivors to pursue a new lead.",
+        "boundary": "No current family location; active mission checkpoint or restart as applicable.",
+        "requirement": "DS-LATE-M14-01",
+        "implementation": "unverified"
+      },
+      {
+        "id": "M14-R41-S02",
+        "title": "Independent community lead",
+        "action": "Refuge survivors provide independent intelligence about the former transportation dispatch facility.",
+        "boundary": "Independent lead, evolving Refuge; exact survivor, additional side mission content and placement not verified.",
+        "requirement": "DS-STORY-M14-01",
+        "implementation": "unverified"
+      },
+      {
+        "id": "M14-R41-S03",
+        "title": "Dispatch facility approach",
+        "action": "Reach the former transportation dispatch facility and access the dispatch office by stealth or finite combat.",
+        "boundary": "Exact route, roster, geometry and checkpoints not verified; no general timer.",
+        "requirement": "DS-STORY-M14-02",
+        "implementation": "unverified"
+      },
+      {
+        "id": "M14-R41-S04",
+        "title": "Dated survival records",
+        "action": "Restore the terminal through an engineering puzzle; authenticate dated records showing Claire and Emma survived their original transfer.",
+        "boundary": "Dated survival only: no current location or condition, no Voss responsibility, no late captivity video, no immediate facility destination.",
+        "requirement": "DS-STORY-M14-03",
+        "implementation": "unverified"
+      },
+      {
+        "id": "M14-R41-S05",
+        "title": "Escape and home transition",
+        "action": "Escape to safety using stealth or finite combat, then commit the secured clue to the journal; retain independently secured progress and return home after M14.",
+        "boundary": "Retry unsecured mission-critical evidence after failure; viewed cinematics skippable.",
+        "requirement": "DS-STORY-M14-04",
+        "implementation": "unverified"
+      }
+    ],
+    "datedEvidence": {
+      "reviewIdentity": "M14-DATED-SURVIVAL",
+      "distinctFrom": [
+        "E05",
+        "E06"
+      ],
+      "establishes": "Dated survival of Claire and Emma following original transfer only",
+      "currentLocation": null,
+      "currentCondition": null,
+      "vossResponsibility": null,
+      "commitsAfterSafety": true,
+      "physicalRecordDetails": null
+    },
+    "exactDispatchCoordinates": null,
+    "productionRoute": null,
+    "finalEnemyRoster": null,
+    "detailedD3ThroughD7": null,
+    "finalHudObjectives": null,
+    "finalDialogueApproval": null,
+    "recoveredDialoguePackageWording": [
+      "You're alive.",
+      "I'm coming. I promise."
+    ],
+    "definitiveAscendedRecognitionBeforeM16": false,
+    "productionApproved": false
   }
 }

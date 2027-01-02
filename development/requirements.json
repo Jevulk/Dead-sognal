@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "1a452ab54d2f0055cb62627a5c81252024c8d46c",
+  "source_blob": "1c9850cf76dc625b7e6d59c68573a3294ec6048f",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -15382,26 +15382,26 @@
     {
       "id": "DS-LATE-M14-01",
       "source": "late mission recovered approval review",
-      "source_clause": "Fall 2044 and return home after M14 are approved; initial departure, Refuge direction and dispatch facility route are provisional, not scene approvals.",
-      "source_reference": "development/CANON_RECOVERY_M14_M18.md; recoveredApprovalEvidence",
+      "source_clause": "Fall 2044, Mercer residence departure, Refuge first destination and post-mission home return are recovered package approvals; exact dispatch facility placement and route remain unverified.",
+      "source_reference": "development/STORYLINE_RECONCILIATION_R41.md; 2026-12-22T05:24:37Z assistant M14 proposal; 2026-12-22T05:40:39Z owner package approval and recovery clarification; 2026-12-24T06:50:32Z chronology/home return",
       "mission": 14,
       "scene_evidence_id": "M14-E01",
       "classification": "late_mission_source_review",
       "status": "blocked",
-      "blocker": "Original M14 scene inventory, initial departure, route, clue, encounters and staging not recovered",
-      "feature": "Fall 2044 and post-mission home return",
-      "acceptance": "Given/when: Complete M14 after an independently approved scene sequence. Then: Fall 2044 and post-mission home return retained; exact start, Refuge direction, site and route remain provisional. Negative control: Reject approval of a departure point, facility, dated survival clue, dialogue or shortcut to the family absent source or explicit user lock.",
+      "blocker": "Package direction recovered; complete original transcript, detailed D3–D7 wording, exact location/route, encounter roster, final dialogue/HUD, authored scene and production tests pending.",
+      "feature": "Fall 2044, departure via Refuge and home return",
+      "acceptance": "Given/when: Complete the recovered M14 package sequence. Then: fall 2044, Mercer residence departure, Refuge first destination, dated survival evidence and post-mission home return are retained. Negative control: Reject invented dispatch coordinates, final route, dialogue/HUD approval, live family location or shortcut absent source or explicit user lock.",
       "late_engineering_review": {
         "status": "specified_blocked",
         "cases": [
           {
             "case": "Positive scenario and negative control",
-            "given_when": "Complete M14 after an independently approved scene sequence",
-            "expected": "Fall 2044 and post-mission home return retained; exact start, Refuge direction, site and route remain provisional",
-            "negative_control": "Reject approval of a departure point, facility, dated survival clue, dialogue or shortcut to the family absent source or explicit user lock"
+            "given_when": "Complete the recovered M14 package sequence",
+            "expected": "Fall 2044, Mercer residence departure, Refuge first destination, dated survival evidence and post-mission home return are retained",
+            "negative_control": "Reject invented dispatch coordinates, final route, dialogue/HUD approval, live family location or shortcut absent source or explicit user lock"
           }
         ],
-        "remaining": "Original M14 scene inventory, initial departure, route, clue, encounters and staging not recovered",
+        "remaining": "Package direction recovered; complete original transcript, detailed D3–D7 wording, exact location/route, encounter roster, final dialogue/HUD, authored scene and production tests pending.",
         "dependency_requirements": [
           "DS-PLAY-01",
           "DS-ATLAS-03",
@@ -15409,10 +15409,10 @@
         ],
         "runtime_verified": false
       },
-      "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
+      "source_approval_status": "Recovered original package approval; exact scene boundaries and final production HUD/dialogue unverified",
       "assignment": {
         "id": "ENG-DS-LATE-M14-01",
-        "action": "Specify and implement only confirmed behavior: Fall 2044 and post-mission home return",
+        "action": "Specify recovered Mission 14 package direction; keep exact placement and runtime blocked",
         "state": "draft",
         "dependencies": [
           "ENG-DS-PLAY-01",
@@ -15423,7 +15423,7 @@
       "test": {
         "id": "TEST-DS-LATE-M14-01",
         "method": "planned scenario/negative test; not executable",
-        "expected": "Given/when: Complete M14 after an independently approved scene sequence. Then: Fall 2044 and post-mission home return retained; exact start, Refuge direction, site and route remain provisional. Negative control: Reject approval of a departure point, facility, dated survival clue, dialogue or shortcut to the family absent source or explicit user lock.",
+        "expected": "Given/when: Complete the recovered M14 package sequence. Then: fall 2044, Mercer residence departure, Refuge first destination, dated survival evidence and post-mission home return are retained. Negative control: Reject invented dispatch coordinates, final route, dialogue/HUD approval, live family location or shortcut absent source or explicit user lock.",
         "state": "draft"
       },
       "evidence": [],
@@ -16586,6 +16586,154 @@
         "id": "TEST-DS-STORY-WINTER-01",
         "method": "Authored sequence and negative-control walkthrough against approved source; production pending",
         "expected": "Verify main progression without winter rescue, personal and handed-off completion, no duplicate rescue or credit after reload, no required clue or reward; M7 required rescue and earned M19 callback are unaffected. Exact winter, person, reward and staging remain open.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-STORY-M14-01",
+      "source": "R41 recovered original M14 package approval",
+      "source_clause": "Refuge provides independent survivor intelligence leading Jack from his Mercer residence departure to the former transportation dispatch facility; preserve Refuge’s evolving community without inventing additional mandatory detours.",
+      "source_reference": "development/STORYLINE_RECONCILIATION_R41.md; 2026-12-22T05:24:37Z assistant M14 proposal; 2026-12-22T05:40:39Z owner package approval and recovery clarification; 2026-12-24T06:50:32Z chronology/home return",
+      "mission": 14,
+      "classification": "narrative",
+      "status": "blocked",
+      "blocker": "Package direction recovered; complete original transcript, detailed D3–D7 wording, exact location/route, encounter roster, final dialogue/HUD, authored scene and production tests pending.",
+      "actor": "Player / authored campaign",
+      "trigger": "Prior source-backed sequence success",
+      "preconditions": "Respect source-backed order and known evidence",
+      "behavior": "Refuge provides independent survivor intelligence leading Jack from his Mercer residence departure to the former transportation dispatch facility; preserve Refuge’s evolving community without inventing additional mandatory detours.",
+      "prohibited": "Do not promote proposals, invent unverified evidence, expose undiscovered locations or skip mandated knowledge gates.",
+      "edge_cases": "Retry, interrupted playback, optional exploration, checkpoint restore and invalid objective order.",
+      "persistence": "Retain committed evidence and progression without duplication; no uncommitted success.",
+      "performance": "Target platform readability and human playtest pending.",
+      "milestone": "campaign production pending",
+      "epic": "Story continuity",
+      "feature": "DS-STORY-M14-01",
+      "acceptance": "Verify ordered residence departure, Refuge lead and subsequent dispatch destination. Reject bypassing the independent intelligence, guessed informant or mandatory side activity.",
+      "assignment": {
+        "id": "ENG-DS-STORY-M14-01",
+        "action": "Refuge provides independent survivor intelligence leading Jack from his Mercer residence departure to the former transportation dispatch facility; preserve Refuge’s evolving community without inventing additional mandatory detours.",
+        "state": "draft",
+        "dependencies": [
+          "ENG-DS-LATE-M14-01"
+        ]
+      },
+      "test": {
+        "id": "TEST-DS-STORY-M14-01",
+        "method": "planned source-based scenario and negative control; no runtime execution",
+        "expected": "Verify ordered residence departure, Refuge lead and subsequent dispatch destination. Reject bypassing the independent intelligence, guessed informant or mandatory side activity.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-STORY-M14-02",
+      "source": "R41 recovered original M14 package approval",
+      "source_clause": "Jack reaches the former transportation dispatch facility and accesses the dispatch office through stealth or finite combat; active mission recovery uses approved checkpoint/restart rules and no general timer.",
+      "source_reference": "development/STORYLINE_RECONCILIATION_R41.md; 2026-12-22T05:24:37Z assistant M14 proposal; 2026-12-22T05:40:39Z owner package approval and recovery clarification; 2026-12-24T06:50:32Z chronology/home return",
+      "mission": 14,
+      "classification": "narrative",
+      "status": "blocked",
+      "blocker": "Package direction recovered; complete original transcript, detailed D3–D7 wording, exact location/route, encounter roster, final dialogue/HUD, authored scene and production tests pending.",
+      "actor": "Player / authored campaign",
+      "trigger": "Prior source-backed sequence success",
+      "preconditions": "Respect source-backed order and known evidence",
+      "behavior": "Jack reaches the former transportation dispatch facility and accesses the dispatch office through stealth or finite combat; active mission recovery uses approved checkpoint/restart rules and no general timer.",
+      "prohibited": "Do not promote proposals, invent unverified evidence, expose undiscovered locations or skip mandated knowledge gates.",
+      "edge_cases": "Retry, interrupted playback, optional exploration, checkpoint restore and invalid objective order.",
+      "persistence": "Retain committed evidence and progression without duplication; no uncommitted success.",
+      "performance": "Target platform readability and human playtest pending.",
+      "milestone": "campaign production pending",
+      "epic": "Story continuity",
+      "feature": "DS-STORY-M14-02",
+      "acceptance": "Verify both planned approaches, finite forces, death/capture recovery and valid route order. Reject invented coordinates, final roster, endless reinforcements or generic timer.",
+      "assignment": {
+        "id": "ENG-DS-STORY-M14-02",
+        "action": "Jack reaches the former transportation dispatch facility and accesses the dispatch office through stealth or finite combat; active mission recovery uses approved checkpoint/restart rules and no general timer.",
+        "state": "draft",
+        "dependencies": [
+          "ENG-DS-STORY-M14-01"
+        ]
+      },
+      "test": {
+        "id": "TEST-DS-STORY-M14-02",
+        "method": "planned source-based scenario and negative control; no runtime execution",
+        "expected": "Verify both planned approaches, finite forces, death/capture recovery and valid route order. Reject invented coordinates, final roster, endless reinforcements or generic timer.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-STORY-M14-03",
+      "source": "R41 recovered original M14 package approval",
+      "source_clause": "Jack restores the dispatch terminal through an engineering puzzle and authenticates dated records confirming Claire and Emma survived the original transfer; this clue is separate from E05 operational medical transport evidence and E06 captivity video.",
+      "source_reference": "development/STORYLINE_RECONCILIATION_R41.md; 2026-12-22T05:24:37Z assistant M14 proposal; 2026-12-22T05:40:39Z owner package approval and recovery clarification; 2026-12-24T06:50:32Z chronology/home return",
+      "mission": 14,
+      "classification": "narrative",
+      "status": "blocked",
+      "blocker": "Package direction recovered; complete original transcript, detailed D3–D7 wording, exact location/route, encounter roster, final dialogue/HUD, authored scene and production tests pending.",
+      "actor": "Player / authored campaign",
+      "trigger": "Prior source-backed sequence success",
+      "preconditions": "Respect source-backed order and known evidence",
+      "behavior": "Jack restores the dispatch terminal through an engineering puzzle and authenticates dated records confirming Claire and Emma survived the original transfer; this clue is separate from E05 operational medical transport evidence and E06 captivity video.",
+      "prohibited": "Do not promote proposals, invent unverified evidence, expose undiscovered locations or skip mandated knowledge gates.",
+      "edge_cases": "Retry, interrupted playback, optional exploration, checkpoint restore and invalid objective order.",
+      "persistence": "Retain committed evidence and progression without duplication; no uncommitted success.",
+      "performance": "Target platform readability and human playtest pending.",
+      "milestone": "campaign production pending",
+      "epic": "Story continuity",
+      "feature": "DS-STORY-M14-03",
+      "acceptance": "Verify authentication, retry and dated survival only; reject current whereabouts or condition, Voss responsibility, live contact, E05/E06 substitution, immediate family facility or invented physical record details.",
+      "assignment": {
+        "id": "ENG-DS-STORY-M14-03",
+        "action": "Jack restores the dispatch terminal through an engineering puzzle and authenticates dated records confirming Claire and Emma survived the original transfer; this clue is separate from E05 operational medical transport evidence and E06 captivity video.",
+        "state": "draft",
+        "dependencies": [
+          "ENG-DS-STORY-M14-02"
+        ]
+      },
+      "test": {
+        "id": "TEST-DS-STORY-M14-03",
+        "method": "planned source-based scenario and negative control; no runtime execution",
+        "expected": "Verify authentication, retry and dated survival only; reject current whereabouts or condition, Voss responsibility, live contact, E05/E06 substitution, immediate family facility or invented physical record details.",
+        "state": "draft"
+      },
+      "evidence": []
+    },
+    {
+      "id": "DS-STORY-M14-04",
+      "source": "R41 recovered original M14 package approval",
+      "source_clause": "Jack escapes to safety, commits the dated survival clue to his journal, retains independently secured progress and returns home after Mission 14; unsecured mission-critical evidence must be reacquired on failed attempts.",
+      "source_reference": "development/STORYLINE_RECONCILIATION_R41.md; 2026-12-22T05:24:37Z assistant M14 proposal; 2026-12-22T05:40:39Z owner package approval and recovery clarification; 2026-12-24T06:50:32Z chronology/home return",
+      "mission": 14,
+      "classification": "narrative",
+      "status": "blocked",
+      "blocker": "Package direction recovered; complete original transcript, detailed D3–D7 wording, exact location/route, encounter roster, final dialogue/HUD, authored scene and production tests pending.",
+      "actor": "Player / authored campaign",
+      "trigger": "Prior source-backed sequence success",
+      "preconditions": "Respect source-backed order and known evidence",
+      "behavior": "Jack escapes to safety, commits the dated survival clue to his journal, retains independently secured progress and returns home after Mission 14; unsecured mission-critical evidence must be reacquired on failed attempts.",
+      "prohibited": "Do not promote proposals, invent unverified evidence, expose undiscovered locations or skip mandated knowledge gates.",
+      "edge_cases": "Retry, interrupted playback, optional exploration, checkpoint restore and invalid objective order.",
+      "persistence": "Retain committed evidence and progression without duplication; no uncommitted success.",
+      "performance": "Target platform readability and human playtest pending.",
+      "milestone": "campaign production pending",
+      "epic": "Story continuity",
+      "feature": "DS-STORY-M14-04",
+      "acceptance": "Verify safe escape, one-time journal commit, failed attempt recovery, retained independent resources, skippable viewed cinematics and home transition; reject duplicate or premature clue commitment.",
+      "assignment": {
+        "id": "ENG-DS-STORY-M14-04",
+        "action": "Jack escapes to safety, commits the dated survival clue to his journal, retains independently secured progress and returns home after Mission 14; unsecured mission-critical evidence must be reacquired on failed attempts.",
+        "state": "draft",
+        "dependencies": [
+          "ENG-DS-STORY-M14-03"
+        ]
+      },
+      "test": {
+        "id": "TEST-DS-STORY-M14-04",
+        "method": "planned source-based scenario and negative control; no runtime execution",
+        "expected": "Verify safe escape, one-time journal commit, failed attempt recovery, retained independent resources, skippable viewed cinematics and home transition; reject duplicate or premature clue commitment.",
         "state": "draft"
       },
       "evidence": []

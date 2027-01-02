@@ -21,20 +21,20 @@ def validate(root=ROOT):
     c=read('mission_continuity.json'); z=check(c)
     rows={x['id']:x for x in read('requirements.json')['requirements']}; jobs={x['id']:x for x in read('program_backlog.json')['tasks']}
     trace=read('mission_acceptance_trace.json')['campaign_storyline_reconciliation_r40']
-    assert len(rows)==612 and all(x['status']=='blocked' for x in rows.values())
+    assert len(rows)==616 and all(x['status']=='blocked' for x in rows.values())
     assert set(trace['correctedRequirements'])=={'DS-LATE-M14-01','DS-LATE-M13-04','DS-STORY-M20-04'}
     for k in trace['correctedRequirements']:
         x=rows[k];j=jobs['ENG-'+k]
         assert x['status']==j['status']=='blocked' and x['assignment']['state']==x['test']['state']=='draft'
         assert x['test']['expected']==j['acceptance']==x['acceptance'] and not x['evidence']
-    assert 'initial departure, Refuge direction' in rows['DS-LATE-M14-01']['source_clause']
-    assert 'exact start, Refuge direction, site and route remain provisional' in rows['DS-LATE-M14-01']['acceptance']
+    assert z['M14']['supersededBy'] and 'Mercer residence departure, Refuge first destination' in rows['DS-LATE-M14-01']['source_clause']
+    assert 'Reject invented dispatch coordinates' in rows['DS-LATE-M14-01']['acceptance']
     assert 'same relief officer survives M13 and directs pursuit in M17' in rows['DS-LATE-M13-04']['acceptance']
     assert 'nearby terminal/screen' in rows['DS-STORY-M20-04']['acceptance'] and 'without a second repair' in rows['DS-STORY-M20-04']['acceptance']
     g=read('objectives/campaign.json');assert len(g['nodes'])==97
     assert all(x['mode']=='review_only' and x['runtime']=='not_integrated' for x in g['nodes'] if x['id'] in z['M14']['reviewOnlyObjectiveIds'])
     assert next(x for x in g['nodes'] if x['id']=='M20-O01')['next'] is None
-    assert read('source_crosswalk_r38.json')['revision']=='R40'
+    assert read('source_crosswalk_r38.json')['revision']=='R41'
     assert read('canon_sync_manifest.json')['gate_status']=='open'
     cases=[('video','delivery','unverified carrier recorder'),('ambush','motive','Recover the recording'),('ambush','knownToJackAtPlayback',True),('M14','sceneApproval','unverified start'),('M13M17','sameOfficerSurvivesM13AndReturnsM17',False)]
     for group,k,val in cases:
@@ -42,5 +42,5 @@ def validate(root=ROOT):
         try:check(n)
         except AssertionError:continue
         raise AssertionError('Unverified promotion passed: '+k)
-    print('R40: three corrected draft requirements, three corrected scene anchors, five negative controls; 612 blocked; no production claim.')
+    print('R40: three corrected draft requirements, three corrected scene anchors, five negative controls; 616 blocked; no production claim.')
 if __name__=='__main__':validate()

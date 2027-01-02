@@ -3252,5 +3252,39 @@
       "all playable runtime and assets",
       "sponsorship"
     ]
+  },
+  "campaignStorylineReconciliationR41": {
+    "reference": "development/STORYLINE_RECONCILIATION_R41.md",
+    "status": "Package approval source reconciliation; production and publication closure open",
+    "r40Head": "21112d42c688e3279a5999d719d79f4c38d24287",
+    "r40ExactPushResults": {
+      "preflight": 53234206146,
+      "canon": 53234206128,
+      "refresh": 53234206159,
+      "mobile": 53234206123,
+      "conclusion": "success"
+    },
+    "inventory": 616,
+    "requirements": [
+      "DS-STORY-M14-01",
+      "DS-STORY-M14-02",
+      "DS-STORY-M14-03",
+      "DS-STORY-M14-04"
+    ],
+    "open": [
+      "Exact dispatch facility placement and route",
+      "Original detailed D3–D7 wording and exact final scene boundaries",
+      "Exact HUD and final dialogue staging",
+      "Final enemy roster and encounter implementation",
+      "Home cinematic details",
+      "E06 physical custody/trigger details remain unverified"
+    ],
+    "unchanged": [
+      "97 objective nodes; M14 review-only; M20-O01 terminal",
+      "atlas and Jack map geometry/art",
+      "final recorded dialogue",
+      "all playable runtime",
+      "sponsorship"
+    ]
   }
 }

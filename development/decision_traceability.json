@@ -3207,6 +3207,47 @@
         },
         "scope": "Tack contact order, supported lift, compare/rotate, return, reinsert and release; tracing supported paper. Contact schematic and phase-driven emotional labels; alternating draft negative feedback and local device voice debounce. Async controls locked before contact sequence ends, no partial deduction on reload; reduced-motion mode runs ordered steps immediately. No new art/geography/graph/season, actual hand mesh or facial animation, final recording, production evidence or M21 gameplay. Existing M19 and R34 state preserved. No expenditure."
       }
+    },
+    {
+      "id": "DEC-M14-PACKAGE-20261222-R41",
+      "decision": "Recover the five M14 proposal beats as a package with the owner’s recovery clarification and subsequent home return; distinguish dated survival from E05/E06 and keep exact production details unverified.",
+      "approval_evidence": "2026-12-22T05:24:37Z assistant M14 proposal; 2026-12-22T05:40:39Z owner package approval and recovery clarification; 2026-12-24T06:50:32Z chronology/home return — “I like it, lock it in.” Contextual recovery, not full verbatim transcript.",
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md — R41",
+      "mission_scene_links": [
+        "M14-R41-S01",
+        "M14-R41-S02",
+        "M14-R41-S03",
+        "M14-R41-S04",
+        "M14-R41-S05"
+      ],
+      "requirement_ids": [
+        "DS-LATE-M14-01",
+        "DS-STORY-M14-01",
+        "DS-STORY-M14-02",
+        "DS-STORY-M14-03",
+        "DS-STORY-M14-04"
+      ],
+      "affected_artifacts": [
+        "master",
+        "mission continuity",
+        "scene review",
+        "dialogue provenance",
+        "requirements",
+        "tests",
+        "Command Center",
+        "atlas/player map placement hold"
+      ],
+      "artifact_links": [
+        "development/STORYLINE_RECONCILIATION_R41.md",
+        "development/mission_continuity.json",
+        "development/mission_acceptance_trace.json"
+      ],
+      "contradictions": [
+        "Historical R39/R40 M14 package approval hold superseded by recovered adjacent original exchange."
+      ],
+      "verification": "Source-level contextual recovery; production blocked",
+      "implementation": "unverified",
+      "tests": "development/validate_storyline_r41.py"
     }
   ],
   "dialogue_audit": {

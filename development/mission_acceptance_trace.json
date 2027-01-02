@@ -339,15 +339,23 @@
         "DS-PLAY-05",
         "DS-PLAY-06",
         "DS-PLAY-07",
-        "DS-LATE-M14-01"
+        "DS-LATE-M14-01",
+        "DS-STORY-M14-01",
+        "DS-STORY-M14-02",
+        "DS-STORY-M14-03",
+        "DS-STORY-M14-04"
       ],
       "test_ids": [
         "TEST-DS-PLAY-05",
         "TEST-DS-PLAY-06",
         "TEST-DS-PLAY-07",
-        "TEST-DS-LATE-M14-01"
+        "TEST-DS-LATE-M14-01",
+        "TEST-DS-STORY-M14-01",
+        "TEST-DS-STORY-M14-02",
+        "TEST-DS-STORY-M14-03",
+        "TEST-DS-STORY-M14-04"
       ],
-      "gap": "Fall 2044, home return and recovery rules corroborated; exact start/Refuge direction, sequence, route, clue, location and timing of objectives remain unapproved.",
+      "gap": "Package direction recovered; complete original transcript, detailed D3–D7 wording, exact location/route, encounter roster, final dialogue/HUD, authored scene and production tests pending.",
       "execution": "not verified"
     },
     {
@@ -751,8 +759,8 @@
       {
         "mission": 14,
         "evidence_id": "M14-E01",
-        "source_action": "Fall 2044 and return home after M14 are approved; initial departure, Refuge direction and dispatch facility route are provisional, not scene approvals.",
-        "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
+        "source_action": "Fall 2044, Mercer residence departure, Refuge first destination and post-mission home return are recovered package approvals; exact dispatch facility placement and route remain unverified.",
+        "source_approval_status": "Recovered original package approval; exact scene boundaries and final production HUD/dialogue unverified",
         "requirement_ids": [
           "DS-LATE-M14-01"
         ],
@@ -761,8 +769,8 @@
       {
         "mission": 14,
         "evidence_id": "M14-E02",
-        "source_action": "Dated survival-record proposal; precise objective and dialogue not verified. Free exploration local safe respawn; encounter checkpoint; critical traversal may restart.",
-        "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
+        "source_action": "Refuge lead to former transportation dispatch facility; engineering puzzle authenticates dated Claire/Emma survival records, not current whereabouts. Free exploration local safe respawn; encounter checkpoint; critical traversal may restart.",
+        "source_approval_status": "Recovered original package approval; exact scene boundaries and final production HUD/dialogue unverified",
         "requirement_ids": [
           "DS-PLAY-05",
           "DS-PLAY-06"
@@ -772,8 +780,8 @@
       {
         "mission": 14,
         "evidence_id": "M14-E03",
-        "source_action": "Retain independently secured progress; reacquire unsecured mission-critical evidence. Viewed cinematics skippable.",
-        "source_approval_status": "mixed source evidence; individual scene approval and final HUD verification pending",
+        "source_action": "Escape to safety and commit dated survival evidence; retain independently secured progress and reacquire unsecured mission-critical evidence; viewed cinematics skippable; return home after M14.",
+        "source_approval_status": "Recovered original package approval; exact scene boundaries and final production HUD/dialogue unverified",
         "requirement_ids": [
           "DS-PLAY-06",
           "DS-PLAY-07"
@@ -948,12 +956,11 @@
       }
     ],
     "m14_proposal_hold": [
-      "Mercer residence start",
-      "Refuge direction",
-      "Former transportation dispatch facility",
-      "Dated Claire/Emma survival records",
-      "No general timer",
-      "Dialogue: You're alive. / I'm coming. I promise."
+      "Exact dispatch facility placement and route",
+      "Original detailed D3–D7 wording and exact final scene boundaries",
+      "Exact HUD and final dialogue staging",
+      "Final enemy roster and encounter implementation",
+      "Home cinematic details"
     ],
     "open_conflicts": [
       "Recovered user lock supports M13 officer survival and M17 return; exact original transcript, identity staging, credible survival choreography, final fate and motivation remain unverified.",
@@ -969,7 +976,15 @@
         "2026-12-24T00:53:29Z reported user lock of M16 research progression, knowledge boundaries and relief-officer continuity; adjacent assistant proposal 2026-12-24T00:47:58Z"
       ],
       "constraint": "Preserve relief officer survival through M13 and return in M17 directing pursuit; exact credible survival/return choreography, final fate and motivation remain unresolved; do not fabricate scripts or outcomes."
-    }
+    },
+    "historical_m14_proposal_hold_r40": [
+      "Mercer residence start",
+      "Refuge direction",
+      "Former transportation dispatch facility",
+      "Dated Claire/Emma survival records",
+      "No general timer",
+      "Dialogue: You're alive. / I'm coming. I promise."
+    ]
   },
   "m19_r6": {
     "mission": 19,
@@ -2224,6 +2239,40 @@
       "Original concealment/delivery/sabotage trigger and physical relationship of E05/E06",
       "M14 original scene lock",
       "Production staging, complete semantic review and real-device/playtest acceptance"
+    ],
+    "historicalM14Supersession": "R41 recovered package approval; R40 preserved as historical"
+  },
+  "campaign_storyline_reconciliation_r41": {
+    "reference": "development/STORYLINE_RECONCILIATION_R41.md",
+    "source": "2026-12-22T05:24:37Z assistant M14 proposal; 2026-12-22T05:40:39Z owner package approval and recovery clarification; 2026-12-24T06:50:32Z chronology/home return",
+    "status": "package recovered; source mapped; production blocked",
+    "requirements": [
+      "DS-STORY-M14-01",
+      "DS-STORY-M14-02",
+      "DS-STORY-M14-03",
+      "DS-STORY-M14-04"
+    ],
+    "correctedRequirements": [
+      "DS-LATE-M14-01"
+    ],
+    "reviewIds": [
+      "M14-R41-S01",
+      "M14-R41-S02",
+      "M14-R41-S03",
+      "M14-R41-S04",
+      "M14-R41-S05"
+    ],
+    "open": [
+      "Exact dispatch facility placement and route",
+      "Original detailed D3–D7 wording and exact final scene boundaries",
+      "Exact HUD and final dialogue staging",
+      "Final enemy roster and encounter implementation",
+      "Home cinematic details"
+    ],
+    "distinctEvidence": [
+      "M14-DATED-SURVIVAL",
+      "E05",
+      "E06"
     ]
   }
 }

@@ -13,7 +13,8 @@ def check_knowledge(c):
     assert e['components']['requiredPaper']['scene']=='M07-E04'
     assert 'independent' in e['components']['requiredPaper']['requirement']
     m=c['missions'][13]['recoveredApprovalEvidence']
-    assert 'Mercer residence start; travel to Refuge' not in m['approved']
+    assert ('Mercer residence start; travel to Refuge' in m['approved']) == ('mission14RecoveryR41' in c)
+    if 'mission14RecoveryR41' in c: assert m['approvalBoundaryR39']['supersededBy']
     assert m['approvalBoundaryR39']['reportedNotOriginalSceneApproval']
     z=c['captivityToRecoveryReviewR39']
     assert z['reviewIdsAreNotObjectiveIds'] is True
@@ -33,8 +34,8 @@ def validate(root=ROOT):
     r=read('requirements.json')['requirements']; rows={x['id']:x for x in r}
     jobs={x['id']:x for x in read('program_backlog.json')['tasks']}
     q={x['id']:x for x in read('semantic_review_queue.json')['items']}
-    assert len(r)==len(rows)==612 and len(q)==612
-    assert sum(x['status']=='blocked' for x in r)==612
+    assert len(r)==len(rows)==616 and len(q)==616
+    assert sum(x['status']=='blocked' for x in r)==616
     trace=read('mission_acceptance_trace.json')['campaign_storyline_reconciliation_r39']
     assert trace['requirements']==NEW and trace['reviewIds']==[x['reviewId'] for x in z['stages']]
     for key in NEW:
@@ -49,7 +50,7 @@ def validate(root=ROOT):
     assert len(g['nodes'])==97 and next(x for x in g['nodes'] if x['id']=='M20-O01')['next'] is None
     assert not any(x['id'] in {s['reviewId'] for s in z['stages']} for x in g['nodes'])
     cross=read('source_crosswalk_r38.json')
-    assert cross['revision'] in ('R39','R40') and cross['summary']['inventory']==612
+    assert cross['revision'] in ('R39','R40','R41') and cross['summary']['inventory']==616
     maya=next(x for x in cross['items'] if x['id']=='DS-CHARACTER-05-006')
     assert 'approximately 36 in 2049' in maya['note'] and 'approximately 42' not in maya['note']
     d={x['id']:x for x in read('decision_traceability.json')['decisions']}
@@ -67,5 +68,5 @@ def validate(root=ROOT):
         try:check_knowledge(trial)
         except AssertionError:continue
         raise AssertionError('Negative control incorrectly accepted')
-    print('R39 source gates: 21 review beats, 6 blocked clauses, 612 source records, three negative controls; no production claim.')
+    print('R39 source gates: 21 review beats, 6 blocked clauses, 616 source records, three negative controls; no production claim.')
 if __name__=='__main__':validate()
