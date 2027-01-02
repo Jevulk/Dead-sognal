@@ -42,7 +42,7 @@ def validate(root=ROOT):
     assert 'not establish' in (root/'M20_ENCOUNTER_R33.md').read_text() and 'rehearsal choices only' in (root/'M20_ENCOUNTER_R33.md').read_text()
     g=read('objectives/campaign.json')
     assert len(g['nodes'])==97 and next(x for x in g['nodes'] if x['id']=='M20-O01')['next'] is None
-    assert read('source_crosswalk_r38.json')['revision'] in ('R42','R43','R44','R45','R46','R47','R48','R49') and read('canon_sync_manifest.json')['gate_status']=='open'
+    assert read('source_crosswalk_r38.json')['revision'] in ('R42','R43','R44','R45','R46','R47','R48','R49','R50') and read('canon_sync_manifest.json')['gate_status']=='open'
     trials=[('evidence','sourceMedium','recorder'),('evidence','recipient','helper'),('evidence','concealment','invented'),('evidence','secondRepair',True),('evidence','personnelResolvedBeforeListening',False),('reversal','technicalTrigger','fixture threshold'),('reversal','motive','Retrieve recording'),('reversal','sameIdentifiableAlreadyHostileUnit',False),('reversal','permanentOnReturnAndReload',False),('reversal','jackKnowsCauseAtPlayback',True),('protectedDefeats','exceptions',['M20 Against All Odds designated machines','Site Zero final defense designated final attackers','Dominion']),('protectedDefeats','falseKillOrDamageReset',True),('protectedDefeats','dominionPlayerEarnsDefeat',False),('protectedDefeats','requiredLowHealthDeliberateFailureWastedAmmoOrDeath',True)]
     for group,key,value in trials:
         n=copy.deepcopy(c);n['m20CausalContinuityR42'][group][key]=value

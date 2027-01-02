@@ -7,14 +7,15 @@ def check(c,g):
  r=c['mission21PhysicalReviewR49'];a=r['ownerReaffirmation'];v=r['geographicReview'];b=r['candidateBeats'];f=g['facilityResolution']
  assert a['quote']=='Lock it in and proceed' and 'not approved' in a['scope'] and c['mission21RefinementsLockR48']['ownerReaffirmationR49']==a
  assert len(b)==10 and [x['id'] for x in b]==[f'R49-P{i:02}' for i in range(1,11)]
- assert r['candidateStatus']=='proposal_pending' and r['candidateIdsAreNotObjectiveIds'] and not r['productionApproved']
- assert all(x['approval']=='proposal_pending' and not x['executableObjective'] for x in b) and all(x is None for x in r['heldDetails'].values())
+ approved='mission21PhysicalLockR50' in c
+ assert r['candidateStatus']==('approved_R50' if approved else 'proposal_pending') and r['candidateIdsAreNotObjectiveIds'] and not r['productionApproved']
+ assert all(x['approval']==('approved_R50' if approved else 'proposal_pending') and not x['executableObjective'] for x in b) and all(x is None for x in r['heldDetails'].values())
  assert v['activeAnchor']==f['position']==[658,177] and v['retiredAnchor']==f['retiredPosition']==[706,131] and v['siteZero']==f['siteZeroPosition']==[432,45]
  assert v['geometryRevision']==g['atlas']['geographyRevision'] and v['facilityResolutionRevision']==f['revision'] and v['sha256']==g['atlas']['assetHashes']['valley.webp']['sha256']
  assert v['productionMarkerReleaseBlocked'] and f['productionReleaseBlocked'] and not f['approachRoadVerified']
  assert v['newWaypointCoordinates'] is None and v['surveyedDistance'] is None and v['actualBuildingFootprint'] is None
  assert v['knownRoadReference'] in g['atlas']['roadWaypoints'] and v['missingRoadReference'] not in g['atlas']['roadWaypoints'] and 'Ash Lab' not in g['atlas']['roadWaypoints']
- assert 'owner resolution required' in v['status'] and 'SAME Helix installation' in v['recommendedResolution']
+ assert ('owner-approved' if approved else 'owner resolution required') in v['status'] and 'SAME Helix installation' in v['recommendedResolution']
  assert 'E07 solved' in b[0]['precondition'] and 'physically' not in b[0]['recommendation'] and 'proximity' in b[1]['recommendation']
  assert 'patient' in b[2]['recommendation'] and 'service-door interlock' in b[3]['recommendation'] and 'Not M19 token puzzle' in b[3]['boundary']
  assert 'Not a floor plan' in b[4]['boundary'] and 'restrains him alive' in b[5]['recommendation']
@@ -29,7 +30,7 @@ def validate():
  assert next(x for x in q['approved_decisions'] if x['id']==r['ownerReaffirmation']['decisionId'])['requirement_ids']==t['requirements']
  assert t['candidateIds']==[x['id'] for x in r['candidateBeats']]
  graph=read('objectives/campaign')['nodes'];assert len(graph)==97 and next(x for x in graph if x['id']=='M20-O01')['next'] is None and not any(x['id'] in t['candidateIds'] for x in graph)
- assert read('asset_artifact_trace')['m21R49PhysicalReview']['noNewApprovedAsset'] and read('source_crosswalk_r38')['revision']=='R49' and read('canon_sync_manifest')['gate_status']=='open'
+ assert read('asset_artifact_trace')['m21R49PhysicalReview']['noNewApprovedAsset'] and read('source_crosswalk_r38')['revision'] in ('R49','R50') and read('canon_sync_manifest')['gate_status']=='open'
  file=P/'atlas-art/valley.webp';assert hashlib.sha256(file.read_bytes()).hexdigest()==r['geographicReview']['sha256']
  for k,v in [('activeAnchor',[706,131]),('newWaypointCoordinates',[[1,2]]),('actualBuildingFootprint',[706,131]),('productionMarkerReleaseBlocked',False)]:
   bad=copy.deepcopy(c);bad['mission21PhysicalReviewR49']['geographicReview'][k]=v

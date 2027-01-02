@@ -58,3 +58,5 @@ jobs:
         run: python development/validate_storyline_r48.py
       - name: Validate R49 physical review and proposal boundaries
         run: python development/validate_storyline_r49.py
+      - name: Validate R50 owner-approved Helix arrival and staging
+        run: python development/validate_storyline_r50.py

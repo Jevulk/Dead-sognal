@@ -11,3 +11,6 @@ for(const [k,v] of [['name','Lab'],['anchor','Helix'],['retiredAnchor','Lab'],['
  const bad=structuredClone(g);bad.facilityResolution[k]=v;assert.throws(()=>h.activePins(bad));
 }
 console.log('R46 map designation, disclosure and 9 negative controls passed');
+
+for(const [k,v] of [['markerRole','building'],['arrivalPosition',[706,131]],['campusReferenceIsActivePin',true],['sameInstallation',false],['siteZeroSeparate',false],['discoverAfter','E06'],['approachRoadVerified',true],['physicalFootprintVerified',true],['productionReleaseBlocked',false]]){const bad=structuredClone(g);bad.facilityArrivalR50[k]=v;assert.throws(()=>h.activePins(bad));}
+console.log('R50 arrival semantics: nine negative controls passed');

@@ -3357,7 +3357,9 @@
       ]
     },
     "facilityResolutionRevision": "29b82ee0adf2861b95b26fef9aeba7c3edc0cb78e2c6ad41af7bbfb543284c0b",
-    "facilityResolutionPolicy": "R46 active semantic designation supersedes legacy duplicate label; raw art and pins historical. Production marker only after E07 and physical approach validation."
+    "facilityResolutionPolicy": "R46 active semantic designation supersedes legacy duplicate label; raw art and pins historical. Production marker only after E07 and physical approach validation.",
+    "facilityArrivalRevision": "f1ae26851cc7313b0226e7fb16ec73e91bff37988cb80f0f8a8df67025fc6a18",
+    "facilityArrivalPolicy": "One E07-gated Helix arrival/approach marker for the same existing uphill campus; no second pin, new route or surveyed footprint."
   },
   "storylineReconciliationR37": {
     "status": "R37 ledger corrected by R38; recorded source-backed reconciliation; production and gate closure pending",
@@ -3664,7 +3666,8 @@
         "guard": "No calendar delay or prior reunion; E07 and verified facility discovery commit together with the immediate M21 objective; live contact only at proximity.",
         "implementation": "source-backed narrative review; production specification and acceptance pending",
         "r47ReviewReference": "development/STORYLINE_RECONCILIATION_R47.md",
-        "r48CustodyAndDebrief": "development/STORYLINE_RECONCILIATION_R48.md#approved-decisions"
+        "r48CustodyAndDebrief": "development/STORYLINE_RECONCILIATION_R48.md#approved-decisions",
+        "r50ApprovedStaging": "development/STORYLINE_RECONCILIATION_R50.md"
       },
       {
         "id": "origin",
@@ -4967,7 +4970,7 @@
       "Direct visual review of existing verified atlas valley.webp (1536×1024, mapped to 780×520 frame; artwork hash recorded)"
     ],
     "geographicReview": {
-      "status": "genuine visual/semantic placement issue; owner resolution required; no geography change",
+      "status": "owner-approved arrival and same-campus interpretation; physical staging unverified; no geography change",
       "source": "development/atlas-art/valley.webp",
       "sha256": "3a122083dcecb9cff7722e39fb1370d5e0476fc9e1b7fe200e82b17db3ea5809",
       "sourcePixels": [
@@ -5006,7 +5009,8 @@
       "surveyedDistance": null,
       "actualBuildingFootprint": null,
       "geometryRevision": "3dfc341494e0df8481ef11e4710fb144278f71b4e0d4eb5d45c7754cce997140",
-      "facilityResolutionRevision": "29b82ee0adf2861b95b26fef9aeba7c3edc0cb78e2c6ad41af7bbfb543284c0b"
+      "facilityResolutionRevision": "29b82ee0adf2861b95b26fef9aeba7c3edc0cb78e2c6ad41af7bbfb543284c0b",
+      "approvalDecision": "DEC-HELIX-M21-LOCK-20270102-R50"
     },
     "candidateBeats": [
       {
@@ -5016,8 +5020,10 @@
         "recommendation": "Follow approved shared marker; use existing Home–Ash segment and proposed uphill corridor; keep travel purposeful. No obligatory city/settlement stop.",
         "boundary": "Encounter-free arrival unless finite opposition is justified; no early radio, no new location revealed, no physical distance/time.",
         "draftAcceptance": "Verify map parity; wrong/partial E07 holds at residence; reload restores pinned objective.",
-        "approval": "proposal_pending",
-        "executableObjective": false
+        "approval": "approved_R50",
+        "executableObjective": false,
+        "historicalApproval": "proposal_pending",
+        "approvalDecision": "DEC-HELIX-M21-LOCK-20270102-R50"
       },
       {
         "id": "R49-P02",
@@ -5026,8 +5032,10 @@
         "recommendation": "Local radio connects only at plausible proximity. Claire identifies safe service access; Emma confirms local internal control; show both women actively contributing without implying the regional network created live contact.",
         "boundary": "Radio range/channel/lines, exact access and whether play shifts perspectives are pending. No new family proof before contact.",
         "draftAcceptance": "Out-of-range call fails safely; contact after proximity advances once; essential clue preserved after skip/reload.",
-        "approval": "proposal_pending",
-        "executableObjective": false
+        "approval": "approved_R50",
+        "executableObjective": false,
+        "historicalApproval": "proposal_pending",
+        "approvalDecision": "DEC-HELIX-M21-LOCK-20270102-R50"
       },
       {
         "id": "R49-P03",
@@ -5036,8 +5044,10 @@
         "recommendation": "Use cover and terrain around the campus perimeter. Preserve the original HAVEN blockade history and later alliance; coercive security defends Helix, but neutral patients, staff and dissenters are not hostile by affiliation.",
         "boundary": "No second lab, mandatory Fort Resolute fight, infinite reinforcements, disposable captivity characters or exact perimeter/entrance orientation yet.",
         "draftAcceptance": "Declare finite encounter roster when designed; stealthful approach before required resistance can remain viable; retry before commitment.",
-        "approval": "proposal_pending",
-        "executableObjective": false
+        "approval": "approved_R50",
+        "executableObjective": false,
+        "historicalApproval": "proposal_pending",
+        "approvalDecision": "DEC-HELIX-M21-LOCK-20270102-R50"
       },
       {
         "id": "R49-P04",
@@ -5046,8 +5056,10 @@
         "recommendation": "Propose a compact service-door interlock puzzle: Claire authorizes safe clinical/service access from within, Emma reaches the local control point, Jack uses the exterior maintenance controls to restore only the intended service-access circuit; correct state opens an actual traversable route. No new missing item or long detour.",
         "boundary": "Not M19 token puzzle again; no harmful clinical-system shutdown, universal password, exact code or proven panel design. Exact room, interactive controls and fail states pending.",
         "draftAcceptance": "Wrong state does not advance; readable highlight, difficulty-dependent hints, reload after confirmed success; access persists; normal world state unchanged.",
-        "approval": "proposal_pending",
-        "executableObjective": false
+        "approval": "approved_R50",
+        "executableObjective": false,
+        "historicalApproval": "proposal_pending",
+        "approvalDecision": "DEC-HELIX-M21-LOCK-20270102-R50"
       },
       {
         "id": "R49-P05",
@@ -5056,8 +5068,10 @@
         "recommendation": "Logical internal zone order only: service entrance → operational/security corridor → controlled research/clinical zone → Voss confrontation and secure reunion space. Finite security resistance tied to preserving control; patients/workers/dissenters remain separate. Claire/Emma assist concretely through interior gates or local information.",
         "boundary": "Not a floor plan or approved rooms, numbers, dimensions, stairwells, enemy counts/classes, exact locks or cut order. Civilians not targets; no reserved machine defeat or forced low health.",
         "draftAcceptance": "Check spatial path continuity, nav and cover; finite enemies; success cannot occur while necessary threats remain; protected civilians not used as combat fodder.",
-        "approval": "proposal_pending",
-        "executableObjective": false
+        "approval": "approved_R50",
+        "executableObjective": false,
+        "historicalApproval": "proposal_pending",
+        "approvalDecision": "DEC-HELIX-M21-LOCK-20270102-R50"
       },
       {
         "id": "R49-P06",
@@ -5066,8 +5080,10 @@
         "recommendation": "Recommend playable control through Jack’s defeat of security/defenses, then short authored confrontation in which Jack injures Voss, prevents continued control, and visibly restrains him alive. No full Voss boss fight.",
         "boundary": "No killing branch, delayed death, escape, or invented weapon/precise injury choreography. Stabilize when safe.",
         "draftAcceptance": "Fail/retry only for mission failure; no permanent success before restraint; no false kill or second boss; preserve nonlethal capture even after reload.",
-        "approval": "proposal_pending",
-        "executableObjective": false
+        "approval": "approved_R50",
+        "executableObjective": false,
+        "historicalApproval": "proposal_pending",
+        "approvalDecision": "DEC-HELIX-M21-LOCK-20270102-R50"
       },
       {
         "id": "R49-P07",
@@ -5076,8 +5092,10 @@
         "recommendation": "Keep Claire and Emma’s agency visible; uninterrupted emotional reunion, adult Emma, source-backed apology. Hold objective progression until both reunions are complete.",
         "boundary": "No combat interruption, new exact lines, mandatory touching interaction or abrupt time jump.",
         "draftAcceptance": "Cinematic skip preserves both reunions and relevant knowledge; no double-award or repeat capture; final acting/human playtest required.",
-        "approval": "proposal_pending",
-        "executableObjective": false
+        "approval": "approved_R50",
+        "executableObjective": false,
+        "historicalApproval": "proposal_pending",
+        "approvalDecision": "DEC-HELIX-M21-LOCK-20270102-R50"
       },
       {
         "id": "R49-P08",
@@ -5086,8 +5104,10 @@
         "recommendation": "Existing safety/debrief: explain abduction and military takeover, HAVEN purpose, separate E05/E06 and the unintended sabotage through matching evidence; Claire carries unfinished ORIGIN and explains Site Zero’s compatible hardware/software.",
         "boundary": "No early Dominion identity, secret reconstruction, finished treatment, new evidence errand or invented record. Exact physical matching evidence and final dialogue pending.",
         "draftAcceptance": "Knowledge gates tested before/after; correct E05/E06 distinctions; no cure or expanded map knowledge prematurely.",
-        "approval": "proposal_pending",
-        "executableObjective": false
+        "approval": "approved_R50",
+        "executableObjective": false,
+        "historicalApproval": "proposal_pending",
+        "approvalDecision": "DEC-HELIX-M21-LOCK-20270102-R50"
       },
       {
         "id": "R49-P09",
@@ -5096,8 +5116,10 @@
         "recommendation": "Use restored Refuge network when access/communications make a credible handoff possible; request/support separate relief-security custody as the family prepares. Voss receives necessary stabilization; named custodian and verified route still pending. No time-consuming escort mission for Jack.",
         "boundary": "No teleport, unearned support or additional obligatory trip; custody confirmed before family departs. Do not lock exact team identity or timed arrival.",
         "draftAcceptance": "Handoff once and retained on reload; separate responsibility; if access cannot be justified, redesign staging before production approval.",
-        "approval": "proposal_pending",
-        "executableObjective": false
+        "approval": "approved_R50",
+        "executableObjective": false,
+        "historicalApproval": "proposal_pending",
+        "approvalDecision": "DEC-HELIX-M21-LOCK-20270102-R50"
       },
       {
         "id": "R49-P10",
@@ -5106,11 +5128,13 @@
         "recommendation": "First medical equipment/transport/distribution readiness, then reconnaissance. Keep immediate continuous 2049 operation, existing resources and shared Jack/Emma/Claire Dominion reveal on later approach.",
         "boundary": "No invented next mission number, fixed time jump, early Dominion combat, second lab or early secret project. Exact prep location and subsequent route remain pending.",
         "draftAcceptance": "Journal, maps and HUD point to next objective; no forced sleep/errand, no hidden new required collectible.",
-        "approval": "proposal_pending",
-        "executableObjective": false
+        "approval": "approved_R50",
+        "executableObjective": false,
+        "historicalApproval": "proposal_pending",
+        "approvalDecision": "DEC-HELIX-M21-LOCK-20270102-R50"
       }
     ],
-    "candidateStatus": "proposal_pending",
+    "candidateStatus": "approved_R50",
     "candidateIdsAreNotObjectiveIds": true,
     "productionApproved": false,
     "heldDetails": {
@@ -5136,5 +5160,46 @@
       "B94 finite forces, player-earned Dominion",
       "No extra errand, new lab or new numbered mission"
     ]
+  },
+  "mission21PhysicalLockR50": {
+    "reference": "development/STORYLINE_RECONCILIATION_R50.md",
+    "decisionId": "DEC-HELIX-M21-LOCK-20270102-R50",
+    "ownerQuote": "I approve the helix location recommendation, lock it in.\n\nI approve all recommendations, lock it in.",
+    "status": "approved design direction; exact staging and production acceptance pending",
+    "facilityArrivalRevision": "f1ae26851cc7313b0226e7fb16ec73e91bff37988cb80f0f8a8df67025fc6a18",
+    "approvedBeatIds": [
+      "R49-P01",
+      "R49-P02",
+      "R49-P03",
+      "R49-P04",
+      "R49-P05",
+      "R49-P06",
+      "R49-P07",
+      "R49-P08",
+      "R49-P09",
+      "R49-P10"
+    ],
+    "allTenApproved": true,
+    "executableObjectivesApproved": false,
+    "productionApproved": false,
+    "heldDetails": [
+      "actualApproachGeometry",
+      "facilityFootprint",
+      "radioRange",
+      "perimeter",
+      "floorPlan",
+      "combatRoster",
+      "panelDesign",
+      "custodian",
+      "vossInjuryStaging",
+      "exactMatchingEvidence",
+      "finalDialogue",
+      "checkpointPlacement",
+      "productionRuntime",
+      "exactDepartureRoute",
+      "medicalDistributionReadinessLocation",
+      "finalHUDAndObjectiveIDs"
+    ],
+    "preserved": "R43 E05/E06, attack motive and unintended sabotage; E07 immediate M21; R48 capture, custody/debrief, shared later Dominion reveal; no new lab, atlas, mission or obligatory errand"
   }
 }

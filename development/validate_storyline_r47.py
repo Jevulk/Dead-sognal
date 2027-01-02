@@ -30,7 +30,7 @@ def validate():
  assert t['reviewIds']==[x['id'] for x in r['beats']]
  graph=read('objectives/campaign')['nodes'];assert len(graph)==97 and next(x for x in graph if x['id']=='M20-O01')['next'] is None and not any(x['id'] in t['reviewIds'] for x in graph)
  assert read('asset_artifact_trace')['m21R47Rescue']['noNewApprovedAsset']
- assert read('source_crosswalk_r38')['revision'] in ('R47','R48','R49') and read('canon_sync_manifest')['gate_status']=='open'
+ assert read('source_crosswalk_r38')['revision'] in ('R47','R48','R49','R50') and read('canon_sync_manifest')['gate_status']=='open'
  with (P/'dialogue_reconciled.csv').open() as f:
   lines=[x for x in csv.DictReader(f) if x['Mission']=='21']
  assert len(lines)==1 and lines[0]['Line']=='I’m so sorry it took me this long.' and 'performance pending' in lines[0]['Approval']

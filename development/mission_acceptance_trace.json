@@ -2484,5 +2484,28 @@
     ],
     "objectiveNodesPreserved": 97,
     "status": "R48 reaffirmed; candidate scene acceptance review only, owner approval required; no production claim"
+  },
+  "campaign_storyline_reconciliation_r50": {
+    "reference": "development/STORYLINE_RECONCILIATION_R50.md",
+    "requirements": [
+      "DS-STORY-M20-05",
+      "DS-STORY-M21-01",
+      "DS-REFUGE-09",
+      "DS-STORY-FINALE-01"
+    ],
+    "approvedBeatIds": [
+      "R49-P01",
+      "R49-P02",
+      "R49-P03",
+      "R49-P04",
+      "R49-P05",
+      "R49-P06",
+      "R49-P07",
+      "R49-P08",
+      "R49-P09",
+      "R49-P10"
+    ],
+    "objectiveNodesPreserved": 97,
+    "status": "owner-approved staging direction; acceptance execution pending"
   }
 }

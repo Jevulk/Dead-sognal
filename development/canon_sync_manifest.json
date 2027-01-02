@@ -3485,6 +3485,42 @@
       "616 active requirement clauses and 97 objective nodes",
       "all R43/R46/R48 approved decisions",
       "public marketing and sponsorship"
+    ],
+    "resolvedBy": "development/STORYLINE_RECONCILIATION_R50.md"
+  },
+  "campaignStorylineReconciliationR50": {
+    "reference": "development/STORYLINE_RECONCILIATION_R50.md",
+    "status": "approved design direction, physical specification and production acceptance open",
+    "inventory": 616,
+    "requirements": [
+      "DS-STORY-M20-05",
+      "DS-STORY-M21-01",
+      "DS-REFUGE-09",
+      "DS-STORY-FINALE-01"
+    ],
+    "open": [
+      "actualApproachGeometry",
+      "facilityFootprint",
+      "radioRange",
+      "perimeter",
+      "floorPlan",
+      "combatRoster",
+      "panelDesign",
+      "custodian",
+      "vossInjuryStaging",
+      "exactMatchingEvidence",
+      "finalDialogue",
+      "checkpointPlacement",
+      "productionRuntime",
+      "exactDepartureRoute",
+      "medicalDistributionReadinessLocation",
+      "finalHUDAndObjectiveIDs"
+    ],
+    "unchanged": [
+      "original artwork and coordinates",
+      "97 objective nodes",
+      "616 blocked requirements",
+      "sponsorship/marketing"
     ]
   }
 }

@@ -3498,6 +3498,51 @@
       "verification": "R48 reaffirmation and source/visual design audit; geographic interpretation and R49 candidate staging require approval; no production acceptance",
       "implementation": "unverified",
       "tests": "development/validate_storyline_r49.py"
+    },
+    {
+      "id": "DEC-HELIX-M21-LOCK-20270102-R50",
+      "decision": "Owner approves R49 single Helix arrival interpretation and all ten Mission 21 design beats, subject to explicit production boundaries.",
+      "approval_evidence": "2027-01-02 owner: I approve the helix location recommendation, lock it in.\n\nI approve all recommendations, lock it in.",
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md — R50",
+      "mission_scene_links": [
+        "R49-P01",
+        "R49-P02",
+        "R49-P03",
+        "R49-P04",
+        "R49-P05",
+        "R49-P06",
+        "R49-P07",
+        "R49-P08",
+        "R49-P09",
+        "R49-P10"
+      ],
+      "requirement_ids": [
+        "DS-STORY-M20-05",
+        "DS-STORY-M21-01",
+        "DS-REFUGE-09",
+        "DS-STORY-FINALE-01"
+      ],
+      "affected_artifacts": [
+        "master",
+        "mission continuity",
+        "requirements trace",
+        "engineering and test review",
+        "dialogue/storyboard design",
+        "atlas and player map visual review",
+        "asset trace",
+        "Command Center"
+      ],
+      "artifact_links": [
+        "development/STORYLINE_RECONCILIATION_R50.md",
+        "development/mission_continuity.json",
+        "development/ashford_geography.json"
+      ],
+      "contradictions": [
+        "R49 interpretation resolved: one approach marker for the same existing uphill artwork; physical access unresolved."
+      ],
+      "verification": "Explicit owner approval, source/geometry and design review; no production acceptance",
+      "implementation": "unverified",
+      "tests": "development/validate_storyline_r50.py"
     }
   ],
   "dialogue_audit": {

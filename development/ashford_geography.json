@@ -90,7 +90,7 @@
     },
     {
       "name": "Voss facility",
-      "status": "location unresolved; do not expose on player map — historical physical placement hold; R46 approved identity Helix and atlas anchor Lab; access road and world calibration unresolved"
+      "status": "physical placement unresolved; R50 approved Helix arrival/approach designation for same existing uphill campus; only one active marker after E07; actual footprint, access road and world calibration unresolved"
     }
   ],
   "roads": [
@@ -1091,5 +1091,32 @@
     "productionReleaseBlocked": true,
     "legacyGeometryRevision": "3dfc341494e0df8481ef11e4710fb144278f71b4e0d4eb5d45c7754cce997140",
     "revision": "29b82ee0adf2861b95b26fef9aeba7c3edc0cb78e2c6ad41af7bbfb543284c0b"
+  },
+  "facilityArrivalR50": {
+    "decisionId": "DEC-HELIX-M21-LOCK-20270102-R50",
+    "baseFacilityResolutionRevision": "29b82ee0adf2861b95b26fef9aeba7c3edc0cb78e2c6ad41af7bbfb543284c0b",
+    "name": "Helix",
+    "anchor": "Lab",
+    "markerRole": "arrival-approach",
+    "arrivalPosition": [
+      658,
+      177
+    ],
+    "campusArtworkReference": "Existing uphill campus artwork near the retired historical Helix reference; the same installation",
+    "campusArtReferencePosition": [
+      706,
+      131
+    ],
+    "campusReferenceIsActivePin": false,
+    "sameInstallation": true,
+    "soleResearchFacility": true,
+    "siteZeroSeparate": true,
+    "discoverAfter": "E07",
+    "approachRoadVerified": false,
+    "physicalFootprintVerified": false,
+    "worldCoordinatesVerified": false,
+    "productionReleaseBlocked": true,
+    "routeReview": "Existing Home–Ash topology; candidate uphill roadway near Millstone, no mandatory stop or verified Ash–Lab bends.",
+    "revision": "f1ae26851cc7313b0226e7fb16ec73e91bff37988cb80f0f8a8df67025fc6a18"
   }
 }
