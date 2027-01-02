@@ -3404,6 +3404,28 @@
       "M19 immediate Refuge; no mandatory return home before video",
       "existing atlas/player map shared geometry and 97 objective nodes; no new facility marker",
       "no final dialogue, assets, marketing or sponsorship change"
+    ],
+    "supersededFacilityDesignationBy": "development/STORYLINE_RECONCILIATION_R46.md"
+  },
+  "campaignStorylineReconciliationR46": {
+    "reference": "development/STORYLINE_RECONCILIATION_R46.md",
+    "status": "Approved design recorded; shared map rehearsal; production and publication gates open",
+    "inventory": 616,
+    "requirements": [
+      "DS-STORY-M14-03",
+      "DS-STORY-M14-04",
+      "DS-STORY-M20-05",
+      "DS-STORY-M21-01"
+    ],
+    "open": [
+      "Exact props and mark, physical route and world calibration, M21 production design, actual implementation and human playtest"
+    ],
+    "unchanged": [
+      "R43 separate recording and E05",
+      "R43 Ascended attack motive and inadvertent machine sabotage",
+      "M19 immediate Refuge",
+      "original raw atlas geometry and art",
+      "97 objective nodes"
     ]
   }
 }

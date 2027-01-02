@@ -50,7 +50,7 @@ def validate(root=ROOT):
     assert len(g['nodes'])==97 and next(x for x in g['nodes'] if x['id']=='M20-O01')['next'] is None
     assert not any(x['id'] in {s['reviewId'] for s in z['stages']} for x in g['nodes'])
     cross=read('source_crosswalk_r38.json')
-    assert cross['revision'] in ('R39','R40','R41','R42','R43','R44','R45') and cross['summary']['inventory']==616
+    assert cross['revision'] in ('R39','R40','R41','R42','R43','R44','R45','R46') and cross['summary']['inventory']==616
     maya=next(x for x in cross['items'] if x['id']=='DS-CHARACTER-05-006')
     assert 'approximately 36 in 2049' in maya['note'] and 'approximately 42' not in maya['note']
     d={x['id']:x for x in read('decision_traceability.json')['decisions']}

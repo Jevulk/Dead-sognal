@@ -80,7 +80,7 @@ def build(root=ROOT):
             raise AssertionError('Unresolved source: '+key)
         output.append(rec)
     counts=Counter(x['method'] for x in output)
-    return {'revision':'R45','masterBlob':blob(root/MASTER),'registryBlob':blob(root/'requirements.json'),'scope':'Every current source clause; not historical source approval or gameplay acceptance','summary':{'inventory':len(output),'byMethod':dict(sorted(counts.items())),'unmapped':0,'semanticApprovalGate':'open','productionAcceptanceGate':'open','originalRequirementInventory':598,'additionalStoryAcceptanceRequirements':len(output)-598},'items':output}
+    return {'revision':'R46','masterBlob':blob(root/MASTER),'registryBlob':blob(root/'requirements.json'),'scope':'Every current source clause; not historical source approval or gameplay acceptance','summary':{'inventory':len(output),'byMethod':dict(sorted(counts.items())),'unmapped':0,'semanticApprovalGate':'open','productionAcceptanceGate':'open','originalRequirementInventory':598,'additionalStoryAcceptanceRequirements':len(output)-598},'items':output}
 def validate(root=ROOT):
     expected=build(root)
     actual=read(root,'source_crosswalk_r38.json')

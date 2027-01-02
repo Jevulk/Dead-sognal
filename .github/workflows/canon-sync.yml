@@ -48,3 +48,7 @@ jobs:
         run: python development/validate_storyline_r44.py
       - name: Validate R45 evidence provenance and designation boundaries
         run: python development/validate_storyline_r45.py
+      - name: Validate R46 Helix and evidence integration
+        run: |
+          python development/validate_storyline_r46.py
+          node development/objectives/helix-geography.test.cjs

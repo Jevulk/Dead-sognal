@@ -3334,6 +3334,48 @@
       "verification": "R44 owner reaffirmation recorded; R45 source audit and verification hold; no new production approval.",
       "implementation": "unverified",
       "tests": "development/validate_storyline_r45.py"
+    },
+    {
+      "id": "DEC-HELIX-EVIDENCE-20270102-R46",
+      "decision": "Helix sole laboratory/research facility at approved Lab atlas position; old duplicate retired; Site Zero distinct; coherent R45 evidence integration as corrected.",
+      "approval_evidence": "Helix is the name of the only lab / research facility.  Site zero is a completely different location.  I am fine with the lab location recommendation. Owner conditional approval if coherent and conflict-free.",
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md — R46",
+      "mission_scene_links": [
+        "R46-P01",
+        "R46-P02",
+        "R46-P03",
+        "R46-P04",
+        "R46-P05",
+        "R46-P06",
+        "R46-P07"
+      ],
+      "requirement_ids": [
+        "DS-STORY-M14-03",
+        "DS-STORY-M14-04",
+        "DS-STORY-M20-05",
+        "DS-STORY-M21-01"
+      ],
+      "affected_artifacts": [
+        "master",
+        "mission continuity",
+        "requirements",
+        "engineering and tests",
+        "asset/prop and dialogue direction",
+        "atlas and Jack’s map",
+        "storyboard",
+        "Command Center"
+      ],
+      "artifact_links": [
+        "development/STORYLINE_RECONCILIATION_R46.md",
+        "development/ashford_geography.json",
+        "development/mission_continuity.json"
+      ],
+      "contradictions": [
+        "Historic provisional Lab and Helix Campus duplicate superseded; Fort index not a second lab."
+      ],
+      "verification": "Design consistency; production not verified",
+      "implementation": "unverified",
+      "tests": "development/validate_storyline_r46.py"
     }
   ],
   "dialogue_audit": {

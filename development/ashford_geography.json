@@ -43,8 +43,8 @@
       368
     ],
     "Helix Campus": [
-      706,
-      131
+      658,
+      177
     ],
     "Northern Relay": [
       574,
@@ -77,6 +77,10 @@
     "Hospital": [
       159,
       446
+    ],
+    "Helix": [
+      658,
+      177
     ]
   },
   "unresolved": [
@@ -86,7 +90,7 @@
     },
     {
       "name": "Voss facility",
-      "status": "location unresolved; do not expose on player map"
+      "status": "location unresolved; do not expose on player map — historical physical placement hold; R46 approved identity Helix and atlas anchor Lab; access road and world calibration unresolved"
     }
   ],
   "roads": [
@@ -924,7 +928,7 @@
       "Spillway": "Spill",
       "Fort Resolute": "Fort",
       "Ashford City": "Ash",
-      "Helix Campus": "Helix",
+      "Helix Campus": "Lab",
       "Northern Relay": "Relay",
       "Old Quarry": "Quarry",
       "Site Zero": "Zero",
@@ -932,7 +936,8 @@
       "Millstone": "Mill",
       "Mercer residence": "Home",
       "Mercer house": "Home",
-      "Hospital": "Hospital"
+      "Hospital": "Hospital",
+      "Helix": "Lab"
     },
     "legacySceneToMission": {
       "1": 1,
@@ -1050,5 +1055,41 @@
       "planningSeason": "Same season as M20; immediate continuity"
     },
     "renderedVerification": "pending; atlas and player-map labels must use canonical chronology; no geography change."
+  },
+  "facilityResolution": {
+    "decisionId": "DEC-HELIX-EVIDENCE-20270102-R46",
+    "name": "Helix",
+    "anchor": "Lab",
+    "position": [
+      658,
+      177
+    ],
+    "frame": [
+      780,
+      520
+    ],
+    "soleResearchFacility": true,
+    "retiredAnchor": "Helix",
+    "retiredPosition": [
+      706,
+      131
+    ],
+    "retiredLabel": "Helix Campus",
+    "siteZeroAnchor": "Zero",
+    "siteZeroPosition": [
+      432,
+      45
+    ],
+    "discoverAfter": "E07",
+    "approachTopology": [
+      "Home",
+      "Ash",
+      "Lab"
+    ],
+    "approachRoadVerified": false,
+    "worldCoordinatesVerified": false,
+    "productionReleaseBlocked": true,
+    "legacyGeometryRevision": "3dfc341494e0df8481ef11e4710fb144278f71b4e0d4eb5d45c7754cce997140",
+    "revision": "29b82ee0adf2861b95b26fef9aeba7c3edc0cb78e2c6ad41af7bbfb543284c0b"
   }
 }

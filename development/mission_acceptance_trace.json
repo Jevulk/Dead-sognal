@@ -2399,5 +2399,30 @@
       "No exact source-backed freight or utility acquisition scene, lab mark, facility designation or route geometry.",
       "No production integration or final asset approval."
     ]
+  },
+  "campaign_storyline_reconciliation_r46": {
+    "reference": "development/STORYLINE_RECONCILIATION_R46.md",
+    "requirements": [
+      "DS-STORY-M14-03",
+      "DS-STORY-M14-04",
+      "DS-STORY-M20-05",
+      "DS-STORY-M21-01"
+    ],
+    "reviewIds": [
+      "R46-P01",
+      "R46-P02",
+      "R46-P03",
+      "R46-P04",
+      "R46-P05",
+      "R46-P06",
+      "R46-P07"
+    ],
+    "evidenceIds": [
+      "E05",
+      "E06",
+      "E07"
+    ],
+    "objectiveNodesPreserved": 97,
+    "status": "Approved design; draft production contracts; physical and release gates open"
   }
 }

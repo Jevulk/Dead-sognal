@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "fdfea929beb32d087eef1ed5c947b66545c0d8b2",
+  "source_blob": "6f44013c86d29c68ff45b503fda57dff2f8e94c2",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -16252,8 +16252,8 @@
     {
       "id": "DS-STORY-M20-05",
       "source": "R38 source-backed storyline acceptance",
-      "source_clause": "After the automatic E06 video, reflection and HAVEN assistance, Jack takes the recorded laboratory marking to the Mercer residence. Establish earlier that the large freight diagram and utility survey originals remain at home and that the journal lacks the necessary spatial detail. At the M01-I04 evidence wall, add the clue, retrieve the older originals and give the player physical control: match the marking to the freight diagram, align the road on the utility survey and trace the branch to the sole matching installation. Worn photos and papers use realistic pins or tacks only, with no connecting objects; Jack naturally reflects on fit and rejects incorrect choices. Preserve accessible difficulty, saved placement, credible alternate clue access and supported physical manipulation. Only the full validated deduction establishes an actionable facility location; no new collectible, errand, sleep, time jump or premature marker. The verified discovery and M21 objective advance together on the same geographic model; the provisional Lab anchor is not approved as the production facility.",
-      "source_reference": "development/STORYLINE_RECONCILIATION_R44.md; B127; R34/R35; R43; development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications",
+      "source_clause": "After the automatic E06 video, reflection and HAVEN assistance, Jack takes the recorded laboratory marking to the Mercer residence. Establish earlier that the large freight diagram and utility survey originals remain at home and that the journal lacks the necessary spatial detail. At the M01-I04 evidence wall, add the clue, retrieve the older originals and give the player physical control: match the marking to the freight diagram, align the road on the utility survey and trace the branch to the sole matching installation. Worn photos and papers use realistic pins or tacks only, with no connecting objects; Jack naturally reflects on fit and rejects incorrect choices. Preserve accessible difficulty, saved placement, credible alternate clue access and supported physical manipulation. Only the full validated deduction establishes an actionable facility location; no new collectible, errand, sleep, time jump or premature marker. The verified discovery and M21 objective advance together on the same geographic model; the approved Helix atlas anchor is not verified production geometry. Helix is the sole laboratory and research facility, at the approved existing Lab planning anchor; retire the former duplicate Helix Campus marker. If useful, an administrative index of medical, transport and operational sites accompanies the existing six military recordings. Helix is the sole lab/research facility; no second research installation, required fourth puzzle clue, or early address. During existing Ethan contact distinguish rotating transport identifiers from fixed architectural markings; do not disclose the recording, exact marking or Helix address. Establish the large original regional utility survey during existing medical/infrastructure work or home-return transition. Keep it at home before M19; exact source and transfer staging remain open. E06 is Claire’s separate recording viewed automatically after the machine ambush. Use a non-unique fixed loading-bay marking, match the earlier freight diagram, align with the utility survey and trace the unique service branch. Exact mark and prop art remain open.",
+      "source_reference": "development/STORYLINE_RECONCILIATION_R46.md; development/STORYLINE_RECONCILIATION_R44.md; B127; R34/R35; R43; development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications",
       "mission": 20,
       "classification": "narrative",
       "status": "blocked",
@@ -16261,7 +16261,7 @@
       "actor": "Player / authored campaign",
       "trigger": "Prior source-backed sequence success",
       "preconditions": "Respect source-backed order and known evidence",
-      "behavior": "After the automatic E06 video, reflection and HAVEN assistance, Jack takes the recorded laboratory marking to the Mercer residence. Establish earlier that the large freight diagram and utility survey originals remain at home and that the journal lacks the necessary spatial detail. At the M01-I04 evidence wall, add the clue, retrieve the older originals and give the player physical control: match the marking to the freight diagram, align the road on the utility survey and trace the branch to the sole matching installation. Worn photos and papers use realistic pins or tacks only, with no connecting objects; Jack naturally reflects on fit and rejects incorrect choices. Preserve accessible difficulty, saved placement, credible alternate clue access and supported physical manipulation. Only the full validated deduction establishes an actionable facility location; no new collectible, errand, sleep, time jump or premature marker. The verified discovery and M21 objective advance together on the same geographic model; the provisional Lab anchor is not approved as the production facility.",
+      "behavior": "After the automatic E06 video, reflection and HAVEN assistance, Jack takes the recorded laboratory marking to the Mercer residence. Establish earlier that the large freight diagram and utility survey originals remain at home and that the journal lacks the necessary spatial detail. At the M01-I04 evidence wall, add the clue, retrieve the older originals and give the player physical control: match the marking to the freight diagram, align the road on the utility survey and trace the branch to the sole matching installation. Worn photos and papers use realistic pins or tacks only, with no connecting objects; Jack naturally reflects on fit and rejects incorrect choices. Preserve accessible difficulty, saved placement, credible alternate clue access and supported physical manipulation. Only the full validated deduction establishes an actionable facility location; no new collectible, errand, sleep, time jump or premature marker. The verified discovery and M21 objective advance together on the same geographic model; the approved Helix atlas anchor is not verified production geometry. Helix is the sole laboratory and research facility, at the approved existing Lab planning anchor; retire the former duplicate Helix Campus marker. If useful, an administrative index of medical, transport and operational sites accompanies the existing six military recordings. Helix is the sole lab/research facility; no second research installation, required fourth puzzle clue, or early address. During existing Ethan contact distinguish rotating transport identifiers from fixed architectural markings; do not disclose the recording, exact marking or Helix address. Establish the large original regional utility survey during existing medical/infrastructure work or home-return transition. Keep it at home before M19; exact source and transfer staging remain open. E06 is Claire’s separate recording viewed automatically after the machine ambush. Use a non-unique fixed loading-bay marking, match the earlier freight diagram, align with the utility survey and trace the unique service branch. Exact mark and prop art remain open.",
       "prohibited": "Do not promote proposals, invent unverified evidence, expose undiscovered locations or skip mandated knowledge gates.",
       "edge_cases": "Retry, interrupted playback, optional exploration, checkpoint restore and invalid objective order.",
       "persistence": "Retain committed evidence and progression without duplication; no uncommitted success.",
@@ -16269,17 +16269,17 @@
       "milestone": "campaign production pending",
       "epic": "Story continuity",
       "feature": "DS-STORY-M20-05",
-      "acceptance": "Verify earlier establishment and availability of the two large home originals before E06 return; journal alone cannot solve. Test arrival only after E06 playback/skip, reflection and HAVEN assistance; reveal recorded marking but no address or present family condition. Player adds clue, supports paper while detaching/rotating/reinserting with pins/tacks only and traces pinned survey; verify correct marking then road alignment then unique branch; every wrong attempt gives natural Jack self-talk without advancing or revealing the destination. Test Normal/Medium/Difficult accessibility, credible alternate reinspection, interruption/reload saves completed placement only, no lost clue, new obligatory collectible or travel. Verify unique match against approved shared geography; Lab provisional marker never released as production facility merely from rehearsal. Only completed validated E07 commits facility discovery to both maps and immediate M21 once; no extra prompt, sleep, delay, errand or time jump.",
+      "acceptance": "Verify earlier establishment and availability of the two large home originals before E06 return; journal alone cannot solve. Test arrival only after E06 playback/skip, reflection and HAVEN assistance; reveal recorded marking but no address or present family condition. Player adds clue, supports paper while detaching/rotating/reinserting with pins/tacks only and traces pinned survey; verify correct marking then road alignment then unique branch; every wrong attempt gives natural Jack self-talk without advancing or revealing the destination. Test Normal/Medium/Difficult accessibility, credible alternate reinspection, interruption/reload saves completed placement only, no lost clue, new obligatory collectible or travel. Verify unique match against approved shared geography; Helix marker never released as production facility merely from rehearsal. Only completed validated E07 commits facility discovery to both maps and immediate M21 once; no extra prompt, sleep, delay, errand or time jump. R46: verify Helix is the sole laboratory and research facility, at the approved existing Lab planning anchor; retire the former duplicate Helix Campus marker. If useful, an administrative index of medical, transport and operational sites accompanies the existing six military recordings. Helix is the sole lab/research facility; no second research installation, required fourth puzzle clue, or early address. During existing Ethan contact distinguish rotating transport identifiers from fixed architectural markings; do not disclose the recording, exact marking or Helix address. Establish the large original regional utility survey during existing medical/infrastructure work or home-return transition. Keep it at home before M19; exact source and transfer staging remain open. E06 is Claire’s separate recording viewed automatically after the machine ambush. Use a non-unique fixed loading-bay marking, match the earlier freight diagram, align with the utility survey and trace the unique service branch. Exact mark and prop art remain open.",
       "assignment": {
         "id": "ENG-DS-STORY-M20-05",
-        "action": "After the automatic E06 video, reflection and HAVEN assistance, Jack takes the recorded laboratory marking to the Mercer residence. Establish earlier that the large freight diagram and utility survey originals remain at home and that the journal lacks the necessary spatial detail. At the M01-I04 evidence wall, add the clue, retrieve the older originals and give the player physical control: match the marking to the freight diagram, align the road on the utility survey and trace the branch to the sole matching installation. Worn photos and papers use realistic pins or tacks only, with no connecting objects; Jack naturally reflects on fit and rejects incorrect choices. Preserve accessible difficulty, saved placement, credible alternate clue access and supported physical manipulation. Only the full validated deduction establishes an actionable facility location; no new collectible, errand, sleep, time jump or premature marker. The verified discovery and M21 objective advance together on the same geographic model; the provisional Lab anchor is not approved as the production facility.",
+        "action": "After the automatic E06 video, reflection and HAVEN assistance, Jack takes the recorded laboratory marking to the Mercer residence. Establish earlier that the large freight diagram and utility survey originals remain at home and that the journal lacks the necessary spatial detail. At the M01-I04 evidence wall, add the clue, retrieve the older originals and give the player physical control: match the marking to the freight diagram, align the road on the utility survey and trace the branch to the sole matching installation. Worn photos and papers use realistic pins or tacks only, with no connecting objects; Jack naturally reflects on fit and rejects incorrect choices. Preserve accessible difficulty, saved placement, credible alternate clue access and supported physical manipulation. Only the full validated deduction establishes an actionable facility location; no new collectible, errand, sleep, time jump or premature marker. The verified discovery and M21 objective advance together on the same geographic model; the approved Helix atlas anchor is not verified production geometry. Helix is the sole laboratory and research facility, at the approved existing Lab planning anchor; retire the former duplicate Helix Campus marker. If useful, an administrative index of medical, transport and operational sites accompanies the existing six military recordings. Helix is the sole lab/research facility; no second research installation, required fourth puzzle clue, or early address. During existing Ethan contact distinguish rotating transport identifiers from fixed architectural markings; do not disclose the recording, exact marking or Helix address. Establish the large original regional utility survey during existing medical/infrastructure work or home-return transition. Keep it at home before M19; exact source and transfer staging remain open. E06 is Claire’s separate recording viewed automatically after the machine ambush. Use a non-unique fixed loading-bay marking, match the earlier freight diagram, align with the utility survey and trace the unique service branch. Exact mark and prop art remain open.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-STORY-M20-05",
         "method": "Authored sequence and negative-control walkthrough against approved source; production pending",
-        "expected": "Verify earlier establishment and availability of the two large home originals before E06 return; journal alone cannot solve. Test arrival only after E06 playback/skip, reflection and HAVEN assistance; reveal recorded marking but no address or present family condition. Player adds clue, supports paper while detaching/rotating/reinserting with pins/tacks only and traces pinned survey; verify correct marking then road alignment then unique branch; every wrong attempt gives natural Jack self-talk without advancing or revealing the destination. Test Normal/Medium/Difficult accessibility, credible alternate reinspection, interruption/reload saves completed placement only, no lost clue, new obligatory collectible or travel. Verify unique match against approved shared geography; Lab provisional marker never released as production facility merely from rehearsal. Only completed validated E07 commits facility discovery to both maps and immediate M21 once; no extra prompt, sleep, delay, errand or time jump.",
+        "expected": "Verify earlier establishment and availability of the two large home originals before E06 return; journal alone cannot solve. Test arrival only after E06 playback/skip, reflection and HAVEN assistance; reveal recorded marking but no address or present family condition. Player adds clue, supports paper while detaching/rotating/reinserting with pins/tacks only and traces pinned survey; verify correct marking then road alignment then unique branch; every wrong attempt gives natural Jack self-talk without advancing or revealing the destination. Test Normal/Medium/Difficult accessibility, credible alternate reinspection, interruption/reload saves completed placement only, no lost clue, new obligatory collectible or travel. Verify unique match against approved shared geography; Helix marker never released as production facility merely from rehearsal. Only completed validated E07 commits facility discovery to both maps and immediate M21 once; no extra prompt, sleep, delay, errand or time jump. R46: verify Helix is the sole laboratory and research facility, at the approved existing Lab planning anchor; retire the former duplicate Helix Campus marker. If useful, an administrative index of medical, transport and operational sites accompanies the existing six military recordings. Helix is the sole lab/research facility; no second research installation, required fourth puzzle clue, or early address. During existing Ethan contact distinguish rotating transport identifiers from fixed architectural markings; do not disclose the recording, exact marking or Helix address. Establish the large original regional utility survey during existing medical/infrastructure work or home-return transition. Keep it at home before M19; exact source and transfer staging remain open. E06 is Claire’s separate recording viewed automatically after the machine ambush. Use a non-unique fixed loading-bay marking, match the earlier freight diagram, align with the utility survey and trace the unique service branch. Exact mark and prop art remain open.",
         "state": "draft"
       },
       "evidence": [],
@@ -16289,13 +16289,14 @@
         "source_reference": "development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications"
       },
       "reconciliation_note_r44": "R44: Recovered existing approval only; all production acceptance draft and blocked; no newly approved identity, coordinates, record or dialogue.",
-      "reconciliation_note_r45": "R44 explicit owner reaffirmation; review development/STORYLINE_RECONCILIATION_R45.md for pending provenance/placement recommendations, no production or candidate approval."
+      "reconciliation_note_r45": "R44 explicit owner reaffirmation; review development/STORYLINE_RECONCILIATION_R45.md for pending provenance/placement recommendations, no production or candidate approval.",
+      "reconciliation_note_r46": "Approved R46 design; physical records, route and production blocked."
     },
     {
       "id": "DS-STORY-M21-01",
       "source": "R38 source-backed storyline acceptance",
-      "source_clause": "Immediately initiate M21 — Bring Them Home when the completed E07 deduction establishes the verified actionable facility location; retain the pinned main objective and same discovered destination in the atlas and Jack’s map without an intervening errand, sleep or time jump. Live contact requires proximity. At the facility Jack restrains injured Voss alive, then reunites with Claire and Emma. Claire brings unfinished ORIGIN; compatible Site Zero equipment is necessary to complete it.",
-      "source_reference": "development/STORYLINE_RECONCILIATION_R44.md; B127; R34/R35; R43; development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications",
+      "source_clause": "Immediately initiate M21 — Bring Them Home when the completed E07 deduction establishes the verified actionable facility location; retain the pinned main objective and same discovered destination in the atlas and Jack’s map without an intervening errand, sleep or time jump. Live contact requires proximity. At the facility Jack restrains injured Voss alive, then reunites with Claire and Emma. Claire brings unfinished ORIGIN; compatible Site Zero equipment is necessary to complete it. Only completed E07 exposes Helix on the two synchronized maps and advances immediately to Mission 21; no errand, sleep or live contact before proximity. Site Zero remains a separate location. The approved Helix atlas anchor is not surveyed production geometry.",
+      "source_reference": "development/STORYLINE_RECONCILIATION_R46.md; development/STORYLINE_RECONCILIATION_R44.md; B127; R34/R35; R43; development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications",
       "mission": 21,
       "classification": "narrative",
       "status": "blocked",
@@ -16303,7 +16304,7 @@
       "actor": "Player / authored campaign",
       "trigger": "Prior source-backed sequence success",
       "preconditions": "Respect source-backed order and known evidence",
-      "behavior": "Immediately initiate M21 — Bring Them Home when the completed E07 deduction establishes the verified actionable facility location; retain the pinned main objective and same discovered destination in the atlas and Jack’s map without an intervening errand, sleep or time jump. Live contact requires proximity. At the facility Jack restrains injured Voss alive, then reunites with Claire and Emma. Claire brings unfinished ORIGIN; compatible Site Zero equipment is necessary to complete it.",
+      "behavior": "Immediately initiate M21 — Bring Them Home when the completed E07 deduction establishes the verified actionable facility location; retain the pinned main objective and same discovered destination in the atlas and Jack’s map without an intervening errand, sleep or time jump. Live contact requires proximity. At the facility Jack restrains injured Voss alive, then reunites with Claire and Emma. Claire brings unfinished ORIGIN; compatible Site Zero equipment is necessary to complete it. Only completed E07 exposes Helix on the two synchronized maps and advances immediately to Mission 21; no errand, sleep or live contact before proximity. Site Zero remains a separate location. The approved Helix atlas anchor is not surveyed production geometry.",
       "prohibited": "Do not promote proposals, invent unverified evidence, expose undiscovered locations or skip mandated knowledge gates.",
       "edge_cases": "Retry, interrupted playback, optional exploration, checkpoint restore and invalid objective order.",
       "persistence": "Retain committed evidence and progression without duplication; no uncommitted success.",
@@ -16311,17 +16312,17 @@
       "milestone": "campaign production pending",
       "epic": "Story continuity",
       "feature": "DS-STORY-M21-01",
-      "acceptance": "Test E07 incomplete, wrong, skipped or invalid deduction: M21 does not begin or disclose facility. On successful E07 and verified facility mapping, commit same known destination and pinned M21 objective exactly once; resume it after reload, cinematic skip or permitted free roam, without new mandatory wait, trip or rest. No premature live contact/current condition claim; proximity required. Verify no reunion or direct family rescue before M21 and no later Voss boss; preserve independent Claire and Emma agency, Voss restrained alive before reunion, unfinished ORIGIN until Site Zero.",
+      "acceptance": "Test E07 incomplete, wrong, skipped or invalid deduction: M21 does not begin or disclose facility. On successful E07 and verified facility mapping, commit same known destination and pinned M21 objective exactly once; resume it after reload, cinematic skip or permitted free roam, without new mandatory wait, trip or rest. No premature live contact/current condition claim; proximity required. Verify no reunion or direct family rescue before M21 and no later Voss boss; preserve independent Claire and Emma agency, Voss restrained alive before reunion, unfinished ORIGIN until Site Zero. R46: verify Only completed E07 exposes Helix on the two synchronized maps and advances immediately to Mission 21; no errand, sleep or live contact before proximity. Site Zero remains a separate location. The approved Helix atlas anchor is not surveyed production geometry.",
       "assignment": {
         "id": "ENG-DS-STORY-M21-01",
-        "action": "Immediately initiate M21 — Bring Them Home when the completed E07 deduction establishes the verified actionable facility location; retain the pinned main objective and same discovered destination in the atlas and Jack’s map without an intervening errand, sleep or time jump. Live contact requires proximity. At the facility Jack restrains injured Voss alive, then reunites with Claire and Emma. Claire brings unfinished ORIGIN; compatible Site Zero equipment is necessary to complete it.",
+        "action": "Immediately initiate M21 — Bring Them Home when the completed E07 deduction establishes the verified actionable facility location; retain the pinned main objective and same discovered destination in the atlas and Jack’s map without an intervening errand, sleep or time jump. Live contact requires proximity. At the facility Jack restrains injured Voss alive, then reunites with Claire and Emma. Claire brings unfinished ORIGIN; compatible Site Zero equipment is necessary to complete it. Only completed E07 exposes Helix on the two synchronized maps and advances immediately to Mission 21; no errand, sleep or live contact before proximity. Site Zero remains a separate location. The approved Helix atlas anchor is not surveyed production geometry.",
         "state": "draft",
         "dependencies": []
       },
       "test": {
         "id": "TEST-DS-STORY-M21-01",
         "method": "Authored sequence and negative-control walkthrough against approved source; production pending",
-        "expected": "Test E07 incomplete, wrong, skipped or invalid deduction: M21 does not begin or disclose facility. On successful E07 and verified facility mapping, commit same known destination and pinned M21 objective exactly once; resume it after reload, cinematic skip or permitted free roam, without new mandatory wait, trip or rest. No premature live contact/current condition claim; proximity required. Verify no reunion or direct family rescue before M21 and no later Voss boss; preserve independent Claire and Emma agency, Voss restrained alive before reunion, unfinished ORIGIN until Site Zero.",
+        "expected": "Test E07 incomplete, wrong, skipped or invalid deduction: M21 does not begin or disclose facility. On successful E07 and verified facility mapping, commit same known destination and pinned M21 objective exactly once; resume it after reload, cinematic skip or permitted free roam, without new mandatory wait, trip or rest. No premature live contact/current condition claim; proximity required. Verify no reunion or direct family rescue before M21 and no later Voss boss; preserve independent Claire and Emma agency, Voss restrained alive before reunion, unfinished ORIGIN until Site Zero. R46: verify Only completed E07 exposes Helix on the two synchronized maps and advances immediately to Mission 21; no errand, sleep or live contact before proximity. Site Zero remains a separate location. The approved Helix atlas anchor is not surveyed production geometry.",
         "state": "draft"
       },
       "evidence": [],
@@ -16331,7 +16332,8 @@
         "source_reference": "development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications"
       },
       "reconciliation_note_r44": "R44: Recovered existing approval only; all production acceptance draft and blocked; no newly approved identity, coordinates, record or dialogue.",
-      "reconciliation_note_r45": "R44 explicit owner reaffirmation; review development/STORYLINE_RECONCILIATION_R45.md for pending provenance/placement recommendations, no production or candidate approval."
+      "reconciliation_note_r45": "R44 explicit owner reaffirmation; review development/STORYLINE_RECONCILIATION_R45.md for pending provenance/placement recommendations, no production or candidate approval.",
+      "reconciliation_note_r46": "Approved R46 design; physical records, route and production blocked."
     },
     {
       "id": "DS-STORY-FINALE-01",
@@ -16698,8 +16700,8 @@
     {
       "id": "DS-STORY-M14-03",
       "source": "R41 recovered original M14 package approval",
-      "source_clause": "Jack restores the dispatch terminal through an engineering puzzle and authenticates dated records confirming Claire and Emma survived the original transfer; this clue is separate from E05 operational medical transport evidence and E06 captivity video.",
-      "source_reference": "development/STORYLINE_RECONCILIATION_R41.md; 2026-12-22T05:24:37Z assistant M14 proposal; 2026-12-22T05:40:39Z owner package approval and recovery clarification; 2026-12-24T06:50:32Z chronology/home return",
+      "source_clause": "Jack restores the dispatch terminal through an engineering puzzle and authenticates dated records confirming Claire and Emma survived the original transfer; this clue is separate from E05 operational medical transport evidence and E06 captivity video. Secure the large freight diagram with the existing former transportation dispatch facility investigation; after successful escape retain and file during the approved home return. It is distinct from dated survival evidence and does not disclose the family location.",
+      "source_reference": "development/STORYLINE_RECONCILIATION_R46.md; development/STORYLINE_RECONCILIATION_R41.md; 2026-12-22T05:24:37Z assistant M14 proposal; 2026-12-22T05:40:39Z owner package approval and recovery clarification; 2026-12-24T06:50:32Z chronology/home return",
       "mission": 14,
       "classification": "narrative",
       "status": "blocked",
@@ -16707,7 +16709,7 @@
       "actor": "Player / authored campaign",
       "trigger": "Prior source-backed sequence success",
       "preconditions": "Respect source-backed order and known evidence",
-      "behavior": "Jack restores the dispatch terminal through an engineering puzzle and authenticates dated records confirming Claire and Emma survived the original transfer; this clue is separate from E05 operational medical transport evidence and E06 captivity video.",
+      "behavior": "Jack restores the dispatch terminal through an engineering puzzle and authenticates dated records confirming Claire and Emma survived the original transfer; this clue is separate from E05 operational medical transport evidence and E06 captivity video. Secure the large freight diagram with the existing former transportation dispatch facility investigation; after successful escape retain and file during the approved home return. It is distinct from dated survival evidence and does not disclose the family location.",
       "prohibited": "Do not promote proposals, invent unverified evidence, expose undiscovered locations or skip mandated knowledge gates.",
       "edge_cases": "Retry, interrupted playback, optional exploration, checkpoint restore and invalid objective order.",
       "persistence": "Retain committed evidence and progression without duplication; no uncommitted success.",
@@ -16715,10 +16717,10 @@
       "milestone": "campaign production pending",
       "epic": "Story continuity",
       "feature": "DS-STORY-M14-03",
-      "acceptance": "Verify authentication, retry and dated survival only; reject current whereabouts or condition, Voss responsibility, live contact, E05/E06 substitution, immediate family facility or invented physical record details.",
+      "acceptance": "Verify authentication, retry and dated survival only; reject current whereabouts or condition, Voss responsibility, live contact, E05/E06 substitution, immediate family facility or invented physical record details. R46: verify Secure the large freight diagram with the existing former transportation dispatch facility investigation; after successful escape retain and file during the approved home return. It is distinct from dated survival evidence and does not disclose the family location.",
       "assignment": {
         "id": "ENG-DS-STORY-M14-03",
-        "action": "Jack restores the dispatch terminal through an engineering puzzle and authenticates dated records confirming Claire and Emma survived the original transfer; this clue is separate from E05 operational medical transport evidence and E06 captivity video.",
+        "action": "Jack restores the dispatch terminal through an engineering puzzle and authenticates dated records confirming Claire and Emma survived the original transfer; this clue is separate from E05 operational medical transport evidence and E06 captivity video. Secure the large freight diagram with the existing former transportation dispatch facility investigation; after successful escape retain and file during the approved home return. It is distinct from dated survival evidence and does not disclose the family location.",
         "state": "draft",
         "dependencies": [
           "ENG-DS-STORY-M14-02"
@@ -16727,16 +16729,17 @@
       "test": {
         "id": "TEST-DS-STORY-M14-03",
         "method": "planned source-based scenario and negative control; no runtime execution",
-        "expected": "Verify authentication, retry and dated survival only; reject current whereabouts or condition, Voss responsibility, live contact, E05/E06 substitution, immediate family facility or invented physical record details.",
+        "expected": "Verify authentication, retry and dated survival only; reject current whereabouts or condition, Voss responsibility, live contact, E05/E06 substitution, immediate family facility or invented physical record details. R46: verify Secure the large freight diagram with the existing former transportation dispatch facility investigation; after successful escape retain and file during the approved home return. It is distinct from dated survival evidence and does not disclose the family location.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "reconciliation_note_r46": "Approved R46 design; physical records, route and production blocked."
     },
     {
       "id": "DS-STORY-M14-04",
       "source": "R41 recovered original M14 package approval",
-      "source_clause": "Jack escapes to safety, commits the dated survival clue to his journal, retains independently secured progress and returns home after Mission 14; unsecured mission-critical evidence must be reacquired on failed attempts.",
-      "source_reference": "development/STORYLINE_RECONCILIATION_R41.md; 2026-12-22T05:24:37Z assistant M14 proposal; 2026-12-22T05:40:39Z owner package approval and recovery clarification; 2026-12-24T06:50:32Z chronology/home return",
+      "source_clause": "Jack escapes to safety, commits the dated survival clue to his journal, retains independently secured progress and returns home after Mission 14; unsecured mission-critical evidence must be reacquired on failed attempts. File the secured freight diagram at home during the existing successful M14 home return; no new trip.",
+      "source_reference": "development/STORYLINE_RECONCILIATION_R46.md; development/STORYLINE_RECONCILIATION_R41.md; 2026-12-22T05:24:37Z assistant M14 proposal; 2026-12-22T05:40:39Z owner package approval and recovery clarification; 2026-12-24T06:50:32Z chronology/home return",
       "mission": 14,
       "classification": "narrative",
       "status": "blocked",
@@ -16744,7 +16747,7 @@
       "actor": "Player / authored campaign",
       "trigger": "Prior source-backed sequence success",
       "preconditions": "Respect source-backed order and known evidence",
-      "behavior": "Jack escapes to safety, commits the dated survival clue to his journal, retains independently secured progress and returns home after Mission 14; unsecured mission-critical evidence must be reacquired on failed attempts.",
+      "behavior": "Jack escapes to safety, commits the dated survival clue to his journal, retains independently secured progress and returns home after Mission 14; unsecured mission-critical evidence must be reacquired on failed attempts. File the secured freight diagram at home during the existing successful M14 home return; no new trip.",
       "prohibited": "Do not promote proposals, invent unverified evidence, expose undiscovered locations or skip mandated knowledge gates.",
       "edge_cases": "Retry, interrupted playback, optional exploration, checkpoint restore and invalid objective order.",
       "persistence": "Retain committed evidence and progression without duplication; no uncommitted success.",
@@ -16752,10 +16755,10 @@
       "milestone": "campaign production pending",
       "epic": "Story continuity",
       "feature": "DS-STORY-M14-04",
-      "acceptance": "Verify safe escape, one-time journal commit, failed attempt recovery, retained independent resources, skippable viewed cinematics and home transition; reject duplicate or premature clue commitment.",
+      "acceptance": "Verify safe escape, one-time journal commit, failed attempt recovery, retained independent resources, skippable viewed cinematics and home transition; reject duplicate or premature clue commitment. R46: verify File the secured freight diagram at home during the existing successful M14 home return; no new trip.",
       "assignment": {
         "id": "ENG-DS-STORY-M14-04",
-        "action": "Jack escapes to safety, commits the dated survival clue to his journal, retains independently secured progress and returns home after Mission 14; unsecured mission-critical evidence must be reacquired on failed attempts.",
+        "action": "Jack escapes to safety, commits the dated survival clue to his journal, retains independently secured progress and returns home after Mission 14; unsecured mission-critical evidence must be reacquired on failed attempts. File the secured freight diagram at home during the existing successful M14 home return; no new trip.",
         "state": "draft",
         "dependencies": [
           "ENG-DS-STORY-M14-03"
@@ -16764,10 +16767,11 @@
       "test": {
         "id": "TEST-DS-STORY-M14-04",
         "method": "planned source-based scenario and negative control; no runtime execution",
-        "expected": "Verify safe escape, one-time journal commit, failed attempt recovery, retained independent resources, skippable viewed cinematics and home transition; reject duplicate or premature clue commitment.",
+        "expected": "Verify safe escape, one-time journal commit, failed attempt recovery, retained independent resources, skippable viewed cinematics and home transition; reject duplicate or premature clue commitment. R46: verify File the secured freight diagram at home during the existing successful M14 home return; no new trip.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "reconciliation_note_r46": "Approved R46 design; physical records, route and production blocked."
     }
   ],
   "approved_decisions": [
@@ -16999,6 +17003,48 @@
         "DS-STORY-M20-05",
         "DS-STORY-M21-01"
       ]
+    },
+    {
+      "id": "DEC-HELIX-EVIDENCE-20270102-R46",
+      "decision": "Helix sole laboratory/research facility at approved Lab atlas position; old duplicate retired; Site Zero distinct; coherent R45 evidence integration as corrected.",
+      "approval_evidence": "Helix is the name of the only lab / research facility.  Site zero is a completely different location.  I am fine with the lab location recommendation. Owner conditional approval if coherent and conflict-free.",
+      "master_location": "development/MASTER_DESIGN_V4_SUPPLEMENT.md — R46",
+      "mission_scene_links": [
+        "R46-P01",
+        "R46-P02",
+        "R46-P03",
+        "R46-P04",
+        "R46-P05",
+        "R46-P06",
+        "R46-P07"
+      ],
+      "requirement_ids": [
+        "DS-STORY-M14-03",
+        "DS-STORY-M14-04",
+        "DS-STORY-M20-05",
+        "DS-STORY-M21-01"
+      ],
+      "affected_artifacts": [
+        "master",
+        "mission continuity",
+        "requirements",
+        "engineering and tests",
+        "asset/prop and dialogue direction",
+        "atlas and Jack’s map",
+        "storyboard",
+        "Command Center"
+      ],
+      "artifact_links": [
+        "development/STORYLINE_RECONCILIATION_R46.md",
+        "development/ashford_geography.json",
+        "development/mission_continuity.json"
+      ],
+      "contradictions": [
+        "Historic provisional Lab and Helix Campus duplicate superseded; Fort index not a second lab."
+      ],
+      "verification": "Design consistency; production not verified",
+      "implementation": "unverified",
+      "tests": "development/validate_storyline_r46.py"
     }
   ]
 }

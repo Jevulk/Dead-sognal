@@ -402,5 +402,18 @@
       "unique match against verified shared geography",
       "production appearance/contact/acting"
     ]
+  },
+  "m20R46HelixEvidence": {
+    "reference": "development/STORYLINE_RECONCILIATION_R46.md",
+    "noNewApprovedAsset": true,
+    "approvedDesignDirection": [
+      "one Helix lab",
+      "single active anchor",
+      "separate Site Zero",
+      "prepositioned freight and utility originals",
+      "fixed loading-bay mark in E06"
+    ],
+    "exactPhysicalMark": null,
+    "productionArtVerified": false
   }
 }

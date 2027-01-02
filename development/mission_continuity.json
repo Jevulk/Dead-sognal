@@ -1800,6 +1800,14 @@
         "status": "working source linked; not verified for production",
         "approvalBoundaryR40": "Existing review-only objective chain and draft Refuge marker are preserved for traceability, not final location, sequence or objective approval. No production marker may be released from this proposal.",
         "approvalBoundaryR41": "Recovered narrative package, not executable objective approval; preserve existing review-only M14-O01..03, no production pin or route."
+      },
+      "evidenceIntegrationR46": {
+        "id": "R46-P01",
+        "mission": 14,
+        "item": "Full freight diagram",
+        "approvedScope": "Secure the large freight diagram with the existing former transportation dispatch facility investigation; after successful escape retain and file during the approved home return. It is distinct from dated survival evidence and does not disclose the family location.",
+        "newMandatoryTravel": false,
+        "exactPhysicalRecord": null
       }
     },
     {
@@ -1995,6 +2003,14 @@
         "exit": "M16-O03",
         "source": "development/objectives/campaign.json",
         "status": "working source linked; not verified for production"
+      },
+      "evidenceIntegrationR46": {
+        "id": "R46-P02",
+        "mission": 16,
+        "item": "Corroboration only",
+        "approvedScope": "If useful, an administrative index of medical, transport and operational sites accompanies the existing six military recordings. Helix is the sole lab/research facility; no second research installation, required fourth puzzle clue, or early address.",
+        "newMandatoryTravel": false,
+        "exactPhysicalRecord": null
       }
     },
     {
@@ -2092,6 +2108,14 @@
         "exit": "M17-O03",
         "source": "development/objectives/campaign.json",
         "status": "working source linked; not verified for production"
+      },
+      "evidenceIntegrationR46": {
+        "id": "R46-P03",
+        "mission": 17,
+        "item": "Identifier distinction",
+        "approvedScope": "During existing Ethan contact distinguish rotating transport identifiers from fixed architectural markings; do not disclose the recording, exact marking or Helix address.",
+        "newMandatoryTravel": false,
+        "exactPhysicalRecord": null
       }
     },
     {
@@ -2231,6 +2255,14 @@
         "exit": "M18-O05",
         "source": "development/objectives/campaign.json",
         "status": "working source linked; not verified for production"
+      },
+      "evidenceIntegrationR46": {
+        "id": "R46-P04",
+        "mission": 18,
+        "item": "Regional utility survey",
+        "approvedScope": "Establish the large original regional utility survey during existing medical/infrastructure work or home-return transition. Keep it at home before M19; exact source and transfer staging remain open.",
+        "newMandatoryTravel": false,
+        "exactPhysicalRecord": null
       }
     },
     {
@@ -2458,6 +2490,14 @@
           "status": "isolated tested; actual arrival pending",
           "evidence": "development/objectives/m20-entry-evidence.json"
         }
+      },
+      "evidenceIntegrationR46": {
+        "id": "R46-P05",
+        "mission": 19,
+        "item": "Immediate Refuge handoff",
+        "approvedScope": "Retain Hawthorne Dam and immediate Refuge return; E05 is operational medical transport evidence only. No extra home visit, E06 or address.",
+        "newMandatoryTravel": false,
+        "exactPhysicalRecord": null
       }
     }
   ],
@@ -3315,7 +3355,9 @@
           "mandatoryCrossingCount": null
         }
       ]
-    }
+    },
+    "facilityResolutionRevision": "29b82ee0adf2861b95b26fef9aeba7c3edc0cb78e2c6ad41af7bbfb543284c0b",
+    "facilityResolutionPolicy": "R46 active semantic designation supersedes legacy duplicate label; raw art and pins historical. Production marker only after E07 and physical approach validation."
   },
   "storylineReconciliationR37": {
     "status": "R37 ledger corrected by R38; recorded source-backed reconciliation; production and gate closure pending",
@@ -3554,7 +3596,14 @@
         "exactOriginalAcquisitionScenes": null,
         "exactFacilityIdentity": null,
         "exactFacilityCoordinates": null,
-        "reviewReference": "m20EvidenceDeductionR44"
+        "reviewReference": "m20EvidenceDeductionR44",
+        "canonicalFacility": "Helix",
+        "approvedAtlasAnchor": "Lab",
+        "approvedAtlasPosition": [
+          658,
+          177
+        ],
+        "facilityResolutionReference": "development/STORYLINE_RECONCILIATION_R46.md"
       }
     ],
     "continuation": [
@@ -4466,7 +4515,8 @@
       "Exact final lines/voice, art authenticity, hand contact/acting, camera, difficulty hints and human playtest",
       "Production event producers, save integration and M21 playable handoff; existing isolated prototype is not campaign acceptance"
     ],
-    "ownerReaffirmation": "2027-01-02 owner “Lock it in and proceed” in direct response to R44 evidence-wall and immediate M21 handoff reconciliation. Reaffirms existing B127/R34/R35 and R44 scope only, not the R45 candidates or facility identity."
+    "ownerReaffirmation": "2027-01-02 owner “Lock it in and proceed” in direct response to R44 evidence-wall and immediate M21 handoff reconciliation. Reaffirms existing B127/R34/R35 and R44 scope only, not the R45 candidates or facility identity.",
+    "facilityDesignationSupersededBy": "development/STORYLINE_RECONCILIATION_R46.md"
   },
   "m20EvidenceProvenanceR45": {
     "reference": "development/STORYLINE_RECONCILIATION_R45.md",
@@ -4614,6 +4664,78 @@
       "noLiveContactBeforeProximity": true,
       "productionApproved": false
     },
-    "approvalNeeded": "Single coherent evidence-provenance and existing Lab designation package; exact asset, road calibration/route, final marking and production remain subject to verification."
+    "approvalNeeded": "Single coherent evidence-provenance and existing Lab designation package; exact asset, road calibration/route, final marking and production remain subject to verification.",
+    "facilityDesignationSupersededBy": "development/STORYLINE_RECONCILIATION_R46.md"
+  },
+  "m20HelixResolutionR46": {
+    "reference": "development/STORYLINE_RECONCILIATION_R46.md",
+    "decisionId": "DEC-HELIX-EVIDENCE-20270102-R46",
+    "ownerQuote": "Helix is the name of the only lab / research facility.  Site zero is a completely different location.  I am fine with the lab location recommendation.",
+    "approvalScope": "Owner conditioned package approval on no conflicts; M16 wording reconciled to sole Helix; no final prop, physical road or production approval",
+    "reviewIdsAreNotObjectiveIds": true,
+    "facilityResolutionRevision": "29b82ee0adf2861b95b26fef9aeba7c3edc0cb78e2c6ad41af7bbfb543284c0b",
+    "approvedBeats": [
+      {
+        "id": "R46-P01",
+        "mission": 14,
+        "item": "Full freight diagram",
+        "approvedScope": "Secure the large freight diagram with the existing former transportation dispatch facility investigation; after successful escape retain and file during the approved home return. It is distinct from dated survival evidence and does not disclose the family location.",
+        "newMandatoryTravel": false,
+        "exactPhysicalRecord": null
+      },
+      {
+        "id": "R46-P02",
+        "mission": 16,
+        "item": "Corroboration only",
+        "approvedScope": "If useful, an administrative index of medical, transport and operational sites accompanies the existing six military recordings. Helix is the sole lab/research facility; no second research installation, required fourth puzzle clue, or early address.",
+        "newMandatoryTravel": false,
+        "exactPhysicalRecord": null
+      },
+      {
+        "id": "R46-P03",
+        "mission": 17,
+        "item": "Identifier distinction",
+        "approvedScope": "During existing Ethan contact distinguish rotating transport identifiers from fixed architectural markings; do not disclose the recording, exact marking or Helix address.",
+        "newMandatoryTravel": false,
+        "exactPhysicalRecord": null
+      },
+      {
+        "id": "R46-P04",
+        "mission": 18,
+        "item": "Regional utility survey",
+        "approvedScope": "Establish the large original regional utility survey during existing medical/infrastructure work or home-return transition. Keep it at home before M19; exact source and transfer staging remain open.",
+        "newMandatoryTravel": false,
+        "exactPhysicalRecord": null
+      },
+      {
+        "id": "R46-P05",
+        "mission": 19,
+        "item": "Immediate Refuge handoff",
+        "approvedScope": "Retain Hawthorne Dam and immediate Refuge return; E05 is operational medical transport evidence only. No extra home visit, E06 or address.",
+        "newMandatoryTravel": false,
+        "exactPhysicalRecord": null
+      },
+      {
+        "id": "R46-P06",
+        "mission": 20,
+        "item": "Distinct recording and physical deduction",
+        "approvedScope": "E06 is Claire’s separate recording viewed automatically after the machine ambush. Use a non-unique fixed loading-bay marking, match the earlier freight diagram, align with the utility survey and trace the unique service branch. Exact mark and prop art remain open.",
+        "newMandatoryTravel": false,
+        "exactPhysicalRecord": null
+      },
+      {
+        "id": "R46-P07",
+        "mission": 21,
+        "item": "Bring Them Home",
+        "approvedScope": "Only completed E07 exposes Helix on the two synchronized maps and advances immediately to Mission 21; no errand, sleep or live contact before proximity. Site Zero remains a separate location.",
+        "newMandatoryTravel": false,
+        "exactPhysicalRecord": null
+      }
+    ],
+    "exactMark": null,
+    "exactFreightRecord": null,
+    "exactUtilityRecord": null,
+    "productionApproved": false,
+    "reviewStatus": "approved canon; draft production contracts; physical and release gates open"
   }
 }

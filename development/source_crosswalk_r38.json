@@ -1,7 +1,7 @@
 {
-  "revision": "R45",
-  "masterBlob": "fdfea929beb32d087eef1ed5c947b66545c0d8b2",
-  "registryBlob": "80e1d2797d04951c75b267f2d00c401983990e1f",
+  "revision": "R46",
+  "masterBlob": "6f44013c86d29c68ff45b503fda57dff2f8e94c2",
+  "registryBlob": "811399610687f4b7192f4cfbb79db65ac30fc584",
   "scope": "Every current source clause; not historical source approval or gameplay acceptance",
   "summary": {
     "inventory": 616,
@@ -8482,8 +8482,8 @@
       "anchors": [
         {
           "path": "mission_continuity.json",
-          "start": 1923,
-          "end": 1923,
+          "start": 1931,
+          "end": 1931,
           "sha256": "d67a246f43999d8df5e48c9cd2b86f4d7380ad0544c3d642db9913a2a2d2a8e1"
         }
       ],
@@ -8500,8 +8500,8 @@
       "anchors": [
         {
           "path": "mission_continuity.json",
-          "start": 2047,
-          "end": 2047,
+          "start": 2063,
+          "end": 2063,
           "sha256": "7dc00e18c10cfb2311d2fee3fb639cdc5093061bd42e0d3555fadfc2224b20f5"
         }
       ],
@@ -8518,8 +8518,8 @@
       "anchors": [
         {
           "path": "mission_continuity.json",
-          "start": 2117,
-          "end": 2117,
+          "start": 2141,
+          "end": 2141,
           "sha256": "c313aa9d32c4dc3d78fe7b8e61c5eb196ec74665abcd0550fc6277179f7d86b1"
         }
       ],
@@ -8750,29 +8750,29 @@
     },
     {
       "id": "DS-STORY-M20-05",
-      "sourceClauseSha256": "c2abb51828ec89f707e83924d6d28a2175de831ca8cd23698c868b81d9d68316",
+      "sourceClauseSha256": "ec62e2ddf2f8347d3ba169c6cdcd7afd0a24f3dea378085af2ce52ec40757f95",
       "approvalStatus": "Source mapping only; individual approval/production acceptance not promoted",
       "method": "literal_master",
       "anchors": [
         {
           "path": "MASTER_DESIGN_V4_SUPPLEMENT.md",
-          "start": 1074,
-          "end": 1074,
-          "sha256": "c2abb51828ec89f707e83924d6d28a2175de831ca8cd23698c868b81d9d68316"
+          "start": 1107,
+          "end": 1107,
+          "sha256": "ec62e2ddf2f8347d3ba169c6cdcd7afd0a24f3dea378085af2ce52ec40757f95"
         }
       ]
     },
     {
       "id": "DS-STORY-M21-01",
-      "sourceClauseSha256": "3f2cbe2c2da1a2fca1075c6a4c61f1485ae7ae36a07c2529602066c10ecf50e6",
+      "sourceClauseSha256": "e0a76626d8e3fa3e781b2090486541babe23e5172c55351be19ad295d566cbcf",
       "approvalStatus": "Source mapping only; individual approval/production acceptance not promoted",
       "method": "literal_master",
       "anchors": [
         {
           "path": "MASTER_DESIGN_V4_SUPPLEMENT.md",
-          "start": 1078,
-          "end": 1078,
-          "sha256": "3f2cbe2c2da1a2fca1075c6a4c61f1485ae7ae36a07c2529602066c10ecf50e6"
+          "start": 1109,
+          "end": 1109,
+          "sha256": "e0a76626d8e3fa3e781b2090486541babe23e5172c55351be19ad295d566cbcf"
         }
       ]
     },
@@ -8918,29 +8918,29 @@
     },
     {
       "id": "DS-STORY-M14-03",
-      "sourceClauseSha256": "6db4a5467f321f16ad662fdaf4e03b47d32a50a3a33a37574caf4d6d4608f844",
+      "sourceClauseSha256": "044c80349774e64f71a9daa08d0d5a5711558675c2a71aafda93cac572b1d43d",
       "approvalStatus": "Source mapping only; individual approval/production acceptance not promoted",
       "method": "literal_master",
       "anchors": [
         {
           "path": "MASTER_DESIGN_V4_SUPPLEMENT.md",
-          "start": 1020,
-          "end": 1020,
-          "sha256": "6db4a5467f321f16ad662fdaf4e03b47d32a50a3a33a37574caf4d6d4608f844"
+          "start": 1103,
+          "end": 1103,
+          "sha256": "044c80349774e64f71a9daa08d0d5a5711558675c2a71aafda93cac572b1d43d"
         }
       ]
     },
     {
       "id": "DS-STORY-M14-04",
-      "sourceClauseSha256": "4342d06360b7766bbf34f209b5be1a303571c4a8dce5fca22a1951e06890e278",
+      "sourceClauseSha256": "917897885603fcc47d97708a810620aaf86268a792e1073723f1afa6a6073bbe",
       "approvalStatus": "Source mapping only; individual approval/production acceptance not promoted",
       "method": "literal_master",
       "anchors": [
         {
           "path": "MASTER_DESIGN_V4_SUPPLEMENT.md",
-          "start": 1025,
-          "end": 1025,
-          "sha256": "4342d06360b7766bbf34f209b5be1a303571c4a8dce5fca22a1951e06890e278"
+          "start": 1105,
+          "end": 1105,
+          "sha256": "917897885603fcc47d97708a810620aaf86268a792e1073723f1afa6a6073bbe"
         }
       ]
     }

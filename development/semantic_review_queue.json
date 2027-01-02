@@ -1,5 +1,5 @@
 {
-  "registryBlob": "80e1d2797d04951c75b267f2d00c401983990e1f",
+  "registryBlob": "811399610687f4b7192f4cfbb79db65ac30fc584",
   "scope": "612 current inventory rows (598 original, 8 R38 and 6 R39 existing narrative acceptance clauses); source mappings reviewed, individual scene/provenance and engineering acceptance remain open.",
   "policy": "Triage only; no semantic approval or engineering readiness inferred. Existing approval contradictions and omissions block creative closure; future decomposition does not.",
   "items": [
@@ -5752,7 +5752,8 @@
       "canonDisposition": "correction_committed_pending_verification",
       "engineeringDisposition": "blocked_pending_specification",
       "reviewNote": "R44 B127/R34/R35 source outcome reconciled, exact records/geography and production acceptance blocked.",
-      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R44.md; B127; R34/R35; R43; development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications"
+      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R44.md; B127; R34/R35; R43; development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications",
+      "reconciliationNoteR46": "R46 approved design scope; production blocked."
     },
     {
       "id": "DS-STORY-M21-01",
@@ -5762,7 +5763,8 @@
       "canonDisposition": "correction_committed_pending_verification",
       "engineeringDisposition": "blocked_pending_specification",
       "reviewNote": "R44 B127/R34/R35 source outcome reconciled, exact records/geography and production acceptance blocked.",
-      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R44.md; B127; R34/R35; R43; development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications"
+      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R44.md; B127; R34/R35; R43; development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications",
+      "reconciliationNoteR46": "R46 approved design scope; production blocked."
     },
     {
       "id": "DS-STORY-FINALE-01",
@@ -5872,7 +5874,8 @@
       "canonDisposition": "correction_committed_pending_verification",
       "engineeringDisposition": "blocked_pending_specification",
       "reviewNote": "Recovered package scope; no production approval.",
-      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R41.md; 2026-12-22T05:24:37Z assistant M14 proposal; 2026-12-22T05:40:39Z owner package approval and recovery clarification; 2026-12-24T06:50:32Z chronology/home return"
+      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R41.md; 2026-12-22T05:24:37Z assistant M14 proposal; 2026-12-22T05:40:39Z owner package approval and recovery clarification; 2026-12-24T06:50:32Z chronology/home return",
+      "reconciliationNoteR46": "R46 approved design scope; production blocked."
     },
     {
       "id": "DS-STORY-M14-04",
@@ -5882,7 +5885,8 @@
       "canonDisposition": "correction_committed_pending_verification",
       "engineeringDisposition": "blocked_pending_specification",
       "reviewNote": "Recovered package scope; no production approval.",
-      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R41.md; 2026-12-22T05:24:37Z assistant M14 proposal; 2026-12-22T05:40:39Z owner package approval and recovery clarification; 2026-12-24T06:50:32Z chronology/home return"
+      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R41.md; 2026-12-22T05:24:37Z assistant M14 proposal; 2026-12-22T05:40:39Z owner package approval and recovery clarification; 2026-12-24T06:50:32Z chronology/home return",
+      "reconciliationNoteR46": "R46 approved design scope; production blocked."
     }
   ],
   "initialCriticalReview": {
@@ -5923,5 +5927,16 @@
     ],
     "inventory": 616,
     "status": "R44 explicit owner reaffirmation; R45 source review, proposed provenance and facility designation not approved"
+  },
+  "sourceCrosswalkR46": {
+    "reference": "development/STORYLINE_RECONCILIATION_R46.md",
+    "requirements": [
+      "DS-STORY-M14-03",
+      "DS-STORY-M14-04",
+      "DS-STORY-M20-05",
+      "DS-STORY-M21-01"
+    ],
+    "inventory": 616,
+    "status": "Approved design scope; production blocked"
   }
 }
