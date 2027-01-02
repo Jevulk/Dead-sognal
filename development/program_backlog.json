@@ -5545,11 +5545,11 @@
       "requires": [],
       "requirement": "DS-STORY-M20-05",
       "test_id": "TEST-DS-STORY-M20-05",
-      "source": "development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications",
+      "source": "development/STORYLINE_RECONCILIATION_R44.md; B127; R34/R35; R43; development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications",
       "code_target": "Production campaign not implemented; isolated rehearsal does not prove canon or acceptance",
       "milestone": "campaign production pending",
-      "action": "At the Mercer residence Jack combines the recorded clue with prior freight and utility records on the evidence wall. The successful deduction alone establishes the actionable facility location and immediately initiates M21.",
-      "acceptance": "Failed matches retain puzzle/known map; only full validated deduction reveals the same facility marker in both views; immediate M21 handoff; no artificial wait or premature release."
+      "action": "After the automatic E06 video, reflection and HAVEN assistance, Jack takes the recorded laboratory marking to the Mercer residence. Establish earlier that the large freight diagram and utility survey originals remain at home and that the journal lacks the necessary spatial detail. At the M01-I04 evidence wall, add the clue, retrieve the older originals and give the player physical control: match the marking to the freight diagram, align the road on the utility survey and trace the branch to the sole matching installation. Worn photos and papers use realistic pins or tacks only, with no connecting objects; Jack naturally reflects on fit and rejects incorrect choices. Preserve accessible difficulty, saved placement, credible alternate clue access and supported physical manipulation. Only the full validated deduction establishes an actionable facility location; no new collectible, errand, sleep, time jump or premature marker. The verified discovery and M21 objective advance together on the same geographic model; the provisional Lab anchor is not approved as the production facility.",
+      "acceptance": "Verify earlier establishment and availability of the two large home originals before E06 return; journal alone cannot solve. Test arrival only after E06 playback/skip, reflection and HAVEN assistance; reveal recorded marking but no address or present family condition. Player adds clue, supports paper while detaching/rotating/reinserting with pins/tacks only and traces pinned survey; verify correct marking then road alignment then unique branch; every wrong attempt gives natural Jack self-talk without advancing or revealing the destination. Test Normal/Medium/Difficult accessibility, credible alternate reinspection, interruption/reload saves completed placement only, no lost clue, new obligatory collectible or travel. Verify unique match against approved shared geography; Lab provisional marker never released as production facility merely from rehearsal. Only completed validated E07 commits facility discovery to both maps and immediate M21 once; no extra prompt, sleep, delay, errand or time jump."
     },
     {
       "id": "ENG-DS-STORY-M21-01",
@@ -5560,11 +5560,11 @@
       "requires": [],
       "requirement": "DS-STORY-M21-01",
       "test_id": "TEST-DS-STORY-M21-01",
-      "source": "development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications",
+      "source": "development/STORYLINE_RECONCILIATION_R44.md; B127; R34/R35; R43; development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications",
       "code_target": "Production campaign not implemented; isolated rehearsal does not prove canon or acceptance",
       "milestone": "campaign production pending",
-      "action": "At the facility Jack restrains injured Voss alive, then reunites with Claire and Emma. Claire brings unfinished ORIGIN; compatible Site Zero equipment is necessary to complete it.",
-      "acceptance": "Verify no reunion or direct family rescue before M21 and no later Voss boss; preserve independent Claire and Emma agency; no completed ORIGIN before Site Zero."
+      "action": "Immediately initiate M21 — Bring Them Home when the completed E07 deduction establishes the verified actionable facility location; retain the pinned main objective and same discovered destination in the atlas and Jack’s map without an intervening errand, sleep or time jump. Live contact requires proximity. At the facility Jack restrains injured Voss alive, then reunites with Claire and Emma. Claire brings unfinished ORIGIN; compatible Site Zero equipment is necessary to complete it.",
+      "acceptance": "Test E07 incomplete, wrong, skipped or invalid deduction: M21 does not begin or disclose facility. On successful E07 and verified facility mapping, commit same known destination and pinned M21 objective exactly once; resume it after reload, cinematic skip or permitted free roam, without new mandatory wait, trip or rest. No premature live contact/current condition claim; proximity required. Verify no reunion or direct family rescue before M21 and no later Voss boss; preserve independent Claire and Emma agency, Voss restrained alive before reunion, unfinished ORIGIN until Site Zero."
     },
     {
       "id": "ENG-DS-STORY-FINALE-01",

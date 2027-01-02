@@ -3361,5 +3361,28 @@
       "same atlas/player map geography and artwork; no new location or named character",
       "no new final dialogue, production footage, sponsorship or marketing claim"
     ]
+  },
+  "campaignStorylineReconciliationR44": {
+    "reference": "development/STORYLINE_RECONCILIATION_R44.md",
+    "status": "Source reconciliation only; production and publication closure open",
+    "r43Head": "252fc6d36d69cf430eb51e98f3825f01de720227",
+    "inventory": 616,
+    "requirements": [
+      "DS-STORY-M20-05",
+      "DS-STORY-M21-01"
+    ],
+    "open": [
+      "Exact earlier collection and home-storage beats and fallback accessibility route; no source proof of specific records",
+      "Physical marking, freight diagram, utility survey, unique solution and facility identity/coordinates; reconcile same two map consumers before marker release",
+      "Exact final lines/voice, art authenticity, hand contact/acting, camera, difficulty hints and human playtest",
+      "Production event producers, save integration and M21 playable handoff; existing isolated prototype is not campaign acceptance"
+    ],
+    "unchanged": [
+      "R43 approved independent video and sabotage",
+      "R42 protected outcomes",
+      "Atlas artwork and coordinates; provisional Lab remains planning reference",
+      "97 graph nodes, M20-O01 terminal",
+      "no new dialogue, artwork, marketing, sponsorship or expense"
+    ]
   }
 }

@@ -1,7 +1,7 @@
 {
-  "revision": "R43",
-  "masterBlob": "60de63ccd941c198480a2a596e9010add67eec34",
-  "registryBlob": "cb63d7aad9aa4c9a36b949017071614c41e0e1e4",
+  "revision": "R44",
+  "masterBlob": "45842d5f9c9163c7b1aeb0993cc2af8882ab2f77",
+  "registryBlob": "7eb8b6806f41ae0efcc18258b93a95a54dfe54b6",
   "scope": "Every current source clause; not historical source approval or gameplay acceptance",
   "summary": {
     "inventory": 616,
@@ -8750,29 +8750,29 @@
     },
     {
       "id": "DS-STORY-M20-05",
-      "sourceClauseSha256": "ada6985011b5e200118cc9ed678faf3f0631c93317c7e6aeefc90e9a75c9dd09",
+      "sourceClauseSha256": "c2abb51828ec89f707e83924d6d28a2175de831ca8cd23698c868b81d9d68316",
       "approvalStatus": "Source mapping only; individual approval/production acceptance not promoted",
       "method": "literal_master",
       "anchors": [
         {
           "path": "MASTER_DESIGN_V4_SUPPLEMENT.md",
-          "start": 957,
-          "end": 957,
-          "sha256": "ada6985011b5e200118cc9ed678faf3f0631c93317c7e6aeefc90e9a75c9dd09"
+          "start": 1074,
+          "end": 1074,
+          "sha256": "c2abb51828ec89f707e83924d6d28a2175de831ca8cd23698c868b81d9d68316"
         }
       ]
     },
     {
       "id": "DS-STORY-M21-01",
-      "sourceClauseSha256": "e8d08b94b84d2792134ad2818154bba9621bd519e4282f7a3a347a713648673f",
+      "sourceClauseSha256": "3f2cbe2c2da1a2fca1075c6a4c61f1485ae7ae36a07c2529602066c10ecf50e6",
       "approvalStatus": "Source mapping only; individual approval/production acceptance not promoted",
       "method": "literal_master",
       "anchors": [
         {
           "path": "MASTER_DESIGN_V4_SUPPLEMENT.md",
-          "start": 962,
-          "end": 962,
-          "sha256": "e8d08b94b84d2792134ad2818154bba9621bd519e4282f7a3a347a713648673f"
+          "start": 1078,
+          "end": 1078,
+          "sha256": "3f2cbe2c2da1a2fca1075c6a4c61f1485ae7ae36a07c2529602066c10ecf50e6"
         }
       ]
     },

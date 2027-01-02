@@ -2748,8 +2748,9 @@
       {
         "mission": 20,
         "stage": "home deduction",
-        "knowledge": "Existing freight/utility evidence plus recorded clue uniquely establish actionable facility; immediately begin M21.",
-        "prohibited": "Earlier marker or artificial delay"
+        "knowledge": "Only completed unique deduction establishes actionable facility location; immediate M21; live contact requires proximity.",
+        "prohibited": "No earlier marker, journal-only solution, new mandatory collectible/errand, sleep, time jump, or convenient live call.",
+        "reference": "m20EvidenceDeductionR44"
       },
       {
         "mission": 21,
@@ -3546,10 +3547,14 @@
         "id": "E07",
         "stage": "M20 home",
         "object": "Evidence-wall deduction",
-        "acquisition": "Match recorded clue to earlier freight and utility evidence at Mercer residence",
-        "knowledge": "Only now actionable facility location; immediate M21",
-        "prohibited": "No earlier map marker, calendar wait, or convenient live call",
-        "source": "B127; R34/R35; M19_M20_TRANSITION_LOCK.md"
+        "acquisition": "At Mercer residence after E06, reflection and HAVEN assistance, add the recorded laboratory marking; use earlier large freight diagram and utility survey already stored at home. Physically match marking, align the road and trace the branch to the sole matching installation.",
+        "knowledge": "Only completed unique deduction establishes actionable facility location; immediate M21; live contact requires proximity.",
+        "prohibited": "No earlier marker, journal-only solution, new mandatory collectible/errand, sleep, time jump, or convenient live call.",
+        "source": "B127 (Story Lock v1.29, directly verified); R34/R35; R43; development/STORYLINE_RECONCILIATION_R44.md",
+        "exactOriginalAcquisitionScenes": null,
+        "exactFacilityIdentity": null,
+        "exactFacilityCoordinates": null,
+        "reviewReference": "m20EvidenceDeductionR44"
       }
     ],
     "continuation": [
@@ -3596,9 +3601,9 @@
       {
         "id": "wall",
         "order": 6,
-        "outcome": "At Mercer residence physically match video clue to existing freight and utility evidence",
+        "outcome": "At Mercer residence after E06, reflection and HAVEN assistance, add the recorded laboratory marking; use earlier large freight diagram and utility survey already stored at home. Physically match marking, align the road and trace the branch to the sole matching installation.",
         "evidence": "E07",
-        "guard": "Only successful deduction creates actionable facility location",
+        "guard": "Only successful deduction creates actionable facility location; prior home originals and accessible alternate reinspection required; journal insufficient; no new mandatory errand or premature marker.",
         "implementation": "source-backed narrative review; production specification and acceptance pending"
       },
       {
@@ -3606,7 +3611,7 @@
         "order": 7,
         "outcome": "Immediately begin M21; reach facility, restrain injured Voss alive, reunite with Claire and Emma",
         "evidence": null,
-        "guard": "No calendar delay or prior reunion",
+        "guard": "No calendar delay or prior reunion; E07 and verified facility discovery commit together with the immediate M21 objective; live contact only at proximity.",
         "implementation": "source-backed narrative review; production specification and acceptance pending"
       },
       {
@@ -4347,5 +4352,119 @@
       "Full campaign objectives, checkpoint integration, human playtest and production/device acceptance"
     ],
     "productionApproved": false
+  },
+  "m20EvidenceDeductionR44": {
+    "reference": "development/STORYLINE_RECONCILIATION_R44.md",
+    "status": "Recovered approved B127/R34/R35 outcomes and reconciled production acceptance; exact provenance/geography blocked",
+    "sources": [
+      "Story Lock v1.29 B127 (DEAD-SIGNAL-Story-Lock-v1.29.md, lines 15–20, directly verified 2027-01-02)",
+      "development/M20_EVIDENCE_WALL_R34.md",
+      "development/M20_EVIDENCE_WALL_MOTION_R35.md",
+      "development/STORYLINE_RECONCILIATION_R43.md",
+      "development/ashford_geography.json"
+    ],
+    "approvalScope": "Existing approvals only; no new creative decision or final objective wording inferred",
+    "reviewIdsAreNotObjectiveIds": true,
+    "productionApproved": false,
+    "inputs": {
+      "newEvidence": "E06 recorded laboratory marking",
+      "freightOriginal": "large freight diagram already at Mercer residence",
+      "utilityOriginal": "large utility survey already at Mercer residence",
+      "journalHasNecessarySpatialDetail": false,
+      "priorEstablishmentRequired": true,
+      "exactPriorAcquisitionScenes": null,
+      "exactPhysicalLaboratoryMarking": null,
+      "exactFreightDocument": null,
+      "exactUtilityDocument": null,
+      "credibleAlternateClueAccess": true,
+      "newMandatoryCollectible": false
+    },
+    "interaction": {
+      "location": "M01-I04 kitchen-facing mudroom partition",
+      "wornPhotos": true,
+      "pinsOrTacksOnly": true,
+      "connectingObjects": false,
+      "physicalJigsaw": true,
+      "supportedDetachRotateReinsert": true,
+      "tracePinnedPaper": true,
+      "wrongChoiceSelfTalk": "No, I don’t think that’s right.",
+      "otherFinalDialogue": null,
+      "accessibleDifficulty": true,
+      "savePlacement": true,
+      "incompleteContactCommits": false,
+      "reinspection": true
+    },
+    "discovery": {
+      "uniqueMatchRequired": true,
+      "facilityIdentity": null,
+      "facilityCoordinates": null,
+      "planningAnchor": "Lab • provisional",
+      "planningAnchorIsProductionFacility": false,
+      "helixCampusIsProductionFacility": null,
+      "sameGeographyBothMaps": true,
+      "prematureMarker": false,
+      "productionMarkerReleaseBlocked": true,
+      "noAtlasArtOrCoordinateChange": true
+    },
+    "handoff": {
+      "atomicE07DiscoveryAndM21Objective": true,
+      "immediate": true,
+      "requiredErrand": false,
+      "sleepOrTimeJump": false,
+      "liveContactBeforeProximity": false,
+      "currentFamilyConditionConfirmed": false,
+      "sameObjectiveAfterReload": true,
+      "cinematicSkipPreservesClue": true
+    },
+    "reviewBeats": [
+      {
+        "reviewId": "R44-W01",
+        "workingObjective": "Return to the Mercer residence",
+        "precondition": "E06 safely acquired; playback and reflection complete; Breaker clears exit and Responder assists",
+        "success": "Reach existing home before physical deduction",
+        "knowledgeGuard": "E06 dated laboratory marking only"
+      },
+      {
+        "reviewId": "R44-W02",
+        "workingObjective": "Inspect the evidence wall",
+        "precondition": "At home; E06 and prepositioned large freight diagram and utility survey available",
+        "success": "Add new clue, retrieve older physical originals; hand control to player",
+        "knowledgeGuard": "No new collectible, no journal-only solution"
+      },
+      {
+        "reviewId": "R44-W03",
+        "workingObjective": "Match the laboratory marking",
+        "precondition": "Physical originals available",
+        "success": "Correct marking match on freight diagram",
+        "knowledgeGuard": "Wrong match retains stage; natural self-talk"
+      },
+      {
+        "reviewId": "R44-W04",
+        "workingObjective": "Align the freight route and utility survey",
+        "precondition": "Correct marking match",
+        "success": "Rotate/align road on physical survey",
+        "knowledgeGuard": "Wrong alignment retains prior valid match; no destination"
+      },
+      {
+        "reviewId": "R44-W05",
+        "workingObjective": "Trace the matching service branch",
+        "precondition": "Correct alignment",
+        "success": "Trace branch to sole matching installation; validate unique geographic match",
+        "knowledgeGuard": "Wrong branch never unlocks destination"
+      },
+      {
+        "reviewId": "R44-W06",
+        "workingObjective": "Begin Mission 21 — Bring Them Home",
+        "precondition": "Entire E07 deduction succeeds and production facility identity is verified",
+        "success": "Commit E07 + same discovered destination to both map views + pinned M21 objective in one progression event",
+        "knowledgeGuard": "No sleep, errand, time jump, current family condition or remote contact"
+      }
+    ],
+    "open": [
+      "Exact earlier collection and home-storage beats and fallback accessibility route; no source proof of specific records",
+      "Physical marking, freight diagram, utility survey, unique solution and facility identity/coordinates; reconcile same two map consumers before marker release",
+      "Exact final lines/voice, art authenticity, hand contact/acting, camera, difficulty hints and human playtest",
+      "Production event producers, save integration and M21 playable handoff; existing isolated prototype is not campaign acceptance"
+    ]
   }
 }

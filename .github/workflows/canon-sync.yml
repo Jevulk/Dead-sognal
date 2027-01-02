@@ -44,3 +44,5 @@ jobs:
         run: python development/validate_storyline_r42.py
       - name: Validate R43 owner-approved custody and causal lock
         run: python development/validate_storyline_r43.py
+      - name: Validate R44 evidence-wall deduction and rescue handoff
+        run: python development/validate_storyline_r44.py

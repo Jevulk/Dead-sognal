@@ -364,5 +364,27 @@
     ],
     "noNewApprovedAsset": true,
     "marketing": "Keep twist spoilers private; existing approved non-spoiler marketing and separate sponsorship untouched."
+  },
+  "m20R44EvidenceWall": {
+    "reference": "development/STORYLINE_RECONCILIATION_R44.md",
+    "status": "Existing approved visual/interaction direction recaptured; actual props, exact identities and production validation pending",
+    "requirements": [
+      "DS-STORY-M20-05",
+      "DS-STORY-M21-01"
+    ],
+    "location": "M01-I04",
+    "referenceArt": "development/m20-entry/art/evidence-wall-reference.webp (illustrative only)",
+    "noNewApprovedAsset": true,
+    "required": [
+      "Weathered paper/photos, realistic metallic pins or tacks only, no string or connectors",
+      "Authentic freight and utility originals and laboratory marking; source/uniqueness unverified",
+      "Support paper, detach, rotate, compare, reseat and pin; trace pinned survey; natural self-talk and accessible captions"
+    ],
+    "pending": [
+      "Exact earlier collection and home-storage beats and fallback accessibility route; no source proof of specific records",
+      "Physical marking, freight diagram, utility survey, unique solution and facility identity/coordinates; reconcile same two map consumers before marker release",
+      "Exact final lines/voice, art authenticity, hand contact/acting, camera, difficulty hints and human playtest",
+      "Production event producers, save integration and M21 playable handoff; existing isolated prototype is not campaign acceptance"
+    ]
   }
 }

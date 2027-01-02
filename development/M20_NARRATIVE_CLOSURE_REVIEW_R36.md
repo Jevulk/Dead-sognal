@@ -76,3 +76,8 @@ The R31 approval exchange and original B87/B94 were reread/recovered. E05 transp
 ## R43 controlling narrative amendment
 
 R43 new explicit owner approval supersedes earlier open narrative concealment, delivery chain and causal mechanism holds: independent archive/copy supply-network route and patient-protection safeguard’s conflicting instructions. Do not keep asking for these approved elements. Actual handoff details, equipment, exact timing, later explanation, production acceptance and facility placement remain open. See development/STORYLINE_RECONCILIATION_R43.md.
+
+
+## R44 controlling evidence-wall acceptance
+
+B127 directly verifies that the large originals remain at home, journal lacks spatial detail, marking-to-freight, road-to-survey and unique branch deduction occur physically; accessible difficulty, saved placement and credible alternate clue access are mandatory. No new collectible, sleep, time jump or errand; immediate M21, contact at proximity. Existing provisional Lab pin remains non-production. See development/STORYLINE_RECONCILIATION_R44.md for six source-backed review beats, not executable IDs.

@@ -1,5 +1,5 @@
 {
-  "registryBlob": "cb63d7aad9aa4c9a36b949017071614c41e0e1e4",
+  "registryBlob": "7eb8b6806f41ae0efcc18258b93a95a54dfe54b6",
   "scope": "612 current inventory rows (598 original, 8 R38 and 6 R39 existing narrative acceptance clauses); source mappings reviewed, individual scene/provenance and engineering acceptance remain open.",
   "policy": "Triage only; no semantic approval or engineering readiness inferred. Existing approval contradictions and omissions block creative closure; future decomposition does not.",
   "items": [
@@ -5751,8 +5751,8 @@
       "reviewLane": "R38 explicit narrative source acceptance",
       "canonDisposition": "correction_committed_pending_verification",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Source-backed approved outcome converted to explicit requirement; source/production verification remains open.",
-      "reviewedAgainst": "development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications"
+      "reviewNote": "R44 B127/R34/R35 source outcome reconciled, exact records/geography and production acceptance blocked.",
+      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R44.md; B127; R34/R35; R43; development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications"
     },
     {
       "id": "DS-STORY-M21-01",
@@ -5761,8 +5761,8 @@
       "reviewLane": "R38 explicit narrative source acceptance",
       "canonDisposition": "correction_committed_pending_verification",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Source-backed approved outcome converted to explicit requirement; source/production verification remains open.",
-      "reviewedAgainst": "development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications"
+      "reviewNote": "R44 B127/R34/R35 source outcome reconciled, exact records/geography and production acceptance blocked.",
+      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R44.md; B127; R34/R35; R43; development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications"
     },
     {
       "id": "DS-STORY-FINALE-01",
@@ -5905,5 +5905,14 @@
   "sourceCrosswalkR43": {
     "inventory": 616,
     "scope": "Explicit owner approval; six existing clauses and draft tests synchronized; production blocked."
+  },
+  "sourceCrosswalkR44": {
+    "reference": "development/STORYLINE_RECONCILIATION_R44.md",
+    "requirements": [
+      "DS-STORY-M20-05",
+      "DS-STORY-M21-01"
+    ],
+    "inventory": 616,
+    "status": "source review, not production acceptance"
   }
 }

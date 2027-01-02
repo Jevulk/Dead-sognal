@@ -112,3 +112,8 @@ Preserve existing approved era-specific references: early intact-world brown can
 ## R43 approved narrative continuity — production assets pending
 
 The owner locked Claire’s routine archive concealment, Emma-assisted independent separate-copy path and safeguard/conflicting-instruction reversal. Review storyboard, character/worker continuity, same machine lineage and terminal failure, prepared interrupted playback and photo/lab clue against development/STORYLINE_RECONCILIATION_R43.md. No new named worker, machine model, exact recording frame, dialogue, art, audio, geographic location or promotional shot approved. Actual assets and rendered performance remain unverified.
+
+
+## R44 — physical evidence-wall production acceptance
+
+B127/R34/R35: existing M01-I04 kitchen-facing mudroom partition, worn paper/photos, metallic pins or tacks only, no connecting objects. Physical freight diagram/utility survey originals must be established at home before E06; exact acquisition, record identity, marking, final asset and source-backed unique facility match remain open. R34 illustrative art and R35 contact proxy are not production proof. See development/STORYLINE_RECONCILIATION_R44.md.

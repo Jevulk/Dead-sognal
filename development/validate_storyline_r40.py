@@ -37,7 +37,7 @@ def validate(root=ROOT):
     g=read('objectives/campaign.json');assert len(g['nodes'])==97
     assert all(x['mode']=='review_only' and x['runtime']=='not_integrated' for x in g['nodes'] if x['id'] in z['M14']['reviewOnlyObjectiveIds'])
     assert next(x for x in g['nodes'] if x['id']=='M20-O01')['next'] is None
-    assert read('source_crosswalk_r38.json')['revision'] in ('R41','R42','R43')
+    assert read('source_crosswalk_r38.json')['revision'] in ('R41','R42','R43','R44')
     assert read('canon_sync_manifest.json')['gate_status']=='open'
     cases=[('video','delivery','unverified carrier recorder'),('ambush','motive','Recover the recording'),('ambush','knownToJackAtPlayback',True),('M14','sceneApproval','unverified start'),('M13M17','sameOfficerSurvivesM13AndReturnsM17',False)]
     for group,k,val in cases:

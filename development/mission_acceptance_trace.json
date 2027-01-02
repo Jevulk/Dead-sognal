@@ -2345,5 +2345,32 @@
     ],
     "objectiveNodesPreserved": 97,
     "scope": "Review beats, not executable objective IDs; exact production placement remains open."
+  },
+  "campaign_storyline_reconciliation_r44": {
+    "reference": "development/STORYLINE_RECONCILIATION_R44.md",
+    "status": "Recovered approved direction, acceptance contracts reconciled; production blocked",
+    "requirements": [
+      "DS-STORY-M20-05",
+      "DS-STORY-M21-01"
+    ],
+    "reviewIds": [
+      "R44-W01",
+      "R44-W02",
+      "R44-W03",
+      "R44-W04",
+      "R44-W05",
+      "R44-W06"
+    ],
+    "evidenceIds": [
+      "E06",
+      "E07"
+    ],
+    "objectiveNodesPreserved": 97,
+    "open": [
+      "Exact earlier collection and home-storage beats and fallback accessibility route; no source proof of specific records",
+      "Physical marking, freight diagram, utility survey, unique solution and facility identity/coordinates; reconcile same two map consumers before marker release",
+      "Exact final lines/voice, art authenticity, hand contact/acting, camera, difficulty hints and human playtest",
+      "Production event producers, save integration and M21 playable handoff; existing isolated prototype is not campaign acceptance"
+    ]
   }
 }
