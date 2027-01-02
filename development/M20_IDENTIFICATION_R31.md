@@ -1,7 +1,7 @@
 # Mission 20 Against All Odds — R31 identification rehearsal
 
 ## Approval and scope
-Owner said Proceed to the R30 recommendation to approve the proposed transport identification and recovery sequence. Lock the direction: compare the permanent vehicle identifier and independent records instead of rotating fleet numbers; establish credible next recovery opportunity; bring transport to existing Refuge rear service yard; prepare its recorded evidence before the approved encounter and automatic postbattle Claire video; home deduction then immediate M21. No new date, timed failure, physical route, facility marker, new character, or final dialogue approved. The example documents, numbers and dialogue below are authored fixture details, not recovered narrative facts or final production approvals.
+Owner said Proceed to the R30 recommendation to approve the proposed transport identification and recovery sequence. Lock the direction: compare the permanent vehicle identifier and independent records instead of rotating fleet numbers; establish credible next recovery opportunity; bring transport to existing Refuge rear service yard; prepare transport evidence and establish playback readiness before the approved encounter and automatic postbattle Claire video; home deduction then immediate M21. No new date, timed failure, physical route, facility marker, new character, or final dialogue approved. The example documents, numbers and dialogue below are authored fixture details, not recovered narrative facts or final production approvals.
 
 ## Scene development and player progression
 - Existing Refuge contact/records setting after R29 arrival. Required main objective: Corroborate the medical transport lead. Review the M19 Refuge report and Ethan's distinction; record the verified gap. Only then open the comparison.
@@ -18,3 +18,7 @@ R29 local travel record gains optional R31 identification subrecord; old records
 Normal 27,562; Medium 27,560; Difficult 27,558 exact generated-script integrated assertions. All twelve pairs uniquely matched; invalid selections, false-match corruption, pre-arrival and pre-review gates, reloading, backwards traversal, R29 migration and explicit reset; M19 checkpoint unchanged, canonical evidence null/false. Mobile spec syntax checked, updated to exercise actual select/verify/reload/backtrack. R30 four GitHub push gates succeeded. R31 latest CI pending at commit. Not final graphics, dialogue, combat, vehicle recovery, complete M20, production world save or site publication.
 
 Reconciliation: preserve existing master, geography, story/atlas chronology, M19 repair/farewell, M7/Eli, prior sources and B78/B87/B92–95/B127. No changes to final artwork, trailer/pitch, marketing or sponsorship because this is a scoped isolated technical fixture. No additional spending. Exact production truth remains blocked pending development and review.
+
+## R42 approval scope clarification
+
+The original Dec 30 contextual exchange records “Proceed” to the identification/recovery direction; it does not lock E06 physical custody, recorder origin, recipient, delivery or cause/trigger. E05 and E06 remain distinct evidence identities. This is clarification of the approval boundary, not a new implementation or owner approval. See development/STORYLINE_RECONCILIATION_R42.md.

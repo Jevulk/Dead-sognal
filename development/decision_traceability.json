@@ -3320,6 +3320,25 @@
         "No automatic promotion of provisional details"
       ],
       "status": "recorded; production and full artifact closure remain pending"
+    },
+    {
+      "id": "R42-M20-CAUSAL-SCOPE",
+      "scope": "Original R30 direction approval and B87/B93–B95/B127; preserve separate evidence and protected defeat restrictions.",
+      "criteria": [
+        "No inference of custody from fixture or ambiguous direction approval",
+        "Exactly two protected defeat contexts; Dominion player-earned",
+        "No false kill/reset, forced failure, premature cause or viewer location",
+        "Physical concealment, delivery, source medium and trigger remain open"
+      ],
+      "status": "source reviewed; existing approvals traced; production blocked",
+      "reference": "development/STORYLINE_RECONCILIATION_R42.md",
+      "requirement_ids": [
+        "DS-STORY-M20-01",
+        "DS-STORY-M20-03",
+        "DS-STORY-M20-04",
+        "DS-STORY-FINALE-01",
+        "DS-STORY-FINALE-02"
+      ]
     }
   ]
 }

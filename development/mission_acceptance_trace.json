@@ -2039,7 +2039,8 @@
       "browser": "updated spec syntax checked; latest browser workflow and physical iPhone pending",
       "generated": "deterministic regenerated page SHA-256 5a58d001554191377e4794a198a0ff0aa9d1c9074d6793b7d46ffad8f381805d"
     },
-    "scope": "At Refuge after verified M19 completion, R29 map arrival, both evidence summaries and gap review. Sample evidence matching with persistent local rehearsal result, working next objective. Production identity, destination, schedule, facility marker and actionable family intelligence remain unchanged. No geography, graph, chronology, art, canonical dialogue, marketing or sponsorship changes."
+    "scope": "At Refuge after verified M19 completion, R29 map arrival, both evidence summaries and gap review. Sample evidence matching with persistent local rehearsal result, working next objective. Production identity, destination, schedule, facility marker and actionable family intelligence remain unchanged. No geography, graph, chronology, art, canonical dialogue, marketing or sponsorship changes.",
+    "clarificationR42": "Recovered contextual approval 2026-12-30 21:10:22Z: Proceed to identification/recovery direction only. Playback readiness and later E06 reveal remain sequential milestones, not approval of a recorder as source, exact E06 custody or named recipient."
   },
   "campaign_m20_recovery_r32": {
     "revision": "R32",
@@ -2057,7 +2058,8 @@
       "generated": "exact generated page SHA-256 d27fb8fd98cf601c8ce7bba6999c0e63fe23eeb96c8b44d456b557cdbf3f16f5",
       "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
     },
-    "scope": "After R31 sample record match; ordered local staged approach, physical plate/seal confirmation, custody, local vehicle approach, parking and connection readiness without opening video. Existing Refuge anchor preserved; no canonical exact pickup, route, times, final dialogue, geographic edits, evidence revelation, combat or final acting. No expenditure."
+    "scope": "After R31 sample record match; ordered local staged approach, physical plate/seal confirmation, custody, local vehicle approach, parking and connection readiness without opening video. Existing Refuge anchor preserved; no canonical exact pickup, route, times, final dialogue, geographic edits, evidence revelation, combat or final acting. No expenditure.",
+    "clarificationR42": "Transport recorder readiness is an inspection fixture only; independent E06 delivery/path, device and exact trigger are not established."
   },
   "campaign_m20_encounter_r33": {
     "revision": "R33",
@@ -2075,7 +2077,8 @@
       "generated": "exact generated page SHA-256 23d69aad6ef0ba4f1758d860e23bd39c332a59bcc14c062bf160665b5ac8dc01",
       "browser": "updated mobile spec syntax checked; new CI and actual iPhone pending"
     },
-    "scope": "After R32 recorder readiness: finite abstract encounter; degradable cover, ordinary opposition and meaningful hindrance; same previously hostile machine reverses, reserved machine defeats and permanent failure; automatic timed text transcript and skip carry clue; reflection before Breaker/Responder; existing Mercer residence destination after completion. No actual video, final machine model, real-time combat, new facility clue, geographic change, final dialogue, scene time or costs."
+    "scope": "After R32 recorder readiness: finite abstract encounter; degradable cover, ordinary opposition and meaningful hindrance; same previously hostile machine reverses, reserved machine defeats and permanent failure; automatic timed text transcript and skip carry clue; reflection before Breaker/Responder; existing Mercer residence destination after completion. No actual video, final machine model, real-time combat, new facility clue, geographic change, final dialogue, scene time or costs.",
+    "clarificationR42": "Same already-hostile attacker, reserved defeats and automatic playback are approved outcomes. Opponent counts, ordinary-opposition threshold, draft words addressed to Jack and exact trigger are not production facts. Motive is stopping Jack’s interference with forced medical procedures."
   },
   "campaign_m20_evidence_wall_r34": {
     "revision": "R34",
@@ -2274,5 +2277,30 @@
       "E05",
       "E06"
     ]
+  },
+  "campaign_storyline_reconciliation_r42": {
+    "reference": "development/STORYLINE_RECONCILIATION_R42.md",
+    "source": "Story Lock v1.24 B87; v1.25 B93–B95; v1.29 B127; Dec 30 2026 R30 investigation approval context (21:04:44Z proposal, 21:10:22Z owner Proceed), Jan 1 2027 owner corrections",
+    "status": "source-verified; production specification and acceptance blocked",
+    "correctedRequirements": [
+      "DS-STORY-M20-01",
+      "DS-STORY-M20-03",
+      "DS-STORY-M20-04",
+      "DS-STORY-FINALE-01",
+      "DS-STORY-FINALE-02"
+    ],
+    "protectedDefeatsPolicy": "B94",
+    "evidenceIds": [
+      "E05",
+      "E06",
+      "E07"
+    ],
+    "open": [
+      "Exact physical concealment of E06",
+      "E06 delivery path, recipient, source medium and physical relationship to E05",
+      "Exact earlier sabotage action and technical reversal trigger",
+      "Actual production yard, display, footage, roster, dialogue and matched later explanation"
+    ],
+    "unchangedObjectiveNodes": 97
   }
 }

@@ -2483,7 +2483,8 @@
       2050,
       2053
     ],
-    "recoveryDateStatus": "historical planning reference, not re-locked; content-driven"
+    "recoveryDateStatus": "historical planning reference, not re-locked; content-driven",
+    "protectedDefeatPolicyR42": "B94: only M20 and final Site Zero defense reserve designated machine defeats; Dominion is earned by Jack; final defense only uses successive finite waves. No required critical health, deliberate failure, false kill or damage reset."
   },
   "transitionPolicy": {
     "approval": "2026-12-24 explicit user approval",
@@ -3571,7 +3572,7 @@
         "order": 3,
         "outcome": "Already-hostile machine malfunctions because of Claire's earlier sabotage; unintentionally it turns against designated remaining machines and fails permanently",
         "evidence": null,
-        "guard": "No deliberate rescue, new allied attacker, or mandatory health trigger; Jack does not yet know Claire's involvement",
+        "guard": "No deliberate rescue, new allied attacker, or mandatory health trigger; Jack does not yet know Claire's involvement; no false kill or visible damage reset, no repair/recruitment/reactivation; same identifiable attacker remains permanently failed on return/reload.",
         "implementation": "source-backed narrative review; production specification and acceptance pending"
       },
       {
@@ -3579,7 +3580,7 @@
         "order": 4,
         "outcome": "Claire's captivity video plays automatically; dated survival and a new lab marking",
         "evidence": "E06",
-        "guard": "No live contact, address or verified physical delivery",
+        "guard": "No live contact, address or verified physical delivery; playback readiness is established during initial work, not evidence of a particular recording source; hostile personnel resolved so listening is safe.",
         "implementation": "source-backed narrative review; production specification and acceptance pending"
       },
       {
@@ -4064,6 +4065,123 @@
       "I'm coming. I promise."
     ],
     "definitiveAscendedRecognitionBeforeM16": false,
+    "productionApproved": false
+  },
+  "m20CausalContinuityR42": {
+    "reference": "development/STORYLINE_RECONCILIATION_R42.md",
+    "status": "source-reviewed; production, physical provenance and trigger blocked",
+    "reviewedSources": [
+      {
+        "name": "DEAD-SIGNAL-Story-Lock-v1.23.md",
+        "libraryId": "libfile_c46b6c88da4081919ebfe75b0f55651e",
+        "sections": [
+          "B76",
+          "B78"
+        ]
+      },
+      {
+        "name": "DEAD-SIGNAL-Story-Lock-v1.24.md",
+        "libraryId": "libfile_5c02f8e5484c8191aaab814dc45d11a5",
+        "sections": [
+          "B85",
+          "B87"
+        ]
+      },
+      {
+        "name": "DEAD-SIGNAL-Story-Lock-v1.25.md",
+        "libraryId": "libfile_df5aa53236e881918f4b1d719f657b6a",
+        "sections": [
+          "B92",
+          "B93",
+          "B94",
+          "B95"
+        ]
+      },
+      {
+        "name": "DEAD-SIGNAL-Story-Lock-v1.29.md",
+        "libraryId": "libfile_8aa74615dfb88191996f5fed81564a4f",
+        "sections": [
+          "B127"
+        ]
+      },
+      {
+        "name": "DEAD-SIGNAL-Next-Review-v1.25.md",
+        "libraryId": "libfile_7854bcfe36288191bb514291ae88befe",
+        "sections": [
+          "2 (proposal)"
+        ]
+      }
+    ],
+    "approvalScope": {
+      "proposalTimestamp": "2026-12-30T21:04:44Z",
+      "ownerTimestamp": "2026-12-30T21:10:22Z",
+      "ownerResponse": "Proceed",
+      "contextualRecoveryNotFullTranscript": true,
+      "approvedDirection": "Medical transport identification against independent records, credible recovery opportunity and transport investigation; preparation for playback and later automatic separate video remain ordered milestones.",
+      "notApproved": [
+        "E06 stored in vehicle recorder",
+        "E06 specifically addressed to Jack or helper",
+        "Emma or any helper delivers the recording via a particular device",
+        "recorder retrieval or destruction as attack motive",
+        "exact physical sabotage trigger",
+        "R32–R35 fixture as canonical production"
+      ]
+    },
+    "evidence": {
+      "transport": "E05",
+      "video": "E06",
+      "physicalRelationship": null,
+      "concealment": null,
+      "recipient": null,
+      "delivery": null,
+      "sourceMedium": null,
+      "playbackReadinessBeforeBattle": true,
+      "playbackAfterPermanentFailure": true,
+      "display": "nearby terminal/screen",
+      "secondRepair": false,
+      "personnelResolvedBeforeListening": true,
+      "noCurrentLocationBeforeWall": true
+    },
+    "reversal": {
+      "cause": "Claire’s earlier unknowing sabotage",
+      "sameIdentifiableAlreadyHostileUnit": true,
+      "motive": "Stop Jack interfering with forced medical procedures",
+      "exactEarlierSabotageAction": null,
+      "technicalTrigger": null,
+      "jackKnowsCauseAtPlayback": false,
+      "laterMatchingEvidence": true,
+      "permanentOnReturnAndReload": true,
+      "noRepairRecruitReactivate": true,
+      "forceLowHealthOrFailure": false
+    },
+    "protectedDefeats": {
+      "source": "B94",
+      "exceptions": [
+        "M20 Against All Odds designated machines",
+        "Site Zero final defense designated final attackers"
+      ],
+      "ordinaryOppositionPlayerDefeatable": true,
+      "playerCanDamageOrHinderProtected": true,
+      "preserveVisibleDamageAndRequiredParts": true,
+      "falseKillOrDamageReset": false,
+      "requiredLowHealthDeliberateFailureWastedAmmoOrDeath": false,
+      "dominionPlayerEarnsDefeat": true,
+      "finiteRefugeForce": true,
+      "wavesOnlyFinalDefense": true,
+      "finalWaveCount": null
+    },
+    "fixtureBoundary": {
+      "R31": "Approved direction; sample permanent IDs, proof and exact recovery mechanics not approved.",
+      "R32": "Transport recorder connection is an isolated transport-inspection fixture; separate playback readiness does not prove E06 origin.",
+      "R33": "Same hostile unit and automatic playback are source-backed outcomes; ordinary opposition counts, threshold, transcript recipient and exact trigger are draft fixture only.",
+      "R34_R35": "Home deduction preview is not a verified production location or M21 launch."
+    },
+    "open": [
+      "Exact physical concealment of E06",
+      "E06 delivery path, recipient, source medium and physical relationship to E05",
+      "Exact earlier sabotage action and technical reversal trigger",
+      "Actual production yard, display, footage, roster, dialogue and matched later explanation"
+    ],
     "productionApproved": false
   }
 }

@@ -3286,5 +3286,37 @@
       "all playable runtime",
       "sponsorship"
     ]
+  },
+  "campaignStorylineReconciliationR42": {
+    "reference": "development/STORYLINE_RECONCILIATION_R42.md",
+    "status": "source reviewed; production and publication closure open",
+    "r41Head": "8d84f989088184fd10bf62fc0f2f92cd49d5e73a",
+    "r41ExactPushResults": {
+      "preflight": 53235711997,
+      "canon": 53235712022,
+      "refresh": 53235711921,
+      "mobile": 53235711962,
+      "conclusion": "success"
+    },
+    "inventory": 616,
+    "correctedRequirements": [
+      "DS-STORY-M20-01",
+      "DS-STORY-M20-03",
+      "DS-STORY-M20-04",
+      "DS-STORY-FINALE-01",
+      "DS-STORY-FINALE-02"
+    ],
+    "open": [
+      "Exact physical concealment of E06",
+      "E06 delivery path, recipient, source medium and physical relationship to E05",
+      "Exact earlier sabotage action and technical reversal trigger",
+      "Actual production yard, display, footage, roster, dialogue and matched later explanation"
+    ],
+    "unchanged": [
+      "97 objective nodes; M20-O01 terminal",
+      "atlas and Jack map geography/art",
+      "final recorded dialogue and playable runtime",
+      "sponsorship and marketing"
+    ]
   }
 }

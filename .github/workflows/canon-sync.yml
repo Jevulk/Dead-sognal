@@ -40,3 +40,5 @@ jobs:
         run: python development/validate_storyline_r40.py
       - name: Validate R41 recovered package
         run: python development/validate_storyline_r41.py
+      - name: Validate R42 causal scope and protected defeats
+        run: python development/validate_storyline_r42.py

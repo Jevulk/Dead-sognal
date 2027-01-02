@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_blob": "1c9850cf76dc625b7e6d59c68573a3294ec6048f",
+  "source_blob": "c5ef9fb33aa8f841ad632aa0429c8a6bb084c503",
   "baseline_pdf": {
     "status": "not_reconciled",
     "reason": "Original v3.0 PDF must be audited separately"
@@ -16119,7 +16119,7 @@
       "milestone": "campaign production pending",
       "epic": "Story continuity",
       "feature": "DS-STORY-M20-01",
-      "acceptance": "Compare transport recognition, inspection and failure/reload. No facility pin, footage, live contact or assumed video source before authored later events.",
+      "acceptance": "Compare transport recognition, independent stable-identity record inspection, custody and failure/reload. E05 supplies operational evidence only; reject E06 physical storage, recipient or transfer inferred from R30 proposal, R31 direction approval or R32 recorder fixture. No facility pin, footage, live contact or assumed video source before authored later events.",
       "assignment": {
         "id": "ENG-DS-STORY-M20-01",
         "action": "Keep medical transport identity and operational evidence distinct from Claire’s later captivity video. The transport lead alone proves neither present family location nor playback provenance.",
@@ -16129,10 +16129,11 @@
       "test": {
         "id": "TEST-DS-STORY-M20-01",
         "method": "Authored sequence and negative-control walkthrough against approved source; production pending",
-        "expected": "Compare transport recognition, inspection and failure/reload. No facility pin, footage, live contact or assumed video source before authored later events.",
+        "expected": "Compare transport recognition, independent stable-identity record inspection, custody and failure/reload. E05 supplies operational evidence only; reject E06 physical storage, recipient or transfer inferred from R30 proposal, R31 direction approval or R32 recorder fixture. No facility pin, footage, live contact or assumed video source before authored later events.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "reconciliation_note_r42": "development/STORYLINE_RECONCILIATION_R42.md; Story Lock v1.24 B87; v1.25 B93–B95; v1.29 B127; Dec 30 2026 R30 investigation approval context (21:04:44Z proposal, 21:10:22Z owner Proceed), Jan 1 2027 owner corrections; source-backed acceptance only, no production claim."
     },
     {
       "id": "DS-STORY-M20-02",
@@ -16189,7 +16190,7 @@
       "milestone": "campaign production pending",
       "epic": "Story continuity",
       "feature": "DS-STORY-M20-03",
-      "acceptance": "Same attacker observed hostile before reversal; finite designated targets; permanent failure and later knowledge gate; no new allied machine, forced low-health trigger or premature cause exposition.",
+      "acceptance": "Verify same identifiable machine actively hostile before reversal; finite designated targets and ordinary opposition defeat/hindrance by player. Preserve visible component damage and required scripted-action parts without false kill or damage reset. Permanent terminal failure on return and reload: no repair, recruitment or reactivation; no newly arriving rescuer, mandatory low health, wasted ammunition, deliberate failure, automatic death or premature cause exposition. Later matching evidence explains Claire’s unknowing sabotage; no exact mechanism or trigger inferred from fixture.",
       "assignment": {
         "id": "ENG-DS-STORY-M20-03",
         "action": "Claire’s prior sabotage unintentionally causes the already-hostile attacking machine to malfunction and turn on the designated remaining machines; the attacker fails permanently. Claire does not deliberately program a rescue; Jack learns the cause later.",
@@ -16199,10 +16200,11 @@
       "test": {
         "id": "TEST-DS-STORY-M20-03",
         "method": "Authored sequence and negative-control walkthrough against approved source; production pending",
-        "expected": "Same attacker observed hostile before reversal; finite designated targets; permanent failure and later knowledge gate; no new allied machine, forced low-health trigger or premature cause exposition.",
+        "expected": "Verify same identifiable machine actively hostile before reversal; finite designated targets and ordinary opposition defeat/hindrance by player. Preserve visible component damage and required scripted-action parts without false kill or damage reset. Permanent terminal failure on return and reload: no repair, recruitment or reactivation; no newly arriving rescuer, mandatory low health, wasted ammunition, deliberate failure, automatic death or premature cause exposition. Later matching evidence explains Claire’s unknowing sabotage; no exact mechanism or trigger inferred from fixture.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "reconciliation_note_r42": "development/STORYLINE_RECONCILIATION_R42.md; Story Lock v1.24 B87; v1.25 B93–B95; v1.29 B127; Dec 30 2026 R30 investigation approval context (21:04:44Z proposal, 21:10:22Z owner Proceed), Jan 1 2027 owner corrections; source-backed acceptance only, no production claim."
     },
     {
       "id": "DS-STORY-M20-04",
@@ -16224,7 +16226,7 @@
       "milestone": "campaign production pending",
       "epic": "Story continuity",
       "feature": "DS-STORY-M20-04",
-      "acceptance": "Verify automatic postbattle playback on a nearby terminal/screen after the designated machines fall; picture, audio and captions reach any last cover position, without a second repair, prompt or room change. Exit remains blocked through reflection, then Breaker clears and Responder assists. Skip/replay retain dated clue; no live call, address, current-survival guarantee or assumed physical recorder origin.",
+      "acceptance": "Establish playback readiness during initial playable work without revealing E06 or asserting a particular physical source. Verify automatic postbattle playback on a nearby terminal/screen after the designated machines fall and hostile personnel are resolved; picture, audio and captions reach any last cover position, without a second repair, prompt or room change. Exit remains blocked through reflection, then Breaker clears and Responder assists. Skip/replay/interruption/reload retain dated clue and ordered exit; no live call, address, current-survival guarantee or assumed physical recorder origin, recipient or delivery route.",
       "assignment": {
         "id": "ENG-DS-STORY-M20-04",
         "action": "Claire sends her separate captivity video during earlier machine interference, before the battle and independent of the damaged radio’s live range. After the reversal it plays automatically, establishes dated survival and a new clue, not an address. Exit stays blocked for reflection, then Breaker clears it and Responder aids. Exact concealment, delivery and playback medium remain unverified.",
@@ -16234,11 +16236,12 @@
       "test": {
         "id": "TEST-DS-STORY-M20-04",
         "method": "Authored sequence and negative-control walkthrough against approved source; production pending",
-        "expected": "Verify automatic postbattle playback on a nearby terminal/screen after the designated machines fall; picture, audio and captions reach any last cover position, without a second repair, prompt or room change. Exit remains blocked through reflection, then Breaker clears and Responder assists. Skip/replay retain dated clue; no live call, address, current-survival guarantee or assumed physical recorder origin.",
+        "expected": "Establish playback readiness during initial playable work without revealing E06 or asserting a particular physical source. Verify automatic postbattle playback on a nearby terminal/screen after the designated machines fall and hostile personnel are resolved; picture, audio and captions reach any last cover position, without a second repair, prompt or room change. Exit remains blocked through reflection, then Breaker clears and Responder assists. Skip/replay/interruption/reload retain dated clue and ordered exit; no live call, address, current-survival guarantee or assumed physical recorder origin, recipient or delivery route.",
         "state": "draft"
       },
       "evidence": [],
-      "reconciliation_note_r40": "Display presentation is established; source medium, concealment, transfer, exact placement and model are not. B95 and recovered Dec 30 owner clarification."
+      "reconciliation_note_r40": "Display presentation is established; source medium, concealment, transfer, exact placement and model are not. B95 and recovered Dec 30 owner clarification.",
+      "reconciliation_note_r42": "development/STORYLINE_RECONCILIATION_R42.md; Story Lock v1.24 B87; v1.25 B93–B95; v1.29 B127; Dec 30 2026 R30 investigation approval context (21:04:44Z proposal, 21:10:22Z owner Proceed), Jan 1 2027 owner corrections; source-backed acceptance only, no production claim."
     },
     {
       "id": "DS-STORY-M20-05",
@@ -16330,7 +16333,7 @@
       "milestone": "campaign production pending",
       "epic": "Story continuity",
       "feature": "DS-STORY-FINALE-01",
-      "acceptance": "Reject premature direct Dominion battle/Site Zero access or added boss; maintain finite encounter, persistent defeat, ordered two preparations and discovery.",
+      "acceptance": "Reject premature direct Dominion battle/Site Zero access or added boss; maintain finite encounter, persistent defeat, ordered two preparations and discovery. Dominion defeat must be earned by the player, never reserved for Claire’s sabotaged machine, HAVEN or an automatic rescue.",
       "assignment": {
         "id": "ENG-DS-STORY-FINALE-01",
         "action": "After reunion preserve two quiet preparations (medical/distribution readiness and reconnaissance), first close Dominion observation with Emma, then direct Dominion confrontation allowing Site Zero access. The brief Voss-son reconstruction revelation is separate from ORIGIN and is not another boss.",
@@ -16340,10 +16343,11 @@
       "test": {
         "id": "TEST-DS-STORY-FINALE-01",
         "method": "Authored sequence and negative-control walkthrough against approved source; production pending",
-        "expected": "Reject premature direct Dominion battle/Site Zero access or added boss; maintain finite encounter, persistent defeat, ordered two preparations and discovery.",
+        "expected": "Reject premature direct Dominion battle/Site Zero access or added boss; maintain finite encounter, persistent defeat, ordered two preparations and discovery. Dominion defeat must be earned by the player, never reserved for Claire’s sabotaged machine, HAVEN or an automatic rescue.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "reconciliation_note_r42": "development/STORYLINE_RECONCILIATION_R42.md; Story Lock v1.24 B87; v1.25 B93–B95; v1.29 B127; Dec 30 2026 R30 investigation approval context (21:04:44Z proposal, 21:10:22Z owner Proceed), Jan 1 2027 owner corrections; source-backed acceptance only, no production claim."
     },
     {
       "id": "DS-STORY-FINALE-02",
@@ -16365,7 +16369,7 @@
       "milestone": "campaign production pending",
       "epic": "Story continuity",
       "feature": "DS-STORY-FINALE-02",
-      "acceptance": "Reject forced treatment, instant global cure, endless waves, final radio message, fixed unapproved recovery interval and any content after the approved porch closing.",
+      "acceptance": "Reject forced treatment, instant global cure, endless waves, final radio message, fixed unapproved recovery interval and any content after the approved porch closing. Only M20 and final Site Zero defense reserve designated machine defeats; at the final defense HAVEN defeats designated final attackers, player can defeat ordinary opposition and meaningfully damage/hinder protected enemies without false kill or damage reset. No required critical health, wasted ammunition, deliberate failure or automatic death. Only this defense uses successive finite waves; no wave count invented.",
       "assignment": {
         "id": "ENG-DS-STORY-FINALE-02",
         "action": "Claire completes ORIGIN during the final finite defense, HAVEN intervenes at the established moment, and local all-clear precedes voluntary care and gradual human recovery. Refuge breakfast precedes the final Mercer porch two taps and steady light. Recovery timing remains content-driven; 2050–2053 is historical reference only.",
@@ -16375,10 +16379,11 @@
       "test": {
         "id": "TEST-DS-STORY-FINALE-02",
         "method": "Authored sequence and negative-control walkthrough against approved source; production pending",
-        "expected": "Reject forced treatment, instant global cure, endless waves, final radio message, fixed unapproved recovery interval and any content after the approved porch closing.",
+        "expected": "Reject forced treatment, instant global cure, endless waves, final radio message, fixed unapproved recovery interval and any content after the approved porch closing. Only M20 and final Site Zero defense reserve designated machine defeats; at the final defense HAVEN defeats designated final attackers, player can defeat ordinary opposition and meaningfully damage/hinder protected enemies without false kill or damage reset. No required critical health, wasted ammunition, deliberate failure or automatic death. Only this defense uses successive finite waves; no wave count invented.",
         "state": "draft"
       },
-      "evidence": []
+      "evidence": [],
+      "reconciliation_note_r42": "development/STORYLINE_RECONCILIATION_R42.md; Story Lock v1.24 B87; v1.25 B93–B95; v1.29 B127; Dec 30 2026 R30 investigation approval context (21:04:44Z proposal, 21:10:22Z owner Proceed), Jan 1 2027 owner corrections; source-backed acceptance only, no production claim."
     },
     {
       "id": "DS-STORY-CAPTIVITY-01",

@@ -1,5 +1,5 @@
 {
-  "registryBlob": "a0d12e86e5c8975fb5a5ca08367eb983d3c7e036",
+  "registryBlob": "08f12f60d5030a3a1378b421cb34507a8983afdd",
   "scope": "612 current inventory rows (598 original, 8 R38 and 6 R39 existing narrative acceptance clauses); source mappings reviewed, individual scene/provenance and engineering acceptance remain open.",
   "policy": "Triage only; no semantic approval or engineering readiness inferred. Existing approval contradictions and omissions block creative closure; future decomposition does not.",
   "items": [
@@ -5711,8 +5711,8 @@
       "reviewLane": "R38 explicit narrative source acceptance",
       "canonDisposition": "correction_committed_pending_verification",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Source-backed approved outcome converted to explicit requirement; source/production verification remains open.",
-      "reviewedAgainst": "development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications"
+      "reviewNote": "R42 directly checked B87/B93–B95/B127 and approval scope; strengthened draft acceptance, no production promotion.",
+      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R42.md; Story Lock v1.24 B87; v1.25 B93–B95; v1.29 B127; Dec 30 2026 R30 investigation approval context (21:04:44Z proposal, 21:10:22Z owner Proceed), Jan 1 2027 owner corrections"
     },
     {
       "id": "DS-STORY-M20-02",
@@ -5731,8 +5731,8 @@
       "reviewLane": "R38 explicit narrative source acceptance",
       "canonDisposition": "correction_committed_pending_verification",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Source-backed approved outcome converted to explicit requirement; source/production verification remains open.",
-      "reviewedAgainst": "development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications"
+      "reviewNote": "R42 directly checked B87/B93–B95/B127 and approval scope; strengthened draft acceptance, no production promotion.",
+      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R42.md; Story Lock v1.24 B87; v1.25 B93–B95; v1.29 B127; Dec 30 2026 R30 investigation approval context (21:04:44Z proposal, 21:10:22Z owner Proceed), Jan 1 2027 owner corrections"
     },
     {
       "id": "DS-STORY-M20-04",
@@ -5741,8 +5741,8 @@
       "reviewLane": "R38 explicit narrative source acceptance",
       "canonDisposition": "correction_committed_pending_verification",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Display presentation is established; source medium, concealment, transfer, exact placement and model are not. B95 and recovered Dec 30 owner clarification.",
-      "reviewedAgainst": "development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications"
+      "reviewNote": "R42 directly checked B87/B93–B95/B127 and approval scope; strengthened draft acceptance, no production promotion.",
+      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R42.md; Story Lock v1.24 B87; v1.25 B93–B95; v1.29 B127; Dec 30 2026 R30 investigation approval context (21:04:44Z proposal, 21:10:22Z owner Proceed), Jan 1 2027 owner corrections"
     },
     {
       "id": "DS-STORY-M20-05",
@@ -5771,8 +5771,8 @@
       "reviewLane": "R38 explicit narrative source acceptance",
       "canonDisposition": "correction_committed_pending_verification",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Source-backed approved outcome converted to explicit requirement; source/production verification remains open.",
-      "reviewedAgainst": "development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications"
+      "reviewNote": "R42 directly checked B87/B93–B95/B127 and approval scope; strengthened draft acceptance, no production promotion.",
+      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R42.md; Story Lock v1.24 B87; v1.25 B93–B95; v1.29 B127; Dec 30 2026 R30 investigation approval context (21:04:44Z proposal, 21:10:22Z owner Proceed), Jan 1 2027 owner corrections"
     },
     {
       "id": "DS-STORY-FINALE-02",
@@ -5781,8 +5781,8 @@
       "reviewLane": "R38 explicit narrative source acceptance",
       "canonDisposition": "correction_committed_pending_verification",
       "engineeringDisposition": "blocked_pending_specification",
-      "reviewNote": "Source-backed approved outcome converted to explicit requirement; source/production verification remains open.",
-      "reviewedAgainst": "development/mission_continuity.json#storylineReconciliationR37; development/M20_NARRATIVE_CLOSURE_REVIEW_R36.md; B93/B95/B127/B128 and later explicit owner clarifications"
+      "reviewNote": "R42 directly checked B87/B93–B95/B127 and approval scope; strengthened draft acceptance, no production promotion.",
+      "reviewedAgainst": "development/STORYLINE_RECONCILIATION_R42.md; Story Lock v1.24 B87; v1.25 B93–B95; v1.29 B127; Dec 30 2026 R30 investigation approval context (21:04:44Z proposal, 21:10:22Z owner Proceed), Jan 1 2027 owner corrections"
     },
     {
       "id": "DS-STORY-CAPTIVITY-01",
@@ -5897,5 +5897,9 @@
   "sourceCrosswalkR41": {
     "inventory": 616,
     "scope": "R41 recovered source package; production acceptance remains open"
+  },
+  "sourceCrosswalkR42": {
+    "inventory": 616,
+    "scope": "Direct reread of B87/B93–B95/B127 and contextual approval provenance; acceptance semantics strengthened, production blocked."
   }
 }

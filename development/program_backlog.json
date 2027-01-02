@@ -5486,7 +5486,7 @@
       "code_target": "Production campaign not implemented; isolated rehearsal does not prove canon or acceptance",
       "milestone": "campaign production pending",
       "action": "Keep medical transport identity and operational evidence distinct from Claire’s later captivity video. The transport lead alone proves neither present family location nor playback provenance.",
-      "acceptance": "Compare transport recognition, inspection and failure/reload. No facility pin, footage, live contact or assumed video source before authored later events."
+      "acceptance": "Compare transport recognition, independent stable-identity record inspection, custody and failure/reload. E05 supplies operational evidence only; reject E06 physical storage, recipient or transfer inferred from R30 proposal, R31 direction approval or R32 recorder fixture. No facility pin, footage, live contact or assumed video source before authored later events."
     },
     {
       "id": "ENG-DS-STORY-M20-02",
@@ -5516,7 +5516,7 @@
       "code_target": "Production campaign not implemented; isolated rehearsal does not prove canon or acceptance",
       "milestone": "campaign production pending",
       "action": "Claire’s prior sabotage unintentionally causes the already-hostile attacking machine to malfunction and turn on the designated remaining machines; the attacker fails permanently. Claire does not deliberately program a rescue; Jack learns the cause later.",
-      "acceptance": "Same attacker observed hostile before reversal; finite designated targets; permanent failure and later knowledge gate; no new allied machine, forced low-health trigger or premature cause exposition."
+      "acceptance": "Verify same identifiable machine actively hostile before reversal; finite designated targets and ordinary opposition defeat/hindrance by player. Preserve visible component damage and required scripted-action parts without false kill or damage reset. Permanent terminal failure on return and reload: no repair, recruitment or reactivation; no newly arriving rescuer, mandatory low health, wasted ammunition, deliberate failure, automatic death or premature cause exposition. Later matching evidence explains Claire’s unknowing sabotage; no exact mechanism or trigger inferred from fixture."
     },
     {
       "id": "ENG-DS-STORY-M20-04",
@@ -5531,7 +5531,7 @@
       "code_target": "Production campaign not implemented; isolated rehearsal does not prove canon or acceptance",
       "milestone": "campaign production pending",
       "action": "Claire sends her separate captivity video during earlier machine interference, before the battle and independent of the damaged radio’s live range. After the reversal it plays automatically, establishes dated survival and a new clue, not an address. Exit stays blocked for reflection, then Breaker clears it and Responder aids. Exact concealment, delivery and playback medium remain unverified.",
-      "acceptance": "Verify automatic postbattle playback on a nearby terminal/screen after the designated machines fall; picture, audio and captions reach any last cover position, without a second repair, prompt or room change. Exit remains blocked through reflection, then Breaker clears and Responder assists. Skip/replay retain dated clue; no live call, address, current-survival guarantee or assumed physical recorder origin."
+      "acceptance": "Establish playback readiness during initial playable work without revealing E06 or asserting a particular physical source. Verify automatic postbattle playback on a nearby terminal/screen after the designated machines fall and hostile personnel are resolved; picture, audio and captions reach any last cover position, without a second repair, prompt or room change. Exit remains blocked through reflection, then Breaker clears and Responder assists. Skip/replay/interruption/reload retain dated clue and ordered exit; no live call, address, current-survival guarantee or assumed physical recorder origin, recipient or delivery route."
     },
     {
       "id": "ENG-DS-STORY-M20-05",
@@ -5576,7 +5576,7 @@
       "code_target": "Production campaign not implemented; isolated rehearsal does not prove canon or acceptance",
       "milestone": "campaign production pending",
       "action": "After reunion preserve two quiet preparations (medical/distribution readiness and reconnaissance), first close Dominion observation with Emma, then direct Dominion confrontation allowing Site Zero access. The brief Voss-son reconstruction revelation is separate from ORIGIN and is not another boss.",
-      "acceptance": "Reject premature direct Dominion battle/Site Zero access or added boss; maintain finite encounter, persistent defeat, ordered two preparations and discovery."
+      "acceptance": "Reject premature direct Dominion battle/Site Zero access or added boss; maintain finite encounter, persistent defeat, ordered two preparations and discovery. Dominion defeat must be earned by the player, never reserved for Claire’s sabotaged machine, HAVEN or an automatic rescue."
     },
     {
       "id": "ENG-DS-STORY-FINALE-02",
@@ -5591,7 +5591,7 @@
       "code_target": "Production campaign not implemented; isolated rehearsal does not prove canon or acceptance",
       "milestone": "campaign production pending",
       "action": "Claire completes ORIGIN during the final finite defense, HAVEN intervenes at the established moment, and local all-clear precedes voluntary care and gradual human recovery. Refuge breakfast precedes the final Mercer porch two taps and steady light. Recovery timing remains content-driven; 2050–2053 is historical reference only.",
-      "acceptance": "Reject forced treatment, instant global cure, endless waves, final radio message, fixed unapproved recovery interval and any content after the approved porch closing."
+      "acceptance": "Reject forced treatment, instant global cure, endless waves, final radio message, fixed unapproved recovery interval and any content after the approved porch closing. Only M20 and final Site Zero defense reserve designated machine defeats; at the final defense HAVEN defeats designated final attackers, player can defeat ordinary opposition and meaningfully damage/hinder protected enemies without false kill or damage reset. No required critical health, wasted ammunition, deliberate failure or automatic death. Only this defense uses successive finite waves; no wave count invented."
     },
     {
       "id": "ENG-DS-STORY-CAPTIVITY-01",
